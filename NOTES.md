@@ -5,7 +5,7 @@
   Movies and music 7, Trivia and guessing 7, Rare answers 6, Sports 3).
   Every URL verified HTTP 200 on 2026-12-11; 6 dead/blocked candidates dropped
   (Capitals, Dunkle, Froggle, Grandle, K-Pop Heardle, Weddle, Songless 402, Dangle 403).
-- Milepost featured first as "Our game". GA tag G-557F78FHSN shared with Milepost
+- Milepost featured first as "Our game". GA tag G-YPFSQHQY8Q shared with Milepost
   property for now (hostname distinguishes; split later if traffic grows).
 - Submissions: GitHub Issues link on /submit/ (no backend). Check repo issues for new games.
 

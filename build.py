@@ -5,7 +5,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://dharmeshtal85-blip.github.io/playpost"
-GA = "G-557F78FHSN"
+GA = "G-YPFSQHQY8Q"
 GAMES = json.load(open(os.path.join(ROOT, "games.json")))
 CAT_COLORS = {
     "Rare answers": "#b33a2b", "Word": "#2e5e4e", "Logic": "#31597f",
