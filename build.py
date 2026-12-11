@@ -31,111 +31,160 @@ def breadcrumbs(items):
                                 for i, (n, p) in enumerate(items)]}
 
 CSS = """
-:root{--paper:#f7f2e7;--paper2:#fffdf6;--ink:#1c1a17;--muted:#6b6455;--faint:#9a927e;
---line:#ddd3bd;--accent:#b33a2b;--accent-dark:#8f2b1f}
+:root{--bg:#070b14;--bg2:#0b1220;--surface:#101a2e;--surface2:#16233c;--line:#1f2d4a;
+--text:#f2f5fa;--muted:#9fb0c7;--faint:#6d7f9c;--lime:#a3e635;--lime-dark:#84cc16;--on-lime:#16260a}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{background:radial-gradient(900px 420px at 50% -80px,#14264a 0,var(--bg) 60%);color:var(--text);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.masthead{border-bottom:3px double var(--ink);padding:20px 0 14px;text-align:center}
-.masthead .dateline{display:flex;justify-content:space-between;font:12px/1 ui-monospace,Menlo,monospace;color:var(--muted);text-transform:none;padding-bottom:10px}
-.logo{font:700 52px/1 Georgia,"Times New Roman",serif;letter-spacing:-1px;text-decoration:none}
-.logo span{color:var(--accent)}
-.tagline{font:italic 16px Georgia,serif;color:var(--muted);margin-top:6px}
-nav.main{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid var(--ink);padding:8px 0}
-nav.main a{text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border-radius:4px}
-nav.main a:hover{background:#eee4cd}
-nav.main a.cta{color:var(--accent-dark)}
-.hero{padding:30px 0 8px;text-align:center}
-.herostrip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:860px;margin:22px auto 4px}
-.herostrip a{display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--paper2);transition:transform .15s,border-color .15s}
-.herostrip a:hover{transform:translateY(-2px) rotate(-.5deg);border-color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.masthead{padding:16px 0 6px}
+.masthead .dateline{display:flex;justify-content:space-between;gap:10px;font:11.5px/1 ui-monospace,Menlo,monospace;color:var(--faint);padding-bottom:10px}
+.logo{font:800 38px/1 inherit;letter-spacing:-1px;text-decoration:none;color:#fff}
+.logo span{color:var(--lime)}
+.tagline{color:var(--muted);font-size:14px;margin-top:3px}
+nav.main{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line)}
+nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+nav.main a:hover{color:#fff;border-color:var(--lime)}
+nav.main a.cta{color:var(--on-lime);background:var(--lime);border-color:var(--lime);font-weight:800}
+.hero{padding:38px 0 10px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,54px);font-weight:850;line-height:1.08;letter-spacing:-1px;max-width:760px;margin:0 auto;color:#fff}
+.hero h1 .lime{color:var(--lime)}
+.hero p{color:var(--muted);max-width:600px;margin:14px auto 0;font-size:17px}
+.searchbar{max-width:620px;margin:24px auto 0;display:flex;gap:8px}
+.searchbar input{flex:1;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;
+padding:15px 22px;font-size:16px;color:#fff;outline:none;min-width:0}
+.searchbar input:focus{border-color:var(--lime)}
+.searchbar input::placeholder{color:var(--faint)}
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.herostrip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:920px;margin:26px auto 4px}
+.herostrip a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:transform .15s,border-color .15s}
+.herostrip a:hover{transform:translateY(-3px);border-color:var(--lime)}
 .herostrip img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
-.hero h1{font:700 34px/1.2 Georgia,serif;max-width:640px;margin:0 auto}
-.hero p{color:var(--muted);max-width:560px;margin:12px auto 0}
-.postmark{display:inline-block;border:2px solid var(--accent);color:var(--accent-dark);border-radius:50%;
-width:92px;height:92px;padding-top:16px;font:700 11px/1.35 ui-monospace,Menlo,monospace;text-align:center;
-transform:rotate(-8deg);opacity:.85;margin-top:18px}
-h2.section{font:700 24px Georgia,serif;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:40px 0 4px}
-.section-note{color:var(--muted);font-size:14px;margin:6px 0 16px}
+h2.section{font-size:26px;font-weight:800;letter-spacing:-.5px;color:#fff;margin:44px 0 4px}
+.section-note{color:var(--muted);font-size:14.5px;margin:4px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.card{background:var(--paper2);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;
-text-decoration:none;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--ink);transform:translateY(-2px)}
-.card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;border-bottom:1px solid var(--line)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+display:flex;flex-direction:column;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--lime);transform:translateY(-3px)}
+.thumbwrap{position:relative;display:block}
+.card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.playpill{position:absolute;right:10px;bottom:10px;background:var(--lime);color:var(--on-lime);
+font-weight:800;font-size:13.5px;padding:6px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.45)}
 .card .cardbody{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
-.card .meta{margin-top:auto;padding-top:8px}
-.stamp{flex:0 0 52px;height:60px;border:2px dashed var(--faint);border-radius:3px;display:flex;align-items:center;
-justify-content:center;font:700 26px Georgia,serif;color:#fff;transform:rotate(-2deg)}
-.card h3{font:700 17px/1.25 Georgia,serif}
+.card h3{font-size:17px;font-weight:750;color:#fff;line-height:1.25}
 .card p{font-size:13.5px;color:var(--muted);margin-top:4px}
-.meta{font:11.5px ui-monospace,Menlo,monospace;color:var(--faint);margin-top:8px}
-.ours-label{display:inline-block;background:var(--accent);color:#fff;font-size:11px;font-weight:700;
-padding:1px 7px;border-radius:3px;vertical-align:2px;margin-left:6px}
-.feature{display:flex;gap:24px;background:var(--paper2);border:1px solid var(--ink);border-radius:6px;
-padding:24px;margin-top:20px;align-items:center;flex-wrap:wrap}
-.feature .stamp{flex-basis:84px;height:96px;font-size:44px}
-.feature img.feature-thumb{flex:0 1 420px;width:420px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.meta{font-size:12px;color:var(--faint);margin-top:auto;padding-top:10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface2);
+border:1px solid var(--line);color:var(--muted)}
+.chip.lime{color:var(--lime);border-color:#3a5216}
+.ours-label{display:inline-block;background:var(--lime);color:var(--on-lime);font-size:11px;font-weight:800;
+padding:2px 8px;border-radius:999px;vertical-align:2px;margin-left:6px}
+.feature{display:flex;gap:24px;background:linear-gradient(135deg,var(--surface2),var(--surface));
+border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:22px;align-items:center;flex-wrap:wrap}
+.feature img.feature-thumb{flex:0 1 420px;width:420px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:14px}
 .feature>div{flex:1 1 300px}
-.feature h2{font:700 30px Georgia,serif}
-.feature p{color:var(--muted);max-width:520px;margin-top:6px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;
-padding:12px 26px;border-radius:6px;margin-top:14px}
-.btn:hover{background:var(--accent-dark)}
-.btn.ghost{background:transparent;color:var(--accent-dark);border:1.5px solid var(--accent)}
+.feature h2{font-size:30px;font-weight:800;color:#fff;letter-spacing:-.5px}
+.feature p{color:var(--muted);max-width:540px;margin-top:8px}
+.btn{display:inline-block;background:var(--lime);color:var(--on-lime);text-decoration:none;font-weight:800;
+padding:13px 28px;border-radius:999px;margin-top:16px;border:1.5px solid var(--lime);cursor:pointer;font-size:16px}
+.btn:hover{background:var(--lime-dark)}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--lime);color:var(--lime)}
+.btn.big{font-size:18px;padding:16px 36px}
 .catlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.catlinks a{border:1px solid var(--line);background:var(--paper2);border-radius:999px;padding:6px 14px;
-text-decoration:none;font-size:14px;font-weight:600}
-.catlinks a:hover{border-color:var(--ink)}
-.faq{max-width:720px}
-.faq h3{font:700 17px Georgia,serif;margin:20px 0 4px}
+.catlinks a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;
+text-decoration:none;font-size:14px;font-weight:650;color:var(--muted)}
+.catlinks a:hover{color:var(--lime);border-color:var(--lime)}
+.cattiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.cattile{position:relative;display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);text-decoration:none;transition:transform .15s,border-color .15s}
+.cattile:hover{transform:translateY(-3px);border-color:var(--lime)}
+.cattile img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.cattile .catlabel{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;
+background:linear-gradient(transparent,rgba(4,8,16,.92));color:#fff;font-weight:800;font-size:17px}
+.cattile .catlabel small{display:block;font-weight:600;font-size:12.5px;color:var(--lime)}
+.banner{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-radius:18px;padding:24px;margin-top:22px;
+border:1px solid var(--line);background:linear-gradient(120deg,#123524,#0d2b3a)}
+.banner h2{font-size:26px;font-weight:800;color:#fff}
+.banner p{color:var(--muted);margin-top:6px;max-width:560px}
+.banner .btn{margin-top:0;margin-left:auto}
+.dropcard{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--surface);
+border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:6px 0 16px}
+.dropcard .countdown{font:800 22px ui-monospace,Menlo,monospace;color:var(--lime)}
+.faq{max-width:760px}
+.faq h3{font-size:17px;font-weight:750;color:#fff;margin:20px 0 4px}
 .faq p{color:var(--muted)}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-top:10px}
+.faq summary{font-weight:750;color:#fff;cursor:pointer;padding:13px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--lime);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:14px}
 .crumbs{font-size:13px;color:var(--muted);padding:18px 0 0}
-.crumbs a{color:var(--accent-dark)}
-.gamehead{display:flex;gap:22px;align-items:flex-start;padding:22px 0 6px;flex-wrap:wrap}
-.gamehead .stamp{flex-basis:76px;height:88px;font-size:40px}
-.gamehead img.game-thumb{flex:0 1 400px;width:400px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.crumbs a{color:var(--lime);text-decoration:none}
+.gamehead{display:flex;gap:26px;align-items:flex-start;padding:22px 0 6px;flex-wrap:wrap}
+.gamehead img.game-thumb{flex:0 1 440px;width:440px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
 .gamehead>div{flex:1 1 320px}
-.gamehead h1{font:700 40px/1.1 Georgia,serif}
-.lede{font-size:18px;color:var(--muted);max-width:640px;margin-top:8px}
-.facts{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-padding:14px 0;margin:22px 0}
-.facts div b{display:block;font:700 12px ui-monospace,Menlo,monospace;color:var(--faint);text-transform:uppercase;letter-spacing:.5px}
-.facts div span{font-weight:600}
-.prose{max-width:720px}
-.prose h2{font:700 22px Georgia,serif;margin:28px 0 8px}
-.prose p{margin-bottom:12px;color:#33302a}
-.prose ul{margin:0 0 12px 20px;color:#33302a}
+.gamehead h1{font-size:42px;font-weight:850;color:#fff;letter-spacing:-1px;line-height:1.1}
+.lede{font-size:18px;color:var(--muted);max-width:640px;margin-top:10px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:24px 0}
+.facts div b{display:block;font-size:11.5px;color:var(--faint);text-transform:uppercase;letter-spacing:.6px}
+.facts div span{font-weight:700;color:#fff}
+.prose{max-width:740px}
+.prose h2{font-size:23px;font-weight:800;color:#fff;margin:30px 0 8px}
+.prose p{margin-bottom:12px;color:#c8d4e6}
+.prose ul{margin:0 0 12px 20px;color:#c8d4e6}
+.prose a{color:var(--lime)}
 .rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
-.rank .num{flex:0 0 40px;font:700 32px Georgia,serif;color:var(--accent);text-align:center;padding-top:6px}
-.rank .card{flex:1}
-.rank .why{color:#33302a;max-width:720px;margin:8px 0 0 56px}
+.rank .num{flex:0 0 40px;font-size:32px;font-weight:850;color:var(--lime);text-align:center;padding-top:8px}
+.rank .card{flex:1;max-width:560px}
+.rank .why{color:#c8d4e6;max-width:720px;margin:8px 0 0 56px}
 @media(max-width:640px){.rank .why{margin-left:0}}
-footer{border-top:3px double var(--ink);margin-top:56px;padding:22px 0 34px;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:26px 0 38px;color:var(--muted);font-size:14px;background:var(--bg2)}
 footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
-footer a{color:var(--accent-dark)}
-.trend{border:1px solid var(--line);background:var(--paper2);border-radius:6px;overflow:hidden}
-.trend a{display:flex;gap:14px;align-items:center;padding:12px 16px;text-decoration:none;border-bottom:1px solid var(--line)}
-.trend a:last-child{border-bottom:0}.trend a:hover{background:#f3ecd9}
-.trend .rank-num{font:700 24px Georgia,serif;color:var(--accent);flex:0 0 34px;text-align:center}
-.trend .t-name{font:700 16px Georgia,serif}.trend .t-meta{font:11.5px ui-monospace,Menlo,monospace;color:var(--faint)}
-.trend img.t-thumb{flex:0 0 84px;width:84px;height:52px;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
-.trend .plays{margin-left:auto;font:700 13px ui-monospace,Menlo,monospace;color:var(--accent-dark);white-space:nowrap}
+footer a{color:var(--lime);text-decoration:none}
+.trend{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden}
+.trend-row{display:flex;gap:14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.trend-row:last-child{border-bottom:0}
+.trend-row:hover{background:var(--surface2)}
+.trend-row .main-link{display:flex;gap:14px;align-items:center;text-decoration:none;flex:1;min-width:0}
+.trend .rank-num{font-size:24px;font-weight:850;color:var(--lime);flex:0 0 34px;text-align:center}
+.trend .t-name{font-size:16.5px;font-weight:750;color:#fff}
+.trend .t-desc{font-size:13px;color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:520px}
+.trend .t-meta{font-size:12px;color:var(--faint)}
+.trend img.t-thumb{flex:0 0 92px;width:92px;height:58px;object-fit:cover;border-radius:10px}
+.trend .t-thumbwrap{position:relative;flex:0 0 92px}
+.trend .t-thumbwrap .playpill{right:5px;bottom:5px;font-size:11px;padding:3px 9px}
+.trend .plays{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap;text-align:right}
+.upvote{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:12px;
+padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px;min-width:64px}
+.upvote:hover{border-color:var(--lime);color:var(--lime)}
+.upvote.voted{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.sharebar a,.sharebar button{border:1.5px solid var(--ink);background:var(--paper2);border-radius:999px;padding:7px 16px;font:600 14px inherit;text-decoration:none;cursor:pointer;color:var(--ink)}
-.sharebar a:hover,.sharebar button:hover{background:#eee4cd}
-.dropbox{border:2px solid var(--ink);background:var(--paper2);border-radius:6px;padding:20px;margin-top:20px}
-.countdown{font:700 15px ui-monospace,Menlo,monospace;color:var(--accent-dark)}
+.sharebar a,.sharebar button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;
+padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color:#fff}
+.sharebar a:hover,.sharebar button:hover{border-color:var(--lime);color:var(--lime)}
+.countdown{font-weight:800;color:var(--lime)}
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}
-.plan{border:1px solid var(--line);background:var(--paper2);border-radius:6px;padding:20px}
-.plan h3{font:700 20px Georgia,serif}.plan .price{font:700 34px Georgia,serif;color:var(--accent-dark);margin:8px 0}
-.langs{font-size:13px}.langs a{color:var(--accent-dark);font-weight:700}
-@media(max-width:640px){.logo{font-size:40px}.hero{padding-top:22px}.hero h1{font-size:26px}.gamehead h1{font-size:30px}
+.plan{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:22px}
+.plan h3{font-size:20px;font-weight:800;color:#fff}
+.plan .price{font-size:36px;font-weight:850;color:var(--lime);margin:8px 0}
+.plan p{color:var(--muted)}
+.langs{font-size:13px}.langs a{color:var(--lime);font-weight:700}
+.stamp{display:none}
+.postmark{display:none}
+[hidden]{display:none!important}
+@media(max-width:640px){.logo{font-size:32px}.hero{padding-top:26px}.gamehead h1{font-size:32px}
 .masthead .dateline{font-size:10.5px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}
 .card h3{font-size:15px}.card p{font-size:12.5px}.card .cardbody{padding:9px 10px 11px}
 .herostrip{grid-template-columns:repeat(2,1fr);gap:8px}
-.feature{padding:16px}.trend img.t-thumb{flex-basis:62px;width:62px;height:40px}
-.trend a{padding:9px 10px;gap:10px}.trend .rank-num{flex-basis:24px;font-size:20px}}
+.cattiles{grid-template-columns:repeat(2,1fr)}
+.feature{padding:16px}.banner .btn{margin-left:0}
+.trend-row{padding:10px;gap:9px}.trend .main-link{gap:9px}
+.trend img.t-thumb,.trend .t-thumbwrap{flex-basis:64px;width:64px}
+.trend img.t-thumb{height:42px}.trend .rank-num{flex-basis:22px;font-size:19px}
+.trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
 """
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
@@ -164,7 +213,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 {hreflang}
 <meta name="robots" content="index,follow">
 <meta name="author" content="Playpost">
-<meta name="theme-color" content="#f7f2e7">
+<meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost">
 <meta property="og:locale" content="en_US">
@@ -182,7 +231,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
 <link rel="manifest" href="{BASE}/manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Playpost — new daily games" href="{BASE}/feed.xml">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='8' y='8' width='84' height='84' fill='%23b33a2b'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Georgia' font-weight='bold' fill='%23f7f2e7' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='8' y='8' width='84' height='84' fill='%23a3e635'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Georgia' font-weight='bold' fill='%2316260a' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>
@@ -194,7 +243,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <a class="logo" href="{BASE}/">Play<span>post</span></a>
 <div class="tagline">Every daily game. One stop.</div>
 </div></header>
-<nav class="main wrap"><a href="{BASE}/">Front page</a>{nav}<a href="{BASE}/advertise/">Advertise</a><a class="cta" href="{BASE}/submit/">Submit your game</a></nav>
+<nav class="main wrap"><a href="{BASE}/">Home</a>{nav}<a href="{BASE}/advertise/">Advertise</a><a class="cta" href="{BASE}/submit/">Submit your game</a></nav>
 <main class="wrap">
 {body}
 </main>
@@ -208,7 +257,21 @@ var months=["January","February","March","April","May","June","July","August","S
 document.getElementById("dateline").textContent=days[d.getDay()]+", "+months[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear();
 var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
 document.getElementById("edition").textContent="Edition No. "+ed;}})();
-document.addEventListener("click",function(e){{var a=e.target.closest("[data-play]");if(!a)return;
+window.loadUpvotes=function(slugs){{var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(e){{}}
+slugs.forEach(function(slug){{fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
+.then(function(r){{return r.json()}}).then(function(d){{var n=(d&&d.value>0)?d.value:0;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}}).catch(function(){{}});
+if(voted.indexOf(slug)>-1)document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});}});}};
+document.addEventListener("click",function(e){{var up=e.target.closest("[data-upvote]");
+if(up){{var slug=up.getAttribute("data-upvote");var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(err){{}}
+if(voted.indexOf(slug)===-1){{voted.push(slug);try{{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}}catch(err){{}}
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){{return r.json()}})
+.then(function(d){{if(d&&d.value>0)document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=d.value;}});}}).catch(function(){{}});}}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});return;}}
+var a=e.target.closest("[data-play]");if(!a)return;
+try{{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
+recent=[a.getAttribute("data-play")].concat(recent.filter(function(x){{return x!==a.getAttribute("data-play");}})).slice(0,8);
+localStorage.setItem("pp_recent",JSON.stringify(recent));}}catch(err){{}}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 try{{if(navigator.sendBeacon){{navigator.sendBeacon(u);}}else{{fetch(u,{{keepalive:true,mode:"no-cors"}});}}}}catch(_){{
 try{{fetch(u,{{keepalive:true,mode:"no-cors"}});}}catch(__){{}}}}}});
@@ -244,9 +307,12 @@ def sharebar(text, url):
 def card(g):
     ours = '<span class="ours-label">Our game</span>' if g.get("ours") else ""
     phone = input_tag(g)
-    return (f'<a class="card" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}<div class="cardbody">'
+    return (f'<a class="card" href="{BASE}/games/{g["slug"]}/"><span class="thumbwrap">{thumb_img(g)}'
+            f'<span class="playpill">▶ Play</span></span><div class="cardbody">'
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
-            f'<div class="meta">{esc(g["category"])} · ~{g["minutes"]} min · {phone}</div></div></a>')
+            f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
+            f'<span class="chip">~{g["minutes"]} min</span><span class="chip">{phone}</span></div>'
+            f'</div></a>')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -266,15 +332,22 @@ faq = [
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
 ]
 def trend_row(g, i):
-    return (f'<a href="{BASE}/games/{g["slug"]}/"><span class="rank-num">{i}</span>{thumb_img(g, "t-thumb")}'
-            f'<span><span class="t-name">{esc(g["name"])}</span><br>'
-            f'<span class="t-meta">{esc(g["category"])} · ~{g["minutes"]} min · {input_tag(g)}</span></span>'
-            f'<span class="plays" data-plays="{g["slug"]}"></span></a>')
+    return (f'<div class="trend-row"><span class="rank-num">{i}</span>'
+            f'<a class="main-link" href="{BASE}/games/{g["slug"]}/">'
+            f'<span class="t-thumbwrap">{thumb_img(g, "t-thumb")}<span class="playpill">▶ Play</span></span>'
+            f'<span><span class="t-name">{esc(g["name"])}</span>'
+            f'<span class="t-desc">{esc(g["description"])}</span>'
+            f'<span class="t-meta">{input_tag(g)} · ~{g["minutes"]} min</span></span></a>'
+            f'<span class="plays" data-plays="{g["slug"]}"></span>'
+            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div>')
 trend_fallback = "".join(trend_row(g, i + 1) for i, g in enumerate([ours] + picks[:9]))
 body = f"""
 <section class="hero">
-<h1>Every daily game worth your coffee break, in one edition</h1>
-<p>Playpost collects {len(GAMES)} free daily games — word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each. Pick yours and play.</p>
+<h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
+<p>{len(GAMES)} free daily games in one place — word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each. No download, no sign-up.</p>
+<div class="searchbar"><input id="pp-search" type="search" placeholder="Search daily games… try Wordle, geography, movies" aria-label="Search daily games" autocomplete="off"></div>
+<div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/phone-daily-games/" style="margin-top:0">Browse phone games</a></div>
+<div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 <div class="herostrip">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="{esc(g["name"])}">{thumb_img(g, eager=(i == 0))}</a>' for i, g in enumerate([ours] + picks[:3]))}</div>
 <div style="display:flex;justify-content:center">{sharebar("Every daily game in one place — Wordle, Krillion, Connections and 58 more, free:", BASE + "/")}</div>
 </section>
@@ -285,12 +358,25 @@ body = f"""
 <a class="btn ghost" href="{BASE}/games/milepost/">About the game</a>
 </div></div>
 
+<div id="jumpback" hidden><h2 class="section">Welcome back — jump back in</h2>
+<p class="section-note">Games you played from Playpost recently.</p>
+<div class="grid" id="jumpback-grid"></div></div>
+<div id="because" hidden><h2 class="section" id="because-title">Because you played</h2>
+<p class="section-note">More in the same section, fresh puzzle waiting.</p>
+<div class="grid" id="because-grid"></div></div>
+<h2 class="section">Browse categories</h2>
+<p class="section-note">Pick a section. Every game is free and resets daily.</p>
+<div class="cattiles">{''.join(f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}<span class="catlabel">{esc(c)}<small>{sum(1 for g in GAMES if g["category"] == c)} daily games</small></span></a>' for c in CATS)}</div>
 <h2 class="section">Today's drop</h2>
-<p class="section-note">Five games picked for today. New games drop daily at 6 AM Pacific — next drop in <span class="countdown" id="drop-countdown">…</span></p>
+<div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New games drop daily at 6 AM Pacific. Five picks for today:</span></div><span class="countdown" id="drop-countdown" style="margin-left:auto">…</span></div>
 <div class="grid" id="drop-grid"></div>
 <h2 class="section">Trending on Playpost</h2>
 <p class="section-note">Ranked by real plays sent from Playpost. The chart is young — every Play click counts.</p>
 <div class="trend" id="trending-list">{trend_fallback}</div>
+<div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
+<div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
+<h2 class="section">Popular searches</h2>
+<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a></div>
 <h2 class="section">Editor's picks</h2>
 <p class="section-note">The daily games we would hand to a friend first.</p>
 <div class="grid">{''.join(card(g) for g in picks)}</div>
@@ -315,11 +401,13 @@ body += f"""
 <p>Dharmesh builds Milepost, the daily rare-answer road trip, and Playpost itself. His rule for both: one puzzle a day, free in the browser, no download. Made a daily game of your own? The spotlight is free while Playpost grows.</p>
 <a class="btn ghost" href="{BASE}/spotlight/">Get featured</a>
 </div></div>
-<h2 class="section">The Friday Post</h2>
-<p class="section-note">The week's best daily games, every Friday. Follow the feed, or ask for it by email.</p>
+<div class="feature"><div>
+<h2>📬 The Friday Post</h2>
+<p>The week's best daily games, every Friday. Follow the feed, or ask for it by email — no spam, one email a week.</p>
 <div class="sharebar"><a href="{BASE}/feed.xml">Subscribe via RSS</a><a href="mailto:?subject=Subscribe%20me%20to%20The%20Friday%20Post&body=Please%20add%20me%20to%20The%20Friday%20Post%20—%20the%20week's%20best%20daily%20games.">Subscribe by email</a></div>
+</div></div>
 <h2 class="section">Questions, answered</h2>
-<div class="faq">{''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q,a in faq)}</div>
+<div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faq)}</div>
 <div class="feature"><div>
 <h2>Made a daily game?</h2>
 <p>List it on Playpost for free and put it in front of people who play a puzzle every single morning.</p>
@@ -338,12 +426,34 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
+function cardHtml(g){return '<a class="card" href="__BASE__/games/'+g.slug+'/"><span class="thumbwrap"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — daily game artwork"><span class="playpill">▶ Play</span></span><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+g.category+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+g.input+'</span></div></div></a>';}
+function bySlug(slug){for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===slug)return PP_GAMES[i];return null;}
+function surprise(){var g=PP_GAMES[Math.floor(Math.random()*PP_GAMES.length)];location.href="__BASE__/games/"+g.slug+"/";}
+["surprise-btn","surprise-btn-2"].forEach(function(id){var b=document.getElementById(id);if(b)b.addEventListener("click",surprise);});
+var searchInput=document.getElementById("pp-search");
+if(searchInput){searchInput.addEventListener("input",function(){
+var q=searchInput.value.trim().toLowerCase();var box=document.getElementById("search-results");
+if(!q){box.hidden=true;return;}
+var hits=PP_GAMES.filter(function(g){return (g.name+" "+g.category+" "+g.description).toLowerCase().indexOf(q)>-1;});
+box.hidden=false;
+document.getElementById("search-note").textContent=hits.length?hits.length+" game"+(hits.length>1?"s":"")+" found":"No games match — try a category like word, geography or movies.";
+document.getElementById("search-grid").innerHTML=hits.slice(0,12).map(cardHtml).join("");});
+searchInput.addEventListener("keydown",function(e){if(e.key==="Enter"){var first=document.querySelector("#search-grid .card");if(first)location.href=first.href;}});}
+try{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
+var recentGames=recent.map(bySlug).filter(Boolean);
+if(recentGames.length){document.getElementById("jumpback").hidden=false;
+document.getElementById("jumpback-grid").innerHTML=recentGames.slice(0,4).map(cardHtml).join("");
+var last=recentGames[0];
+var similar=PP_GAMES.filter(function(g){return g.category===last.category&&recent.indexOf(g.slug)===-1;}).slice(0,4);
+if(similar.length){document.getElementById("because").hidden=false;
+document.getElementById("because-title").textContent="Because you played "+last.name;
+document.getElementById("because-grid").innerHTML=similar.map(cardHtml).join("");}}}catch(e){}
 var dd=dropDate();var seed=dd.getUTCFullYear()*10000+(dd.getUTCMonth()+1)*100+dd.getUTCDate();
 var rnd=seedRand(seed);var pool=PP_GAMES.slice();
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
 var drop=pool.slice(0,5);
 document.getElementById("drop-grid").innerHTML=drop.map(function(g){
-return '<a class="card" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — daily game artwork"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="meta">'+g.category+' · ~'+g.minutes+' min · '+g.input+'</div></div></a>';}).join("");
+return cardHtml(g);}).join("");
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
@@ -360,7 +470,8 @@ function render(counts){var ranked=PP_GAMES.map(function(g){return{g:g,c:counts[
 .sort(function(a,b){return b.c-a.c;}).slice(0,10);
 if(!ranked.some(function(r){return r.c>0;}))return;
 document.getElementById("trending-list").innerHTML=ranked.map(function(r,i){
-return '<a href="__BASE__/games/'+r.g.slug+'/"><span class="rank-num">'+(i+1)+'</span><img class="t-thumb" src="__BASE__/assets/thumbs/'+r.g.slug+'.webp" width="640" height="400" loading="lazy" alt=""><span><span class="t-name">'+r.g.name+'</span><br><span class="t-meta">'+r.g.category+' · ~'+r.g.minutes+' min · '+r.g.input+'</span></span><span class="plays">'+r.c+' plays via Playpost</span></a>';}).join("");}
+return '<div class="trend-row"><span class="rank-num">'+(i+1)+'</span><a class="main-link" href="__BASE__/games/'+r.g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs/'+r.g.slug+'.webp" width="640" height="400" loading="lazy" alt=""><span class="playpill">▶ Play</span></span><span><span class="t-name">'+r.g.name+'</span><span class="t-desc">'+r.g.description+'</span><span class="t-meta">'+r.g.input+' · ~'+r.g.minutes+' min</span></span></a><span class="plays">'+r.c+' plays</span><button type="button" class="upvote" data-upvote="'+r.g.slug+'" aria-label="Upvote '+r.g.name+'">▲ <span data-upcount="'+r.g.slug+'">·</span></button></div>';}).join("");
+loadUpvotes(ranked.map(function(r){return r.g.slug;}));}
 if(cache&&Date.now()-cache.t<6e5){render(cache.counts);}
 else{var counts={};var done=0;
 PP_GAMES.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug)
@@ -393,7 +504,9 @@ for g in GAMES:
 <div class="gamehead">{thumb_img(g, "game-thumb", eager=True)}<div>
 <h1>{esc(g['name'])}{ours}</h1>
 <p class="lede">{esc(g['description'])}</p>
-<a class="btn" href="{g['url']}" rel="noopener" data-play="{g['slug']}">Play {esc(g['name'])} free</a>
+<div class="chips"><span class="chip lime">{esc(g['category'])}</span><span class="chip">~{g['minutes']} min</span><span class="chip">{input_tag(g)}</span><span class="chip">{esc(g['free'])}</span></div>
+<a class="btn big" href="{g['url']}" rel="noopener" data-play="{g['slug']}">▶ Play on {esc(g['url'].split('/')[2])}</a>
+<button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Upvote {esc(g['name'])}">▲ <span data-upcount="{g['slug']}">·</span></button>
 <div class="meta" id="playcount"></div>
 {sharebar(f"Today's daily game: {g['name']} — {g['description']}", BASE + '/games/' + g['slug'] + '/')}
 </div></div>
@@ -410,7 +523,7 @@ for g in GAMES:
 <p>{esc(g['name'])} is a daily game, which means everyone gets the same puzzle and it resets once a day. It plays free in your browser — no download, and the Play button above takes you straight to the game on its own site.</p>
 <p>Looking for more like this? See our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}.</p>
 </div>
-<script>fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
+<script>loadUpvotes(["{g['slug']}"]);fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
 <h2 class="section">More {esc(g['category'].lower())} games</h2>
 <div class="grid">{''.join(card(x) for x in similar)}</div>
 """
@@ -856,8 +969,8 @@ write("manifest.json", json.dumps({
     "start_url": "/playpost/",
     "scope": "/playpost/",
     "display": "standalone",
-    "background_color": "#f7f2e7",
-    "theme_color": "#f7f2e7",
+    "background_color": "#070b14",
+    "theme_color": "#070b14",
     "icons": [{"src": "/playpost/icon-512.png", "sizes": "512x512",
                "type": "image/png", "purpose": "any"},
               {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
