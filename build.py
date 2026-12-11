@@ -908,7 +908,7 @@ new_urls.append(list_page(
      ("When do new puzzles arrive?", "Each game resets once a day on its own schedule, and Playpost's own drop of new listings lands daily at 6 AM Pacific.")]))
 
 winter_slugs = ["boreen", "strands", "waffle", "tango", "queens", "milepost",
-                "framed", "birdle", "spelling-bee", "globle"]
+                "framed", "metazooa", "spelling-bee", "globle"]
 new_urls.append(list_page(
     "/collections/christmas-daily-games/",
     "Christmas & Winter Daily Games — December Picks | Playpost",

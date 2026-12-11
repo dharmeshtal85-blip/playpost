@@ -676,15 +676,17 @@
   "orig_h": 256
  },
  {
-  "slug": "birdle",
-  "name": "Birdle",
-  "page": "https://birdle.net/",
-  "source": null,
-  "status": "name-only",
-  "reason": "domain parked (redirects to /lander); no original image exists on birdle.net",
-  "final_image_url": null,
-  "bytes": 2068,
-  "kind": "plain name tile (no illustration)"
+  "slug": "metazooa",
+  "name": "Metazooa",
+  "page": "https://metazooa.com/",
+  "source": "https://metazooa.com/Metazooa-open-graph.png?v=20261025",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://metazooa.com/Metazooa-open-graph.png?v=20261025",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 9892,
+  "white_frac": 0.0
  },
  {
   "slug": "pokedoku",
