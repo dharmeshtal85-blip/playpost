@@ -319,7 +319,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38" loading="lazy">Play<span>post</span></a>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
@@ -423,6 +423,14 @@ faq = [
     ("Do I need an account?", "Not for Playpost — there is nothing to sign up for here. A handful of listed games (the LinkedIn and some New York Times ones) ask for their own free account on their site."),
     ("How do I get my daily game listed?", "Listing is free. Head to the submit page and send us your game's link, a one-line description and its category. If it is a real daily game that plays free in the browser, it goes in."),
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
+    ("What time do daily games reset?", "Most daily games reset at midnight in the game's home timezone. New York Times games reset at midnight US Eastern, LinkedIn games follow your local midnight, and many indie games use midnight UTC or US Eastern. Playpost itself adds new listings daily at 6 AM Pacific — that is the Today's Drop time, separate from each game's own puzzle reset."),
+    ("Are daily games free?", "Yes — the daily puzzle is free in every game listed on Playpost, with no download. A few games sell optional extras such as archives or hints on their own sites, and each Playpost listing says what is free."),
+    ("What are the best daily word games?", "Start with Wordle for the classic five-letter guess, Connections for grouping words, Strands for a themed letter hunt, and Squaredle for finding every word in a grid. Our games-like-Wordle list compares eight of the best daily word games, all free."),
+    ("What free games are like Wordle?", "Connections, Strands, Squaredle, Waffle, Octordle, Semantle, Contexto and Squardle are all free daily word games in the Wordle spirit. Each gives one new puzzle a day in your browser — see the full games-like-Wordle list on Playpost."),
+    ("What daily games can I play on my phone?", "Tap-friendly games like Queens, Connections, Globle and Milepost play beautifully on a phone browser with no app to install. Our phone daily games collection lists the best thumb-friendly picks."),
+    ("What daily games work on a Chromebook?", "Keyboard-friendly browser games such as Wordle, Queens, Nerdle, Globle and Squaredle run well on Chromebooks with nothing to install. See our Chromebook daily games collection for school-safe picks."),
+    ("How does Today's Drop work?", "Every day at 6 AM Pacific, Playpost drops a fresh set of five picks on the homepage — the same five for every visitor that day — and adds newly listed games to the catalogue. The countdown on the homepage shows exactly when the next drop lands."),
+    ("How long does a daily game take?", "Most daily games take two to five minutes. That is the charm of the format: one puzzle with your coffee, compare scores with friends, and you are done until tomorrow."),
 ]
 def mcard(g, rank=None, big=False, sponsored=False, t=None):
     badge = ('<span class="sponlabel">' + esc(t["sponsored_ours"].split(" — ")[0] if t else "Sponsored") + '</span>' if sponsored
@@ -483,7 +491,7 @@ body = f"""
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
 <div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
 <h2 class="section">Popular searches</h2>
-<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a></div>
+<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <h2 class="section">Editor's picks</h2>
 <p class="section-note">The daily games we would hand to a friend first.</p>
 <div class="grid">{''.join(card(g) for g in picks)}</div>
@@ -491,7 +499,7 @@ body = f"""
 <div class="catlinks">{''.join(f'<a href="{BASE}/categories/{slugify(c)}/">{esc(c)} ({sum(1 for g in GAMES if g["category"]==c)})</a>' for c in CATS)}</div>
 <h2 class="section">Start here</h2>
 <p class="section-note">New to daily games, or finished today's puzzle already?</p>
-<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games to play today</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a></div>
+<div class="catlinks"><a href="{BASE}/faq/">Daily games questions, answered</a><a href="{BASE}/best-daily-games/">Best daily games to play today</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a></div>
 """
 for c in CATS:
     games = [g for g in GAMES if g["category"] == c]
@@ -518,6 +526,7 @@ body += f"""
 </div></div>
 <h2 class="section">Questions, answered</h2>
 <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faq)}</div>
+<p class="section-note" style="margin-top:14px">More answers on reset times, free games and phone picks: <a href="{BASE}/faq/" style="color:var(--lime)">read the full daily games FAQ</a>.</p>
 <div class="feature"><div>
 <h2>Made a daily game?</h2>
 <p>List it on Playpost for free and put it in front of people who play a puzzle every single morning.</p>
@@ -676,7 +685,8 @@ for g in GAMES:
 <h2>How {esc(g['name'])} works</h2>
 <p>{esc(g['how'])}</p>
 <p>{esc(g['name'])} is a daily game, which means everyone gets the same puzzle and it resets once a day. It plays free in your browser — no download, and the Play button above takes you straight to the game on its own site.</p>
-<p>Looking for more like this? See our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}.</p>
+<p>Looking for more like this? Browse all <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(g['category'].lower())} daily games</a>, see our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}, or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and free-play answers.</p>
+<div class="catlinks"><a href="{BASE}/categories/{slugify(g['category'])}/">More {esc(g['category'].lower())} games</a><a href="{BASE}/best-daily-games/">Best daily games</a>{'<a href="' + BASE + '/phone-daily-games/">Phone daily games</a>' if g.get('input') != 'keyboard' else '<a href="' + BASE + '/chromebook-daily-games/">Chromebook daily games</a>'}<a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">FAQ</a></div>
 </div>
 <script>loadUpvotes(["{g['slug']}"]);fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
 <h2 class="section">More {esc(g['category'].lower())} games</h2>
@@ -730,6 +740,8 @@ for c in CATS:
 <div class="grid">{''.join(card(g) for g in games)}</div>
 <h2 class="section">Other sections</h2>
 <div class="catlinks">{''.join(f'<a href="{BASE}/categories/{slugify(x)}/">{esc(x)}</a>' for x in CATS if x != c)}</div>
+<h2 class="section">Keep exploring</h2>
+<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games/">All daily games</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 """
     write(f"categories/{slugify(c)}/index.html",
           page(f"{c} Daily Games — Free to Play | Playpost",
@@ -847,6 +859,33 @@ for L in LISTICLES:
                           for q, a in L["faq"]]},
           breadcrumbs([("Front page", "/"), (L["h1"], f"/{L['slug']}/")])]
     write(f"{L['slug']}/index.html", page(L["title"], L["desc"], f"/{L['slug']}/", b, ld))
+
+
+# ---- FAQ page (real search questions) ----
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Daily games FAQ</div>
+<section class="hero"><h1>Daily games FAQ</h1>
+<p>Real questions people ask about daily games — reset times, free play, the best word games, and playing on a phone or Chromebook — answered plainly.</p></section>
+<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a></div>
+<h2 class="section">Questions, answered</h2>
+<div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)}</div>
+<div class="prose">
+<h2>Still deciding where to start?</h2>
+<p>New players usually start with our <a href="{BASE}/best-daily-games/">best daily games to play today</a>. Word lovers should see <a href="{BASE}/games-like-wordle/">free games like Wordle</a>, rare-answer fans the <a href="{BASE}/games-like-krillion/">games like Krillion</a>, and phone players the <a href="{BASE}/phone-daily-games/">phone daily games</a> collection. Our own game, <a href="{BASE}/games/milepost/">Milepost</a>, is a free daily road trip where rarer answers drive further.</p>
+</div>
+<div class="feature"><div>
+<h2>Browse the full edition</h2>
+<p>Playpost lists {len(GAMES)} free daily games, with new games dropping daily at 6 AM Pacific.</p>
+<a class="btn" href="{BASE}/">Browse all daily games</a>
+</div></div>
+"""
+ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+       "mainEntity": [{"@type": "Question", "name": q,
+                       "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+      breadcrumbs([("Front page", "/"), ("Daily games FAQ", "/faq/")])]
+write("faq/index.html", page("Daily Games FAQ — Reset Times, Free Games & Best Picks | Playpost",
+      "Answers to real daily-game questions: what time puzzles reset, whether daily games are free, the best word games, and phone and Chromebook picks.",
+      "/faq/", b, ld))
 
 # ---- submit + about ----
 issue = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
@@ -1066,7 +1105,7 @@ write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       f"{items}</channel></rss>")
 
 # ---- sitemap, robots, css ----
-urls = ["/", "/games/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
+urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
         "/games-like-wordle/"] + new_urls + [f"/games/{g['slug']}/" for g in GAMES] + \
        [f"/categories/{slugify(c)}/" for c in CATS]
 today = date.today().isoformat()
