@@ -737,6 +737,7 @@ for c in CATS:
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / {esc(c)}</div>
 <section class="hero"><h1>{esc(c)} daily games</h1><p>{esc(CAT_BLURB[c])}</p></section>
+<div class="prose"><p>Every game in this section is free, plays in your browser with no download, and gives everyone the same puzzle once a day. Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href="{BASE}/">Today's Drop</a> on the front page. Not sure where to start? The picks marked on each card show roughly how long a game takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href="{BASE}/best-daily-games/">the best daily games</a> or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and beginner picks.</p></div>
 <div class="grid">{''.join(card(g) for g in games)}</div>
 <h2 class="section">Other sections</h2>
 <div class="catlinks">{''.join(f'<a href="{BASE}/categories/{slugify(x)}/">{esc(x)}</a>' for x in CATS if x != c)}</div>
@@ -754,7 +755,7 @@ BY_SLUG = {g["slug"]: g for g in GAMES}
 LISTICLES = [
     {
         "slug": "best-daily-games",
-        "title": "Best Daily Games to Play Today — Free, One Puzzle a Day | Playpost",
+        "title": "Best Daily Games Today — Free, One Puzzle a Day | Playpost",
         "desc": "The best daily games to play today: Wordle, Krillion, Connections, Queens, Globle and more. Free in your browser, one puzzle a day, a few minutes each.",
         "h1": "The best daily games to play today",
         "intro": [
@@ -883,7 +884,7 @@ ld = [{"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
       breadcrumbs([("Front page", "/"), ("Daily games FAQ", "/faq/")])]
-write("faq/index.html", page("Daily Games FAQ — Reset Times, Free Games & Best Picks | Playpost",
+write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Playpost",
       "Answers to real daily-game questions: what time puzzles reset, whether daily games are free, the best word games, and phone and Chromebook picks.",
       "/faq/", b, ld))
 
@@ -906,6 +907,15 @@ b = f"""
 <h2>How to submit</h2>
 <p>Open a submission on our GitHub and fill in the game's name, play link, a one-line description, its category, roughly how many minutes it takes, and whether it is phone-friendly. We check every link by hand before it goes in.</p>
 <p><a class="btn" href="{issue}" rel="noopener">Submit via GitHub</a></p>
+<h2>What happens next</h2>
+<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it gets its own page on Playpost with its category, typical play time and phone-friendliness, plus a place in its section and in the all-games index. New listings are also eligible for Today's Drop on the front page and for the free <a href="{BASE}/spotlight/">Creator Spotlight</a>. If something is unclear we will reply on the GitHub issue — that thread stays your line to us for updates, corrections or removal at any time.</p>
+<h2>Listing tips</h2>
+<ul>
+<li>Send the direct play link, not a landing page with a download wall.</li>
+<li>One honest line of description beats marketing copy — say what the player actually does each day.</li>
+<li>Tell us the reset time if you know it; players plan their morning around it.</li>
+<li>Mention phone support honestly. A keyboard game labelled as such still gets listed.</li>
+</ul>
 <h2>Getting more players</h2>
 <p>Every listed game gets its own page on Playpost and a place in its section. Featured and sponsored placements are coming as the readership grows — list now and you will be first to hear.</p>
 </div>
@@ -921,6 +931,10 @@ b = f"""
 <p>Daily games are the best habit the internet has produced in years: one puzzle, a few minutes, the same challenge for everyone, then done until tomorrow. The trouble is keeping track of them. There are hundreds now, scattered across the web, and the good ones are easy to miss.</p>
 <p>Playpost is a directory of {len(GAMES)} free daily games, organised like a morning paper — sections for word games, geography, rare-answer games, sports grids and more, with a new edition every day. We link out to each game on its own site; the games themselves belong to their makers, and Playpost is not affiliated with them.</p>
 <p>Game makers: if your game is listed here and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a> and we will sort it out quickly. All game names belong to their respective owners.</p>
+<h2>How Playpost works</h2>
+<p>Every morning the edition refreshes: Today's Drop highlights a handful of games, the trending chart shows what readers actually played, and new submissions join their sections. Each listing links straight to the maker's own site, where the game plays free in the browser. Playpost never hosts or copies a game — we are the newsstand, not the newspaper. Listings use each game's own original image, descriptions are written in our own words, and sponsored spots, when they appear, are always labelled Sponsored.</p>
+<h2>Who it is for</h2>
+<p>Players who want one good puzzle with their coffee instead of forty open tabs, and makers who want their daily game found by exactly those players. If that sounds like you, start with <a href="{BASE}/best-daily-games/">the best daily games</a> or read the <a href="{BASE}/faq/">FAQ</a>.</p>
 <p>Playpost is made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a>, a daily rare-answer road trip game. If you make a daily game, <a href="{BASE}/submit/">list it here for free</a>.</p>
 </div>
 """
@@ -990,7 +1004,7 @@ phone_games = sorted([g for g in GAMES if g.get("input") == "both"],
                      key=lambda g: (not g.get("pick"), g["minutes"]))[:15]
 new_urls.append(list_page(
     "/phone-daily-games/",
-    "Best Daily Games for Your Phone — Free, No Download | Playpost",
+    "Best Daily Games for Phone — Free, No Download | Playpost",
     "The best daily games to play on your phone: tap-friendly puzzles that run in the browser, no app, no download, one puzzle a day.",
     "Daily games for your phone",
     ["No app store, no download, no account — these daily games run right in your phone's browser and were made for thumbs: tapping, dragging and swiping instead of typing.",
@@ -1075,6 +1089,8 @@ b = f"""
 <li>Tell us your story in the submission: who you are, why you made it, what players should know.</li>
 <li>We feature one maker at a time on the homepage and this page, with a link straight to your game.</li>
 </ul>
+<h2>What a spotlight includes</h2>
+<p>A spotlight feature puts the maker, not just the game, in front of readers: a short story about who built the game and why, a link straight to the daily puzzle, and a place on the Playpost homepage while the feature runs. Daily games live or die on habit, and readers keep habits with people they recognise — a name and a story turn a one-off click into a morning ritual. Features stay on this page afterwards, so new readers can always find the makers behind the games they love.</p>
 <p>Want more reach on top? <a href="{BASE}/advertise/">Boost plans</a> put your game in sponsored spots with counted plays.</p>
 </div>
 """

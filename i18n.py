@@ -9,7 +9,7 @@ LANG_ORDER = ["de", "es", "hi", "pt", "fr", "it", "nl", "ja"]
 LANGS = {
 "de": {
  "locale": "de_DE",
- "title": "Tägliche Spiele kostenlos spielen — Alle Daily Games | Playpost",
+ "title": "Tägliche Spiele kostenlos — Alle Daily Games | Playpost",
  "desc": "{n} kostenlose tägliche Spiele an einem Ort: Worträtsel, Geografie-Spiele, Logikspiele und kostenlose Browsergames. Ein Rätsel pro Tag, ohne Download.",
  "keywords": "tägliche Spiele, daily games, kostenlose Browsergames, Worträtsel, Rätsel des Tages, Spiele ohne Download, Handyspiele kostenlos",
  "h1": "Kostenlose tägliche Spiele.<br>Finde eins. <span class=\"lime\">Spiel es.</span>",
@@ -97,7 +97,7 @@ LANGS = {
 },
 "hi": {
  "locale": "hi_IN",
- "title": "रोज़ के मुफ़्त डेली गेम्स — सभी Daily Games एक जगह | Playpost",
+ "title": "रोज़ के मुफ़्त डेली गेम्स — सभी एक जगह | Playpost",
  "desc": "{n} मुफ़्त डेली गेम्स एक ही जगह: शब्द पहेली, भूगोल, तर्क और ब्राउज़र गेम्स। रोज़ एक नई पहेली, बिना डाउनलोड, बिना साइन-अप।",
  "keywords": "डेली गेम्स, रोज के गेम, मुफ्त गेम, शब्द पहेली, daily games, free games, बिना डाउनलोड गेम, मोबाइल गेम",
  "h1": "मुफ़्त डेली गेम्स।<br>एक चुनो। <span class=\"lime\">खेलो।</span>",
