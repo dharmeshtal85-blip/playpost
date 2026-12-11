@@ -1488,5 +1488,109 @@
       "five-minute",
       "phone-friendly"
     ]
+  },
+  {
+    "name": "Dordle",
+    "slug": "dordle",
+    "url": "https://zaratustra.itch.io/dordle",
+    "category": "Word",
+    "description": "Two hidden five-letter words, one shared keyboard, seven guesses to crack both.",
+    "how": "Every word you enter is scored against two different answers at once, so a guess that looks useless on one board may be the breakthrough on the other. Solve both words within seven tries; a fresh pair arrives daily.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-11",
+    "sponsored": false,
+    "tags": [
+      "wordle-like",
+      "word-hunt",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Fibble",
+    "slug": "fibble",
+    "url": "https://fibble.xyz/",
+    "category": "Word",
+    "description": "A Wordle-style hunt where one coloured tile in every row is quietly lying to you.",
+    "how": "Guess the hidden five-letter word from the green and yellow clues — except exactly one tile in each row gives false feedback, and you are never told which. Trust the pattern across rows, not any single tile. One new word daily.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-11",
+    "sponsored": false,
+    "tags": [
+      "wordle-like",
+      "mystery",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Blossom",
+    "slug": "blossom",
+    "url": "https://www.merriam-webster.com/games/blossom-word-game",
+    "category": "Word",
+    "description": "Plant twelve words from seven letters on a flower — longer words bloom bigger.",
+    "how": "Each day brings a new set of seven letters arranged as petals. Build twelve words that always include the centre letter; longer words earn more, and timing the bonus petal adds extra points per letter.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-11",
+    "sponsored": false,
+    "tags": [
+      "word-hunt",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Numberle",
+    "slug": "numberle",
+    "url": "https://numberle.org/",
+    "category": "Logic",
+    "description": "Guess the hidden maths equation in six tries, with colour clues after every attempt.",
+    "how": "One secret equation a day, built from digits and operators. Each guess must be a valid equation, and the tiles tell you which symbols are right, misplaced, or absent — pure arithmetic deduction in a few minutes.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-11",
+    "sponsored": false,
+    "tags": [
+      "maths",
+      "wordle-like",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Cladle",
+    "slug": "cladle",
+    "url": "https://cladle.fun/",
+    "category": "Trivia and guessing",
+    "description": "Explore the tree of life to track down one mystery animal species a day.",
+    "how": "Everyone gets the same hidden animal each day. Guess species and the game shows how closely related your pick is on the tree of life, so each guess narrows the branch — mammal, bird, reptile — until you land on the exact creature.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-11",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "trivia",
+      "mystery",
+      "five-minute",
+      "phone-friendly"
+    ]
   }
 ]

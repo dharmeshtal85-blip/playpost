@@ -921,5 +921,70 @@
   "kind": "manifest-icon 512",
   "orig_w": 512,
   "orig_h": 512
+ },
+ {
+  "slug": "dordle",
+  "name": "Dordle",
+  "page": "https://zaratustra.itch.io/dordle",
+  "source": "https://img.itch.zone/aW1nLzc5NjAxODEucG5n/original/lr2evp.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://img.itch.zone/aW1nLzc5NjAxODEucG5n/original/lr2evp.png",
+  "bytes": 5242,
+  "kind": "og:image",
+  "orig_w": 315,
+  "orig_h": 250
+ },
+ {
+  "slug": "fibble",
+  "name": "Fibble",
+  "page": "https://fibble.xyz/",
+  "source": "https://fibble.xyz/favicon.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://fibble.xyz/favicon.png",
+  "bytes": 5252,
+  "kind": "manifest-icon 512",
+  "orig_w": 512,
+  "orig_h": 512
+ },
+ {
+  "slug": "blossom",
+  "name": "Blossom",
+  "page": "https://www.merriam-webster.com/games/blossom-word-game",
+  "source": "https://prod.cdn-mw.com/assets/mw/static/images/games/iframe/blossom-word-game/480x320.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://prod.cdn-mw.com/assets/mw/static/images/games/iframe/blossom-word-game/480x320.jpg",
+  "bytes": 12106,
+  "kind": "og:image",
+  "orig_w": 480,
+  "orig_h": 320
+ },
+ {
+  "slug": "numberle",
+  "name": "Numberle",
+  "page": "https://numberle.org/",
+  "source": "https://numberle.org/assets/img/numberlegame.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://numberle.org/assets/img/numberlegame.png",
+  "bytes": 6664,
+  "kind": "og:image",
+  "orig_w": 1024,
+  "orig_h": 1024
+ },
+ {
+  "slug": "cladle",
+  "name": "Cladle",
+  "page": "https://cladle.fun/",
+  "source": "https://cladle.fun/og-image-en.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://cladle.fun/og-image-en.png",
+  "bytes": 10120,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
  }
 ]
