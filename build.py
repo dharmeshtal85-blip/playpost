@@ -46,7 +46,11 @@ nav.main{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;border-botto
 nav.main a{text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border-radius:4px}
 nav.main a:hover{background:#eee4cd}
 nav.main a.cta{color:var(--accent-dark)}
-.hero{padding:36px 0 8px;text-align:center}
+.hero{padding:30px 0 8px;text-align:center}
+.herostrip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:860px;margin:22px auto 4px}
+.herostrip a{display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--paper2);transition:transform .15s,border-color .15s}
+.herostrip a:hover{transform:translateY(-2px) rotate(-.5deg);border-color:var(--ink)}
+.herostrip img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
 .hero h1{font:700 34px/1.2 Georgia,serif;max-width:640px;margin:0 auto}
 .hero p{color:var(--muted);max-width:560px;margin:12px auto 0}
 .postmark{display:inline-block;border:2px solid var(--accent);color:var(--accent-dark);border-radius:50%;
@@ -54,10 +58,13 @@ width:92px;height:92px;padding-top:16px;font:700 11px/1.35 ui-monospace,Menlo,mo
 transform:rotate(-8deg);opacity:.85;margin-top:18px}
 h2.section{font:700 24px Georgia,serif;border-bottom:2px solid var(--ink);padding-bottom:6px;margin:40px 0 4px}
 .section-note{color:var(--muted);font-size:14px;margin:6px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.card{background:var(--paper2);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;gap:14px;
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--paper2);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;
 text-decoration:none;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--ink);transform:translateY(-1px)}
+.card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;border-bottom:1px solid var(--line)}
+.card .cardbody{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.card .meta{margin-top:auto;padding-top:8px}
 .stamp{flex:0 0 52px;height:60px;border:2px dashed var(--faint);border-radius:3px;display:flex;align-items:center;
 justify-content:center;font:700 26px Georgia,serif;color:#fff;transform:rotate(-2deg)}
 .card h3{font:700 17px/1.25 Georgia,serif}
@@ -68,6 +75,8 @@ padding:1px 7px;border-radius:3px;vertical-align:2px;margin-left:6px}
 .feature{display:flex;gap:24px;background:var(--paper2);border:1px solid var(--ink);border-radius:6px;
 padding:24px;margin-top:20px;align-items:center;flex-wrap:wrap}
 .feature .stamp{flex-basis:84px;height:96px;font-size:44px}
+.feature img.feature-thumb{flex:0 1 420px;width:420px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.feature>div{flex:1 1 300px}
 .feature h2{font:700 30px Georgia,serif}
 .feature p{color:var(--muted);max-width:520px;margin-top:6px}
 .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;
@@ -85,6 +94,8 @@ text-decoration:none;font-size:14px;font-weight:600}
 .crumbs a{color:var(--accent-dark)}
 .gamehead{display:flex;gap:22px;align-items:flex-start;padding:22px 0 6px;flex-wrap:wrap}
 .gamehead .stamp{flex-basis:76px;height:88px;font-size:40px}
+.gamehead img.game-thumb{flex:0 1 400px;width:400px;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.gamehead>div{flex:1 1 320px}
 .gamehead h1{font:700 40px/1.1 Georgia,serif}
 .lede{font-size:18px;color:var(--muted);max-width:640px;margin-top:8px}
 .facts{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
@@ -108,6 +119,7 @@ footer a{color:var(--accent-dark)}
 .trend a:last-child{border-bottom:0}.trend a:hover{background:#f3ecd9}
 .trend .rank-num{font:700 24px Georgia,serif;color:var(--accent);flex:0 0 34px;text-align:center}
 .trend .t-name{font:700 16px Georgia,serif}.trend .t-meta{font:11.5px ui-monospace,Menlo,monospace;color:var(--faint)}
+.trend img.t-thumb{flex:0 0 84px;width:84px;height:52px;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
 .trend .plays{margin-left:auto;font:700 13px ui-monospace,Menlo,monospace;color:var(--accent-dark);white-space:nowrap}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .sharebar a,.sharebar button{border:1.5px solid var(--ink);background:var(--paper2);border-radius:999px;padding:7px 16px;font:600 14px inherit;text-decoration:none;cursor:pointer;color:var(--ink)}
@@ -118,11 +130,15 @@ footer a{color:var(--accent-dark)}
 .plan{border:1px solid var(--line);background:var(--paper2);border-radius:6px;padding:20px}
 .plan h3{font:700 20px Georgia,serif}.plan .price{font:700 34px Georgia,serif;color:var(--accent-dark);margin:8px 0}
 .langs{font-size:13px}.langs a{color:var(--accent-dark);font-weight:700}
-@media(max-width:640px){.logo{font-size:40px}.hero h1{font-size:27px}.gamehead h1{font-size:32px}
-.masthead .dateline{font-size:10.5px}}
+@media(max-width:640px){.logo{font-size:40px}.hero{padding-top:22px}.hero h1{font-size:26px}.gamehead h1{font-size:30px}
+.masthead .dateline{font-size:10.5px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.card h3{font-size:15px}.card p{font-size:12.5px}.card .cardbody{padding:9px 10px 11px}
+.herostrip{grid-template-columns:repeat(2,1fr);gap:8px}
+.feature{padding:16px}.trend img.t-thumb{flex-basis:62px;width:62px;height:40px}
+.trend a{padding:9px 10px;gap:10px}.trend .rank-num{flex-basis:24px;font-size:20px}}
 """
 
-def page(title, desc, path, body, jsonld=None, lang="en"):
+def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
     url = BASE + path
     ld = ""
     if jsonld:
@@ -155,14 +171,14 @@ def page(title, desc, path, body, jsonld=None, lang="en"):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="{og_image or BASE + '/og-image.png'}">
+<meta property="og:image:width" content="{640 if og_image else 1200}">
+<meta property="og:image:height" content="{400 if og_image else 630}">
 <meta property="og:image:alt" content="Playpost — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{BASE}/og-image.png">
+<meta name="twitter:image" content="{og_image or BASE + '/og-image.png'}">
 <link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
 <link rel="manifest" href="{BASE}/manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Playpost — new daily games" href="{BASE}/feed.xml">
@@ -206,6 +222,14 @@ def stamp(g):
     color = CAT_COLORS[g["category"]]
     return f'<div class="stamp" style="background:{color}" aria-hidden="true">{esc(g["name"][0])}</div>'
 
+def thumb_url(g):
+    return f'{BASE}/assets/thumbs/{g["slug"]}.webp'
+
+def thumb_img(g, cls="thumb", eager=False):
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<img class="{cls}" src="{thumb_url(g)}" width="640" height="400" {load} '
+            f'alt="{esc(g["name"])} — daily game artwork">')
+
 def input_tag(g):
     return {"phone": "Phone-friendly", "keyboard": "Keyboard",
             "both": "Phone + keyboard"}.get(g.get("input", "both"), "Phone + keyboard")
@@ -220,7 +244,7 @@ def sharebar(text, url):
 def card(g):
     ours = '<span class="ours-label">Our game</span>' if g.get("ours") else ""
     phone = input_tag(g)
-    return (f'<a class="card" href="{BASE}/games/{g["slug"]}/">{stamp(g)}<div>'
+    return (f'<a class="card" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}<div class="cardbody">'
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
             f'<div class="meta">{esc(g["category"])} · ~{g["minutes"]} min · {phone}</div></div></a>')
 
@@ -242,7 +266,7 @@ faq = [
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
 ]
 def trend_row(g, i):
-    return (f'<a href="{BASE}/games/{g["slug"]}/"><span class="rank-num">{i}</span>'
+    return (f'<a href="{BASE}/games/{g["slug"]}/"><span class="rank-num">{i}</span>{thumb_img(g, "t-thumb")}'
             f'<span><span class="t-name">{esc(g["name"])}</span><br>'
             f'<span class="t-meta">{esc(g["category"])} · ~{g["minutes"]} min · {input_tag(g)}</span></span>'
             f'<span class="plays" data-plays="{g["slug"]}"></span></a>')
@@ -251,10 +275,10 @@ body = f"""
 <section class="hero">
 <h1>Every daily game worth your coffee break, in one edition</h1>
 <p>Playpost collects {len(GAMES)} free daily games — word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each. Pick yours and play.</p>
-<div class="postmark">DAILY<br>EDITION<br>EST. 2026</div>
+<div class="herostrip">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="{esc(g["name"])}">{thumb_img(g, eager=(i == 0))}</a>' for i, g in enumerate([ours] + picks[:3]))}</div>
 <div style="display:flex;justify-content:center">{sharebar("Every daily game in one place — Wordle, Krillion, Connections and 58 more, free:", BASE + "/")}</div>
 </section>
-<div class="feature">{stamp(ours)}<div>
+<div class="feature">{thumb_img(ours, "feature-thumb", eager=True)}<div>
 <h2>{esc(ours["name"])}<span class="ours-label">Sponsored — our game</span></h2>
 <p>{esc(ours["description"])} {esc(ours["how"])}</p>
 <a class="btn" href="{ours["url"]}" rel="noopener" data-play="milepost">Play today's Milepost</a>
@@ -286,7 +310,7 @@ body += f"""
 <div class="grid">{''.join(card(g) for g in newest)}</div>
 <h2 class="section">Creator spotlight</h2>
 <p class="section-note">The makers behind the morning ritual.</p>
-<div class="feature">{stamp(ours)}<div>
+<div class="feature">{thumb_img(ours, "feature-thumb")}<div>
 <h2>Dharmesh Talpada — maker of Milepost</h2>
 <p>Dharmesh builds Milepost, the daily rare-answer road trip, and Playpost itself. His rule for both: one puzzle a day, free in the browser, no download. Made a daily game of your own? The spotlight is free while Playpost grows.</p>
 <a class="btn ghost" href="{BASE}/spotlight/">Get featured</a>
@@ -319,7 +343,7 @@ var rnd=seedRand(seed);var pool=PP_GAMES.slice();
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
 var drop=pool.slice(0,5);
 document.getElementById("drop-grid").innerHTML=drop.map(function(g){
-return '<a class="card" href="__BASE__/games/'+g.slug+'/"><div class="stamp" style="background:'+g.color+'" aria-hidden="true">'+g.name[0]+'</div><div><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="meta">'+g.category+' · ~'+g.minutes+' min · '+g.input+'</div></div></a>';}).join("");
+return '<a class="card" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — daily game artwork"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="meta">'+g.category+' · ~'+g.minutes+' min · '+g.input+'</div></div></a>';}).join("");
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
@@ -336,7 +360,7 @@ function render(counts){var ranked=PP_GAMES.map(function(g){return{g:g,c:counts[
 .sort(function(a,b){return b.c-a.c;}).slice(0,10);
 if(!ranked.some(function(r){return r.c>0;}))return;
 document.getElementById("trending-list").innerHTML=ranked.map(function(r,i){
-return '<a href="__BASE__/games/'+r.g.slug+'/"><span class="rank-num">'+(i+1)+'</span><span><span class="t-name">'+r.g.name+'</span><br><span class="t-meta">'+r.g.category+' · ~'+r.g.minutes+' min · '+r.g.input+'</span></span><span class="plays">'+r.c+' plays via Playpost</span></a>';}).join("");}
+return '<a href="__BASE__/games/'+r.g.slug+'/"><span class="rank-num">'+(i+1)+'</span><img class="t-thumb" src="__BASE__/assets/thumbs/'+r.g.slug+'.webp" width="640" height="400" loading="lazy" alt=""><span><span class="t-name">'+r.g.name+'</span><br><span class="t-meta">'+r.g.category+' · ~'+r.g.minutes+' min · '+r.g.input+'</span></span><span class="plays">'+r.c+' plays via Playpost</span></a>';}).join("");}
 if(cache&&Date.now()-cache.t<6e5){render(cache.counts);}
 else{var counts={};var done=0;
 PP_GAMES.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug)
@@ -366,7 +390,7 @@ for g in GAMES:
     ours = '<span class="ours-label">Our game</span>' if g.get("ours") else ""
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(g['category'])}</a> / {esc(g['name'])}</div>
-<div class="gamehead">{stamp(g)}<div>
+<div class="gamehead">{thumb_img(g, "game-thumb", eager=True)}<div>
 <h1>{esc(g['name'])}{ours}</h1>
 <p class="lede">{esc(g['description'])}</p>
 <a class="btn" href="{g['url']}" rel="noopener" data-play="{g['slug']}">Play {esc(g['name'])} free</a>
@@ -393,13 +417,14 @@ for g in GAMES:
     ld = [{"@context": "https://schema.org", "@type": "VideoGame", "name": g["name"],
           "url": g["url"], "description": g["description"], "genre": g["category"],
           "gamePlatform": "Web browser", "isAccessibleForFree": True,
+          "image": thumb_url(g),
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
           breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
                        (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
           page(f"{g['name']} — Play the Daily Game Free | Playpost",
                f"{g['description']} Play {g['name']} free in your browser, one puzzle a day.",
-               f"/games/{g['slug']}/", b, ld))
+               f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g)))
 
 # ---- category pages ----
 CAT_BLURB = {
@@ -713,7 +738,7 @@ new_urls.append("/advertise/")
 b = f"""
 <section class="hero"><h1>Creator spotlight</h1>
 <p>The makers behind the morning ritual — and how to join them.</p></section>
-<div class="feature">{stamp(BY_SLUG["milepost"])}<div>
+<div class="feature">{thumb_img(BY_SLUG["milepost"], "feature-thumb")}<div>
 <h2>Dharmesh Talpada — Milepost</h2>
 <p>Dharmesh is the maker of Milepost, the daily rare-answer road trip, and of Playpost itself. He built both around one rule: one puzzle a day, free in the browser, no download. Milepost sends rare answers further across America — past Chicago, the Grand Canyon and Route 66 — and collects a postcard stamp at every landmark you reach.</p>
 <a class="btn" href="{BY_SLUG['milepost']['url']}" rel="noopener" data-play="milepost">Play Milepost</a>
@@ -742,7 +767,7 @@ def lang_home(lang, t):
     b = f"""
 <section class="hero"><h1>{esc(t['h1'])}</h1><p>{esc(t['hero'])}</p>
 <div class="postmark">DAILY<br>EDITION<br>EST. 2026</div></section>
-<div class="feature">{stamp(BY_SLUG["milepost"])}<div>
+<div class="feature">{thumb_img(BY_SLUG["milepost"], "feature-thumb")}<div>
 <h2>{esc(BY_SLUG['milepost']['name'])}<span class="ours-label">{esc(t['ours'])}</span></h2>
 <p>{esc(BY_SLUG['milepost']['description'])}</p>
 <a class="btn" href="{BY_SLUG['milepost']['url']}" rel="noopener" data-play="milepost">{esc(t['play'])}</a>
