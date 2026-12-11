@@ -67,3 +67,43 @@ link, single daily-drop time par hi.
 ## Launch checklist 19 fixes (2026-12-11)
 Privacy /privacy/ + Terms /terms/ + custom 404.html added (sitemap 128). Cookie consent: GA Consent Mode v2 basic — analytics_storage denied by default, banner Accept/Decline, choice in localStorage pp_consent, footer Cookie settings reopens. Tradeoff: GA counts will be lower (only consenting users get cookies; cookieless pings still sent). Contrast: --faint #6d7f9c→#8498b5. Newsletter form honeypot+email validation. Tag page titles made unique vs categories. OG/icon PNGs quantized (og 610KB→259KB).
 Milepost same day: privacy/terms/404, consent mp_consent, orange button text white→#2b1408 (2.59:1→6.72:1). WARNING: Milepost index.html consent/banner/footer edits are deploy-only — re-apply after any artifact export (like verification meta + Discover robots).
+
+## Growth batch 2 (2026-12-11 evening, Dharmesh: "player badhane ka idea
+sochte raho aur apply turant karo")
+Implemented from ITCH-IDEAS.md top-5 remainder:
+- Shareable collections: /collection/?list=slug,slug&name=... renders the
+  set + share (WhatsApp/X/copy); picker on same page to make your own;
+  homepage favourites get "Share my set" buttons (ppShareSet).
+- My Shelf (homepage): streak (pp_visit_days + pp_played), played-today
+  ticks, "X of today's drop played" progress + checkmark chips for the
+  5 drop games, favourites count. Day key = Pacific drop day (6 AM PT
+  cutoff, ppDayKey). Calendar reminder: ppReminder() downloads .ics,
+  daily 06:00 America/Los_Angeles with VTIMEZONE (DST-safe), 15 min.
+  Play clicks anywhere record pp_played[day] via global data-play handler.
+- Creator pages: `maker` field in games.json, verified makers only
+  (23 games, 11 makers: NYT 7, LinkedIn 6, GeoGuessr 2, Dharmesh/Milepost,
+  kp/Krillion, Oisin McKnight/Boreen, Merriam-Webster/Quordle,
+  Britannica/Octordle, OEC/Tradle, NBPA/Poeltl, Tom J. Watson/Wikitrivia).
+  /creators/ index + /creators/<maker>/ pages; game pages show
+  "By <maker>" link + facts row. Unknown makers left blank — never invent.
+- /today/ SEO page: "daily games today" title/keywords/FAQ schema, dated
+  client-side, same seeded drop as homepage, most-loved picks, category
+  tiles, reminder + collection CTAs.
+Sitemap 142 URLs. GA/consent/hreflang (10 on language homes)/thumbnail
+rule untouched. All inline JS node --check clean (408 scripts).
+
+## Growth backlog (next ideas, apply as traffic/tools allow)
+1. Star ratings via Abacus (one vote/browser, like upvotes) — social proof.
+2. Comments via giscus/GitHub Discussions (needs Dharmesh to enable
+   Discussions on repo) on game pages.
+3. "Bundle" themed packs with play-all checklist (collection + ticks).
+4. Daily drop share card: auto image/text of today's 5 for WhatsApp/X.
+5. Streak milestone badges on shelf (7/30 days) + share streak.
+6. Maker claim flow -> verified badge + maker link-back (backlinks).
+7. Playpost Daily Jam (itch-style) once ~1,000 daily visitors.
+8. Tip jar (Ko-fi/PayPal.me) once traffic exists; Boost payments first.
+9. Email capture real (Buttondown account by Dharmesh) replacing mailto.
+10. Per-game "remind me" + browser notifications for drop (opt-in).
+11. itch.io Milepost listing (pack ready, needs his account) + Product
+    Hunt launch next week (account age) — parasite pack in parasite-seo-pack/.
+12. Own domain (~Rs900/yr) when traffic justifies; then accounts/follow.

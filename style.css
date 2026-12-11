@@ -230,3 +230,18 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .trend img.t-thumb,.trend .t-thumbwrap{flex-basis:64px;width:64px}
 .trend img.t-thumb{height:42px}.trend .rank-num{flex-basis:22px;font-size:19px}
 .trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
+.shelf{background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:18px;padding:20px;margin:26px 0}
+.shelf h2{font-size:24px;color:#fff}.shelf .stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.shelf .stat{background:rgba(7,11,20,.55);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}
+.shelf .stat b{display:block;font-size:24px;color:var(--lime);line-height:1.15}
+.shelf .stat span{font-size:12px;color:var(--muted)}
+.shelf .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.shelf .check{border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
+.shelf .check.done{border-color:var(--lime);color:var(--lime)}
+.progress{height:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:var(--lime);border-radius:999px;transition:width .4s}
+.pickgrid{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.pickgrid button{border:1.5px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px;font:650 14px inherit;cursor:pointer}
+.pickgrid button.on{border-color:var(--lime);color:var(--on-lime);background:var(--lime)}
+.setrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.setrow input[type=text]{background:var(--surface);border:1.5px solid var(--line);color:#fff;border-radius:999px;padding:11px 16px;font:inherit;min-width:220px}

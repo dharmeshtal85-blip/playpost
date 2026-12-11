@@ -19,12 +19,16 @@ New game fields: `input` (phone/keyboard/both), `added` (YYYY-MM-DD, drives
 Newest additions, Drop Diary + RSS), `tags` (3–6 slugs from `TAG_INFO` in
 build.py — add a TAG_INFO entry first for a new tag; include `five-minute`
 if minutes ≤ 5 and `phone-friendly`/`keyboard` by input), `sponsored`
-(bool), `ai` + `ai_note` (only when the maker discloses AI use). Homepage
+(bool), `maker` (ONLY when verified from the game's own site — drives
+/creators/ pages; never invent), `ai` + `ai_note` (only when the maker discloses AI use). Homepage
 features: Most loved (real Abacus plays+upvotes, namespace
 playpost-dharmesh; candidates = picks + newest), Today's drop (6 AM
 Pacific), browse-by-tag, Creator spotlight, The Friday Post RSS. Extra
 pages: /tags/ + /tags/<tag>/, /diary/ (+ /diary/feed.xml), /advertise/,
-/spotlight/, collections + phone/chromebook/AI list pages — all generated
+/spotlight/, collections + phone/chromebook/AI list pages, /collection/ (shareable
+sets via ?list=slug,slug), /today/ (dated daily-games page), /creators/
++ per-maker pages, homepage My Shelf (streak/played-today in localStorage
+pp_played/pp_visit_days, .ics daily-drop reminder) — all generated
 by build.py. Tag/category pages sort most-loved-first client-side
 (≤24 cards; bigger tag pages keep catalogue order).
 
