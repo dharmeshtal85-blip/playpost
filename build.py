@@ -470,6 +470,19 @@ if(name)url+="&name="+encodeURIComponent(name);
 var text="My daily games set on Playpost — "+slugs.length+" free puzzles a day:";
 return {{url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
 x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)}};}};
+window.ppBestStreak=function(){{var days={{}};try{{JSON.parse(localStorage.getItem("pp_visit_days")||"[]").forEach(function(d){{days[d]=1;}});}}catch(e){{}}
+Object.keys(ppPlayed()).forEach(function(d){{if(ppPlayed()[d].length)days[d]=1;}});
+var keys=Object.keys(days).sort();var best=0,run=0,prev=null;
+keys.forEach(function(k){{var t=Date.parse(k+"T12:00:00Z");run=(prev!==null&&t-prev===864e5)?run+1:1;prev=t;if(run>best)best=run;}});
+return best;}};
+window.ppBadges=function(){{var best=Math.max(ppStreak(),ppBestStreak());var total=0;
+Object.keys(ppPlayed()).forEach(function(d){{total+=ppPlayed()[d].length;}});
+var defs=[["🌱","First play","Play 1 game",total>=1],["🔥","3-day streak","Come back 3 days in a row",best>=3],
+["🏅","7-day streak","A full week of daily games",best>=7],["⭐","14-day streak","Two weeks, no misses",best>=14],
+["🏆","30-day streak","A month of morning puzzles",best>=30],["👑","100-day streak","Daily games royalty",best>=100]];
+return defs.map(function(d){{return {{icon:d[0],label:d[1],hint:d[2],earned:d[3]}};}});}};
+window.ppShareText=function(text,url){{return {{url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
+x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)}};}};
 window.ppReminder=function(){{var f=new Intl.DateTimeFormat("en-CA",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}});
 var o={{}};f.formatToParts(new Date()).forEach(function(x){{o[x.type]=x.value;}});
 var d=new Date(Date.UTC(+o.year,+o.month-1,+o.day));if(+o.hour>=6)d.setUTCDate(d.getUTCDate()+1);
@@ -634,6 +647,10 @@ body = f"""
 <b style="color:#fff" id="shelf-progress-label">Today's drop</b>
 <div class="progress"><i id="shelf-progress" style="width:0%"></i></div>
 <div class="checks" id="shelf-checks"></div>
+<b style="color:#fff">Streak badges</b>
+<div class="badges" id="shelf-badges"></div>
+<p style="color:var(--faint);font-size:13px;margin-top:6px" id="shelf-next-badge"></p>
+<div class="sharebar" id="shelf-share"></div>
 <div class="setrow">
 <button type="button" class="btn" style="margin-top:0" onclick="ppReminder()">⏰ Daily drop reminder (.ics)</button>
 <a class="btn ghost" style="margin-top:0" href="{BASE}/collection/">Make a shareable collection</a>
@@ -650,6 +667,7 @@ body = f"""
 <h2 class="section">Today's drop</h2>
 <div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New games drop daily at 6 AM Pacific — every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>. Five picks for today:</span></div><span class="countdown" id="drop-countdown" style="margin-left:auto">…</span></div>
 <div class="grid" id="drop-grid"></div>
+<div class="sharebar" id="drop-share"></div>
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
 <div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
 <h2 class="section">Popular searches</h2>
@@ -770,6 +788,24 @@ document.getElementById("shelf-progress").style.width=(done/drop.length*100)+"%"
 document.getElementById("shelf-checks").innerHTML=drop.map(function(g){
 var ok=played.indexOf(g.slug)>-1;
 return '<a class="check'+(ok?" done":"")+'" href="__BASE__/games/'+g.slug+'/">'+(ok?"✓ ":"○ ")+g.name+"</a>";}).join("");
+var badges=ppBadges();
+document.getElementById("shelf-badges").innerHTML=badges.map(function(b){
+return '<span class="badge'+(b.earned?" earned":"")+'" title="'+b.hint+'">'+b.icon+" "+b.label+(b.earned?" ✓":"")+"</span>";}).join("");
+var nextBadge=badges.filter(function(b){return !b.earned;})[0];
+document.getElementById("shelf-next-badge").textContent=nextBadge?
+"Next badge: "+nextBadge.icon+" "+nextBadge.label+" — "+nextBadge.hint.toLowerCase()+".":
+"Every badge earned — daily games royalty 👑";
+var grid=drop.map(function(g){return (played.indexOf(g.slug)>-1?"🟩":"⬜")+" "+g.name;}).join("\\n");
+var streakText="🔥 "+ppStreak()+"-day streak on Playpost — "+done+"/"+drop.length+" of today's daily games played:\\n"+grid;
+var sh2=ppShareText(streakText,"__BASE__/today/");
+document.getElementById("shelf-share").innerHTML='<a href="'+sh2.wa+'" rel="noopener">Share my streak on WhatsApp</a>'+
+'<a href="'+sh2.x+'" rel="noopener">Share on X</a>'+
+'<button type="button" data-copy="'+streakText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy streak</button>';
+var dropText="Today's 5 free daily games on Playpost:\\n"+drop.map(function(g){return "▶ "+g.name;}).join("\\n")+"\\nNew drop every day at 6 AM Pacific:";
+var sh3=ppShareText(dropText,"__BASE__/today/");
+document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
+'<a href="'+sh3.x+'" rel="noopener">Share on X</a>'+
+'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy today\\'s 5</button>';
 })();
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
@@ -1617,6 +1653,7 @@ b = f"""
 <h2 class="section">Today's five</h2>
 <p class="section-note" id="today-progress">Play them from here and they tick off on your shelf.</p>
 <div class="grid" id="today-grid"></div>
+<div class="sharebar" id="today-share"></div>
 <div class="setrow">
 <button type="button" class="btn" style="margin-top:0" onclick="ppReminder()">⏰ Remind me every morning (.ics)</button>
 <a class="btn ghost" style="margin-top:0" href="{BASE}/collection/">Share your own set</a>
@@ -1654,6 +1691,12 @@ var played=(ppPlayed()[ppDayKey()]||[]);
 var done=drop.filter(function(g){{return played.indexOf(g.slug)>-1;}}).length;
 if(done)document.getElementById("today-progress").textContent=
 done===drop.length?"All five played today — see you tomorrow 🎉":done+" of today's five played. Keep going.";
+var grid=drop.map(function(g){{return (played.indexOf(g.slug)>-1?"🟩":"⬜")+" "+g.name;}}).join("\\n");
+var dropText="Today's 5 free daily games on Playpost ("+done+"/"+drop.length+" played):\\n"+grid+"\\nNew drop every day at 6 AM Pacific:";
+var sh=ppShareText(dropText,"{BASE}/today/");
+document.getElementById("today-share").innerHTML='<a href="'+sh.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
+'<a href="'+sh.x+'" rel="noopener">Share on X</a>'+
+'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' {BASE}/today/" onclick="copyShare(this)">Copy today\\'s 5</button>';
 ppMarkFavs();
 function tick(){{var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);

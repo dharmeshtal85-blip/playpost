@@ -125,6 +125,19 @@ if(name)url+="&name="+encodeURIComponent(name);
 var text="My daily games set on Playpost — "+slugs.length+" free puzzles a day:";
 return {url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
 x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)};};
+window.ppBestStreak=function(){var days={};try{JSON.parse(localStorage.getItem("pp_visit_days")||"[]").forEach(function(d){days[d]=1;});}catch(e){}
+Object.keys(ppPlayed()).forEach(function(d){if(ppPlayed()[d].length)days[d]=1;});
+var keys=Object.keys(days).sort();var best=0,run=0,prev=null;
+keys.forEach(function(k){var t=Date.parse(k+"T12:00:00Z");run=(prev!==null&&t-prev===864e5)?run+1:1;prev=t;if(run>best)best=run;});
+return best;};
+window.ppBadges=function(){var best=Math.max(ppStreak(),ppBestStreak());var total=0;
+Object.keys(ppPlayed()).forEach(function(d){total+=ppPlayed()[d].length;});
+var defs=[["🌱","First play","Play 1 game",total>=1],["🔥","3-day streak","Come back 3 days in a row",best>=3],
+["🏅","7-day streak","A full week of daily games",best>=7],["⭐","14-day streak","Two weeks, no misses",best>=14],
+["🏆","30-day streak","A month of morning puzzles",best>=30],["👑","100-day streak","Daily games royalty",best>=100]];
+return defs.map(function(d){return {icon:d[0],label:d[1],hint:d[2],earned:d[3]};});};
+window.ppShareText=function(text,url){return {url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
+x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)};};
 window.ppReminder=function(){var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});
 var o={};f.formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});
 var d=new Date(Date.UTC(+o.year,+o.month-1,+o.day));if(+o.hour>=6)d.setUTCDate(d.getUTCDate()+1);

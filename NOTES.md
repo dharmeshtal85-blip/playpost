@@ -107,3 +107,15 @@ rule untouched. All inline JS node --check clean (408 scripts).
 11. itch.io Milepost listing (pack ready, needs his account) + Product
     Hunt launch next week (account age) — parasite pack in parasite-seo-pack/.
 12. Own domain (~Rs900/yr) when traffic justifies; then accounts/follow.
+
+## Growth batch 3 (2026-12-11 evening, same "socho aur turant lagao" order)
+- Streak milestone badges on My Shelf: First play, 3/7/14/30/100-day streak
+  (best streak from pp_visit_days + pp_played, local only), earned = lime,
+  locked = dashed, "next badge" hint line. ppBadges()/ppBestStreak() global.
+- Share my streak (WhatsApp/X/copy): Wordle-style 🟩/⬜ grid of today's
+  drop + streak count, links /today/. ppShareText() global helper.
+- Share today's 5 (WhatsApp/X/copy) under Today's Drop on homepage and
+  under Today's five on /today/ (with played count there).
+Backlog items 4 (drop share) and 5 (badges+share streak) done; next:
+star ratings, bundle packs, maker claim flow. All 405 inline scripts
+node --check clean.
