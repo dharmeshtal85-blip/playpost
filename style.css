@@ -57,6 +57,17 @@ font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px}
 .chip{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface2);
 border:1px solid var(--line);color:var(--muted)}
 .chip.lime{color:var(--lime);border-color:#3a5216}
+a.chip{text-decoration:none}
+a.chip:hover{color:var(--lime);border-color:var(--lime)}
+.tagcloud{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tagcloud a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;
+text-decoration:none;font-size:14px;font-weight:650;color:var(--muted)}
+.tagcloud a:hover{color:var(--lime);border-color:var(--lime)}
+.tagcloud a small{color:var(--lime);font-weight:800}
+.diary-entry{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:20px;margin:18px 0}
+.diary-entry h2{font-size:22px;font-weight:800;color:#fff}
+.diary-entry .when{color:var(--lime);font:700 12.5px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.6px}
+.diary-entry p{color:var(--muted);margin:8px 0 14px}
 .ours-label{display:inline-block;background:var(--lime);color:var(--on-lime);font-size:11px;font-weight:800;
 padding:2px 8px;border-radius:999px;vertical-align:2px;margin-left:6px}
 .feature{display:flex;gap:24px;background:linear-gradient(135deg,var(--surface2),var(--surface));

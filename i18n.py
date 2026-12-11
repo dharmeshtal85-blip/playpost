@@ -390,7 +390,7 @@ var searchInput=document.getElementById("pp-search");
 if(searchInput){searchInput.addEventListener("input",function(){
 var q=searchInput.value.trim().toLowerCase();var box=document.getElementById("search-results");
 if(!q){box.hidden=true;return;}
-var hits=PP_GAMES.filter(function(g){return (g.name+" "+g.category+" "+catName(g.category)+" "+g.description).toLowerCase().indexOf(q)>-1;});
+var hits=PP_GAMES.filter(function(g){return (g.name+" "+g.category+" "+catName(g.category)+" "+g.description+" "+(g.tags||[]).join(" ")).toLowerCase().indexOf(q)>-1;});
 box.hidden=false;
 document.getElementById("search-note").textContent=hits.length?PP_T.found.replace("{n}",hits.length):PP_T.none;
 document.getElementById("search-grid").innerHTML=hits.slice(0,12).map(cardHtml).join("");ppMarkFavs();});

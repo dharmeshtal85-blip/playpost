@@ -15,7 +15,14 @@
   "added": "2026-12-11",
   "sponsored": true,
   "ai": true,
-  "ai_note": "Built with AI assistance; disclosed by its maker (us)."
+  "ai_note": "Built with AI assistance; disclosed by its maker (us).",
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Krillion",
@@ -32,7 +39,14 @@
   "added": "2026-12-11",
   "sponsored": false,
   "ai": true,
-  "ai_note": "Maker discloses a language model helps rate answers where frequency data runs out, with manual review."
+  "ai_note": "Maker discloses a language model helps rate answers where frequency data runs out, with manual review.",
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Boreen",
@@ -47,7 +61,14 @@
   "pick": true,
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Icillion",
@@ -61,7 +82,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Carillion",
@@ -75,7 +103,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Noillirk",
@@ -89,7 +124,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Wordle",
@@ -104,7 +146,13 @@
   "pick": true,
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Connections",
@@ -119,7 +167,14 @@
   "pick": true,
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Strands",
@@ -133,7 +188,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Spelling Bee",
@@ -147,7 +208,12 @@
   "free": "Free to start",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "keyboard"
+  ]
  },
  {
   "name": "Letter Boxed",
@@ -161,7 +227,13 @@
   "free": "Free to start",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "The Mini Crossword",
@@ -175,7 +247,14 @@
   "free": "Free to start",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "crossword",
+   "word-hunt",
+   "five-minute",
+   "logic-puzzle",
+   "keyboard"
+  ]
  },
  {
   "name": "Crossclimb",
@@ -189,7 +268,14 @@
   "free": "Free with LinkedIn",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "crossword",
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Semantle",
@@ -203,7 +289,12 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "keyboard"
+  ]
  },
  {
   "name": "Contexto",
@@ -217,7 +308,12 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "keyboard"
+  ]
  },
  {
   "name": "Redactle",
@@ -231,7 +327,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "trivia",
+   "history",
+   "keyboard"
+  ]
  },
  {
   "name": "Squardle",
@@ -245,7 +347,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "grid",
+   "crossword",
+   "keyboard"
+  ]
  },
  {
   "name": "Octordle",
@@ -259,7 +367,12 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "keyboard"
+  ]
  },
  {
   "name": "Waffle",
@@ -273,7 +386,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "grid",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Squaredle",
@@ -287,7 +407,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Queens",
@@ -302,7 +428,13 @@
   "pick": true,
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Tango",
@@ -316,7 +448,13 @@
   "free": "Free with LinkedIn",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Zip",
@@ -330,7 +468,13 @@
   "free": "Free with LinkedIn",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Pips",
@@ -344,7 +488,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Mini Sudoku",
@@ -358,7 +509,14 @@
   "free": "Free with LinkedIn",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Nerdle",
@@ -372,7 +530,15 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "maths",
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Mathler",
@@ -386,7 +552,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Globle",
@@ -401,7 +574,13 @@
   "pick": true,
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Worldle",
@@ -415,7 +594,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Statele",
@@ -429,7 +614,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Tradle",
@@ -443,7 +634,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Flagle",
@@ -457,7 +655,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Travle",
@@ -471,7 +675,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Countryle",
@@ -485,7 +695,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "GeoGuessr Daily",
@@ -499,7 +716,12 @@
   "free": "Free to start",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Seterra",
@@ -513,7 +735,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "trivia",
+   "guessing",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Framed",
@@ -528,7 +756,13 @@
   "pick": true,
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Framed One Frame",
@@ -542,7 +776,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Moviedle",
@@ -556,7 +796,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Actorle",
@@ -570,7 +816,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "movies",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Bandle",
@@ -584,7 +837,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Heardle Decades",
@@ -598,7 +857,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Spotle",
@@ -612,7 +877,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Immaculate Grid",
@@ -627,7 +899,13 @@
   "pick": true,
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "sports",
+   "grid",
+   "trivia",
+   "keyboard"
+  ]
  },
  {
   "name": "Puckdoku",
@@ -641,7 +919,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "sports",
+   "grid",
+   "trivia",
+   "keyboard"
+  ]
  },
  {
   "name": "Poeltl",
@@ -655,7 +939,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Pinpoint",
@@ -669,7 +960,15 @@
   "free": "Free with LinkedIn",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "trivia",
+   "guessing",
+   "logic-puzzle",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "TimeGuessr",
@@ -683,7 +982,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "history",
+   "geography-map",
+   "guessing",
+   "phone-friendly"
+  ]
  },
  {
   "name": "ChronoPhoto",
@@ -697,7 +1002,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "history",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "FoodGuessr",
@@ -711,7 +1023,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "food",
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Daily Dozen Trivia",
@@ -725,7 +1044,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "trivia",
+   "sports",
+   "history",
+   "keyboard"
+  ]
  },
  {
   "name": "Costcodle",
@@ -739,7 +1064,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "food",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Metazooa",
@@ -753,7 +1085,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "trivia",
+   "logic-puzzle",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Pokedoku",
@@ -767,7 +1106,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "pokemon",
+   "fandom-characters",
+   "grid",
+   "video-games",
+   "keyboard"
+  ]
  },
  {
   "name": "Guess The Game",
@@ -781,7 +1127,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Gamedle",
@@ -795,7 +1147,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Narutodle",
@@ -809,7 +1167,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Onepiecedle",
@@ -823,7 +1187,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Smashdle",
@@ -837,7 +1207,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Loldle",
@@ -851,7 +1228,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Dotadle",
@@ -865,7 +1249,14 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Quordle",
@@ -879,7 +1270,13 @@
   "free": "Free",
   "input": "keyboard",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
  },
  {
   "name": "Murdle",
@@ -893,7 +1290,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Songless",
@@ -907,7 +1310,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Weddle",
@@ -921,7 +1330,14 @@
   "free": "Free, no sign-up",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Squirdle",
@@ -935,7 +1351,15 @@
   "free": "Free, no sign-up",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "pokemon",
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "CineNerdle",
@@ -949,7 +1373,13 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "movies",
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Wikitrivia",
@@ -963,7 +1393,14 @@
   "free": "Free, no sign-up",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "history",
+   "trivia",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "GeoGrid",
@@ -977,7 +1414,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "geography-map",
+   "grid",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Who Are Ya?",
@@ -991,7 +1435,14 @@
   "free": "Free",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "sports",
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
  },
  {
   "name": "Scrandle",
@@ -1005,6 +1456,13 @@
   "free": "Free, no sign-up",
   "input": "both",
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "tags": [
+   "food",
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  }
 ]
