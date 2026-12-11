@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dharmeshtal85-blip.github.io/playpost/sitemap.xml
