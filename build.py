@@ -82,8 +82,8 @@ display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--lime);transform:translateY(-3px)}
 .thumbwrap{position:relative;display:block}
 .cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
-.favbtn{position:absolute;top:7px;left:7px;z-index:3;width:30px;height:30px;border-radius:50%;border:0;
-background:rgba(4,8,16,.55);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
+.favbtn{position:absolute;top:0;left:0;z-index:3;width:44px;height:44px;border-radius:50%;border:0;
+background:radial-gradient(circle,rgba(4,8,16,.55) 0 15px,transparent 16px);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
 .favbtn:hover{color:#fb7185}
 .favbtn.faved{color:#fb7185}
 .card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
@@ -237,7 +237,7 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .card{border-radius:11px}.card h3{font-size:12.5px}.card p{display:none}
 .card .chips{display:none}.card .cardbody{padding:6px 8px 8px}
 .card .playpill{font-size:10.5px;padding:3px 8px;right:5px;bottom:5px}
-.favbtn{width:24px;height:24px;font-size:12.5px;top:5px;left:5px}
+.favbtn{width:44px;height:44px;font-size:13px;top:0;left:0;background:radial-gradient(circle,rgba(4,8,16,.55) 0 12px,transparent 13px)}
 .herostrip{grid-template-columns:repeat(4,1fr);gap:7px}
 .cattiles{grid-template-columns:repeat(4,1fr);gap:7px}
 .cattile .catlabel{font-size:11px;padding:18px 8px 7px}
@@ -266,7 +266,6 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
         hreflang += f'<link rel="alternate" hreflang="x-default" href="{BASE}/">' 
     else:
         hreflang = (f'<link rel="alternate" hreflang="en" href="{url}">'
-                    f'<link rel="alternate" hreflang="en-US" href="{url}">'
                     f'<link rel="alternate" hreflang="x-default" href="{url}">')
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -317,8 +316,8 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <footer><div class="wrap cols">
 <div><a class="logo" href="{BASE}/">Play<span>post</span></a>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
-<p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}" hreflang="{c}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a></div>
+<p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
@@ -376,7 +375,7 @@ def thumb_url(g):
 def thumb_img(g, cls="thumb", eager=False):
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (f'<img class="{cls}" src="{thumb_url(g)}" width="640" height="400" {load} '
-            f'alt="{esc(g["name"])} — daily game artwork">')
+            f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">')
 
 def input_tag(g):
     return {"phone": "Phone-friendly", "keyboard": "Keyboard",
@@ -428,7 +427,7 @@ def mcard(g, rank=None, big=False, sponsored=False, t=None):
              else f'<span class="rankbadge">{rank}</span>')
     return (f'<div class="mcard{" big" if big else ""}">'
             f'<button type="button" class="favbtn" data-fav="{g["slug"]}" '
-            f'aria-label="Save {esc(g["name"])} to favourites" style="left:auto;right:7px">♡</button>'
+            f'aria-label="Save {esc(g["name"])} to favourites" style="left:auto;right:0">♡</button>'
             f'<a class="mthumb" href="{BASE}/games/{g["slug"]}/">{badge}{thumb_img(g, eager=big)}'
             f'<span class="playpill">{esc(t["play"] if t else "Play ↗")}</span></a>'
             f'<a class="mname" href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>'
@@ -477,7 +476,7 @@ body = f"""
 <button type="button" class="fpill active" data-tsort="plays">Most played</button>
 <button type="button" class="fpill" data-tsort="upvotes">Most upvoted</button>
 <button type="button" class="fpill" data-tsort="newest">Newest</button></div>
-<p class="section-note" style="margin-top:0">Ranked by real plays sent from Playpost — counts are all-time and the chart is young, so every Play click counts.</p>
+<p class="section-note" style="margin-top:0">Ranked by real plays sent from Playpost among our trending candidates — counts are all-time and the chart is young, so every Play click counts.</p>
 <div class="mosaic" id="trending-list">{trend_fallback}</div>
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
 <div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
@@ -537,7 +536,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+g.name+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — daily game artwork"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+g.category+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+g.input+'</span></div></div></a></div>';}
+function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+g.name+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+g.category+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+g.input+'</span></div></div></a></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();}
@@ -588,16 +587,18 @@ var el=document.getElementById(id);if(el)el.textContent=h+"h "+m+"m "+sec+"s";})
 tick();setInterval(tick,1000);
 // trending mosaic with filter + sort (real all-time counts, no fake time windows)
 var tState={filter:"all",sort:"plays",counts:null,upcounts:null};
+var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
+PP_GAMES.forEach(function(g){if(CAND.length<15&&CAND.indexOf(g)===-1)CAND.push(g);});
 function mcardHtml(g,rank,big,sponsored){
-return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+g.name+' to favourites" style="left:auto;right:7px">♡</button>'+
+return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+g.name+' to favourites" style="left:auto;right:0">♡</button>'+
 '<a class="mthumb" href="__BASE__/games/'+g.slug+'/">'+(sponsored?'<span class="sponlabel">Sponsored</span>':'<span class="rankbadge">'+rank+'</span>')+
-'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — daily game artwork"><span class="playpill">Play ↗</span></a>'+
+'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">Play ↗</span></a>'+
 '<a class="mname" href="__BASE__/games/'+g.slug+'/">'+g.name+'</a>'+
 '<div class="mmeta"><span>'+((tState.counts&&tState.counts[g.slug])||0)+' plays</span><span>'+g.input+'</span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Upvote '+g.name+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div></div>';}
 function renderTrend(){
 var ours=PP_GAMES.filter(function(g){return g.ours;})[0];
-var pool=PP_GAMES.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});
+var pool=CAND.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});
 var counts=tState.counts||{},ups=tState.upcounts||{};
 pool.sort(function(a,b){
 if(tState.sort==="upvotes")return (ups[b.slug]||0)-(ups[a.slug]||0)||(counts[b.slug]||0)-(counts[a.slug]||0);
@@ -609,9 +610,9 @@ document.getElementById("trending-list").innerHTML=
 loadUpvotes(top.concat(ours?[ours]:[]).map(function(g){return g.slug;}));ppMarkFavs();}
 function fetchCounts(suffix,cb){
 var out={},done=0;
-PP_GAMES.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug+suffix)
+CAND.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug+suffix)
 .then(function(r){return r.json()}).then(function(d){out[g.slug]=(d&&d.value>0)?d.value:0;})
-.catch(function(){out[g.slug]=0;}).finally(function(){if(++done===PP_GAMES.length)cb(out);});});}
+.catch(function(){out[g.slug]=0;}).finally(function(){if(++done===CAND.length)cb(out);});});}
 document.querySelectorAll("[data-tfilter]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-tfilter]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.filter=b.getAttribute("data-tfilter");renderTrend();});});
@@ -620,11 +621,14 @@ document.querySelectorAll("[data-tsort]").forEach(function(x){x.classList.remove
 b.classList.add("active");tState.sort=b.getAttribute("data-tsort");
 if(tState.sort==="upvotes"&&!tState.upcounts){fetchCounts("-up",function(u){tState.upcounts=u;renderTrend();});}
 else renderTrend();});});
-var cache=null;try{cache=JSON.parse(sessionStorage.getItem("pp_counts")||"null");}catch(e){}
-if(cache&&Date.now()-cache.t<6e5){tState.counts=cache.counts;renderTrend();}
-else fetchCounts("",function(counts){tState.counts=counts;
+function loadCounts(){var cache=null;try{cache=JSON.parse(sessionStorage.getItem("pp_counts")||"null");}catch(e){}
+if(cache&&Date.now()-cache.t<18e5){tState.counts=cache.counts;renderTrend();return;}
+fetchCounts("",function(counts){tState.counts=counts;
 try{sessionStorage.setItem("pp_counts",JSON.stringify({t:Date.now(),counts:counts}));}catch(e){}
-renderTrend();});
+renderTrend();});}
+var tl=document.getElementById("trending-list");
+if(tl&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();loadCounts();}});},{rootMargin:"300px"});io.observe(tl);}
+else loadCounts();
 })();
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
@@ -684,6 +688,23 @@ for g in GAMES:
           page(f"{g['name']} — Play the Daily Game Free | Playpost",
                f"{g['description']} Play {g['name']} free in your browser, one puzzle a day.",
                f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g)))
+
+# ---- all-games index (/games/) ----
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / All games</div>
+<h1 class="section" style="margin-top:18px">All {len(GAMES)} daily games</h1>
+<p class="section-note">Every daily game listed on Playpost, free in your browser. One puzzle a day, each — pick a section or dive straight in.</p>
+<div class="catlinks">{''.join(f'<a href="{BASE}/categories/{slugify(c)}/">{esc(c)} ({sum(1 for g in GAMES if g["category"]==c)})</a>' for c in CATS)}</div>
+<div class="grid" style="margin-top:18px">{''.join(card(g) for g in GAMES)}</div>
+"""
+ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "All daily games on Playpost",
+       "numberOfItems": len(GAMES),
+       "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
+                            "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(GAMES)]},
+      breadcrumbs([("Front page", "/"), ("All games", "/games/")])]
+write("games/index.html", page(f"All {len(GAMES)} Daily Games — Free to Play | Playpost",
+      f"Browse all {len(GAMES)} free daily games on Playpost: word puzzles, geography, rare-answer games, sports grids and more.",
+      "/games/", b, ld))
 
 # ---- category pages ----
 CAT_BLURB = {
@@ -1040,7 +1061,7 @@ write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       f"{items}</channel></rss>")
 
 # ---- sitemap, robots, css ----
-urls = ["/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
+urls = ["/", "/games/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
         "/games-like-wordle/"] + new_urls + [f"/games/{g['slug']}/" for g in GAMES] + \
        [f"/categories/{slugify(c)}/" for c in CATS]
 today = date.today().isoformat()

@@ -41,8 +41,8 @@ display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--lime);transform:translateY(-3px)}
 .thumbwrap{position:relative;display:block}
 .cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
-.favbtn{position:absolute;top:7px;left:7px;z-index:3;width:30px;height:30px;border-radius:50%;border:0;
-background:rgba(4,8,16,.55);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
+.favbtn{position:absolute;top:0;left:0;z-index:3;width:44px;height:44px;border-radius:50%;border:0;
+background:radial-gradient(circle,rgba(4,8,16,.55) 0 15px,transparent 16px);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
 .favbtn:hover{color:#fb7185}
 .favbtn.faved{color:#fb7185}
 .card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
@@ -196,7 +196,7 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .card{border-radius:11px}.card h3{font-size:12.5px}.card p{display:none}
 .card .chips{display:none}.card .cardbody{padding:6px 8px 8px}
 .card .playpill{font-size:10.5px;padding:3px 8px;right:5px;bottom:5px}
-.favbtn{width:24px;height:24px;font-size:12.5px;top:5px;left:5px}
+.favbtn{width:44px;height:44px;font-size:13px;top:0;left:0;background:radial-gradient(circle,rgba(4,8,16,.55) 0 12px,transparent 13px)}
 .herostrip{grid-template-columns:repeat(4,1fr);gap:7px}
 .cattiles{grid-template-columns:repeat(4,1fr);gap:7px}
 .cattile .catlabel{font-size:11px;padding:18px 8px 7px}

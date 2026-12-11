@@ -378,7 +378,7 @@ function seedRand(seed){return function(){seed=(seed*1103515245+12345)%214748364
 function bySlug(slug){for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===slug)return PP_GAMES[i];return null;}
 function catName(c){return PP_T.cats[c]||c;}
 function inputName(g){return g.inputKey?PP_T.input[g.inputKey]:g.input;}
-function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+'"><span class="playpill">'+PP_T.play+'</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+catName(g.category)+'</span><span class="chip">~'+g.minutes+' '+PP_T.min+'</span><span class="chip">'+inputName(g)+'</span></div></div></a></div>';}
+function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">'+PP_T.play+'</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+catName(g.category)+'</span><span class="chip">~'+g.minutes+' '+PP_T.min+'</span><span class="chip">'+inputName(g)+'</span></div></div></a></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();}
@@ -418,16 +418,18 @@ var h=Math.floor(diff/36e5),m=Math.floor(diff%36e5/6e4),sec=Math.floor(diff%6e4/
 var el=document.getElementById("drop-countdown");if(el)el.textContent=h+"h "+m+"m "+sec+"s";}
 tick();setInterval(tick,1000);
 var tState={filter:"all",sort:"plays",counts:null,upcounts:null};
+var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
+PP_GAMES.forEach(function(g){if(CAND.length<15&&CAND.indexOf(g)===-1)CAND.push(g);});
 function mcardHtml(g,rank,big,sponsored){
-return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'" style="left:auto;right:7px">♡</button>'+
+return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'" style="left:auto;right:0">♡</button>'+
 '<a class="mthumb" href="__BASE__/games/'+g.slug+'/">'+(sponsored?'<span class="sponlabel">'+PP_T.sponsored+'</span>':'<span class="rankbadge">'+rank+'</span>')+
-'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+'"><span class="playpill">'+PP_T.play+'</span></a>'+
+'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">'+PP_T.play+'</span></a>'+
 '<a class="mname" href="__BASE__/games/'+g.slug+'/">'+g.name+'</a>'+
 '<div class="mmeta"><span>'+((tState.counts&&tState.counts[g.slug])||0)+' '+PP_T.plays+'</span><span>'+inputName(g)+'</span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="▲ '+g.name+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div></div>';}
 function renderTrend(){
 var oursG=PP_GAMES.filter(function(g){return g.ours;})[0];
-var pool=PP_GAMES.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});
+var pool=CAND.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});
 var counts=tState.counts||{},ups=tState.upcounts||{};
 pool.sort(function(a,b){
 if(tState.sort==="upvotes")return (ups[b.slug]||0)-(ups[a.slug]||0)||(counts[b.slug]||0)-(counts[a.slug]||0);
@@ -439,9 +441,9 @@ document.getElementById("trending-list").innerHTML=
 loadUpvotes(top.concat(oursG?[oursG]:[]).map(function(g){return g.slug;}));ppMarkFavs();}
 function fetchCounts(suffix,cb){
 var out={},done=0;
-PP_GAMES.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug+suffix)
+CAND.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+g.slug+suffix)
 .then(function(r){return r.json()}).then(function(d){out[g.slug]=(d&&d.value>0)?d.value:0;})
-.catch(function(){out[g.slug]=0;}).finally(function(){if(++done===PP_GAMES.length)cb(out);});});}
+.catch(function(){out[g.slug]=0;}).finally(function(){if(++done===CAND.length)cb(out);});});}
 document.querySelectorAll("[data-tfilter]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-tfilter]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.filter=b.getAttribute("data-tfilter");renderTrend();});});
@@ -450,11 +452,14 @@ document.querySelectorAll("[data-tsort]").forEach(function(x){x.classList.remove
 b.classList.add("active");tState.sort=b.getAttribute("data-tsort");
 if(tState.sort==="upvotes"&&!tState.upcounts){fetchCounts("-up",function(u){tState.upcounts=u;renderTrend();});}
 else renderTrend();});});
-var cache=null;try{cache=JSON.parse(sessionStorage.getItem("pp_counts")||"null");}catch(e){}
-if(cache&&Date.now()-cache.t<6e5){tState.counts=cache.counts;renderTrend();}
-else fetchCounts("",function(counts){tState.counts=counts;
+function loadCounts(){var cache=null;try{cache=JSON.parse(sessionStorage.getItem("pp_counts")||"null");}catch(e){}
+if(cache&&Date.now()-cache.t<18e5){tState.counts=cache.counts;renderTrend();return;}
+fetchCounts("",function(counts){tState.counts=counts;
 try{sessionStorage.setItem("pp_counts",JSON.stringify({t:Date.now(),counts:counts}));}catch(e){}
-renderTrend();});
+renderTrend();});}
+var tl=document.getElementById("trending-list");
+if(tl&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();loadCounts();}});},{rootMargin:"300px"});io.observe(tl);}
+else loadCounts();
 ppMarkFavs();
 })();
 </script>
