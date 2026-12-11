@@ -1,0 +1,24 @@
+{
+  "name": "Playpost \u2014 Every Daily Game. One Stop.",
+  "short_name": "Playpost",
+  "description": "Every daily game worth your coffee break, in one edition.",
+  "start_url": "/playpost/",
+  "scope": "/playpost/",
+  "display": "standalone",
+  "background_color": "#f7f2e7",
+  "theme_color": "#f7f2e7",
+  "icons": [
+    {
+      "src": "/playpost/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/playpost/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

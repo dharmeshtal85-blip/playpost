@@ -23,6 +23,13 @@ def slugify(s):
 def esc(s):
     return html.escape(s, quote=True)
 
+def breadcrumbs(items):
+    """items: [(name, path), ...] starting at Front page."""
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                 "name": n, "item": BASE + p}
+                                for i, (n, p) in enumerate(items)]}
+
 CSS = """
 :root{--paper:#f7f2e7;--paper2:#fffdf6;--ink:#1c1a17;--muted:#6b6455;--faint:#9a927e;
 --line:#ddd3bd;--accent:#b33a2b;--accent-dark:#8f2b1f}
@@ -88,6 +95,11 @@ padding:14px 0;margin:22px 0}
 .prose h2{font:700 22px Georgia,serif;margin:28px 0 8px}
 .prose p{margin-bottom:12px;color:#33302a}
 .prose ul{margin:0 0 12px 20px;color:#33302a}
+.rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
+.rank .num{flex:0 0 40px;font:700 32px Georgia,serif;color:var(--accent);text-align:center;padding-top:6px}
+.rank .card{flex:1}
+.rank .why{color:#33302a;max-width:720px;margin:8px 0 0 56px}
+@media(max-width:640px){.rank .why{margin-left:0}}
 footer{border-top:3px double var(--ink);margin-top:56px;padding:22px 0 34px;color:var(--muted);font-size:14px}
 footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--accent-dark)}
@@ -109,15 +121,28 @@ def page(title, desc, path, body, jsonld=None):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="en-US" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta name="robots" content="index,follow">
+<meta name="author" content="Playpost">
 <meta name="theme-color" content="#f7f2e7">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Playpost — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{BASE}/og-image.png">
+<link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
+<link rel="manifest" href="{BASE}/manifest.json">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='8' y='8' width='84' height='84' fill='%23b33a2b'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Georgia' font-weight='bold' fill='%23f7f2e7' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
@@ -136,7 +161,7 @@ def page(title, desc, path, body, jsonld=None):
 </main>
 <footer><div class="wrap cols">
 <div><b>Playpost</b> — a daily-games directory.<br>Every game listed here is free to play in your browser.<br>Playpost is not affiliated with the games it lists.</div>
-<div><a href="{BASE}/about/">About</a> · <a href="{BASE}/submit/">Submit a game</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><a href="{BASE}/best-daily-games/">Best daily games</a> · <a href="{BASE}/games-like-krillion/">Games like Krillion</a> · <a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/about/">About</a> · <a href="{BASE}/submit/">Submit a game</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <script>
 (function(){{var d=new Date();var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
@@ -193,6 +218,9 @@ body = f"""
 <div class="grid">{''.join(card(g) for g in picks)}</div>
 <h2 class="section">Browse by section</h2>
 <div class="catlinks">{''.join(f'<a href="{BASE}/categories/{slugify(c)}/">{esc(c)} ({sum(1 for g in GAMES if g["category"]==c)})</a>' for c in CATS)}</div>
+<h2 class="section">Start here</h2>
+<p class="section-note">New to daily games, or finished today's puzzle already?</p>
+<div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games to play today</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a></div>
 """
 for c in CATS:
     games = [g for g in GAMES if g["category"] == c]
@@ -245,14 +273,17 @@ for g in GAMES:
 <h2>How {esc(g['name'])} works</h2>
 <p>{esc(g['how'])}</p>
 <p>{esc(g['name'])} is a daily game, which means everyone gets the same puzzle and it resets once a day. It plays free in your browser — no download, and the Play button above takes you straight to the game on its own site.</p>
+<p>Looking for more like this? See our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}.</p>
 </div>
 <h2 class="section">More {esc(g['category'].lower())} games</h2>
 <div class="grid">{''.join(card(x) for x in similar)}</div>
 """
-    ld = {"@context": "https://schema.org", "@type": "VideoGame", "name": g["name"],
+    ld = [{"@context": "https://schema.org", "@type": "VideoGame", "name": g["name"],
           "url": g["url"], "description": g["description"], "genre": g["category"],
           "gamePlatform": "Web browser", "isAccessibleForFree": True,
-          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
+          breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
+                       (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
           page(f"{g['name']} — Play the Daily Game Free | Playpost",
                f"{g['description']} Play {g['name']} free in your browser, one puzzle a day.",
@@ -281,7 +312,119 @@ for c in CATS:
     write(f"categories/{slugify(c)}/index.html",
           page(f"{c} Daily Games — Free to Play | Playpost",
                f"{len(games)} free {c.lower()} daily games. {CAT_BLURB[c]}",
-               f"/categories/{slugify(c)}/", b))
+               f"/categories/{slugify(c)}/", b,
+               breadcrumbs([("Front page", "/"), (c, f"/categories/{slugify(c)}/")])))
+
+# ---- SEO listicle pages ----
+BY_SLUG = {g["slug"]: g for g in GAMES}
+LISTICLES = [
+    {
+        "slug": "best-daily-games",
+        "title": "Best Daily Games to Play Today — Free, One Puzzle a Day | Playpost",
+        "desc": "The best daily games to play today: Wordle, Krillion, Connections, Queens, Globle and more. Free in your browser, one puzzle a day, a few minutes each.",
+        "h1": "The best daily games to play today",
+        "intro": [
+            "A daily game gives everyone the same puzzle once a day, then resets. That one rule turns a two-minute puzzle into a morning ritual: you can compare scores with friends, keep a streak alive, and never fall into a three-hour gaming hole.",
+            "There are hundreds of daily games now, so we keep this list short. These are the ten we would hand to a friend first — a mix of word puzzles, rare-answer games, logic, geography, movies and sports. Every one is free, plays in the browser, and takes just a few minutes. Start at the top or pick the section that sounds like you.",
+        ],
+        "items": [
+            ("milepost", "Our own game, so take the ranking with a pinch of salt — but it earns its place. Seven prompts, 25 seconds each, and the rarer your answer the further you drive across America, collecting postcard stamps from Chicago to the Pacific. If you like Krillion, this is the road-trip version."),
+            ("wordle", "The game that started the daily craze. Guess the five-letter word in six tries, with coloured tiles telling you how close you are. Two minutes, every morning, still undefeated as a ritual."),
+            ("krillion", "The rare-answer game that launched a wave of imitators. Seven prompts, and the deeper and rarer your answer, the further you sink. The obvious answer is the worst one — that twist is the whole fun."),
+            ("connections", "Sixteen words, four hidden groups of four. It looks easy until the red herrings show up. The daily argument-starter: everyone thinks their grouping is the obvious one."),
+            ("queens", "LinkedIn's logic gem. Place one queen in every row, column and colour region, with no two queens touching. Pure deduction, no guessing, deeply satisfying to crack."),
+            ("globle", "Guess the mystery country and the globe heats up as your guesses get closer. A geography lesson disguised as a game — you will learn where countries actually are."),
+            ("framed", "Name the movie from a single still. Wrong guesses reveal new frames. Film buffs finish in one; the rest of us enjoy the slow reveal."),
+            ("immaculate-grid", "The baseball grid that took over sports group chats. Fill a three-by-three grid with players who match both the row and column clues — rarity scores reward the deep cuts."),
+            ("boreen", "Ireland's answer to Krillion: seven questions a day, and rarer answers travel further down an Irish road. Warm, funny, and quietly competitive."),
+            ("squaredle", "Find every word hiding in a daily letter grid, Boggle style. The most moreish word hunt on this list — clearing the whole grid feels great."),
+        ],
+        "faq": [
+            ("What is the best daily game for beginners?", "Start with Wordle for words or Globle for geography — both take two minutes and explain themselves. If you want something with a twist, Milepost and Krillion reward unusual answers instead of correct ones, which makes them forgiving for beginners."),
+            ("Are these daily games really free?", "Yes. Every game on this list plays free in your browser with no download. A few offer optional paid extras on their own sites, but the daily puzzle itself is free."),
+            ("How long does a daily game take?", "Most take two to five minutes. That is the point of the format: one puzzle, a coffee, done until tomorrow."),
+            ("When do daily games reset?", "Each game keeps its own schedule, usually midnight in its home timezone. In practice, a fresh puzzle is waiting every morning wherever you live."),
+        ],
+    },
+    {
+        "slug": "games-like-krillion",
+        "title": "Games Like Krillion — Rare-Answer Daily Games | Playpost",
+        "desc": "Love Krillion? Play more rare-answer daily games: Milepost, Boreen, Icillion, Carillion and Noillirk. Free in your browser, one set of prompts a day.",
+        "h1": "Games like Krillion: rare-answer daily games",
+        "intro": [
+            "Krillion flipped trivia on its head: seven prompts a day, and the rarer your valid answer, the deeper you sink. The obvious answer everyone thinks of scores almost nothing, so the game rewards the strange corner of your brain.",
+            "A whole family of games now plays with that idea — road trips, icebergs, Irish lanes, car trivia, and one that runs the scoring in reverse. If Krillion is part of your morning, these five belong next to it. Playpost is not affiliated with Krillion; we just list the games we play.",
+        ],
+        "items": [
+            ("milepost", "Our game, and the closest cousin on this list: seven prompts, 25 seconds each, and rarer answers drive you further across America — past Chicago and the Grand Canyon toward the Pacific. A Passenger of the Day doubles one category, and landmarks you reach become postcard stamps. Full disclosure: we made it, and we play it daily."),
+            ("boreen", "Ireland's rare-answer drive. Seven questions a day, and the rarer your answer the further you travel down a country road, from robin to golden eagle. The prompts have a lovely Irish flavour without ever locking out the rest of us."),
+            ("icillion", "Rare answers slide you down an iceberg, one prompt at a time. The cold, clean presentation makes every deep answer feel like a dive — a great pick if you like Krillion's sense of depth."),
+            ("carillion", "The rare-answer formula aimed at car people. Daily prompts about models, makers and motoring, where knowing the obscure trim level finally pays off."),
+            ("noillirk", "Krillion spelled backwards, and played that way too: here the most common answer wins, survey-show style. After a week of thinking rare, guessing what everyone else said is a delightful change of gears."),
+        ],
+        "faq": [
+            ("What is a rare-answer game?", "A daily trivia game where prompts have many valid answers, and you score more for answers fewer people give. Naming a pizza topping everyone names scores little; naming one almost nobody thinks of scores big."),
+            ("Which game is most like Krillion?", "Milepost and Boreen are the closest: seven prompts a day, a timer, and rarity tiers that move you further the rarer you answer. Icillion keeps the depth theme, Carillion narrows the topic to cars, and Noillirk reverses the scoring."),
+            ("Are games like Krillion free?", "Yes — every game on this page plays free in your browser, one set of prompts a day, with no download."),
+        ],
+    },
+    {
+        "slug": "games-like-wordle",
+        "title": "Games Like Wordle — Daily Word Games to Play Free | Playpost",
+        "desc": "Finished today's Wordle? Play more daily word games: Connections, Strands, Squaredle, Waffle, Octordle, Semantle and Contexto. Free, one puzzle a day.",
+        "h1": "Games like Wordle: daily word games",
+        "intro": [
+            "Wordle's five letters take two minutes — and then what? The good news is that Wordle started an entire shelf of daily word games, each bending letters a different way: grouping them, hunting them in grids, swapping them into place, or guessing by meaning instead of spelling.",
+            "These eight are the ones worth your morning. All free, all in the browser, all one puzzle a day. Playpost is not affiliated with Wordle or The New York Times; we just keep the list.",
+        ],
+        "items": [
+            ("connections", "The natural next stop after Wordle. Sixteen words hide four groups of four, and the traps are the fun — words that seem to belong together usually don't. Expect one argument per household per day."),
+            ("strands", "Find the themed words snaking through a letter grid until every letter is used. Gentler than Connections, with a satisfying moment when the theme clicks."),
+            ("squaredle", "A daily letter grid with words hiding in every direction, Boggle style. Finding the last few words is the best feeling in daily word games."),
+            ("waffle", "A waffle of crossing words with its letters scrambled — swap letters into place to unscramble the whole grid in as few moves as you can. Tactile and clever."),
+            ("octordle", "Eight Wordles at the same time, thirteen guesses to solve them all. For anyone who finds one grid a day nowhere near enough."),
+            ("semantle", "Guess the secret word by meaning, not spelling. Every guess is scored by how semantically close it is, so you navigate by warmth — 'dog' gets you near 'wolf'. A completely different muscle."),
+            ("contexto", "Semantle's friendlier sibling: guesses are ranked by closeness to the hidden word, so you can feel yourself homing in. Great for players who found Semantle too hard."),
+            ("squardle", "Wordle on a five-by-five board: guess words across and down, and every letter you place gives clues for both directions. A crossword and Wordle had a baby."),
+        ],
+        "faq": [
+            ("What should I play after Wordle?", "Connections if you like categorising, Squaredle if you like hunting words in a grid, and Semantle or Contexto if you want to guess by meaning instead of letters. All take just a few minutes."),
+            ("Are these Wordle alternatives free?", "Yes. Every game on this page plays free in your browser with one new puzzle a day and no download."),
+            ("Which daily word game is hardest?", "Semantle has the reputation — guessing a word purely by meaning can take dozens of tries. Octordle is the busiest, with eight grids at once. Waffle and Strands are the gentlest starts."),
+        ],
+    },
+]
+for L in LISTICLES:
+    items_html = ""
+    for i, (slug, why) in enumerate(L["items"], 1):
+        g = BY_SLUG[slug]
+        items_html += (f'<div class="rank"><div class="num">{i}</div>{card(g)}</div>'
+                       f'<p class="why">{esc(why)}</p>')
+    b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / {esc(L['h1'])}</div>
+<section class="hero"><h1>{esc(L['h1'])}</h1></section>
+<div class="prose">{''.join(f'<p>{esc(p)}</p>' for p in L['intro'])}</div>
+{items_html}
+<h2 class="section">Questions, answered</h2>
+<div class="faq">{''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in L['faq'])}</div>
+<div class="feature"><div>
+<h2>Want the full edition?</h2>
+<p>Playpost lists {len(GAMES)} free daily games across word, geography, logic, sports and more.</p>
+<a class="btn" href="{BASE}/">Browse all daily games</a>
+</div></div>
+"""
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": L["h1"],
+           "numberOfItems": len(L["items"]),
+           "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                "name": BY_SLUG[s]["name"],
+                                "url": f"{BASE}/games/{s}/"}
+                               for i, (s, _) in enumerate(L["items"])]},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for q, a in L["faq"]]},
+          breadcrumbs([("Front page", "/"), (L["h1"], f"/{L['slug']}/")])]
+    write(f"{L['slug']}/index.html", page(L["title"], L["desc"], f"/{L['slug']}/", b, ld))
 
 # ---- submit + about ----
 issue = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
@@ -324,7 +467,8 @@ write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
       "/about/", b))
 
 # ---- sitemap, robots, css ----
-urls = ["/", "/submit/", "/about/"] + [f"/games/{g['slug']}/" for g in GAMES] + \
+urls = ["/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
+        "/games-like-wordle/"] + [f"/games/{g['slug']}/" for g in GAMES] + \
        [f"/categories/{slugify(c)}/" for c in CATS]
 today = date.today().isoformat()
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -334,5 +478,19 @@ for u in urls:
 sm.append("</urlset>")
 write("sitemap.xml", "\n".join(sm))
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+write("manifest.json", json.dumps({
+    "name": "Playpost — Every Daily Game. One Stop.",
+    "short_name": "Playpost",
+    "description": "Every daily game worth your coffee break, in one edition.",
+    "start_url": "/playpost/",
+    "scope": "/playpost/",
+    "display": "standalone",
+    "background_color": "#f7f2e7",
+    "theme_color": "#f7f2e7",
+    "icons": [{"src": "/playpost/icon-512.png", "sizes": "512x512",
+               "type": "image/png", "purpose": "any"},
+              {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
+               "type": "image/png", "purpose": "any"}],
+}, indent=2))
 write("style.css", CSS.strip() + "\n")
 print(f"Built {len(urls)} pages, {len(GAMES)} games, {len(CATS)} categories")

@@ -62,6 +62,11 @@ padding:14px 0;margin:22px 0}
 .prose h2{font:700 22px Georgia,serif;margin:28px 0 8px}
 .prose p{margin-bottom:12px;color:#33302a}
 .prose ul{margin:0 0 12px 20px;color:#33302a}
+.rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
+.rank .num{flex:0 0 40px;font:700 32px Georgia,serif;color:var(--accent);text-align:center;padding-top:6px}
+.rank .card{flex:1}
+.rank .why{color:#33302a;max-width:720px;margin:8px 0 0 56px}
+@media(max-width:640px){.rank .why{margin-left:0}}
 footer{border-top:3px double var(--ink);margin-top:56px;padding:22px 0 34px;color:var(--muted);font-size:14px}
 footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--accent-dark)}
