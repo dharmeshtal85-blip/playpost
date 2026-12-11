@@ -278,7 +278,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 {'<meta name="keywords" content="' + esc(keywords) + '">' if keywords else ''}
 <link rel="canonical" href="{url}">
 {hreflang}
-<meta name="robots" content="index,follow">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="author" content="Playpost">
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
