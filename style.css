@@ -70,5 +70,20 @@ padding:14px 0;margin:22px 0}
 footer{border-top:3px double var(--ink);margin-top:56px;padding:22px 0 34px;color:var(--muted);font-size:14px}
 footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--accent-dark)}
+.trend{border:1px solid var(--line);background:var(--paper2);border-radius:6px;overflow:hidden}
+.trend a{display:flex;gap:14px;align-items:center;padding:12px 16px;text-decoration:none;border-bottom:1px solid var(--line)}
+.trend a:last-child{border-bottom:0}.trend a:hover{background:#f3ecd9}
+.trend .rank-num{font:700 24px Georgia,serif;color:var(--accent);flex:0 0 34px;text-align:center}
+.trend .t-name{font:700 16px Georgia,serif}.trend .t-meta{font:11.5px ui-monospace,Menlo,monospace;color:var(--faint)}
+.trend .plays{margin-left:auto;font:700 13px ui-monospace,Menlo,monospace;color:var(--accent-dark);white-space:nowrap}
+.sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.sharebar a,.sharebar button{border:1.5px solid var(--ink);background:var(--paper2);border-radius:999px;padding:7px 16px;font:600 14px inherit;text-decoration:none;cursor:pointer;color:var(--ink)}
+.sharebar a:hover,.sharebar button:hover{background:#eee4cd}
+.dropbox{border:2px solid var(--ink);background:var(--paper2);border-radius:6px;padding:20px;margin-top:20px}
+.countdown{font:700 15px ui-monospace,Menlo,monospace;color:var(--accent-dark)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}
+.plan{border:1px solid var(--line);background:var(--paper2);border-radius:6px;padding:20px}
+.plan h3{font:700 20px Georgia,serif}.plan .price{font:700 34px Georgia,serif;color:var(--accent-dark);margin:8px 0}
+.langs{font-size:13px}.langs a{color:var(--accent-dark);font-weight:700}
 @media(max-width:640px){.logo{font-size:40px}.hero h1{font-size:27px}.gamehead h1{font-size:32px}
 .masthead .dateline{font-size:10.5px}}
