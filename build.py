@@ -6,6 +6,14 @@ from datetime import date
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://dharmeshtal85-blip.github.io/playpost"
 GA = "G-YPFSQHQY8Q"
+# (code, native name, og:locale) — homepage languages; "" path = English root
+LANGS_META = [("en", "English", "en_US"), ("de", "Deutsch", "de_DE"),
+              ("es", "Español", "es_ES"), ("hi", "हिन्दी", "hi_IN"),
+              ("pt", "Português", "pt_BR"), ("fr", "Français", "fr_FR"),
+              ("it", "Italiano", "it_IT"), ("nl", "Nederlands", "nl_NL"),
+              ("ja", "日本語", "ja_JP")]
+def lang_path(code):
+    return "/" if code == "en" else f"/{code}/"
 GAMES = json.load(open(os.path.join(ROOT, "games.json")))
 CAT_COLORS = {
     "Rare answers": "#b33a2b", "Word": "#2e5e4e", "Logic": "#31597f",
@@ -217,7 +225,9 @@ padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color
 .plan h3{font-size:20px;font-weight:800;color:#fff}
 .plan .price{font-size:36px;font-weight:850;color:var(--lime);margin:8px 0}
 .plan p{color:var(--muted)}
-.langs{font-size:13px}.langs a{color:var(--lime);font-weight:700}
+.langs{font-size:13px;line-height:2}.langs a{color:var(--lime);font-weight:700}
+.langsel{background:var(--surface);border:1px solid var(--line);color:#fff;border-radius:999px;
+padding:6px 8px;font:600 12.5px inherit;cursor:pointer;max-width:104px}
 .stamp{display:none}
 .postmark{display:none}
 [hidden]{display:none!important}
@@ -244,16 +254,16 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
 """
 
-def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
+def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None):
     url = BASE + path
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">' + json.dumps(jsonld) + "</script>"
-    if path in ("/", "/de/", "/es/"):
-        hreflang = (f'<link rel="alternate" hreflang="en" href="{BASE}/">'
-                    f'<link rel="alternate" hreflang="de" href="{BASE}/de/">'
-                    f'<link rel="alternate" hreflang="es" href="{BASE}/es/">'
-                    f'<link rel="alternate" hreflang="x-default" href="{BASE}/">')
+    if path in [lang_path(c) for c, _, _ in LANGS_META]:
+        hreflang = "".join(
+            f'<link rel="alternate" hreflang="{c}" href="{BASE}{lang_path(c)}">'
+            for c, _, _ in LANGS_META)
+        hreflang += f'<link rel="alternate" hreflang="x-default" href="{BASE}/">' 
     else:
         hreflang = (f'<link rel="alternate" hreflang="en" href="{url}">'
                     f'<link rel="alternate" hreflang="en-US" href="{url}">'
@@ -265,6 +275,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
+{'<meta name="keywords" content="' + esc(keywords) + '">' if keywords else ''}
 <link rel="canonical" href="{url}">
 {hreflang}
 <meta name="robots" content="index,follow">
@@ -272,7 +283,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="{dict((c, loc) for c, _, loc in LANGS_META).get(lang, 'en_US')}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
@@ -297,7 +308,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <header class="topbar"><div class="wrap topbar-in">
 <a class="logo" href="{BASE}/">Play<span>post</span></a>
 <nav class="main"><a href="{BASE}/#browse">Browse</a><a class="hide-m" href="{BASE}/advertise/">Advertise</a><a href="{BASE}/submit/">Submit</a><a class="cta hide-m" href="{BASE}/submit/">Submit your game</a>
-<button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button></nav>
+<button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value">{''.join(f'<option value="{BASE}{lang_path(c)}"{" selected" if c == lang else ""}>{name}</option>' for c, name, _ in LANGS_META)}</select></nav>
 </div></header>
 <div class="wrap"><div class="dateline"><span id="dateline">Today's edition</span><span id="edition"></span></div></div>
 <main class="wrap">
@@ -306,7 +317,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None):
 <footer><div class="wrap cols">
 <div><a class="logo" href="{BASE}/">Play<span>post</span></a>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
-<p class="langs" style="margin-top:10px"><a href="{BASE}/">English</a> · <a href="{BASE}/de/">Deutsch</a> · <a href="{BASE}/es/">Español</a></p></div>
+<p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}" hreflang="{c}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
@@ -378,17 +389,21 @@ def sharebar(text, url):
             f'<a href="https://twitter.com/intent/tweet?text={t}&url={u}" rel="noopener">Share on X</a>'
             f'<button type="button" data-copy="{esc(text)} {esc(url)}" onclick="copyShare(this)">Copy link</button></div>')
 
-def card(g):
-    ours = '<span class="ours-label">Our game</span>' if g.get("ours") else ""
-    phone = input_tag(g)
+def card(g, t=None):
+    ours = ('<span class="ours-label">' + esc(t["sponsored_ours"]) + '</span>' if t
+            else '<span class="ours-label">Our game</span>') if g.get("ours") else ""
+    phone = t["input"].get(g.get("input", "both"), input_tag(g)) if t else input_tag(g)
+    play_label = t["play"] if t else "Play ↗"
+    cat_label = t["cats"].get(g["category"], g["category"]) if t else g["category"]
+    min_label = t["min"] if t else "min"
     return (f'<div class="card"><button type="button" class="favbtn" data-fav="{g["slug"]}" '
             f'aria-label="Save {esc(g["name"])} to favourites">♡</button>'
             f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}'
-            f'<span class="playpill">Play ↗</span></a>'
+            f'<span class="playpill">{esc(play_label)}</span></a>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
-            f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
-            f'<span class="chip">~{g["minutes"]} min</span><span class="chip">{phone}</span></div>'
+            f'<div class="chips"><span class="chip lime">{esc(cat_label)}</span>'
+            f'<span class="chip">~{g["minutes"]} {esc(min_label)}</span><span class="chip">{esc(phone)}</span></div>'
             f'</div></a></div>')
 
 def write(path, content):
@@ -408,17 +423,17 @@ faq = [
     ("How do I get my daily game listed?", "Listing is free. Head to the submit page and send us your game's link, a one-line description and its category. If it is a real daily game that plays free in the browser, it goes in."),
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
 ]
-def mcard(g, rank=None, big=False, sponsored=False):
-    badge = ('<span class="sponlabel">Sponsored</span>' if sponsored
+def mcard(g, rank=None, big=False, sponsored=False, t=None):
+    badge = ('<span class="sponlabel">' + esc(t["sponsored_ours"].split(" — ")[0] if t else "Sponsored") + '</span>' if sponsored
              else f'<span class="rankbadge">{rank}</span>')
     return (f'<div class="mcard{" big" if big else ""}">'
             f'<button type="button" class="favbtn" data-fav="{g["slug"]}" '
             f'aria-label="Save {esc(g["name"])} to favourites" style="left:auto;right:7px">♡</button>'
             f'<a class="mthumb" href="{BASE}/games/{g["slug"]}/">{badge}{thumb_img(g, eager=big)}'
-            f'<span class="playpill">Play ↗</span></a>'
+            f'<span class="playpill">{esc(t["play"] if t else "Play ↗")}</span></a>'
             f'<a class="mname" href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>'
             f'<div class="mmeta"><span data-plays="{g["slug"]}"></span>'
-            f'<span>{input_tag(g)}</span>'
+            f'<span>{esc(t["input"].get(g.get("input", "both"), input_tag(g)) if t else input_tag(g))}</span>'
             f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div></div>')
 trend_fallback = mcard(ours, big=True, sponsored=True) + "".join(
     mcard(g, i + 1) for i, g in enumerate(picks[:9]))
@@ -510,7 +525,7 @@ body += f"""
 """
 games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["category"],
                         "description": g["description"], "minutes": g["minutes"],
-                        "input": input_tag(g), "phone": g.get("input") != "keyboard",
+                        "input": input_tag(g), "inputKey": g.get("input", "both"), "phone": g.get("input") != "keyboard",
                         "added": g.get("added", ""), "pick": bool(g.get("pick")),
                         "ours": bool(g.get("ours"))} for g in GAMES])
 body += """
@@ -1003,66 +1018,9 @@ write("spotlight/index.html", page("Creator Spotlight — Daily Game Makers | Pl
       "/spotlight/", b, breadcrumbs([("Front page", "/"), ("Creator spotlight", "/spotlight/")])))
 new_urls.append("/spotlight/")
 
-# DE / ES homepages
-def lang_home(lang, t):
-    picks_html = "".join(card(g) for g in picks)
-    cats_html = "".join(f'<a href="{BASE}/categories/{slugify(c)}/">{esc(c)} ({sum(1 for g in GAMES if g["category"]==c)})</a>' for c in CATS)
-    faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in t["faq"])
-    b = f"""
-<section class="hero"><h1>{esc(t['h1'])}</h1><p>{esc(t['hero'])}</p>
-<div class="postmark">DAILY<br>EDITION<br>EST. 2026</div></section>
-<div class="feature">{thumb_img(BY_SLUG["milepost"], "feature-thumb")}<div>
-<h2>{esc(BY_SLUG['milepost']['name'])}<span class="ours-label">{esc(t['ours'])}</span></h2>
-<p>{esc(BY_SLUG['milepost']['description'])}</p>
-<a class="btn" href="{BY_SLUG['milepost']['url']}" rel="noopener" data-play="milepost">{esc(t['play'])}</a>
-</div></div>
-<h2 class="section">{esc(t['picks'])}</h2>
-<p class="section-note">{esc(t['note'])}</p>
-<div class="grid">{picks_html}</div>
-<h2 class="section">{esc(t['browse'])}</h2>
-<div class="catlinks">{cats_html}</div>
-<h2 class="section">{esc(t['faq_h'])}</h2>
-<div class="faq">{faq_html}</div>
-<div class="feature"><div><h2>{esc(t['submit_h'])}</h2><p>{esc(t['submit_p'])}</p>
-<a class="btn" href="{BASE}/submit/">{esc(t['submit_btn'])}</a></div></div>
-"""
-    write(f"{lang}/index.html", page(t["title"], t["desc"], f"/{lang}/", b, None, lang=lang))
-    return f"/{lang}/"
-
-new_urls.append(lang_home("de", {
-    "title": "Playpost — Alle täglichen Spiele. Ein Ort.",
-    "desc": f"{len(GAMES)} kostenlose tägliche Spiele an einem Ort: Worträtsel, Geografie, seltene Antworten und mehr. Ein Rätsel pro Tag.",
-    "h1": "Alle täglichen Spiele für deine Kaffeepause, in einer Ausgabe",
-    "hero": f"Playpost sammelt {len(GAMES)} kostenlose tägliche Spiele — Worträtsel, Geografie, Spiele mit seltenen Antworten, Sport und mehr. Ein Rätsel pro Tag. Neue Spiele erscheinen täglich um 6 Uhr Pacific Time. Die Spielbeschreibungen sind derzeit auf Englisch.",
-    "ours": "Gesponsert — unser Spiel", "play": "Milepost heute spielen",
-    "picks": "Auswahl der Redaktion",
-    "note": "Die täglichen Spiele, die wir Freunden zuerst empfehlen würden.",
-    "browse": "Nach Rubrik stöbern", "faq_h": "Fragen und Antworten",
-    "faq": [("Was ist ein tägliches Spiel?", "Ein tägliches Spiel gibt allen jeden Tag dasselbe Rätsel und startet dann neu. Wordle ist das berühmte Beispiel. Weil alle dasselbe Rätsel spielen, lassen sich Punktzahlen leicht vergleichen."),
-            ("Sind alle Spiele auf Playpost kostenlos?", "Ja. Jedes hier gelistete Spiel kann kostenlos im Browser gespielt werden, ohne Download."),
-            ("Brauche ich ein Konto?", "Nicht für Playpost. Einige gelistete Spiele verlangen auf ihrer eigenen Seite ein kostenloses Konto."),
-            ("Wie lasse ich mein Spiel eintragen?", "Der Eintrag ist kostenlos. Sende uns über die Einreichungsseite den Link, eine kurze Beschreibung und die Kategorie deines Spiels.")],
-    "submit_h": "Hast du ein tägliches Spiel gemacht?",
-    "submit_p": "Trage es kostenlos auf Playpost ein und zeige es Menschen, die jeden Morgen ein Rätsel spielen.",
-    "submit_btn": "Spiel einreichen",
-}))
-new_urls.append(lang_home("es", {
-    "title": "Playpost — Todos los juegos diarios. Un solo lugar.",
-    "desc": f"{len(GAMES)} juegos diarios gratuitos en un solo lugar: palabras, geografía, respuestas raras y más. Un puzle al día.",
-    "h1": "Todos los juegos diarios para tu pausa de café, en una edición",
-    "hero": f"Playpost reúne {len(GAMES)} juegos diarios gratuitos: puzles de palabras, geografía, juegos de respuestas raras, deportes y más. Un puzle al día. Los juegos nuevos llegan cada día a las 6 a. m. hora del Pacífico. Las descripciones están por ahora en inglés.",
-    "ours": "Patrocinado — nuestro juego", "play": "Jugar a Milepost hoy",
-    "picks": "Selección de la redacción",
-    "note": "Los juegos diarios que recomendaríamos primero a un amigo.",
-    "browse": "Explorar por sección", "faq_h": "Preguntas frecuentes",
-    "faq": [("¿Qué es un juego diario?", "Un juego diario da a todo el mundo el mismo puzle una vez al día y luego se reinicia. Wordle es el ejemplo famoso. Como todos juegan el mismo puzle, las puntuaciones se comparan fácilmente."),
-            ("¿Todos los juegos de Playpost son gratis?", "Sí. Todos los juegos de esta lista se pueden jugar gratis en el navegador, sin descargar nada."),
-            ("¿Necesito una cuenta?", "No para Playpost. Algunos juegos de la lista piden su propia cuenta gratuita en su sitio."),
-            ("¿Cómo incluyo mi juego diario?", "La inclusión es gratuita. Envíanos el enlace, una descripción breve y la categoría de tu juego desde la página de envío.")],
-    "submit_h": "¿Has creado un juego diario?",
-    "submit_p": "Inclúyelo gratis en Playpost y muéstralo a personas que juegan un puzle cada mañana.",
-    "submit_btn": "Enviar tu juego",
-}))
+# Language homepages (DE/ES/HI/PT/FR/IT/NL/JA) — data + builder in i18n.py,
+# executed in this namespace so it can use card/mcard/page/write/games_js.
+exec(open(os.path.join(ROOT, "i18n.py")).read())
 
 # RSS feed (The Friday Post)
 from email.utils import format_datetime
