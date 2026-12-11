@@ -48,8 +48,9 @@ a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 14px}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(7,11,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .topbar-in{display:flex;align-items:center;gap:16px;padding-top:11px;padding-bottom:11px}
-.logo{font:800 23px/1 inherit;letter-spacing:-.5px;text-decoration:none;color:#fff;white-space:nowrap}
+.logo{display:inline-flex;align-items:center;gap:9px;font:800 23px/1 inherit;letter-spacing:-.5px;text-decoration:none;color:#fff;white-space:nowrap}
 .logo span{color:var(--lime)}
+.logo img{width:38px;height:38px;border-radius:50%;display:block;flex:0 0 auto}
 nav.main{display:flex;gap:4px;align-items:center;margin-left:auto}
 nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 11px;border-radius:999px;color:var(--muted);white-space:nowrap}
 nav.main a:hover{color:var(--lime)}
@@ -231,7 +232,7 @@ padding:6px 8px;font:600 12.5px inherit;cursor:pointer;max-width:104px}
 .stamp{display:none}
 .postmark{display:none}
 [hidden]{display:none!important}
-@media(max-width:640px){.logo{font-size:20px}nav.main a{padding:6px 7px;font-size:12.5px}
+@media(max-width:640px){.logo{font-size:20px;gap:7px}.logo img{width:32px;height:32px}nav.main a{padding:6px 7px;font-size:12.5px}
 nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32px}
 .dateline{font-size:10px}.grid{grid-template-columns:repeat(3,1fr);gap:8px}
 .card{border-radius:11px}.card h3{font-size:12.5px}.card p{display:none}
@@ -297,7 +298,8 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
 <link rel="manifest" href="{BASE}/manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Playpost — new daily games" href="{BASE}/feed.xml">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='8' y='8' width='84' height='84' fill='%23a3e635'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Georgia' font-weight='bold' fill='%2316260a' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>
@@ -305,7 +307,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
-<a class="logo" href="{BASE}/">Play<span>post</span></a>
+<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38">Play<span>post</span></a>
 <nav class="main"><a href="{BASE}/#browse">Browse</a><a class="hide-m" href="{BASE}/advertise/">Advertise</a><a href="{BASE}/submit/">Submit</a><a class="cta hide-m" href="{BASE}/submit/">Submit your game</a>
 <button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value">{''.join(f'<option value="{BASE}{lang_path(c)}"{" selected" if c == lang else ""}>{name}</option>' for c, name, _ in LANGS_META)}</select></nav>
 </div></header>
@@ -314,7 +316,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 {body}
 </main>
 <footer><div class="wrap cols">
-<div><a class="logo" href="{BASE}/">Play<span>post</span></a>
+<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38" loading="lazy">Play<span>post</span></a>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a></div>
@@ -633,7 +635,10 @@ else loadCounts();
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-       "url": BASE + "/", "description": "Every daily game. One stop."},
+       "url": BASE + "/", "description": "Every daily game. One stop.",
+       "publisher": {"@type": "Organization", "name": "Playpost",
+                     "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
+                              "width": 512, "height": 512}}},
       {"@context": "https://schema.org", "@type": "ItemList", "name": "Daily games on Playpost",
        "numberOfItems": len(GAMES),
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
@@ -1082,6 +1087,8 @@ write("manifest.json", json.dumps({
     "background_color": "#070b14",
     "theme_color": "#070b14",
     "icons": [{"src": "/playpost/icon-512.png", "sizes": "512x512",
+               "type": "image/png", "purpose": "any"},
+              {"src": "/playpost/icon-192.png", "sizes": "192x192",
                "type": "image/png", "purpose": "any"},
               {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
                "type": "image/png", "purpose": "any"}],

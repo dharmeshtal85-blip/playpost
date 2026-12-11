@@ -558,7 +558,10 @@ def lang_home(lang):
           .replace("__BASE__", BASE))
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
            "url": f"{BASE}/{lang}/", "inLanguage": lang,
-           "description": t["desc"].format(n=n)},
+           "description": t["desc"].format(n=n),
+           "publisher": {"@type": "Organization", "name": "Playpost",
+                         "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
+                                  "width": 512, "height": 512}}},
           {"@context": "https://schema.org", "@type": "ItemList",
            "name": t["title"], "numberOfItems": n, "inLanguage": lang,
            "itemListElement": [{"@type": "ListItem", "position": i + 1,
