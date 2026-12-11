@@ -18,7 +18,7 @@ pepperoni gets 10 miles, broccoli rabe gets 100 and a Golden Milepost.
 Collect landmark postcards, ride with a daily passenger who doubles one category,
 open the daily gift box, and share a spoiler-free score grid. No sign-up,
 phone-friendly, new edition every day at midnight US Eastern.
-Also discoverable via Playpost, my directory of 61 daily games.
+Also discoverable via Playpost, my directory of 70+ daily games.
 
 ## Topics
 Games, Puzzle Games, Web App

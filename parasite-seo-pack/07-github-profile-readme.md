@@ -9,7 +9,7 @@ add this as README.md. It then shows on the GitHub profile.
 Creator from India building daily games and tools for a global audience.
 
 ## 🎮 Play my games
-- **[Playpost](https://dharmeshtal85-blip.github.io/playpost/)** — every daily game, one stop. 61 daily games in 9 languages, new drop every morning at 6 AM Pacific.
+- **[Playpost](https://dharmeshtal85-blip.github.io/playpost/)** — every daily game, one stop. 70+ daily games in 9 languages, new drop every morning at 6 AM Pacific.
 - **[Milepost](https://dharmeshtal85-blip.github.io/milepost-game/)** — the daily road-trip game where rarer answers drive you further.
 
 ## 🛠️ What I build

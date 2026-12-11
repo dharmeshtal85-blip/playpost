@@ -10,7 +10,7 @@ Day 1: Milepost, a daily road-trip game. 7 prompts, 25 seconds each — and the 
 your answer, the further you drive. Pepperoni on a pizza? 10 miles. Broccoli rabe?
 100 miles. A new edition drops every day at midnight US Eastern.
 
-Day 2: Playpost, a directory of 61 daily games (word, geography, trivia, sports...)
+Day 2: Playpost, a directory of 70+ daily games (word, geography, trivia, sports...)
 in 9 languages, with a fresh drop of new games every morning at 6 AM Pacific.
 Every game links to its maker's own site — I host nothing, I just help players
 find their next daily ritual.

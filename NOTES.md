@@ -50,3 +50,20 @@ Foundplay model: free listing, paid sponsored plays. On Playpost:
   Milepost house ad labelled "Sponsored — our game" (`sponsored` flag in
   games.json). Wire Razorpay/PayPal when traffic ~1,000/day.
 - Share buttons (WhatsApp/X/copy) on homepage + game pages.
+
+## Upload timing rule (Dharmesh, 2026-12-11 17:16 IST)
+"foundplay.io website jaise ek hi time par upload time rakho" — new games upload ONLY at the single daily drop time 06:00 America/Los_Angeles (19:30 IST winter), like Foundplay. No ad-hoc daytime additions. (10 games added 2026-12-11 afternoon at his earlier "or game upload kar dena" stay; from now only daily drop.)
+
+## itch.io ideas (Dharmesh, 2026-12-11)
+Full research: ITCH-IDEAS.md (same folder). Top ideas: tags+filter browse,
+devlog-style drop diary (/updates/ + RSS), shareable favourite-set URLs,
+follow/remind without accounts + my-shelf streaks, creator pages.
+Milepost itch pack ready in ~/workspace/milepost-site/global-launch-pack/
+(AI disclosure bharna hai, account Dharmesh ka lagega). itch games daily-drop
+candidates ho sakte hain lekin strict filter ke saath — zyadatar itch games
+daily nahi hote; sirf verified daily cadence, original thumbnail, outbound
+link, single daily-drop time par hi.
+
+## Launch checklist 19 fixes (2026-12-11)
+Privacy /privacy/ + Terms /terms/ + custom 404.html added (sitemap 128). Cookie consent: GA Consent Mode v2 basic — analytics_storage denied by default, banner Accept/Decline, choice in localStorage pp_consent, footer Cookie settings reopens. Tradeoff: GA counts will be lower (only consenting users get cookies; cookieless pings still sent). Contrast: --faint #6d7f9c→#8498b5. Newsletter form honeypot+email validation. Tag page titles made unique vs categories. OG/icon PNGs quantized (og 610KB→259KB).
+Milepost same day: privacy/terms/404, consent mp_consent, orange button text white→#2b1408 (2.59:1→6.72:1). WARNING: Milepost index.html consent/banner/footer edits are deploy-only — re-apply after any artifact export (like verification meta + Discover robots).

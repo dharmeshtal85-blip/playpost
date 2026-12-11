@@ -99,7 +99,7 @@ def breadcrumbs(items):
 
 CSS = """
 :root{--bg:#070b14;--bg2:#0b1220;--surface:#101a2e;--surface2:#16233c;--line:#1f2d4a;
---text:#f2f5fa;--muted:#9fb0c7;--faint:#6d7f9c;--lime:#a3e635;--lime-dark:#84cc16;--on-lime:#16260a}
+--text:#f2f5fa;--muted:#9fb0c7;--faint:#8498b5;--lime:#a3e635;--lime-dark:#84cc16;--on-lime:#16260a}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(900px 420px at 50% -80px,#14264a 0,var(--bg) 60%);color:var(--text);
 font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
@@ -296,6 +296,13 @@ padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color
 .plan h3{font-size:20px;font-weight:800;color:#fff}
 .plan .price{font-size:36px;font-weight:850;color:var(--lime);margin:8px 0}
 .plan p{color:var(--muted)}
+.cookiebar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:640px;margin:0 auto;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.5);display:none}
+.cookiebar.show{display:block}
+.cookiebar p{color:#c8d4e6;font-size:14px;margin:0 0 12px}
+.cookiebar .row{display:flex;gap:10px;flex-wrap:wrap}
+.cookiebar button{border-radius:999px;padding:10px 20px;font:700 14px inherit;cursor:pointer;border:1px solid var(--line);background:transparent;color:#fff}
+.cookiebar button.accept{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .langs{font-size:13px;line-height:2}.langs a{color:var(--lime);font-weight:700}
 .langsel{background:var(--surface);border:1px solid var(--line);color:#fff;border-radius:999px;
 padding:6px 8px;font:600 12.5px inherit;cursor:pointer;max-width:104px}
@@ -325,7 +332,7 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
 """
 
-def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None):
+def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
     url = BASE + path
     ld = ""
     if jsonld:
@@ -348,7 +355,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 {'<meta name="keywords" content="' + esc(keywords) + '">' if keywords else ''}
 <link rel="canonical" href="{url}">
 {hreflang}
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="robots" content="{robots or 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}">
 <meta name="author" content="Playpost">
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
@@ -372,7 +379,10 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
+gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'}});
+try{{if(localStorage.getItem('pp_consent')==='granted')gtag('consent','update',{{'analytics_storage':'granted'}});}}catch(e){{}}
+gtag('js',new Date());gtag('config','{GA}');</script>
 {ld}
 </head>
 <body>
@@ -391,8 +401,12 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
+<div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
+<p>We use Google Analytics cookies to count visitors — only if you accept. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="{BASE}/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
+<div class="row"><button type="button" class="accept" data-consent="granted">Accept analytics</button>
+<button type="button" data-consent="denied">Decline</button></div></div>
 <script>
 (function(){{var d=new Date();var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 var months=["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -431,6 +445,14 @@ f=f.indexOf(slug)>-1?f.filter(function(x){{return x!==slug;}}):[slug].concat(f);
 try{{localStorage.setItem("pp_favs",JSON.stringify(f));}}catch(err){{}}
 ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));}});
 document.addEventListener("DOMContentLoaded",ppMarkFavs);
+window.ppCookieSettings=function(){{try{{localStorage.removeItem("pp_consent");}}catch(e){{}}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");}};
+(function(){{var choice=null;try{{choice=localStorage.getItem("pp_consent");}}catch(e){{}}
+var bar=document.getElementById("cookiebar");if(!bar)return;
+if(!choice)bar.classList.add("show");
+bar.addEventListener("click",function(e){{var v=e.target.getAttribute("data-consent");if(!v)return;
+try{{localStorage.setItem("pp_consent",v);}}catch(err){{}}
+if(v==="granted"&&window.gtag)gtag("consent","update",{{"analytics_storage":"granted"}});
+bar.classList.remove("show");}});}})();
 function copyShare(btn){{var t=btn.getAttribute("data-copy");
 if(navigator.clipboard){{navigator.clipboard.writeText(t).then(function(){{btn.textContent="Copied!";}});}}}}
 </script>
@@ -520,7 +542,7 @@ body = f"""
 <section class="hero">
 <h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
 <p>{len(GAMES)} free daily games in one place — word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each. No download, no sign-up.</p>
-<div class="searchbar"><input id="pp-search" type="search" placeholder="Search daily games… try Wordle, geography, movies" aria-label="Search daily games" autocomplete="off"></div>
+<div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search daily games… try Wordle, geography, movies" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/phone-daily-games/" style="margin-top:0">Browse phone games</a></div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 <div class="herostrip">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="{esc(g["name"])}">{thumb_img(g, eager=(i == 0))}</a>' for i, g in enumerate([ours] + picks[:3]))}</div>
@@ -584,8 +606,10 @@ body += f"""
 <span class="cd-pill">● Next drop in <span id="drop-countdown-2">…</span></span>
 <h2>Never miss<span class="lime">a drop.</span></h2>
 <p><b style="color:#fff">The Friday Post</b> — the week's best daily games, by email every Friday.</p>
-<form id="friday-form"><input type="email" id="friday-email" placeholder="Your email" aria-label="Your email" required>
+<form id="friday-form" novalidate><input type="email" id="friday-email" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="254" required>
+<span class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="friday-website" tabindex="-1" autocomplete="off"></label></span>
 <button type="submit">Sign me up</button></form>
+<p class="fine" id="friday-error" role="alert" hidden></p>
 <p class="fine">One email a week. Unsubscribe anytime. Signing up opens your email app to confirm — or follow the <a href="{BASE}/feed.xml">RSS feed</a> instead.</p>
 </div>
 <div class="section-head"><h2>Newest</h2><a href="#browse">Browse all →</a></div>
@@ -633,7 +657,11 @@ renderFavs();
 if(location.hash==="#search"){setTimeout(function(){ppSearch();},300);}
 var ff=document.getElementById("friday-form");
 if(ff)ff.addEventListener("submit",function(e){e.preventDefault();
+if(document.getElementById("friday-website").value)return;
 var em=document.getElementById("friday-email").value.trim();
+var err=document.getElementById("friday-error");
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.hidden=false;err.textContent="Please enter a valid email address, like you@example.com.";document.getElementById("friday-email").focus();return;}
+err.hidden=true;
 location.href="mailto:?subject="+encodeURIComponent("Subscribe me to The Friday Post")+
 "&body="+encodeURIComponent("Please add "+em+" to The Friday Post — the week's best daily games, every Friday.");});
 var searchInput=document.getElementById("pp-search");
@@ -1021,6 +1049,66 @@ write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
       "Playpost is a directory of free daily games, organised like a morning paper. One puzzle a day, each.",
       "/about/", b))
 
+
+# ---- privacy, terms, 404 (launch checklist) ----
+b = f"""
+<section class="hero"><h1>Privacy policy</h1>
+<p>Last updated 11 December 2026. The short version: Playpost has no accounts, we do not sell anything about you, and most of what the site remembers never leaves your browser.</p></section>
+<div class="prose">
+<h2>What Playpost is</h2>
+<p>Playpost is a directory of free daily games. The games themselves live on their makers' own websites — when you tap Play, you leave Playpost and that game's own privacy policy applies. Playpost is not affiliated with the games it lists.</p>
+<h2>Analytics (only with your consent)</h2>
+<p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Analytics cookies are <b>off by default</b>: Google Consent Mode starts with analytics storage denied, and cookies are only set if you tap "Accept analytics" on the cookie banner. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
+<h2>Things stored in your browser</h2>
+<p>Your favourites, recently played games, upvotes and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
+<h2>Play and upvote counters</h2>
+<p>When you tap Play or upvote a game, we increment a public counter for that game using the Abacus counter service. The counter records only the total number — no name, no account, nothing that identifies you.</p>
+<h2>Newsletter</h2>
+<p>The Friday Post sign-up opens your own email app with a pre-written message; nothing is submitted to a server here. If you send that email, we use your address only to send the newsletter, and you can unsubscribe any time.</p>
+<h2>Submissions and contact</h2>
+<p>Game submissions and maker requests (update, claim or removal of a listing) go through GitHub issues, which are public — please do not put private information in them. That is also how to reach us about anything in this policy.</p>
+<h2>Children</h2>
+<p>Playpost is a general-audience directory and does not knowingly collect personal information from children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new date. See also our <a href="{BASE}/terms/">terms of use</a>.</p>
+</div>
+"""
+write("privacy/index.html", page("Privacy Policy | Playpost",
+      "How Playpost handles data: no accounts, analytics cookies only with consent, favourites stay in your browser, counters record totals only.",
+      "/privacy/", b, breadcrumbs([("Front page", "/"), ("Privacy policy", "/privacy/")])))
+b = f"""
+<section class="hero"><h1>Terms of use</h1>
+<p>Last updated 11 December 2026. Plain-language terms for using Playpost.</p></section>
+<div class="prose">
+<h2>The directory</h2>
+<p>Playpost lists free daily games and links to them on their makers' own websites. We do not host, copy or control those games, and Playpost is not affiliated with them. All game names, images and trademarks belong to their respective owners; listings use each game's own original image and descriptions written in our own words.</p>
+<h2>Using the site</h2>
+<p>Playpost is free to use. Please do not scrape the site in a way that burdens it, misrepresent listings as your own, or use the site for anything unlawful. Scores, streaks and availability of listed games are the makers' responsibility.</p>
+<h2>Makers: listings, claims and removal</h2>
+<p>Listing is free. If your game is listed and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a> and we will sort it out quickly. Sponsored placements, when they appear, are always labelled Sponsored.</p>
+<h2>No warranty</h2>
+<p>The site is provided "as is". We work to keep links working and descriptions accurate, but we cannot guarantee that every listed game is available, free of charge forever, or suitable for every player. Check each game's own site for its terms.</p>
+<h2>Privacy</h2>
+<p>How data is handled is explained in our <a href="{BASE}/privacy/">privacy policy</a> — in short: no accounts, analytics cookies only if you accept them.</p>
+<h2>Changes</h2>
+<p>These terms may be updated; the current version always lives on this page with its date.</p>
+</div>
+"""
+write("terms/index.html", page("Terms of Use | Playpost",
+      "Playpost terms: a free directory linking to daily games on makers' own sites, maker claim and removal via GitHub, sponsored spots always labelled.",
+      "/terms/", b, breadcrumbs([("Front page", "/"), ("Terms of use", "/terms/")])))
+b = f"""
+<section class="hero"><h1>404 — wrong turn</h1>
+<p>That page is not in today's edition. It may have moved, or the link had a typo.</p></section>
+<div class="prose">
+<p><a class="btn" href="{BASE}/">Back to the front page</a></p>
+<p>Or try <a href="{BASE}/games/">all daily games</a>, <a href="{BASE}/tags/">browse by tag</a>, or <a href="{BASE}/best-daily-games/">the best daily games</a>.</p>
+</div>
+"""
+write("404.html", page("Page Not Found | Playpost",
+      "That Playpost page could not be found. Head back to the front page for today's daily games.",
+      "/404.html", b, robots="noindex,follow"))
+
 # ---- collections, SEO lists, advertise, spotlight, DE/ES, feed ----
 def list_page(path, title, desc, h1, intro, games, faq_items, why=None):
     items = ""
@@ -1238,7 +1326,7 @@ for t in TAGS:
                                 "url": f"{BASE}/games/{g['slug']}/"}
                                for i, g in enumerate(games)]},
           breadcrumbs([("Front page", "/"), ("Tags", "/tags/"), (label, f"/tags/{t}/")])]
-    title = f"{label} Daily Games — Free to Play | Playpost"
+    title = f"{label} Daily Games by Tag — Free | Playpost"
     if len(title) > 60:
         title = f"{label} Daily Games | Playpost"
     write(f"tags/{t}/index.html",
@@ -1352,7 +1440,7 @@ write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       f"{items}</channel></rss>")
 
 # ---- sitemap, robots, css ----
-urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/best-daily-games/", "/games-like-krillion/",
+urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/privacy/", "/terms/", "/best-daily-games/", "/games-like-krillion/",
         "/games-like-wordle/"] + new_urls + [f"/games/{g['slug']}/" for g in GAMES] + \
        [f"/categories/{slugify(c)}/" for c in CATS]
 today = date.today().isoformat()

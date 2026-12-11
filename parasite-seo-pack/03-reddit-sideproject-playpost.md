@@ -6,14 +6,14 @@ Best time: Sat–Sun 19:30–23:30 IST, or weekday 21:30 IST. Attach homepage sc
 Reply to every comment; comment on 3–5 other makers' posts the same day.
 
 ## Title options
-1. Playpost - I built a directory of 61 daily games (Wordle-style) in one day, in 9 languages
+1. Playpost - I built a directory of 70+ daily games (Wordle-style) in one day, in 9 languages
 2. Playpost - every daily game, one stop: a free directory with a daily drop at 6 AM Pacific
 
 ## Body (copy-paste)
 Live here: https://dharmeshtal85-blip.github.io/playpost/
 
 I'm Dharmesh, a creator from India. I play daily games every morning, but they live in
-61 different tabs. So I built Playpost: one stop listing 61 real daily games — word,
+61 different tabs. So I built Playpost: one stop listing 70+ real daily games — word,
 geography, trivia, sports, movies — each linking out to the maker's own site (nothing
 hosted or embedded, descriptions in my own words, "not affiliated" stated clearly).
 

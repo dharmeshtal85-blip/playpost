@@ -5,7 +5,7 @@ both sites faster. NO spam, NO fake accounts, NO link schemes, NO vote begging.
 Every post discloses "I made this". Accounts are Dharmesh's to create/sign in.
 
 Sites:
-- Playpost: https://dharmeshtal85-blip.github.io/playpost/ (61 daily games directory, 9 languages)
+- Playpost: https://dharmeshtal85-blip.github.io/playpost/ (70+ daily games directory, 9 languages)
 - Milepost: https://dharmeshtal85-blip.github.io/milepost-game/ (daily rare-answer road-trip game)
 
 ## Posting order — ONE platform per day (US daytime = 21:30–23:30 IST)
