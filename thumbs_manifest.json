@@ -159,9 +159,14 @@
   "slug": "crossclimb",
   "name": "Crossclimb",
   "page": "https://www.linkedin.com/games/crossclimb/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://static.licdn.com/aero-v1/sc/h/4mjo14pdidwm233ks38d99107 -> UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x78f2d6b181d0>"
+  "source": "https://static.licdn.com/aero-v1/sc/h/4mjo14pdidwm233ks38d99107",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://static.licdn.com/aero-v1/sc/h/4mjo14pdidwm233ks38d99107",
+  "bytes": 4808,
+  "kind": "game-icon-svg (og:image)",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "semantle",
@@ -180,9 +185,14 @@
   "slug": "contexto",
   "name": "Contexto",
   "page": "https://contexto.me/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://contexto.me/logo512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://contexto.me/logo512.png",
+  "bytes": 3652,
+  "kind": "manifest-icon 512",
+  "orig_w": 512,
+  "orig_h": 512
  },
  {
   "slug": "redactle",
@@ -253,25 +263,40 @@
   "slug": "queens",
   "name": "Queens",
   "page": "https://www.linkedin.com/games/queens/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZC82uVjOXAhS6msAw1L9NiUyw.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZC82uVjOXAhS6msAw1L9NiUyw.svg",
+  "bytes": 4160,
+  "kind": "game-icon-svg",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "tango",
   "name": "Tango",
   "page": "https://www.linkedin.com/games/tango/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAGdDDxyZbs7MRWuUy85EhfgX0A.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAGdDDxyZbs7MRWuUy85EhfgX0A.svg",
+  "bytes": 3162,
+  "kind": "game-icon-svg",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "zip",
   "name": "Zip",
   "page": "https://www.linkedin.com/games/zip/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAWm1j1BVtLDNQwuc3c1XKHTopg.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAWm1j1BVtLDNQwuc3c1XKHTopg.svg",
+  "bytes": 7264,
+  "kind": "game-icon-svg",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "pips",
@@ -290,9 +315,14 @@
   "slug": "mini-sudoku",
   "name": "Mini Sudoku",
   "page": "https://www.linkedin.com/games/mini-sudoku/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://static.licdn.com/aero-v1/sc/h/6nflnl3tlil95zu7bjkqq3huc -> UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x78f2d6b3b240>"
+  "source": "https://static.licdn.com/aero-v1/sc/h/6nflnl3tlil95zu7bjkqq3huc",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://static.licdn.com/aero-v1/sc/h/6nflnl3tlil95zu7bjkqq3huc",
+  "bytes": 4494,
+  "kind": "game-icon-svg (og:image)",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "nerdle",
@@ -324,9 +354,14 @@
   "slug": "globle",
   "name": "Globle",
   "page": "https://globle-game.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://globle-game.com/globle-preview.png -> too small 300x200"
+  "source": "https://globle-game.com/globle-preview.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://globle-game.com/globle-preview.png",
+  "bytes": 13230,
+  "kind": "og:image preview",
+  "orig_w": 300,
+  "orig_h": 200
  },
  {
   "slug": "worldle",
@@ -345,17 +380,27 @@
   "slug": "statele",
   "name": "Statele",
   "page": "https://statele.teuteuf.fr/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://statele.teuteuf.fr/logo512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://statele.teuteuf.fr/logo512.png",
+  "bytes": 10026,
+  "kind": "logo 512",
+  "orig_w": 512,
+  "orig_h": 512
  },
  {
   "slug": "tradle",
   "name": "Tradle",
   "page": "https://oec.world/en/tradle",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://oec.world/images/share/tradle-share.jpg -> HTTPError: HTTP Error 404: Not Found"
+  "source": "https://oec.world/images/share/share.webp",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://oec.world/images/share/share.webp",
+  "bytes": 15828,
+  "kind": "og:image (OEC share image; manifest icon was default React logo)",
+  "orig_w": 1200,
+  "orig_h": 630
  },
  {
   "slug": "flagle",
@@ -387,9 +432,14 @@
   "slug": "countryle",
   "name": "Countryle",
   "page": "https://countryle.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://countryle.com/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://countryle.com/favicon.ico",
+  "bytes": 3054,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 48,
+  "orig_h": 48
  },
  {
   "slug": "geoguessr-daily",
@@ -408,9 +458,14 @@
   "slug": "seterra",
   "name": "Seterra",
   "page": "https://www.geoguessr.com/seterra",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://www.geoguessr.com/images/resize:fit:1200:1200/gravity:ce/plain/seterra/region-thumbnail/seterra_2.png -> too small 395x388"
+  "source": "https://www.geoguessr.com/images/resize:fit:1200:1200/gravity:ce/plain/seterra/region-thumbnail/seterra_2.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.geoguessr.com/images/resize:fit:1200:1200/gravity:ce/plain/seterra/region-thumbnail/seterra_2.png",
+  "bytes": 16416,
+  "kind": "og:image",
+  "orig_w": 395,
+  "orig_h": 388
  },
  {
   "slug": "framed",
@@ -481,9 +536,14 @@
   "slug": "heardle-decades",
   "name": "Heardle Decades",
   "page": "https://heardledecades.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://heardledecades.com/assets/main_header_logo_1100x489-1-1024x455.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://heardledecades.com/assets/main_header_logo_1100x489-1-1024x455.png",
+  "bytes": 14494,
+  "kind": "site header logo",
+  "orig_w": 594,
+  "orig_h": 413
  },
  {
   "slug": "spotle",
@@ -502,33 +562,53 @@
   "slug": "immaculate-grid",
   "name": "Immaculate Grid",
   "page": "https://www.immaculategrid.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://www.immaculategrid.com/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.sports-reference.com/immaculate-grid/favicon.ico",
+  "bytes": 4624,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 32,
+  "orig_h": 32
  },
  {
   "slug": "puckdoku",
   "name": "Puckdoku",
   "page": "https://www.puckdoku.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://www.puckdoku.com/opengraph-image.jpg?opengraph-image.1na94rs8ct5nv.jpg -> generic logo on white (95% white) 3508x2480; https://www.puckdoku.com/twitter-image.jpg?twitter-image.1na94rs8ct5nv.jpg -> generic logo on white (95% white) 3508x2480"
+  "source": "https://www.puckdoku.com/opengraph-image.jpg?opengraph-image.1na94rs8ct5nv.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.puckdoku.com/opengraph-image.jpg?opengraph-image.1na94rs8ct5nv.jpg",
+  "bytes": 3756,
+  "kind": "og:image",
+  "orig_w": 3508,
+  "orig_h": 2480
  },
  {
   "slug": "poeltl",
   "name": "Poeltl",
   "page": "https://poeltl.nbpa.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://poeltl.nbpa.com/logo.svg -> UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x78f2d6b3ad90>"
+  "source": "https://poeltl.nbpa.com/public/logo.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://poeltl.nbpa.com/public/logo.svg",
+  "bytes": 11100,
+  "kind": "site logo svg",
+  "orig_w": 880,
+  "orig_h": 398
  },
  {
   "slug": "pinpoint",
   "name": "Pinpoint",
   "page": "https://www.linkedin.com/games/pinpoint/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://static.licdn.com/aero-v1/sc/h/75hui8gm3kv7ics73rcgqeaef -> UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x78f2d6b3acf0>"
+  "source": "https://static.licdn.com/aero-v1/sc/h/75hui8gm3kv7ics73rcgqeaef",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://static.licdn.com/aero-v1/sc/h/75hui8gm3kv7ics73rcgqeaef",
+  "bytes": 3728,
+  "kind": "game-icon-svg (og:image)",
+  "orig_w": 880,
+  "orig_h": 880
  },
  {
   "slug": "timeguessr",
@@ -560,9 +640,14 @@
   "slug": "foodguessr",
   "name": "FoodGuessr",
   "page": "https://foodguessr.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://www.foodguessr.com/android-chrome-512x512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.foodguessr.com/android-chrome-512x512.png",
+  "bytes": 5368,
+  "kind": "manifest-icon 512",
+  "orig_w": 512,
+  "orig_h": 512
  },
  {
   "slug": "daily-dozen",
@@ -581,33 +666,51 @@
   "slug": "costcodle",
   "name": "Costcodle",
   "page": "https://costcodle.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://costcodle.com/public/android-chrome-256x256.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://costcodle.com/public/android-chrome-256x256.png",
+  "bytes": 6094,
+  "kind": "manifest-icon 256",
+  "orig_w": 256,
+  "orig_h": 256
  },
  {
   "slug": "birdle",
   "name": "Birdle",
   "page": "https://birdle.net/",
   "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "status": "name-only",
+  "reason": "domain parked (redirects to /lander); no original image exists on birdle.net",
+  "final_image_url": null,
+  "bytes": 2068,
+  "kind": "plain name tile (no illustration)"
  },
  {
   "slug": "pokedoku",
   "name": "Pokedoku",
   "page": "https://pokedoku.com/",
-  "source": null,
-  "status": "fallback",
-  "reason": "https://pokedoku.com/opengraph-image.png?109d0a8212e5685b -> generic logo on white (93% white) 1200x630; https://pokedoku.com/twitter-image_12-23-2.png?20231216 -> generic logo on white (95% white) 1200x1200"
+  "source": "https://pokedoku.com/opengraph-image.png?109d0a8212e5685b",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pokedoku.com/opengraph-image.png?109d0a8212e5685b",
+  "bytes": 4304,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
  },
  {
   "slug": "guess-the-game",
   "name": "Guess The Game",
   "page": "https://guessthe.game/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://guessthe.game/gtglogo512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://guessthe.game/gtglogo512.png",
+  "bytes": 10730,
+  "kind": "manifest-icon 512",
+  "orig_w": 512,
+  "orig_h": 512
  },
  {
   "slug": "gamedle",
@@ -626,40 +729,65 @@
   "slug": "narutodle",
   "name": "Narutodle",
   "page": "https://narutodle.net/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://narutodle.net/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://narutodle.net/favicon.ico",
+  "bytes": 8550,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 48,
+  "orig_h": 48
  },
  {
   "slug": "onepiecedle",
   "name": "Onepiecedle",
   "page": "https://onepiecedle.net/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://onepiecedle.net/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://onepiecedle.net/favicon.ico",
+  "bytes": 10694,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 48,
+  "orig_h": 48
  },
  {
   "slug": "smashdle",
   "name": "Smashdle",
   "page": "https://smashdle.net/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://smashdle.net/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://smashdle.net/favicon.ico",
+  "bytes": 12412,
+  "kind": "favicon 256",
+  "orig_w": 256,
+  "orig_h": 256
  },
  {
   "slug": "loldle",
   "name": "Loldle",
   "page": "https://loldle.net/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://loldle.net/og-image.webp",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://loldle.net/og-image.webp",
+  "bytes": 29800,
+  "kind": "og:image (JSON-LD)",
+  "orig_w": 512,
+  "orig_h": 209
  },
  {
   "slug": "dotadle",
   "name": "Dotadle",
   "page": "https://dotadle.net/",
-  "source": null,
-  "status": "fallback",
-  "reason": "no og/twitter image in page"
+  "source": "https://dotadle.net/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://dotadle.net/favicon.ico",
+  "bytes": 4426,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 48,
+  "orig_h": 48
  }
 ]
