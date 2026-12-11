@@ -24,3 +24,12 @@ spotlight, The Friday Post RSS. Extra pages: /advertise/, /spotlight/, /de/,
 
 ## Thumbnails
 Thumbnails live in `assets/thumbs/<slug>.webp` (640x400 WebP). Preferred source: the game's own og:image/twitter:image preview image (the share image the maker publishes), fetched by `fetch_thumbs.py` and recorded in `thumbs_manifest.json`. If a game has no usable preview image, `make_thumbs.py` draws an original procedural thumbnail from its category/theme. After adding a game to games.json run `python3 fetch_thumbs.py`, then `python3 make_thumbs.py` for any missing ones, then `python3 build.py`.
+
+## Layout v3 (2026-12-11)
+Dark gaming layout modelled on modern game-directory homepages: slim sticky
+header (Browse/Submit/Advertise + search icon), dense 3-column card grids on
+mobile, 4-column category image tiles, heart favourites (localStorage
+`pp_favs`, "Your favourites" section), Trending mosaic (big Sponsored house
+card + rank badges, All/Phone-friendly filter, Most played / Most upvoted /
+Newest sort — real all-time Abacus counts, no fake time windows), "Never miss
+a drop" Friday Post email card (mailto confirm + RSS), 2-column FAQ accordions.
