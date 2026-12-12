@@ -1592,5 +1592,106 @@
       "five-minute",
       "phone-friendly"
     ]
+  },
+  {
+    "name": "Hexcodle",
+    "slug": "hexcodle",
+    "url": "https://hexcodle.com/",
+    "category": "Logic",
+    "description": "One mystery colour a day — name its exact six-digit hex code in five guesses.",
+    "how": "You are shown a single colour swatch and must type the hex code behind it, red pair first, then green, then blue. After each guess every digit gets a tick or an arrow showing whether the true value sits higher or lower, and your colour sits beside the target so you can judge by eye too. A fresh colour arrives daily.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-12",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Weaver",
+    "slug": "weaver",
+    "url": "https://wordwormdormdork.com/",
+    "category": "Word",
+    "description": "Turn today's start word into the target word, changing just one letter at a time.",
+    "how": "A word ladder with a daily pair of words. Each rung must be a real word that differs from the one above by exactly one letter, and letters already matching the target turn green. Anyone can get there eventually — the real score is matching the fewest moves possible.",
+    "minutes": 4,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-12",
+    "sponsored": false,
+    "tags": [
+      "word-hunt",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "WhereTaken",
+    "slug": "wheretaken",
+    "url": "https://wheretaken.com/",
+    "category": "Geography",
+    "description": "Five photos a day — drop a pin on the world map where each one was taken.",
+    "how": "Read the clues hiding in each photograph: signs, number plates, which side of the road the traffic uses, the buildings and plants. The closer your pin lands to the real spot, the more points you earn, up to 1,000 across the five rounds. A new set of photos every day.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-12",
+    "sponsored": false,
+    "tags": [
+      "geography-map",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Pokédle",
+    "slug": "pokedle",
+    "url": "https://pokedle.net/",
+    "category": "Fandom",
+    "description": "Four daily Pokémon puzzles: traits, a blurred card, a Pokédex line and a silhouette.",
+    "how": "Every answer is one of the original 151 Pokémon. In Classic mode each guess is compared on type, habitat, colour, evolution stage, height and weight, with arrows on the numbers. The other modes hide their Pokémon behind a blurred trading card, a Pokédex sentence, or a zoomed-in shadow that pulls back with every try.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-12",
+    "sponsored": false,
+    "tags": [
+      "pokemon",
+      "guessing",
+      "fandom-characters",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Angledle",
+    "slug": "angledle",
+    "url": "https://angledle.com/",
+    "category": "Logic",
+    "description": "A mystery angle a day — pin down its exact degree in six guesses.",
+    "how": "Two rays on screen form today's hidden angle, anywhere from 1 to 359 degrees, reflex angles included. Each guess earns a temperature hint and an up-or-down arrow, so you narrow the range guess by guess until you land on the exact degree. One new angle every morning.",
+    "minutes": 2,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-12",
+    "sponsored": false,
+    "tags": [
+      "maths",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
   }
 ]

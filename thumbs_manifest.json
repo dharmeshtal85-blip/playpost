@@ -986,5 +986,70 @@
   "kind": "og:image",
   "orig_w": 1200,
   "orig_h": 630
+ },
+ {
+  "slug": "hexcodle",
+  "name": "Hexcodle",
+  "page": "https://hexcodle.com/",
+  "source": "https://hexcodle.com/opengraph-image.png?24e70148b00bb810",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://hexcodle.com/opengraph-image.png?24e70148b00bb810",
+  "bytes": 10498,
+  "kind": "og:image",
+  "orig_w": 1204,
+  "orig_h": 630
+ },
+ {
+  "slug": "weaver",
+  "name": "Weaver",
+  "page": "https://wordwormdormdork.com/",
+  "source": "https://wordwormdormdork.com/images/og/weaver-games-og.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://wordwormdormdork.com/images/og/weaver-games-og.png",
+  "bytes": 7678,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "wheretaken",
+  "name": "WhereTaken",
+  "page": "https://wheretaken.com/",
+  "source": "https://wheretaken.com/android-chrome-512x512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://wheretaken.com/android-chrome-512x512.png",
+  "bytes": 9124,
+  "kind": "manifest-icon 512 (no og:image on site)",
+  "orig_w": 512,
+  "orig_h": 512
+ },
+ {
+  "slug": "pokedle",
+  "name": "Pokédle",
+  "page": "https://pokedle.net/",
+  "source": "https://pokedle.net/favicon.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pokedle.net/favicon.ico",
+  "bytes": 7382,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 48,
+  "orig_h": 48
+ },
+ {
+  "slug": "angledle",
+  "name": "Angledle",
+  "page": "https://angledle.com/",
+  "source": "https://angledle.com/og-image.png?v=2026-05-27",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://angledle.com/og-image.png?v=2026-05-27",
+  "bytes": 6968,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
  }
 ]
