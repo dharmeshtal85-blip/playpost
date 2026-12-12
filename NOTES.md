@@ -119,3 +119,22 @@ rule untouched. All inline JS node --check clean (408 scripts).
 Backlog items 4 (drop share) and 5 (badges+share streak) done; next:
 star ratings, bundle packs, maker claim flow. All 405 inline scripts
 node --check clean.
+
+## Growth batch 4 (2026-12-12, Dharmesh: "Kuchh naya ho to website per upload kar sakte ho")
+- Star ratings on every game page: 1-5 stars, one vote/browser
+  (pp_ratings localStorage), Abacus counters <slug>-r1..r5 (one counter
+  per star value; average = weighted mean). Honest avg+count shown,
+  "No ratings yet" at zero. NO aggregateRating schema (avoid fake).
+- Themed bundles: /bundles/ index + weekend-word (6), geography-tour (6),
+  2-minute-coffee (5), each original copy, FAQ schema, share buttons,
+  play checklist ticking from pp_played. Christmas collection linked.
+- Drop share-card: canvas 1080x1080 PNG of today's 5 (logo + original
+  thumbnails + names), navigator.share files or download; button on
+  homepage drop + /today/ (ppDropCard, window.PP_DROP).
+- "New this week" homepage strip: added within last 7 Pacific days,
+  client-side, newest first, hidden when empty.
+- "Play 3 quick games" playlist: 3 random <=5-min games, distinct
+  categories preferred, saved for today (pp_playlist), checklist ticks,
+  reshuffle button. Surprise-me now avoids recently played games.
+Backlog done: 1 ratings, 3 bundles, 4 share card. Next: giscus comments
+(needs Discussions on), maker claim badge, Daily Jam at traffic.

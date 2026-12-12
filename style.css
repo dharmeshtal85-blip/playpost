@@ -245,3 +245,16 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .pickgrid button.on{border-color:var(--lime);color:var(--on-lime);background:var(--lime)}
 .setrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
 .setrow input[type=text]{background:var(--surface);border:1.5px solid var(--line);color:#fff;border-radius:999px;padding:11px 16px;font:inherit;min-width:220px}
+.ratebox{margin:14px 0;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface)}
+.ratebox b{color:#fff}
+.stars{display:inline-flex;gap:2px;vertical-align:middle;margin:0 8px}
+.stars button{background:none;border:0;cursor:pointer;font-size:30px;line-height:1;padding:4px 2px;color:var(--faint)}
+.stars button.on{color:#facc15}
+.stars button:disabled{cursor:default;opacity:.85}
+.rate-note{color:var(--muted);font-size:14px}
+.newstrip{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.newstrip .card{min-width:210px;max-width:210px;scroll-snap-align:start}
+.playlist{margin:22px 0;padding:18px;border:1.5px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#101a2e,#12261a)}
+.playlist .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.playlist .check{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
+.playlist .check.done{border-color:var(--lime);color:var(--lime)}

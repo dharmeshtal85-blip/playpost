@@ -347,6 +347,19 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .pickgrid button.on{border-color:var(--lime);color:var(--on-lime);background:var(--lime)}
 .setrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
 .setrow input[type=text]{background:var(--surface);border:1.5px solid var(--line);color:#fff;border-radius:999px;padding:11px 16px;font:inherit;min-width:220px}
+.ratebox{margin:14px 0;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface)}
+.ratebox b{color:#fff}
+.stars{display:inline-flex;gap:2px;vertical-align:middle;margin:0 8px}
+.stars button{background:none;border:0;cursor:pointer;font-size:30px;line-height:1;padding:4px 2px;color:var(--faint)}
+.stars button.on{color:#facc15}
+.stars button:disabled{cursor:default;opacity:.85}
+.rate-note{color:var(--muted);font-size:14px}
+.newstrip{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.newstrip .card{min-width:210px;max-width:210px;scroll-snap-align:start}
+.playlist{margin:22px 0;padding:18px;border:1.5px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#101a2e,#12261a)}
+.playlist .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.playlist .check{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
+.playlist .check.done{border-color:var(--lime);color:var(--lime)}
 """
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
@@ -417,7 +430,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
-<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
+<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
@@ -506,6 +519,64 @@ f=f.indexOf(slug)>-1?f.filter(function(x){{return x!==slug;}}):[slug].concat(f);
 try{{localStorage.setItem("pp_favs",JSON.stringify(f));}}catch(err){{}}
 ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));}});
 document.addEventListener("DOMContentLoaded",ppMarkFavs);
+window.ppRatings=function(){{try{{return JSON.parse(localStorage.getItem("pp_ratings")||"{{}}");}}catch(e){{return{{}};}}}};
+window.ppPaintStars=function(slug,n){{document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){{
+var v=+b.getAttribute("data-star");b.classList.toggle("on",v<=n);b.textContent=v<=n?"★":"☆";}});}};
+window.ppLoadRating=function(slug){{var note=document.getElementById("rate-note-"+slug);if(!note)return;
+var mine=ppRatings()[slug]||0;if(mine){{ppPaintStars(slug,mine);
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){{b.disabled=true;}});}}
+var counts=[0,0,0,0,0],done=0;
+[1,2,3,4,5].forEach(function(v){{fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-r"+v)
+.then(function(r){{return r.json()}}).then(function(d){{counts[v-1]=(d&&d.value>0)?d.value:0;}})
+.catch(function(){{}}).finally(function(){{if(++done<5)return;
+var total=counts.reduce(function(a,b){{return a+b;}},0);
+var sum=counts.reduce(function(a,c,i){{return a+c*(i+1);}},0);
+if(total>0){{var avg=(sum/total).toFixed(1);
+if(!mine)ppPaintStars(slug,Math.round(sum/total));
+note.textContent="★ "+avg+" average from "+total+" rating"+(total>1?"s":"")+" by Playpost readers"+(mine?" — you gave "+mine+"★. Thanks!":". Tap a star to rate it.");}}
+else note.textContent=mine?"You gave "+mine+"★ — thanks for rating!":"No ratings yet — be the first to rate it.";}});}});}};
+document.addEventListener("click",function(e){{var b=e.target.closest("[data-star-slug]");if(!b||b.disabled)return;
+var slug=b.getAttribute("data-star-slug"),v=+b.getAttribute("data-star");var r=ppRatings();
+if(r[slug])return;r[slug]=v;try{{localStorage.setItem("pp_ratings",JSON.stringify(r));}}catch(err){{}}
+ppPaintStars(slug,v);
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x){{x.disabled=true;}});
+var note=document.getElementById("rate-note-"+slug);if(note)note.textContent="You gave "+v+"★ — thanks for rating!";
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-r"+v).catch(function(){{}});}});
+window.ppDropCard=function(){{var drop=window.PP_DROP||[];if(!drop.length)return;
+var c=document.createElement("canvas");c.width=1080;c.height=1080;var x=c.getContext("2d");
+x.fillStyle="#070b14";x.fillRect(0,0,1080,1080);
+var grad=x.createLinearGradient(0,0,1080,420);grad.addColorStop(0,"#14264a");grad.addColorStop(1,"#070b14");
+x.fillStyle=grad;x.fillRect(0,0,1080,420);
+function rr(a,b,w,h,r){{x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);
+x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}}
+function finish(){{x.fillStyle="#a3e635";x.font="800 44px Arial";x.fillText("PLAYPOST",64,110);
+x.fillStyle="#ffffff";x.font="800 62px Arial";x.fillText("Today's 5 daily games",64,190);
+x.fillStyle="#9fb0c7";x.font="400 34px Arial";
+x.fillText(new Date().toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric"}}),64,248);
+x.fillStyle="#a3e635";x.font="700 32px Arial";
+x.fillText("Free · one puzzle a day · no sign-up",64,1018);
+x.fillStyle="#ffffff";x.font="700 30px Arial";x.fillText("dharmeshtal85-blip.github.io/playpost",64,1062-18);
+c.toBlob(function(blob){{if(!blob)return;var file=new File([blob],"playpost-todays-5.png",{{type:"image/png"}});
+if(navigator.canShare&&navigator.canShare({{files:[file]}})){{
+navigator.share({{files:[file],title:"Today's 5 daily games on Playpost",
+text:"Today's 5 free daily games on Playpost: "+drop.map(function(g){{return g.name;}}).join(", ")}}).catch(function(){{}});
+}}else{{var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+a.download="playpost-todays-5.png";document.body.appendChild(a);a.click();a.remove();}}}},"image/png");}}
+var loaded=0,total=drop.length+1;
+function one(){{if(++loaded>=total)finish();}}
+var logo=new Image();logo.onload=function(){{x.save();rr(880,44,140,140,28);x.clip();
+x.drawImage(logo,880,44,140,140);x.restore();one();}};logo.onerror=one;
+logo.src="{BASE}/assets/logo-emblem.webp";
+drop.forEach(function(g,i){{var y=300+i*140;
+x.fillStyle="#101a2e";rr(64,y,952,120,24);x.fill();
+x.strokeStyle="#1f2d4a";x.lineWidth=2;rr(64,y,952,120,24);x.stroke();
+x.fillStyle="#a3e635";x.font="800 40px Arial";x.fillText(String(i+1),92,y+74);
+x.fillStyle="#ffffff";x.font="800 44px Arial";x.fillText(g.name,150,y+62);
+x.fillStyle="#9fb0c7";x.font="400 30px Arial";
+x.fillText(g.category+" · ~"+g.minutes+" min",150,y+102);
+var img=new Image();img.onload=function(){{x.save();rr(824,y+12,176,96,16);x.clip();
+x.drawImage(img,824,y+12,176,96);x.restore();one();}};img.onerror=one;
+img.src="{BASE}/assets/thumbs/"+g.slug+".webp";}});}};
 window.ppCookieSettings=function(){{try{{localStorage.removeItem("pp_consent");}}catch(e){{}}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");}};
 (function(){{var choice=null;try{{choice=localStorage.getItem("pp_consent");}}catch(e){{}}
 var bar=document.getElementById("cookiebar");if(!bar)return;
@@ -658,6 +729,19 @@ body = f"""
 </div>
 <p style="color:var(--faint);font-size:13px;margin-top:10px">The reminder is a calendar file: a 15-minute event every day at 6 AM Pacific, when the new drop lands. Shelf data never leaves this browser.</p>
 </section>
+<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
+<p class="section-note" id="new-week-note" style="margin-top:0"></p>
+<div class="newstrip" id="new-week-strip"></div></div>
+<section class="playlist" id="playlist" aria-label="Play 3 quick games">
+<h2>⚡ Play 3 quick games</h2>
+<p style="color:var(--muted)">No time to browse? We pick three five-minute daily games for today — play them, tick them off, done. About ten minutes, start to finish.</p>
+<div class="checks" id="playlist-checks"></div>
+<div class="setrow">
+<button type="button" class="btn" style="margin-top:0" id="playlist-btn">🎲 Pick my 3 games</button>
+<a class="btn ghost" style="margin-top:0" href="{BASE}/bundles/">Browse game bundles</a>
+</div>
+<p style="color:var(--faint);font-size:13px;margin-top:10px" id="playlist-note">Your three stay saved for today in this browser. Tap Pick again any time for a fresh three.</p>
+</section>
 <h2 class="section" id="browse">Browse categories</h2>
 <p class="section-note">Pick a section. Every game is free and resets daily.</p>
 <div class="cattiles">{''.join(f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}<span class="catlabel">{esc(c)}<small>{sum(1 for g in GAMES if g["category"] == c)} daily games</small></span></a>' for c in CATS)}</div>
@@ -739,7 +823,10 @@ document.getElementById("fav-share").innerHTML='<a href="'+sh.wa+'" rel="noopene
 '<button type="button" data-copy="'+sh.url+'" onclick="copyShare(this)">Copy collection link</button>';}
 document.addEventListener("pp-favs",renderFavs);
 function bySlug(slug){for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===slug)return PP_GAMES[i];return null;}
-function surprise(){var g=PP_GAMES[Math.floor(Math.random()*PP_GAMES.length)];location.href="__BASE__/games/"+g.slug+"/";}
+function surprise(){var recent=[];try{recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");}catch(e){}
+var pool=PP_GAMES.filter(function(g){return recent.indexOf(g.slug)===-1;});
+if(pool.length<8)pool=PP_GAMES;
+var g=pool[Math.floor(Math.random()*pool.length)];location.href="__BASE__/games/"+g.slug+"/";}
 ["surprise-btn","surprise-btn-2"].forEach(function(id){var b=document.getElementById(id);if(b)b.addEventListener("click",surprise);});
 renderFavs();
 if(location.hash==="#search"){setTimeout(function(){ppSearch();},300);}
@@ -773,7 +860,7 @@ document.getElementById("because-grid").innerHTML=similar.map(cardHtml).join("")
 var dd=dropDate();var seed=dd.getUTCFullYear()*10000+(dd.getUTCMonth()+1)*100+dd.getUTCDate();
 var rnd=seedRand(seed);var pool=PP_GAMES.slice();
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
-var drop=pool.slice(0,5);
+var drop=pool.slice(0,5);window.PP_DROP=drop;
 document.getElementById("drop-grid").innerHTML=drop.map(function(g){
 return cardHtml(g);}).join("");
 (function(){var played=(ppPlayed()[ppDayKey()]||[]);
@@ -805,7 +892,8 @@ var dropText="Today's 5 free daily games on Playpost:\\n"+drop.map(function(g){r
 var sh3=ppShareText(dropText,"__BASE__/today/");
 document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
 '<a href="'+sh3.x+'" rel="noopener">Share on X</a>'+
-'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy today\\'s 5</button>';
+'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy today\\'s 5</button>'+
+'<button type="button" onclick="ppDropCard()">🖼️ Share card image</button>';
 })();
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
@@ -817,6 +905,44 @@ var h=Math.floor(diff/36e5),m=Math.floor(diff%36e5/6e4),sec=Math.floor(diff%6e4/
 ["drop-countdown","drop-countdown-2"].forEach(function(id){
 var el=document.getElementById(id);if(el)el.textContent=h+"h "+m+"m "+sec+"s";});}
 tick();setInterval(tick,1000);
+// New this week: games added in the last 7 Pacific days, newest first.
+(function(){var today=ppDayKey();var cut=new Date(today+"T12:00:00Z");cut.setUTCDate(cut.getUTCDate()-6);
+var cutKey=cut.toISOString().slice(0,10);
+var fresh=PP_GAMES.filter(function(g){return g.added&&g.added>=cutKey&&g.added<=today;})
+.slice().reverse();
+if(!fresh.length)return;
+document.getElementById("new-week").hidden=false;
+document.getElementById("new-week-note").textContent=
+fresh.length+" new daily game"+(fresh.length>1?"s":"")+" joined Playpost in the last 7 days — fresh puzzles, same morning ritual.";
+document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(cardHtml).join("");
+ppMarkFavs();})();
+// Play 3 quick games playlist: 3 five-minute games, saved for today.
+(function(){var box=document.getElementById("playlist-checks");if(!box)return;
+function pick3(){var pool=PP_GAMES.filter(function(g){return g.minutes<=5;});
+for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
+var out=[],cats={};
+pool.forEach(function(g){if(out.length<3&&!cats[g.category]){cats[g.category]=1;out.push(g);}});
+pool.forEach(function(g){if(out.length<3&&out.indexOf(g)===-1)out.push(g);});
+return out;}
+function render(slugs){var played=(ppPlayed()[ppDayKey()]||[]);
+var games=slugs.map(bySlug).filter(Boolean);
+var done=games.filter(function(g){return played.indexOf(g.slug)>-1;}).length;
+box.innerHTML=games.map(function(g){var ok=played.indexOf(g.slug)>-1;
+return '<a class="check'+(ok?" done":"")+'" href="__BASE__/games/'+g.slug+'/">'+
+(ok?"✓ ":"○ ")+g.name+" · ~"+g.minutes+" min</a>";}).join("");
+document.getElementById("playlist-note").textContent=
+done===games.length&&games.length?"All 3 played — quick session complete 🎉 Come back tomorrow for a fresh three.":
+"Your three for today: "+done+" of "+games.length+" played. They stay saved in this browser until tomorrow's drop.";}
+function saved(){try{var p=JSON.parse(localStorage.getItem("pp_playlist")||"null");
+if(p&&p.day===ppDayKey()&&p.slugs&&p.slugs.length)return p.slugs;}catch(e){}return null;}
+var cur=saved();
+if(!cur){cur=pick3().map(function(g){return g.slug;});
+try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}}
+render(cur);
+document.getElementById("playlist-btn").addEventListener("click",function(){
+cur=pick3().map(function(g){return g.slug;});
+try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}
+render(cur);});})();
 // trending mosaic with filter + sort (real all-time counts, no fake time windows)
 var tState={filter:"all",sort:"loved",counts:null,upcounts:null};
 var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
@@ -897,6 +1023,9 @@ for g in GAMES:
 <a class="btn big" href="{g['url']}" rel="noopener" data-play="{g['slug']}">▶ Play on {esc(g['url'].split('/')[2])}</a>
 <button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Upvote {esc(g['name'])}">▲ <span data-upcount="{g['slug']}">·</span></button>
 <div class="meta" id="playcount"></div>
+<div class="ratebox"><b>Rate {esc(g['name'])}</b>
+<span class="stars" role="group" aria-label="Rate {esc(g['name'])} from 1 to 5 stars">{''.join(f'<button type="button" data-star-slug="{g["slug"]}" data-star="{v}" aria-label="{v} star{"s" if v > 1 else ""}">☆</button>' for v in range(1, 6))}</span>
+<span class="rate-note" id="rate-note-{g['slug']}">Loading ratings…</span></div>
 {sharebar(f"Today's daily game: {g['name']} — {g['description']}", BASE + '/games/' + g['slug'] + '/')}
 </div></div>
 <div class="facts">
@@ -914,7 +1043,7 @@ for g in GAMES:
 <p>Looking for more like this? Browse all <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(g['category'].lower())} daily games</a>, see our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}, or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and free-play answers.</p>
 <div class="catlinks"><a href="{BASE}/categories/{slugify(g['category'])}/">More {esc(g['category'].lower())} games</a><a href="{BASE}/best-daily-games/">Best daily games</a>{'<a href="' + BASE + '/phone-daily-games/">Phone daily games</a>' if g.get('input') != 'keyboard' else '<a href="' + BASE + '/chromebook-daily-games/">Chromebook daily games</a>'}<a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">FAQ</a></div>
 </div>
-<script>loadUpvotes(["{g['slug']}"]);fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
+<script>loadUpvotes(["{g['slug']}"]);ppLoadRating("{g['slug']}");fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
 <h2 class="section">More {esc(g['category'].lower())} games</h2>
 <div class="grid">{''.join(card(x) for x in similar)}</div>
 """
@@ -1181,9 +1310,9 @@ b = f"""
 <h2>Analytics (only with your consent)</h2>
 <p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Analytics cookies are <b>off by default</b>: Google Consent Mode starts with analytics storage denied, and cookies are only set if you tap "Accept analytics" on the cookie banner. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
 <h2>Things stored in your browser</h2>
-<p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
-<h2>Play and upvote counters</h2>
-<p>When you tap Play or upvote a game, we increment a public counter for that game using the Abacus counter service. The counter records only the total number — no name, no account, nothing that identifies you.</p>
+<p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
+<h2>Play, upvote and rating counters</h2>
+<p>When you tap Play, upvote a game or give it a star rating, we increment a public counter for that game using the Abacus counter service. The counter records only the total number — no name, no account, nothing that identifies you.</p>
 <h2>Newsletter</h2>
 <p>The Friday Post sign-up opens your own email app with a pre-written message; nothing is submitted to a server here. If you send that email, we use your address only to send the newsletter, and you can unsubscribe any time.</p>
 <h2>Submissions and contact</h2>
@@ -1685,7 +1814,7 @@ dd.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"
 var seed=dd.getUTCFullYear()*10000+(dd.getUTCMonth()+1)*100+dd.getUTCDate();
 var rnd=seedRand(seed);var pool=PP_GAMES.slice();
 for(var i=pool.length-1;i>0;i--){{var j=Math.floor(rnd()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}}
-var drop=pool.slice(0,5);
+var drop=pool.slice(0,5);window.PP_DROP=drop;
 document.getElementById("today-grid").innerHTML=drop.map(cardHtml).join("");
 var played=(ppPlayed()[ppDayKey()]||[]);
 var done=drop.filter(function(g){{return played.indexOf(g.slug)>-1;}}).length;
@@ -1696,7 +1825,8 @@ var dropText="Today's 5 free daily games on Playpost ("+done+"/"+drop.length+" p
 var sh=ppShareText(dropText,"{BASE}/today/");
 document.getElementById("today-share").innerHTML='<a href="'+sh.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
 '<a href="'+sh.x+'" rel="noopener">Share on X</a>'+
-'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' {BASE}/today/" onclick="copyShare(this)">Copy today\\'s 5</button>';
+'<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' {BASE}/today/" onclick="copyShare(this)">Copy today\\'s 5</button>'+
+'<button type="button" onclick="ppDropCard()">🖼️ Share card image</button>';
 ppMarkFavs();
 function tick(){{var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
@@ -1788,6 +1918,121 @@ for maker, games in CREATORS.items():
           page(title, f"{len(games)} free daily games by {maker}: {', '.join(g['name'] for g in games)}. One puzzle a day, each, in your browser.",
                f"/creators/{slugify(maker)}/", b, ld, og_image=thumb_url(games[0])))
     new_urls.append(f"/creators/{slugify(maker)}/")
+
+
+# ---- growth batch 4: themed bundles (/bundles/) ----
+BUNDLES = [
+    ("weekend-word", "Weekend Word Bundle",
+     "Weekend word games bundle — 6 daily word puzzles | Playpost",
+     "A slow-weekend bundle of six daily word games: Wordle, Connections, Strands, Spelling Bee, Waffle and Squaredle. Free in your browser, one puzzle a day each.",
+     "☕ Weekend Word Bundle",
+     ["Saturday rules: no alarms, a big mug of something warm, and word games that reward lingering. This bundle starts with the two-minute classic, then stretches into hunts and grids you can savour.",
+      "Play them in order for a gentle ramp — guess, group, hunt, then the long satisfying searches. Every game is free, resets daily, and takes between three and ten minutes, so the whole bundle is one lazy morning."],
+     ["wordle", "connections", "waffle", "strands", "spelling-bee", "squaredle"],
+     [("How long does the Weekend Word Bundle take?", "About 30 minutes all in, or split it across Saturday and Sunday — each game gives one new puzzle a day either way."),
+      ("Are the bundle games free?", "Yes. Every game in the bundle plays free in your browser with no download; a few offer optional paid extras on their own sites."),
+      ("Can I share this bundle?", "Yes — use the share buttons on this page to send the bundle link on WhatsApp or X, or copy it.")]),
+    ("geography-tour", "Geography Tour Bundle",
+     "Geography games bundle — daily map puzzles | Playpost",
+     "A world-tour bundle of six daily geography games: Globle, Worldle, Flagle, Tradle, Travle and GeoGrid. Free in your browser, one puzzle a day each.",
+     "🌍 Geography Tour Bundle",
+     ["Six stops, one planet. Start by hunting a mystery country from distance clues, recognise silhouettes and flags, then guess what a country trades, hop between neighbours, and finish on the grid where geography meets trivia.",
+      "It is the bundle for people who read atlases for fun — and for anyone who wants tomorrow's small talk to include one new country. All free, all daily, about 25 minutes end to end."],
+     ["globle", "worldle", "flagle", "tradle", "travle", "geogrid"],
+     [("Which geography game should a beginner start with?", "Globle: the distance-and-direction clues teach you the map as you guess. Worldle's silhouettes come next."),
+      ("Are the geography bundle games free?", "Yes, every game here plays free in your browser, one puzzle a day."),
+      ("Do I need to know flags?", "Only for Flagle — and it teaches you as you play. The rest of the bundle is countries, trade and routes.")]),
+    ("2-minute-coffee", "2-Minute Coffee Bundle",
+     "2-minute daily games — coffee-break puzzles | Playpost",
+     "Five daily games that take about two minutes each: Framed One Frame, Pinpoint, The Mini, Statele and Costcodle. Free in your browser, perfect with coffee.",
+     "⚡ 2-Minute Coffee Bundle",
+     ["The kettle is on, the coffee is brewing, and you have two minutes — five times over. Each game in this bundle is a single quick puzzle: one film frame, one hidden category, one tiny crossword, one US state, one warehouse price.",
+      "Play one while the coffee brews or run all five for a ten-minute break that still counts as a break. Free, daily, and phone-friendly almost across the board."],
+     ["framed-one-frame", "pinpoint", "the-mini", "statele", "costcodle"],
+     [("What is the quickest daily game here?", "Framed One Frame — name the film from a single frame, usually in under a minute."),
+      ("Can I play the coffee bundle on my phone?", "Yes, most of these are tap-friendly; The Mini is happiest with a keyboard but works on phones too."),
+      ("Are they really free?", "Yes — every game in the bundle is free in your browser with no download.")]),
+]
+bundle_cards = ""
+for slug, name, title, desc, h1, intro, slugs, faq_items in BUNDLES:
+    games = [BY_SLUG[s] for s in slugs]
+    total_min = sum(g["minutes"] for g in games)
+    bundle_cards += f"""
+<div class="feature">{thumb_img(games[0], "feature-thumb")}<div>
+<h2><a href="{BASE}/bundles/{slug}/" style="text-decoration:none">{esc(h1)}</a></h2>
+<p>{esc(desc)} About {total_min} minutes for the full bundle.</p>
+<a class="btn ghost" href="{BASE}/bundles/{slug}/">Open the bundle</a>
+</div></div>"""
+    checklist = "".join(
+        f'<a class="check" data-bundle-check="{g["slug"]}" href="{BASE}/games/{g["slug"]}/">○ {esc(g["name"])} · ~{g["minutes"]} min</a>'
+        for g in games)
+    b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/bundles/">Bundles</a> / {esc(name)}</div>
+<section class="hero"><h1>{esc(h1)}</h1>
+<p>{len(games)} free daily games, about {total_min} minutes all in. Play them in order, tick them off, share the bundle with a friend.</p></section>
+{sharebar(f"{name} on Playpost — {len(games)} free daily games in one bundle:", BASE + "/bundles/" + slug + "/")}
+<div class="prose">{''.join(f'<p>{esc(p)}</p>' for p in intro)}</div>
+<section class="playlist" aria-label="Bundle checklist">
+<h2>✅ Bundle checklist</h2>
+<p style="color:var(--muted)" id="bundle-progress">Play each game from Playpost and it ticks itself off here for today.</p>
+<div class="checks">{checklist}</div>
+</section>
+<div class="grid">{''.join(card(g) for g in games)}</div>
+<h2 class="section">Questions, answered</h2>
+<div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq_items)}</div>
+<div class="feature"><div><h2>More bundles</h2>
+<p>Word weekends, world tours and two-minute coffee breaks — see every Playpost bundle, or build a set of your own.</p>
+<a class="btn" href="{BASE}/bundles/">All bundles</a>
+<a class="btn ghost" href="{BASE}/collection/">Make your own collection</a></div></div>
+<script>(function(){{var played=(ppPlayed()[ppDayKey()]||[]);var done=0;
+document.querySelectorAll("[data-bundle-check]").forEach(function(a){{
+if(played.indexOf(a.getAttribute("data-bundle-check"))>-1){{a.classList.add("done");
+a.textContent="✓ "+a.textContent.slice(2);done++;}}}});
+var total=document.querySelectorAll("[data-bundle-check]").length;
+if(done)document.getElementById("bundle-progress").textContent=
+done===total?"Bundle complete for today — all "+total+" played 🎉 Fresh puzzles tomorrow.":
+done+" of "+total+" played today. Keep going.";}})();</script>
+"""
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": name,
+           "numberOfItems": len(games),
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
+                                "url": f"{BASE}/games/{g['slug']}/"}
+                               for i, g in enumerate(games)]},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for q, a in faq_items]},
+          breadcrumbs([("Front page", "/"), ("Bundles", "/bundles/"), (name, f"/bundles/{slug}/")])]
+    write(f"bundles/{slug}/index.html", page(title, desc, f"/bundles/{slug}/", b, ld,
+                                             og_image=thumb_url(games[0])))
+    new_urls.append(f"/bundles/{slug}/")
+
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Bundles</div>
+<section class="hero"><h1>Daily game bundles</h1>
+<p>Hand-picked sets of free daily games for a mood and a time budget — a slow word weekend, a tour of the map, or five two-minute coffee breaks. Play a bundle in order, tick games off, share it with a friend.</p></section>
+{bundle_cards}
+<div class="feature">{thumb_img(BY_SLUG["strands"], "feature-thumb")}<div>
+<h2><a href="{BASE}/collections/christmas-daily-games/" style="text-decoration:none">🎄 Christmas &amp; winter picks</a></h2>
+<p>Our honest December collection: cozy daily games for dark mornings and hot drinks.</p>
+<a class="btn ghost" href="{BASE}/collections/christmas-daily-games/">See the picks</a>
+</div></div>
+<div class="prose">
+<h2>Why bundles?</h2>
+<p>One daily game is a habit; a bundle is a session. Each bundle lines up games that belong together — same flavour, rising difficulty, a known total time — so you never waste your break deciding what to play next. Every game still resets daily on its own site and plays free in your browser; Playpost just deals the hand.</p>
+<p>Prefer your own line-up? <a href="{BASE}/collection/">Make a shareable collection</a> from your favourites, check <a href="{BASE}/today/">today's five</a>, or browse <a href="{BASE}/tags/">by tag</a>.</p>
+</div>
+"""
+ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Daily game bundles on Playpost",
+       "numberOfItems": len(BUNDLES) + 1,
+       "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": name,
+                            "url": f"{BASE}/bundles/{slug}/"}
+                           for i, (slug, name, *_rest) in enumerate(BUNDLES)]},
+      breadcrumbs([("Front page", "/"), ("Bundles", "/bundles/")])]
+write("bundles/index.html", page("Daily Game Bundles — Curated Puzzle Sets | Playpost",
+      "Curated bundles of free daily games: a weekend word set, a geography tour and a 2-minute coffee bundle. Play in order, tick them off, share.",
+      "/bundles/", b, ld))
+new_urls.append("/bundles/")
 
 # ---- sitemap, robots, css ----
 urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/privacy/", "/terms/", "/best-daily-games/", "/games-like-krillion/",
