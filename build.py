@@ -410,8 +410,9 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
-gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'}});
-try{{if(localStorage.getItem('pp_consent')==='granted')gtag('consent','update',{{'analytics_storage':'granted'}});}}catch(e){{}}
+gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'granted'}});
+gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}});
+try{{var ppC=localStorage.getItem('pp_consent');if(ppC==='granted'||ppC==='denied')gtag('consent','update',{{'analytics_storage':ppC}});}}catch(e){{}}
 gtag('js',new Date());gtag('config','{GA}');</script>
 {ld}
 </head>
@@ -434,7 +435,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
-<p>We use Google Analytics cookies to count visitors — only if you accept. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="{BASE}/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
+<p>We use Google Analytics cookies to count visitors. In Europe, the UK and Switzerland they stay off until you accept; elsewhere they are on unless you decline. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="{BASE}/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
 <div class="row"><button type="button" class="accept" data-consent="granted">Accept analytics</button>
 <button type="button" data-consent="denied">Decline</button></div></div>
 <script>
@@ -583,7 +584,7 @@ var bar=document.getElementById("cookiebar");if(!bar)return;
 if(!choice)bar.classList.add("show");
 bar.addEventListener("click",function(e){{var v=e.target.getAttribute("data-consent");if(!v)return;
 try{{localStorage.setItem("pp_consent",v);}}catch(err){{}}
-if(v==="granted"&&window.gtag)gtag("consent","update",{{"analytics_storage":"granted"}});
+if(window.gtag)gtag("consent","update",{{"analytics_storage":v}});
 bar.classList.remove("show");}});}})();
 function copyShare(btn){{var t=btn.getAttribute("data-copy");
 if(navigator.clipboard){{navigator.clipboard.writeText(t).then(function(){{btn.textContent="Copied!";}});}}}}
@@ -1303,12 +1304,12 @@ write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
 # ---- privacy, terms, 404 (launch checklist) ----
 b = f"""
 <section class="hero"><h1>Privacy policy</h1>
-<p>Last updated 11 December 2026. The short version: Playpost has no accounts, we do not sell anything about you, and most of what the site remembers never leaves your browser.</p></section>
+<p>Last updated 13 December 2026. The short version: Playpost has no accounts, we do not sell anything about you, and most of what the site remembers never leaves your browser.</p></section>
 <div class="prose">
 <h2>What Playpost is</h2>
 <p>Playpost is a directory of free daily games. The games themselves live on their makers' own websites — when you tap Play, you leave Playpost and that game's own privacy policy applies. Playpost is not affiliated with the games it lists.</p>
-<h2>Analytics (only with your consent)</h2>
-<p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Analytics cookies are <b>off by default</b>: Google Consent Mode starts with analytics storage denied, and cookies are only set if you tap "Accept analytics" on the cookie banner. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
+<h2>Analytics and cookie consent</h2>
+<p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Using Google Consent Mode, analytics cookies are <b>off by default in the European Economic Area, the UK and Switzerland</b> until you tap "Accept analytics" on the cookie banner; <b>elsewhere in the world they are on by default</b> unless you tap "Decline". Your choice is remembered on your device and overrides the regional default either way. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. Advertising storage is always denied — Playpost shows no ads. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
 <h2>Things stored in your browser</h2>
 <p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
 <h2>Play, upvote and rating counters</h2>
@@ -1324,7 +1325,7 @@ b = f"""
 </div>
 """
 write("privacy/index.html", page("Privacy Policy | Playpost",
-      "How Playpost handles data: no accounts, analytics cookies only with consent, favourites stay in your browser, counters record totals only.",
+      "How Playpost handles data: no accounts, analytics cookies off by default in Europe, favourites stay in your browser, counters record totals only.",
       "/privacy/", b, breadcrumbs([("Front page", "/"), ("Privacy policy", "/privacy/")])))
 b = f"""
 <section class="hero"><h1>Terms of use</h1>
@@ -1339,7 +1340,7 @@ b = f"""
 <h2>No warranty</h2>
 <p>The site is provided "as is". We work to keep links working and descriptions accurate, but we cannot guarantee that every listed game is available, free of charge forever, or suitable for every player. Check each game's own site for its terms.</p>
 <h2>Privacy</h2>
-<p>How data is handled is explained in our <a href="{BASE}/privacy/">privacy policy</a> — in short: no accounts, analytics cookies only if you accept them.</p>
+<p>How data is handled is explained in our <a href="{BASE}/privacy/">privacy policy</a> — in short: no accounts, analytics cookies off by default in Europe and on elsewhere unless you decline.</p>
 <h2>Changes</h2>
 <p>These terms may be updated; the current version always lives on this page with its date.</p>
 </div>
