@@ -1693,5 +1693,111 @@
       "five-minute",
       "phone-friendly"
     ]
+  },
+  {
+    "name": "Died Here: The Shifting Hall",
+    "slug": "died-here",
+    "url": "https://diedhere-ak6.pages.dev/play?daily=1",
+    "category": "Arcade",
+    "description": "A haunted hallway platformer: grab all three stars while the gaps move and your ghost replays your last jumps.",
+    "how": "Everyone gets the same three halls each day, resetting at 00:00 UTC. Run and jump your way to each star and the door; the gaps shift between attempts and a ghost of your previous run repeats your jumps, so timing the next leap is the real puzzle. On-screen arrows on a phone, keyboard on desktop.",
+    "minutes": 2,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-13",
+    "sponsored": false,
+    "tags": [
+      "arcade",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Quang Trung Nguyen",
+    "ai": true,
+    "ai_note": "Maker discloses the game was built with Codex (AI coding help)."
+  },
+  {
+    "name": "Qwillion",
+    "slug": "qwillion",
+    "url": "https://mikupuff.github.io/Qwillion/",
+    "category": "Rare answers",
+    "description": "Six Pokémon prompts a day — the rarer the Pokémon you name, the more points your team earns.",
+    "how": "Each day brings the same six questions, and every one wants a Pokémon that fits. Type a name and throw: common picks score little, obscure-but-valid picks score big and join your team of six. A fan-made game, with a new route opening at midnight Central.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-13",
+    "sponsored": false,
+    "tags": [
+      "rare-answer",
+      "pokemon",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Rectopia",
+    "slug": "rectopia",
+    "url": "https://playcoronet.com/games/rectopia/daily/",
+    "category": "Logic",
+    "description": "Cut the grid into rectangles so every numbered clue sits in a box of exactly its size.",
+    "how": "Drag out rectangles until the whole board is tiled: each rectangle must contain exactly one clue, and the clue number equals that rectangle's area. Pure deduction on the same board for everyone, fresh every day, with hints that name the technique behind the next move.",
+    "minutes": 4,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-13",
+    "sponsored": false,
+    "tags": [
+      "grid",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Coronet"
+  },
+  {
+    "name": "Fivesome",
+    "slug": "fivesome",
+    "url": "https://playcoronet.com/games/fivesome/daily/",
+    "category": "Trivia and guessing",
+    "description": "Five clues, one hidden category — name the link as early as you dare.",
+    "how": "Clues arrive one at a time, trickiest first. Guess the category whenever you think you know it: the fewer clues showing, the better your score, and solving it on a single clue is perfect. Everyone gets the same five clues each day.",
+    "minutes": 2,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-13",
+    "sponsored": false,
+    "tags": [
+      "trivia",
+      "guessing",
+      "mystery",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Coronet"
+  },
+  {
+    "name": "Pinewick Post",
+    "slug": "pinewick-post",
+    "url": "https://pinewickpost.pages.dev/",
+    "category": "Logic",
+    "description": "A tiny snow-globe village: light the windows, connect the railway and sort the stamps to open today's letter.",
+    "how": "Three small puzzles hide in one winter scene — switch on the right windows, turn the track pieces so the little train can circle the village, then work out the stamp order from the clues. Finish all three to open the day's envelope, with a hint waiting whenever you need one.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-13",
+    "sponsored": false,
+    "tags": [
+      "logic-puzzle",
+      "mystery",
+      "five-minute",
+      "phone-friendly"
+    ]
   }
 ]

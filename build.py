@@ -18,7 +18,7 @@ GAMES = json.load(open(os.path.join(ROOT, "games.json")))
 CAT_COLORS = {
     "Rare answers": "#b33a2b", "Word": "#2e5e4e", "Logic": "#31597f",
     "Geography": "#7a5c1e", "Movies and music": "#6b3a6e", "Sports": "#1e6b6b",
-    "Trivia and guessing": "#8a4b1f", "Fandom": "#4a4a8a",
+    "Trivia and guessing": "#8a4b1f", "Fandom": "#4a4a8a", "Arcade": "#7a2e5e",
 }
 CATS = []
 for g in GAMES:
@@ -49,6 +49,7 @@ TAG_INFO = {
     "mystery": ("Mystery", "A hidden culprit, category or footballer — crack it from the clues."),
     "five-minute": ("Five minutes or less", "One puzzle, five minutes or less, done until tomorrow."),
     "phone-friendly": ("Phone-friendly", "Tap, drag and swipe — made for thumbs, no app to install."),
+    "arcade": ("Arcade", "Jump, run and react: daily skill challenges with a fresh layout every morning."),
     "keyboard": ("Keyboard", "Typing games that love a real keyboard, Chromebook included."),
 }
 TAGS = []
@@ -1087,6 +1088,7 @@ CAT_BLURB = {
     "Sports": "Grids and guessing games for people who know the roster by heart.",
     "Trivia and guessing": "Photos, prices, dishes and categories. How close can you get?",
     "Fandom": "Daily guessing games built around the worlds fans live in.",
+    "Arcade": "Jump, run and react — a fresh skill challenge every day.",
 }
 for c in CATS:
     games = [g for g in GAMES if g["category"] == c]

@@ -49,7 +49,7 @@ LANGS = {
  "submit_btn": "Spiel einreichen",
  "play": "Spielen ↗", "min": "Min.", "plays": "Spiele",
  "input": {"phone": "Handyfreundlich", "keyboard": "Tastatur", "both": "Handy + Tastatur"},
- "cats": {"Word": "Worträtsel", "Geography": "Geografie", "Logic": "Logik", "Movies and music": "Film & Musik", "Sports": "Sport", "Trivia and guessing": "Quiz & Raten", "Rare answers": "Seltene Antworten", "Fandom": "Fandom"},
+ "cats": {"Word": "Worträtsel", "Geography": "Geografie", "Logic": "Logik", "Movies and music": "Film & Musik", "Sports": "Sport", "Trivia and guessing": "Quiz & Raten", "Rare answers": "Seltene Antworten", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "es": {
  "locale": "es_ES",
@@ -93,7 +93,7 @@ LANGS = {
  "submit_btn": "Enviar tu juego",
  "play": "Jugar ↗", "min": "min", "plays": "partidas",
  "input": {"phone": "Para móvil", "keyboard": "Teclado", "both": "Móvil + teclado"},
- "cats": {"Word": "Palabras", "Geography": "Geografía", "Logic": "Lógica", "Movies and music": "Cine y música", "Sports": "Deportes", "Trivia and guessing": "Trivia y adivinanzas", "Rare answers": "Respuestas raras", "Fandom": "Fandom"},
+ "cats": {"Word": "Palabras", "Geography": "Geografía", "Logic": "Lógica", "Movies and music": "Cine y música", "Sports": "Deportes", "Trivia and guessing": "Trivia y adivinanzas", "Rare answers": "Respuestas raras", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "hi": {
  "locale": "hi_IN",
@@ -137,7 +137,7 @@ LANGS = {
  "submit_btn": "अपना गेम भेजो",
  "play": "खेलो ↗", "min": "मिनट", "plays": "प्ले",
  "input": {"phone": "मोबाइल-फ़्रेंडली", "keyboard": "कीबोर्ड", "both": "मोबाइल + कीबोर्ड"},
- "cats": {"Word": "शब्द", "Geography": "भूगोल", "Logic": "तर्क", "Movies and music": "फ़िल्म और संगीत", "Sports": "खेल-कूद", "Trivia and guessing": "सामान्य ज्ञान", "Rare answers": "दुर्लभ उत्तर", "Fandom": "फ़ैनडम"},
+ "cats": {"Word": "शब्द", "Geography": "भूगोल", "Logic": "तर्क", "Movies and music": "फ़िल्म और संगीत", "Sports": "खेल-कूद", "Trivia and guessing": "सामान्य ज्ञान", "Rare answers": "दुर्लभ उत्तर", "Fandom": "फ़ैनडम", "Arcade": "आर्केड"},
 },
 "pt": {
  "locale": "pt_BR",
@@ -181,7 +181,7 @@ LANGS = {
  "submit_btn": "Enviar seu jogo",
  "play": "Jogar ↗", "min": "min", "plays": "partidas",
  "input": {"phone": "Para celular", "keyboard": "Teclado", "both": "Celular + teclado"},
- "cats": {"Word": "Palavras", "Geography": "Geografia", "Logic": "Lógica", "Movies and music": "Cinema e música", "Sports": "Esportes", "Trivia and guessing": "Trivia e palpites", "Rare answers": "Respostas raras", "Fandom": "Fandom"},
+ "cats": {"Word": "Palavras", "Geography": "Geografia", "Logic": "Lógica", "Movies and music": "Cinema e música", "Sports": "Esportes", "Trivia and guessing": "Trivia e palpites", "Rare answers": "Respostas raras", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "fr": {
  "locale": "fr_FR",
@@ -225,7 +225,7 @@ LANGS = {
  "submit_btn": "Envoyer ton jeu",
  "play": "Jouer ↗", "min": "min", "plays": "parties",
  "input": {"phone": "Adapté au mobile", "keyboard": "Clavier", "both": "Mobile + clavier"},
- "cats": {"Word": "Mots", "Geography": "Géographie", "Logic": "Logique", "Movies and music": "Cinéma et musique", "Sports": "Sport", "Trivia and guessing": "Quiz et devinettes", "Rare answers": "Réponses rares", "Fandom": "Fandom"},
+ "cats": {"Word": "Mots", "Geography": "Géographie", "Logic": "Logique", "Movies and music": "Cinéma et musique", "Sports": "Sport", "Trivia and guessing": "Quiz et devinettes", "Rare answers": "Réponses rares", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "it": {
  "locale": "it_IT",
@@ -269,7 +269,7 @@ LANGS = {
  "submit_btn": "Invia il tuo gioco",
  "play": "Gioca ↗", "min": "min", "plays": "partite",
  "input": {"phone": "Per cellulare", "keyboard": "Tastiera", "both": "Cellulare + tastiera"},
- "cats": {"Word": "Parole", "Geography": "Geografia", "Logic": "Logica", "Movies and music": "Cinema e musica", "Sports": "Sport", "Trivia and guessing": "Quiz e indovinelli", "Rare answers": "Risposte rare", "Fandom": "Fandom"},
+ "cats": {"Word": "Parole", "Geography": "Geografia", "Logic": "Logica", "Movies and music": "Cinema e musica", "Sports": "Sport", "Trivia and guessing": "Quiz e indovinelli", "Rare answers": "Risposte rare", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "nl": {
  "locale": "nl_NL",
@@ -313,7 +313,7 @@ LANGS = {
  "submit_btn": "Stuur je spel in",
  "play": "Speel ↗", "min": "min", "plays": "speelbeurten",
  "input": {"phone": "Mobielvriendelijk", "keyboard": "Toetsenbord", "both": "Mobiel + toetsenbord"},
- "cats": {"Word": "Woord", "Geography": "Aardrijkskunde", "Logic": "Logica", "Movies and music": "Film & muziek", "Sports": "Sport", "Trivia and guessing": "Quiz & raden", "Rare answers": "Zeldzame antwoorden", "Fandom": "Fandom"},
+ "cats": {"Word": "Woord", "Geography": "Aardrijkskunde", "Logic": "Logica", "Movies and music": "Film & muziek", "Sports": "Sport", "Trivia and guessing": "Quiz & raden", "Rare answers": "Zeldzame antwoorden", "Fandom": "Fandom", "Arcade": "Arcade"},
 },
 "ja": {
  "locale": "ja_JP",
@@ -357,7 +357,7 @@ LANGS = {
  "submit_btn": "ゲームを送信",
  "play": "遊ぶ ↗", "min": "分", "plays": "プレイ",
  "input": {"phone": "スマホ対応", "keyboard": "キーボード", "both": "スマホ + キーボード"},
- "cats": {"Word": "言葉", "Geography": "地理", "Logic": "ロジック", "Movies and music": "映画と音楽", "Sports": "スポーツ", "Trivia and guessing": "クイズ", "Rare answers": "レア回答", "Fandom": "ファンダム"},
+ "cats": {"Word": "言葉", "Geography": "地理", "Logic": "ロジック", "Movies and music": "映画と音楽", "Sports": "スポーツ", "Trivia and guessing": "クイズ", "Rare answers": "レア回答", "Fandom": "ファンダム", "Arcade": "アーケード"},
 },
 }
 

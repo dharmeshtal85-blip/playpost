@@ -1051,5 +1051,70 @@
   "kind": "og:image",
   "orig_w": 1200,
   "orig_h": 630
+ },
+ {
+  "slug": "died-here",
+  "name": "Died Here: The Shifting Hall",
+  "page": "https://diedhere-ak6.pages.dev/play?daily=1",
+  "source": "https://diedhere-ak6.pages.dev/assets/img/shifting-hall-1.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://diedhere-ak6.pages.dev/assets/img/shifting-hall-1.jpg",
+  "bytes": 10978,
+  "kind": "og:image",
+  "orig_w": 992,
+  "orig_h": 558
+ },
+ {
+  "slug": "qwillion",
+  "name": "Qwillion",
+  "page": "https://mikupuff.github.io/Qwillion/",
+  "source": "https://mikupuff.github.io/Qwillion/assets/qwilfish.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://mikupuff.github.io/Qwillion/assets/qwilfish.png",
+  "bytes": 5154,
+  "kind": "site icon (only original image on domain; no og:image)",
+  "orig_w": 250,
+  "orig_h": 250
+ },
+ {
+  "slug": "rectopia",
+  "name": "Rectopia",
+  "page": "https://playcoronet.com/games/rectopia/daily/",
+  "source": "https://playcoronet.com/og-rectopia.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://playcoronet.com/og-rectopia.png",
+  "bytes": 11392,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "fivesome",
+  "name": "Fivesome",
+  "page": "https://playcoronet.com/games/fivesome/daily/",
+  "source": "https://playcoronet.com/og-fivesome.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://playcoronet.com/og-fivesome.png",
+  "bytes": 12482,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "pinewick-post",
+  "name": "Pinewick Post",
+  "page": "https://pinewickpost.pages.dev/",
+  "source": "https://pinewickpost.pages.dev/cover.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pinewickpost.pages.dev/cover.jpg",
+  "bytes": 21684,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
  }
 ]
