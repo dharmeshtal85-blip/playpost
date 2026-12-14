@@ -138,3 +138,17 @@ node --check clean.
   reshuffle button. Surprise-me now avoids recently played games.
 Backlog done: 1 ratings, 3 bundles, 4 share card. Next: giscus comments
 (needs Discussions on), maker claim badge, Daily Jam at traffic.
+
+## Maker submission system (2026-12-14, Dharmesh: "Log game upload kare esa kuch karna thik hai")
+- /submit/ upgraded: 2-min form (name, URL, category, description, minutes,
+  phone, maker name/email optional, honeypot) -> prefilled GitHub issue;
+  mailto fallback auto-filled. Rules on page: free daily game, own game,
+  original thumbnail fetched by us, next 6 AM Pacific drop, free forever,
+  Boost later labelled Sponsored.
+- Homepage big "Submit your game — free" CTA + footer Makers links +
+  creators page CTA.
+- /badge/ "Listed on Playpost" embed HTML (logo pill linking back) with
+  copy button — backlink engine for makers.
+- /submit-your-daily-game/ developer SEO page + FAQ schema.
+- Daily drop cron already checks GitHub issues for submissions daily —
+  add legitimate ones in that drop with tags + original thumbnail.

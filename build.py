@@ -433,7 +433,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit a game — free</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
 <p>We use Google Analytics cookies to count visitors. In Europe, the UK and Switzerland they stay off until you accept; elsewhere they are on unless you decline. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="{BASE}/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
@@ -796,9 +796,10 @@ body += f"""
 <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faq)}</div>
 <p class="section-note" style="margin-top:14px">More answers on reset times, free games and phone picks: <a href="{BASE}/faq/" style="color:var(--lime)">read the full daily games FAQ</a>.</p>
 <div class="feature"><div>
-<h2>Made a daily game?</h2>
-<p>List it on Playpost for free and put it in front of people who play a puzzle every single morning.</p>
-<a class="btn" href="{BASE}/submit/">Submit your game</a>
+<h2>Made a daily game? Submit it — free 🎮</h2>
+<p>List your game on Playpost for free, forever. It joins the next daily drop (6 AM Pacific) in front of people who play a puzzle every single morning — no account, no fee, two minutes to submit.</p>
+<a class="btn big" href="{BASE}/submit/">Submit your game — free</a>
+<a class="btn ghost" href="{BASE}/badge/">Get the Listed badge</a>
 </div></div>
 """
 games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["category"],
@@ -1249,40 +1250,72 @@ write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Pla
       "/faq/", b, ld))
 
 # ---- submit + about ----
-issue = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
-         "?title=New+game+submission%3A+GAME+NAME"
-         "&body=Game+name%3A%0APlay+link%3A%0AOne-line+description%3A%0ACategory%3A%0A"
-         "Minutes+to+play%3A%0APhone-friendly%3F%3A%0A")
+cat_options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in CATS)
 b = f"""
-<section class="hero"><h1>Submit your daily game</h1>
-<p>Listing on Playpost is free. If your game gives everyone one puzzle a day and plays free in the browser, it belongs in the edition.</p></section>
+<section class="hero"><h1>Submit your daily game — free</h1>
+<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next daily drop at 6 AM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
 <div class="prose">
-<h2>What we list</h2>
+<h2>Submit in two minutes</h2>
+<form id="submit-form" novalidate style="display:grid;gap:12px;max-width:640px">
+<label>Game name *<br><input id="sf-name" type="text" required maxlength="80" placeholder="e.g. Waffle" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Play link (URL) *<br><input id="sf-url" type="url" required maxlength="300" placeholder="https://yourgame.example/" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Category<br><select id="sf-cat" style="width:100%;padding:12px;border-radius:12px">{cat_options}<option value="Other">Other</option></select></label>
+<label>One-line description *<br><textarea id="sf-desc" required maxlength="200" rows="2" placeholder="What does the player do each day?" style="width:100%;padding:12px;border-radius:12px"></textarea></label>
+<label>Minutes to play<br><input id="sf-min" type="number" min="1" max="60" placeholder="5" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Phone-friendly?<br><select id="sf-phone" style="width:100%;padding:12px;border-radius:12px"><option value="Yes">Yes — works on phones</option><option value="Keyboard">Needs a keyboard</option><option value="Both">Both phone and keyboard</option></select></label>
+<label>Your name / maker name (optional)<br><input id="sf-maker" type="text" maxlength="80" placeholder="For your maker page" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Your email (optional, only so we can reply)<br><input id="sf-email" type="email" maxlength="254" placeholder="you@example.com" style="width:100%;padding:12px;border-radius:12px"></label>
+<span class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="sf-website" tabindex="-1" autocomplete="off"></label></span>
+<p class="fine" id="sf-error" role="alert" hidden></p>
+<button class="btn big" type="submit">Submit via GitHub — free</button>
+<p class="fine">No GitHub account? <a id="sf-mailto" href="mailto:?subject=Playpost%20game%20submission" style="color:var(--lime)">Send it by email instead</a> — the form above fills the email for you.</p>
+</form>
+<script>
+(function(){{
+function val(id){{return document.getElementById(id).value.trim();}}
+function bodyText(){{
+return "Game name: "+val("sf-name")+"\\nPlay link: "+val("sf-url")+"\\nCategory: "+val("sf-cat")+"\\nOne-line description: "+val("sf-desc")+"\\nMinutes to play: "+(val("sf-min")||"")+"\\nPhone-friendly: "+val("sf-phone")+"\\nMaker name: "+(val("sf-maker")||"")+"\\nContact email (optional): "+(val("sf-email")||"")+"\\n\\nI confirm this is my own game (or I have the right to submit it), it is free to play in the browser, and it gives everyone one puzzle a day.";
+}}
+function refreshMail(){{document.getElementById("sf-mailto").href="mailto:?subject="+encodeURIComponent("Playpost game submission: "+(val("sf-name")||"my daily game"))+"&body="+encodeURIComponent(bodyText());}}
+["sf-name","sf-url","sf-cat","sf-desc","sf-min","sf-phone","sf-maker","sf-email"].forEach(function(id){{document.getElementById(id).addEventListener("input",refreshMail);}});
+refreshMail();
+document.getElementById("submit-form").addEventListener("submit",function(e){{
+e.preventDefault();
+if(document.getElementById("sf-website").value)return;
+var err=document.getElementById("sf-error");
+function fail(m,id){{err.hidden=false;err.textContent=m;document.getElementById(id).focus();}}
+if(!val("sf-name"))return fail("Please enter your game's name.","sf-name");
+if(!/^https?:\\/\\/[^\\s]+\\.[^\\s]+/.test(val("sf-url")))return fail("Please enter a valid play link starting with https://","sf-url");
+if(!val("sf-desc"))return fail("Please add a one-line description.","sf-desc");
+if(val("sf-email")&&!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{{2,}}$/.test(val("sf-email")))return fail("That email looks incomplete — or leave it empty.","sf-email");
+err.hidden=true;
+var issue="https://github.com/dharmeshtal85-blip/playpost/issues/new?title="+encodeURIComponent("New game submission: "+val("sf-name"))+"&body="+encodeURIComponent(bodyText());
+window.open(issue,"_blank","noopener");
+}});
+}})();
+</script>
+<h2>The rules — simple</h2>
 <ul>
-<li>One puzzle a day (or a daily set), the same for every player</li>
-<li>Free to play in the browser, no download</li>
-<li>Works on phones, or honestly labelled if it does not</li>
-<li>Your own game, or one you have the right to submit</li>
+<li><b>Free daily game:</b> one puzzle a day (or a daily set), the same for every player, free in the browser, no download.</li>
+<li><b>Your own game,</b> or one you have the right to submit.</li>
+<li><b>Original thumbnail:</b> we fetch your game's own original image from your site (share image / logo / icon) — we never draw a fake one. Make sure your site has a good og:image.</li>
+<li><b>Next daily drop:</b> approved games are listed in the next drop at 6 AM Pacific, with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
+<li><b>Free forever:</b> listing never costs anything. Optional Boost promotion may come later as readership grows — always labelled Sponsored, never required.</li>
+<li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
-<h2>How to submit</h2>
-<p>Open a submission on our GitHub and fill in the game's name, play link, a one-line description, its category, roughly how many minutes it takes, and whether it is phone-friendly. We check every link by hand before it goes in.</p>
-<p><a class="btn" href="{issue}" rel="noopener">Submit via GitHub</a></p>
 <h2>What happens next</h2>
-<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it gets its own page on Playpost with its category, typical play time and phone-friendliness, plus a place in its section and in the all-games index. New listings are also eligible for Today's Drop on the front page and for the free <a href="{BASE}/spotlight/">Creator Spotlight</a>. If something is unclear we will reply on the GitHub issue — that thread stays your line to us for updates, corrections or removal at any time.</p>
+<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="{BASE}/creators/">maker page</a>, or removal at any time. After listing, grab the <a href="{BASE}/badge/">"Listed on Playpost" badge</a> for your own site.</p>
 <h2>Listing tips</h2>
 <ul>
 <li>Send the direct play link, not a landing page with a download wall.</li>
 <li>One honest line of description beats marketing copy — say what the player actually does each day.</li>
 <li>Tell us the reset time if you know it; players plan their morning around it.</li>
-<li>Mention phone support honestly. A keyboard game labelled as such still gets listed.</li>
 </ul>
-<h2>Getting more players</h2>
-<p>Every listed game gets its own page on Playpost and a place in its section. Featured and sponsored placements are coming as the readership grows — list now and you will be first to hear.</p>
 </div>
 """
 write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playpost",
-      "List your daily game on Playpost for free and reach people who play a puzzle every morning.",
-      "/submit/", b))
+      "Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.",
+      "/submit/", b, keywords="submit your daily game, list my game free, submit game directory, daily game submission"))
 
 b = f"""
 <section class="hero"><h1>About Playpost</h1>
@@ -1881,6 +1914,7 @@ b = f"""
 <div class="prose">
 <h2>Made a daily game?</h2>
 <p>List it on Playpost for free and get your own maker page here, in front of people who play a puzzle every single morning. Already listed and want your page claimed, corrected or removed? Open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a>. See also the <a href="{BASE}/spotlight/">creator spotlight</a>.</p>
+<p><a class="btn" href="{BASE}/submit/">Submit your game — free</a> <a class="btn ghost" href="{BASE}/badge/">Listed on Playpost badge</a></p>
 </div>
 """
 ld = [{"@context": "https://schema.org", "@type": "ItemList",
@@ -2036,6 +2070,67 @@ write("bundles/index.html", page("Daily Game Bundles — Curated Puzzle Sets | P
       "Curated bundles of free daily games: a weekend word set, a geography tour and a 2-minute coffee bundle. Play in order, tick them off, share.",
       "/bundles/", b, ld))
 new_urls.append("/bundles/")
+
+
+# ---- maker badge + developer SEO page ----
+badge_html = f'<a href="{BASE}/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:10px 16px;border-radius:999px;border:2px solid #b6f09c"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost" width="28" height="28" style="border-radius:50%">Listed on Playpost — daily games</a>'
+badge_esc = esc(badge_html)
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/submit/">Submit</a> / Badge</div>
+<section class="hero"><h1>The "Listed on Playpost" badge</h1>
+<p>Is your daily game listed on Playpost? Put this badge on your site — players who finish your puzzle can find their next one, and new players discover you here.</p></section>
+<div class="prose">
+<h2>Preview</h2>
+<p>{badge_html}</p>
+<h2>Copy this HTML into your site</h2>
+<p><textarea id="badge-code" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">{badge_esc}</textarea></p>
+<p><button class="btn" type="button" onclick="var t=document.getElementById('badge-code');t.select();navigator.clipboard&&navigator.clipboard.writeText(t.value);this.textContent='Copied ✓'">Copy badge code</button></p>
+<p>Want it to link straight to your game's Playpost page instead of the front page? Change the link to <code>{BASE}/games/your-game-slug/</code>. Not listed yet? <a href="{BASE}/submit/">Submit your game — free</a>, then come back for the badge. Claiming or correcting a listing: open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a>.</p>
+</div>
+"""
+ld = [breadcrumbs([("Front page", "/"), ("Submit your game", "/submit/"), ("Listed badge", "/badge/")])]
+write("badge/index.html", page("Listed on Playpost Badge for Game Makers | Playpost",
+      "Get the free Listed on Playpost badge for your daily game site: copy-paste HTML that links your players to more daily games.",
+      "/badge/", b, ld, keywords="listed on playpost badge, daily game badge, game maker badge"))
+new_urls.append("/badge/")
+
+faq_dev = [
+ ("How do I submit my daily game to Playpost?", "Fill the 2-minute form on the submit page. It opens a prefilled GitHub issue (or an email if you prefer). We check the link by hand and approved games join the next daily drop at 6 AM Pacific."),
+ ("Does it cost anything to list my game?", "No. Listing is free forever. Optional Boost promotion may be offered later as readership grows, always labelled Sponsored and never required."),
+ ("What kind of games does Playpost list?", "Free browser games with one puzzle a day (or a daily set), the same for every player: word games, geography, trivia, logic, sports grids, movies, music and more."),
+ ("What thumbnail will my game get?", "Your game's own original image, fetched from your site (og:image, logo or icon). We never draw or invent thumbnails, so a good share image on your site helps."),
+ ("Can I claim or remove my listing?", "Yes. Open an issue on the Playpost GitHub page to claim your maker page, correct details, or have the listing removed at any time."),
+]
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/submit/">Submit</a></div>
+<section class="hero"><h1>Submit your daily game — get players every morning</h1>
+<p>You built a daily game. Playpost puts it in front of people who play a puzzle every single morning — free listing, next daily drop, your own page and maker page.</p>
+<p><a class="btn big" href="{BASE}/submit/">Submit your game — free</a></p></section>
+<div class="prose">
+<h2>Why list on Playpost</h2>
+<ul>
+<li><b>{len(GAMES)} daily games already listed</b> across {len(CATS)} sections and 9 languages, with a new drop every day at 6 AM Pacific.</li>
+<li>Your own SEO page with category, tags, play time and phone-friendliness, plus a <a href="{BASE}/creators/">maker page</a>.</li>
+<li>Real play counts, upvotes and star ratings — honest numbers from zero, never faked.</li>
+<li>Players keep streaks, favourites and collections here, so a good game becomes part of their morning ritual.</li>
+<li>The free <a href="{BASE}/badge/">Listed on Playpost badge</a> for your own site.</li>
+</ul>
+<h2>What we accept</h2>
+<p>Free browser games with one puzzle a day, the same for everyone, made by you. Word, geography, trivia, logic, sports, movies, music, fandom — if it resets daily and plays free, it fits. Full rules are on the <a href="{BASE}/submit/">submit page</a>.</p>
+<h2>Questions from developers</h2>
+{''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq_dev)}
+<p><a class="btn big" href="{BASE}/submit/">Submit your game — free</a></p>
+</div>
+"""
+ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+       "mainEntity": [{"@type": "Question", "name": q,
+                       "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_dev]},
+      breadcrumbs([("Front page", "/"), ("Submit your daily game", "/submit-your-daily-game/")])]
+write("submit-your-daily-game/index.html", page("Submit Your Daily Game — Free Listing for Developers | Playpost",
+      "Developers: submit your daily game to Playpost free and reach morning puzzle players. Next 6 AM Pacific drop, own page, maker page and badge.",
+      "/submit-your-daily-game/", b, ld,
+      keywords="submit your daily game, submit game free, list my daily game, game directory submission, get players for my game"))
+new_urls.append("/submit-your-daily-game/")
 
 # ---- sitemap, robots, css ----
 urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/privacy/", "/terms/", "/best-daily-games/", "/games-like-krillion/",

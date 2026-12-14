@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Submit Your Daily Game — Free Listing | Playpost</title>
-<meta name="description" content="List your daily game on Playpost for free and reach people who play a puzzle every morning.">
-
+<meta name="description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
+<meta name="keywords" content="submit your daily game, list my game free, submit game directory, daily game submission">
 <link rel="canonical" href="https://dharmeshtal85-blip.github.io/playpost/submit/">
 <link rel="alternate" hreflang="en" href="https://dharmeshtal85-blip.github.io/playpost/submit/"><link rel="alternate" hreflang="x-default" href="https://dharmeshtal85-blip.github.io/playpost/submit/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Playpost">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Submit Your Daily Game — Free Listing | Playpost">
-<meta property="og:description" content="List your daily game on Playpost for free and reach people who play a puzzle every morning.">
+<meta property="og:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
 <meta property="og:url" content="https://dharmeshtal85-blip.github.io/playpost/submit/">
 <meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Playpost — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Submit Your Daily Game — Free Listing | Playpost">
-<meta name="twitter:description" content="List your daily game on Playpost for free and reach people who play a puzzle every morning.">
+<meta name="twitter:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
 <meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
 <link rel="apple-touch-icon" href="https://dharmeshtal85-blip.github.io/playpost/apple-touch-icon.png">
 <link rel="manifest" href="https://dharmeshtal85-blip.github.io/playpost/manifest.json">
@@ -48,30 +48,65 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div class="wrap"><div class="dateline"><span id="dateline">Today's edition</span><span id="edition"></span></div></div>
 <main class="wrap">
 
-<section class="hero"><h1>Submit your daily game</h1>
-<p>Listing on Playpost is free. If your game gives everyone one puzzle a day and plays free in the browser, it belongs in the edition.</p></section>
+<section class="hero"><h1>Submit your daily game — free</h1>
+<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next daily drop at 6 AM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
 <div class="prose">
-<h2>What we list</h2>
+<h2>Submit in two minutes</h2>
+<form id="submit-form" novalidate style="display:grid;gap:12px;max-width:640px">
+<label>Game name *<br><input id="sf-name" type="text" required maxlength="80" placeholder="e.g. Waffle" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Play link (URL) *<br><input id="sf-url" type="url" required maxlength="300" placeholder="https://yourgame.example/" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Category<br><select id="sf-cat" style="width:100%;padding:12px;border-radius:12px"><option value="Rare answers">Rare answers</option><option value="Word">Word</option><option value="Logic">Logic</option><option value="Geography">Geography</option><option value="Movies and music">Movies and music</option><option value="Sports">Sports</option><option value="Trivia and guessing">Trivia and guessing</option><option value="Fandom">Fandom</option><option value="Arcade">Arcade</option><option value="Other">Other</option></select></label>
+<label>One-line description *<br><textarea id="sf-desc" required maxlength="200" rows="2" placeholder="What does the player do each day?" style="width:100%;padding:12px;border-radius:12px"></textarea></label>
+<label>Minutes to play<br><input id="sf-min" type="number" min="1" max="60" placeholder="5" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Phone-friendly?<br><select id="sf-phone" style="width:100%;padding:12px;border-radius:12px"><option value="Yes">Yes — works on phones</option><option value="Keyboard">Needs a keyboard</option><option value="Both">Both phone and keyboard</option></select></label>
+<label>Your name / maker name (optional)<br><input id="sf-maker" type="text" maxlength="80" placeholder="For your maker page" style="width:100%;padding:12px;border-radius:12px"></label>
+<label>Your email (optional, only so we can reply)<br><input id="sf-email" type="email" maxlength="254" placeholder="you@example.com" style="width:100%;padding:12px;border-radius:12px"></label>
+<span class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="sf-website" tabindex="-1" autocomplete="off"></label></span>
+<p class="fine" id="sf-error" role="alert" hidden></p>
+<button class="btn big" type="submit">Submit via GitHub — free</button>
+<p class="fine">No GitHub account? <a id="sf-mailto" href="mailto:?subject=Playpost%20game%20submission" style="color:var(--lime)">Send it by email instead</a> — the form above fills the email for you.</p>
+</form>
+<script>
+(function(){
+function val(id){return document.getElementById(id).value.trim();}
+function bodyText(){
+return "Game name: "+val("sf-name")+"\nPlay link: "+val("sf-url")+"\nCategory: "+val("sf-cat")+"\nOne-line description: "+val("sf-desc")+"\nMinutes to play: "+(val("sf-min")||"")+"\nPhone-friendly: "+val("sf-phone")+"\nMaker name: "+(val("sf-maker")||"")+"\nContact email (optional): "+(val("sf-email")||"")+"\n\nI confirm this is my own game (or I have the right to submit it), it is free to play in the browser, and it gives everyone one puzzle a day.";
+}
+function refreshMail(){document.getElementById("sf-mailto").href="mailto:?subject="+encodeURIComponent("Playpost game submission: "+(val("sf-name")||"my daily game"))+"&body="+encodeURIComponent(bodyText());}
+["sf-name","sf-url","sf-cat","sf-desc","sf-min","sf-phone","sf-maker","sf-email"].forEach(function(id){document.getElementById(id).addEventListener("input",refreshMail);});
+refreshMail();
+document.getElementById("submit-form").addEventListener("submit",function(e){
+e.preventDefault();
+if(document.getElementById("sf-website").value)return;
+var err=document.getElementById("sf-error");
+function fail(m,id){err.hidden=false;err.textContent=m;document.getElementById(id).focus();}
+if(!val("sf-name"))return fail("Please enter your game's name.","sf-name");
+if(!/^https?:\/\/[^\s]+\.[^\s]+/.test(val("sf-url")))return fail("Please enter a valid play link starting with https://","sf-url");
+if(!val("sf-desc"))return fail("Please add a one-line description.","sf-desc");
+if(val("sf-email")&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("sf-email")))return fail("That email looks incomplete — or leave it empty.","sf-email");
+err.hidden=true;
+var issue="https://github.com/dharmeshtal85-blip/playpost/issues/new?title="+encodeURIComponent("New game submission: "+val("sf-name"))+"&body="+encodeURIComponent(bodyText());
+window.open(issue,"_blank","noopener");
+});
+})();
+</script>
+<h2>The rules — simple</h2>
 <ul>
-<li>One puzzle a day (or a daily set), the same for every player</li>
-<li>Free to play in the browser, no download</li>
-<li>Works on phones, or honestly labelled if it does not</li>
-<li>Your own game, or one you have the right to submit</li>
+<li><b>Free daily game:</b> one puzzle a day (or a daily set), the same for every player, free in the browser, no download.</li>
+<li><b>Your own game,</b> or one you have the right to submit.</li>
+<li><b>Original thumbnail:</b> we fetch your game's own original image from your site (share image / logo / icon) — we never draw a fake one. Make sure your site has a good og:image.</li>
+<li><b>Next daily drop:</b> approved games are listed in the next drop at 6 AM Pacific, with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
+<li><b>Free forever:</b> listing never costs anything. Optional Boost promotion may come later as readership grows — always labelled Sponsored, never required.</li>
+<li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
-<h2>How to submit</h2>
-<p>Open a submission on our GitHub and fill in the game's name, play link, a one-line description, its category, roughly how many minutes it takes, and whether it is phone-friendly. We check every link by hand before it goes in.</p>
-<p><a class="btn" href="https://github.com/dharmeshtal85-blip/playpost/issues/new?title=New+game+submission%3A+GAME+NAME&body=Game+name%3A%0APlay+link%3A%0AOne-line+description%3A%0ACategory%3A%0AMinutes+to+play%3A%0APhone-friendly%3F%3A%0A" rel="noopener">Submit via GitHub</a></p>
 <h2>What happens next</h2>
-<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it gets its own page on Playpost with its category, typical play time and phone-friendliness, plus a place in its section and in the all-games index. New listings are also eligible for Today's Drop on the front page and for the free <a href="https://dharmeshtal85-blip.github.io/playpost/spotlight/">Creator Spotlight</a>. If something is unclear we will reply on the GitHub issue — that thread stays your line to us for updates, corrections or removal at any time.</p>
+<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="https://dharmeshtal85-blip.github.io/playpost/creators/">maker page</a>, or removal at any time. After listing, grab the <a href="https://dharmeshtal85-blip.github.io/playpost/badge/">"Listed on Playpost" badge</a> for your own site.</p>
 <h2>Listing tips</h2>
 <ul>
 <li>Send the direct play link, not a landing page with a download wall.</li>
 <li>One honest line of description beats marketing copy — say what the player actually does each day.</li>
 <li>Tell us the reset time if you know it; players plan their morning around it.</li>
-<li>Mention phone support honestly. A keyboard game labelled as such still gets listed.</li>
 </ul>
-<h2>Getting more players</h2>
-<p>Every listed game gets its own page on Playpost and a place in its section. Featured and sponsored placements are coming as the readership grows — list now and you will be first to hear.</p>
 </div>
 
 </main>
@@ -81,7 +116,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <p class="langs" style="margin-top:10px"><a href="https://dharmeshtal85-blip.github.io/playpost/">English</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/de/">Deutsch</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/es/">Español</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/hi/">हिन्दी</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/pt/">Português</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/fr/">Français</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/it/">Italiano</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/nl/">Nederlands</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/ja/">日本語</a></p></div>
 <div><b style="color:#fff">Discover</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/games/">All daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/best-daily-games/">Best daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-wordle/">Games like Wordle</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-krillion/">Games like Krillion</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/phone-daily-games/">Phone games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/chromebook-daily-games/">Chromebook games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/ai-made-daily-games/">AI-made games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/faq/">Daily games FAQ</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/today/">Daily games today</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/tags/">Browse by tag</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/diary/">Drop Diary</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/collections/five-minute-games/">Five-minute games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/bundles/">Game bundles</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/collection/">Make your collection</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/spotlight/">Creator spotlight</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/feed.xml">RSS — The Friday Post</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit a game — free</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/advertise/">Advertise / Boost</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/about/">About Playpost</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/privacy/">Privacy policy</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit your game — free</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/badge/">Listed on Playpost badge</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/advertise/">Advertise / Boost</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/about/">About Playpost</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/privacy/">Privacy policy</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
 <p>We use Google Analytics cookies to count visitors. In Europe, the UK and Switzerland they stay off until you accept; elsewhere they are on unless you decline. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="https://dharmeshtal85-blip.github.io/playpost/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
