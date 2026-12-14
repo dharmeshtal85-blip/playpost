@@ -1799,5 +1799,109 @@
       "five-minute",
       "phone-friendly"
     ]
+  },
+  {
+    "name": "Sumbreak",
+    "slug": "sumbreak",
+    "url": "https://www.linkedin.com/games/sumbreak/",
+    "category": "Logic",
+    "description": "Merge matching neighbour numbers into their sum until a single tile is left standing.",
+    "how": "LinkedIn's newest daily, launched in November 2026. Drag a number onto an equal neighbour above, below or beside it and the two combine where you drop them; the cell you left stays empty and nothing slides in. Wildcard tiles add to or multiply a neighbour instead. Plan the merge order carefully — strand matching numbers apart and the board jams. One board a day, resetting at midnight Pacific.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free with LinkedIn",
+    "input": "both",
+    "added": "2026-12-14",
+    "sponsored": false,
+    "tags": [
+      "maths",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "LinkedIn"
+  },
+  {
+    "name": "Wend",
+    "slug": "wend",
+    "url": "https://www.linkedin.com/games/wend/",
+    "category": "Word",
+    "description": "Trace hidden words through a letter grid, using every open tile exactly once.",
+    "how": "A handful of words of set lengths wind through the day's grid. Drag through neighbouring letters — up, down, left or right, never diagonal — to spell one, working around the grey wall cells. Every open tile belongs to exactly one word, so the last words often fall by elimination. A new board daily at midnight Pacific.",
+    "minutes": 4,
+    "phone": true,
+    "free": "Free with LinkedIn",
+    "input": "both",
+    "added": "2026-12-14",
+    "sponsored": false,
+    "tags": [
+      "word-hunt",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "LinkedIn"
+  },
+  {
+    "name": "Cinematrix",
+    "slug": "cinematrix",
+    "url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html",
+    "category": "Movies and music",
+    "description": "Fill a 3x3 grid with nine films, each matching both its row and column clues.",
+    "how": "Every square sits where one clue — an actor, a director, a category — crosses another condition, like a decade or a title pattern. Type a film that satisfies both: you get nine guesses for nine squares and each pick locks in for good. Obvious titles fill the grid, but rarer valid picks earn a better rarity score. A fresh grid every morning.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-14",
+    "sponsored": false,
+    "tags": [
+      "movies",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Vulture"
+  },
+  {
+    "name": "Clues by Sam",
+    "slug": "clues-by-sam",
+    "url": "https://cluesbysam.com/",
+    "category": "Logic",
+    "description": "Twenty people, some innocent, some criminal — prove who is who, one clue at a time.",
+    "how": "Each of the 20 cards names a person and their job. One starts revealed with a clue about neighbours, rows or connections; mark someone innocent or criminal only when the clues prove it, because the game refuses guesses. Every correct call may reveal a fresh clue, and the chain carries you across the whole grid. A new case daily at midnight New York time.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-14",
+    "sponsored": false,
+    "tags": [
+      "logic-puzzle",
+      "mystery",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Ad Artis Oy"
+  },
+  {
+    "name": "Minute Cryptic",
+    "slug": "minute-cryptic",
+    "url": "https://www.minutecryptic.com/",
+    "category": "Word",
+    "description": "One cryptic crossword clue a day, with colour-coded hints and a par to beat.",
+    "how": "A single clue hides both a straight definition and wordplay that builds the same answer — an anagram, a hidden word, a reversal. Type your answer into the boxes, or tap hints to highlight the definition, the wordplay signals and the letters they act on. Beat par by using fewer hints, then watch a short video explain how the clue worked.",
+    "minutes": 2,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-14",
+    "sponsored": false,
+    "tags": [
+      "crossword",
+      "word-hunt",
+      "five-minute",
+      "phone-friendly"
+    ]
   }
 ]

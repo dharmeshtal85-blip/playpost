@@ -1116,5 +1116,70 @@
   "kind": "og:image",
   "orig_w": 1200,
   "orig_h": 630
+ },
+ {
+  "slug": "sumbreak",
+  "name": "Sumbreak",
+  "page": "https://www.linkedin.com/games/sumbreak/",
+  "source": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAdJtNiVBDU_JRlC4byJVpPOw0w.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAdJtNiVBDU_JRlC4byJVpPOw0w.svg",
+  "bytes": 10272,
+  "kind": "game-icon-svg",
+  "orig_w": 880,
+  "orig_h": 880
+ },
+ {
+  "slug": "wend",
+  "name": "Wend",
+  "page": "https://www.linkedin.com/games/wend/",
+  "source": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZJ-WTL2rAkPQe-rw803EbDZNg.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://media.licdn.com/media/AAYABATzAAwAAQAAAAAAAZJ-WTL2rAkPQe-rw803EbDZNg.svg",
+  "bytes": 7950,
+  "kind": "game-icon-svg",
+  "orig_w": 880,
+  "orig_h": 880
+ },
+ {
+  "slug": "cinematrix",
+  "name": "Cinematrix",
+  "page": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html",
+  "source": "https://pyxis.nymag.com/v1/imgs/6e5/035/e6fbd7b8fb4bddb2066c2b4820babcd64f-cine-11226.1x.rsocial.w1200.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pyxis.nymag.com/v1/imgs/6e5/035/e6fbd7b8fb4bddb2066c2b4820babcd64f-cine-11226.1x.rsocial.w1200.jpg",
+  "bytes": 38440,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "clues-by-sam",
+  "name": "Clues by Sam",
+  "page": "https://cluesbysam.com/",
+  "source": "https://cluesbysam.com/images/5fbf772e65ae.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://cluesbysam.com/images/5fbf772e65ae.jpg",
+  "bytes": 29234,
+  "kind": "og:image",
+  "orig_w": 2400,
+  "orig_h": 1256
+ },
+ {
+  "slug": "minute-cryptic",
+  "name": "Minute Cryptic",
+  "page": "https://www.minutecryptic.com/",
+  "source": "https://www.minutecryptic.com/icon.svg?icon.2x-c--kvvmzqm.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.minutecryptic.com/icon.svg?icon.2x-c--kvvmzqm.svg",
+  "bytes": 4332,
+  "kind": "game icon SVG (no og:image)",
+  "orig_w": 880,
+  "orig_h": 880
  }
 ]
