@@ -388,6 +388,8 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 {hreflang}
 <meta name="robots" content="{robots or 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}">
 <meta name="author" content="Playpost">
+<meta name="application-name" content="Playpost">
+<meta name="apple-mobile-web-app-title" content="Playpost">
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost">
@@ -996,10 +998,16 @@ else loadCounts();
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-       "url": BASE + "/", "description": "Every daily game. One stop.",
-       "publisher": {"@type": "Organization", "name": "Playpost",
+       "alternateName": ["Playpost Daily Games", "Playpost — Every Daily Game. One Stop."],
+       "url": BASE + "/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
+       "inLanguage": "en",
+       "publisher": {"@type": "Organization", "name": "Playpost", "url": BASE + "/",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
-                              "width": 512, "height": 512}}},
+                              "width": 512, "height": 512},
+                     "sameAs": ["https://www.instagram.com/dharmesh.yt/",
+                                "https://www.threads.com/@dharmeshtalpada_2007",
+                                "https://foundplay.io/games/playpost-every-daily-game-one-stop",
+                                "https://github.com/dharmeshtal85-blip/playpost"]}},
       {"@context": "https://schema.org", "@type": "ItemList", "name": "Daily games on Playpost",
        "numberOfItems": len(GAMES),
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
@@ -1007,7 +1015,7 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
       {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
-write("index.html", page("Playpost — Every Daily Game. One Stop.",
+write("index.html", page(f"Playpost — {len(GAMES)} Free Daily Games. One Stop.",
       f"{len(GAMES)} free daily games in one place: Wordle-style word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each.",
       "/", body, ld))
 
@@ -1328,12 +1336,21 @@ b = f"""
 <p>Every morning the edition refreshes: Today's Drop highlights a handful of games, the trending chart shows what readers actually played, and new submissions join their sections. Each listing links straight to the maker's own site, where the game plays free in the browser. Playpost never hosts or copies a game — we are the newsstand, not the newspaper. Listings use each game's own original image, descriptions are written in our own words, and sponsored spots, when they appear, are always labelled Sponsored.</p>
 <h2>Who it is for</h2>
 <p>Players who want one good puzzle with their coffee instead of forty open tabs, and makers who want their daily game found by exactly those players. If that sounds like you, start with <a href="{BASE}/best-daily-games/">the best daily games</a> or read the <a href="{BASE}/faq/">FAQ</a>.</p>
+<h2>Find Playpost</h2>
+<p>Follow Playpost on <a href="https://www.instagram.com/dharmesh.yt/" rel="noopener">Instagram</a> and <a href="https://www.threads.com/@dharmeshtalpada_2007" rel="noopener">Threads</a>, or find us on <a href="https://foundplay.io/games/playpost-every-daily-game-one-stop" rel="noopener">Foundplay</a>.</p>
 <p>Playpost is made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a>, a daily rare-answer road trip game. If you make a daily game, <a href="{BASE}/submit/">list it here for free</a>.</p>
 </div>
 """
 write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
-      "Playpost is a directory of free daily games, organised like a morning paper. One puzzle a day, each.",
-      "/about/", b))
+      f"Playpost is a directory of {len(GAMES)} free daily games, organised like a morning paper. One puzzle a day, each.",
+      "/about/", b, [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Playpost",
+       "url": BASE + "/about/",
+       "mainEntity": {"@type": "Organization", "name": "Playpost", "url": BASE + "/",
+        "logo": BASE + "/icon-512.png",
+        "sameAs": ["https://www.instagram.com/dharmesh.yt/",
+                   "https://www.threads.com/@dharmeshtalpada_2007",
+                   "https://foundplay.io/games/playpost-every-daily-game-one-stop",
+                   "https://github.com/dharmeshtal85-blip/playpost"]}}]))
 
 
 # ---- privacy, terms, 404 (launch checklist) ----
