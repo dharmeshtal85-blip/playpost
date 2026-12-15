@@ -1903,5 +1903,106 @@
       "five-minute",
       "phone-friendly"
     ]
+  },
+  {
+    "name": "Middle Word Game",
+    "slug": "middle-word-game",
+    "url": "https://middlewordgame.win/",
+    "category": "Word",
+    "description": "Two boundary words, one hidden word between them in dictionary order — narrow the gap until you land on it.",
+    "how": "You are given two words and told the secret word sits somewhere between them alphabetically. Every guess you type is answered with whether the hidden word comes earlier or later in the dictionary, so each attempt shrinks the range from one side. Keep closing in until the gap has nowhere left to hide. A fresh daily puzzle, plus an unlimited mode when one is not enough.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-15",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "word-hunt",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Advent of Puzzles",
+    "slug": "advent-of-puzzles",
+    "url": "https://adventofpuzzles.io/",
+    "category": "Logic",
+    "description": "A December advent calendar of logic puzzles — one new door, one new mechanic, every day until Christmas.",
+    "how": "Twenty-five doors run from December 1 to 25, and each hides a different interactive logic puzzle: connecting dots, placing queens, routing pipes, sorting cocoa and more. Open today's door, learn its rules from a short intro, and solve it right in the browser to earn the day's star. Missed a day? Earlier doors stay open, so you can catch up any time before the calendar ends.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-15",
+    "sponsored": false,
+    "tags": [
+      "logic-puzzle",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Squareword",
+    "slug": "squareword",
+    "url": "https://squareword.org/",
+    "category": "Word",
+    "description": "Guess five-letter words to uncover a 5x5 square where every row and column is a word of its own.",
+    "how": "Behind the grid hide ten five-letter words — five reading across, five reading down. Each word you guess is scored against all five rows at once, showing which letters sit in the right place, which belong elsewhere in that row, and which are not in it at all. There is no guess limit; your score is simply how few guesses the square took you. A new square every day.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-15",
+    "sponsored": false,
+    "tags": [
+      "wordle-like",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Colorfle",
+    "slug": "colorfle",
+    "url": "https://colorfle.com/",
+    "category": "Trivia and guessing",
+    "description": "Work out which three colours, in which order, mix into today's mystery shade — in six tries.",
+    "how": "The target colour is a blend of three palette colours in fixed shares: half, about a third, and the rest. Pick three swatches in order and submit; you see your own blend beside the target, an accuracy score, and Wordle-style marks — green for the right colour in the right slot, yellow for a colour that belongs in a different slot. Six guesses to match the shade, with a harder four-colour version alongside. A new colour every day at 5 PM your time.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-15",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "logic-puzzle",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Phrazle",
+    "slug": "phrazle",
+    "url": "https://solitaired.com/phrazle",
+    "category": "Word",
+    "description": "Wordle for phrases: six tries to guess the hidden expression, spaces and all.",
+    "how": "Instead of one five-letter word, the answer is a short everyday phrase. Type a phrase of the same shape and the tiles answer in colour: green for a letter in its exact place, orange for a letter that belongs in the same word but a different spot, and purple for a letter that lives in another word of the phrase entirely — so the word boundaries become part of the deduction. Six tries, a new phrase every day.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free",
+    "input": "both",
+    "added": "2026-12-15",
+    "sponsored": false,
+    "tags": [
+      "wordle-like",
+      "word-hunt",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Solitaired"
   }
 ]

@@ -1028,7 +1028,7 @@
  },
  {
   "slug": "pokedle",
-  "name": "Pokédle",
+  "name": "Pok\u00e9dle",
   "page": "https://pokedle.net/",
   "source": "https://pokedle.net/favicon.ico",
   "status": "original",
@@ -1181,5 +1181,70 @@
   "kind": "game icon SVG (no og:image)",
   "orig_w": 880,
   "orig_h": 880
+ },
+ {
+  "slug": "middle-word-game",
+  "name": "Middle Word Game",
+  "page": "https://middlewordgame.win/",
+  "source": "https://middlewordgame.win/og-image.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://middlewordgame.win/og-image.png",
+  "bytes": 14302,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "advent-of-puzzles",
+  "name": "Advent of Puzzles",
+  "page": "https://adventofpuzzles.io/",
+  "source": "https://adventofpuzzles.io/images/og-preview.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://adventofpuzzles.io/images/og-preview.jpg",
+  "bytes": 47722,
+  "kind": "og:image",
+  "orig_w": 1200,
+  "orig_h": 630
+ },
+ {
+  "slug": "squareword",
+  "name": "Squareword",
+  "page": "https://squareword.org/",
+  "source": "https://squareword.org/icons/favicon-128x128.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://squareword.org/icons/favicon-128x128.png",
+  "bytes": 6940,
+  "kind": "og:image (site icon)",
+  "orig_w": 128,
+  "orig_h": 128
+ },
+ {
+  "slug": "colorfle",
+  "name": "Colorfle",
+  "page": "https://colorfle.com/",
+  "source": "https://colorfle.com/apple-touch-icon.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://colorfle.com/apple-touch-icon.png",
+  "bytes": 7054,
+  "kind": "apple-touch-icon (no og:image)",
+  "orig_w": 180,
+  "orig_h": 180
+ },
+ {
+  "slug": "phrazle",
+  "name": "Phrazle",
+  "page": "https://solitaired.com/phrazle",
+  "source": "https://solitaired.com/images/favicons/phrazle-ogimage.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://solitaired.com/images/favicons/phrazle-ogimage.png",
+  "bytes": 22156,
+  "kind": "og:image",
+  "orig_w": 2000,
+  "orig_h": 1238
  }
 ]
