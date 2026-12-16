@@ -2004,5 +2004,210 @@
       "phone-friendly"
     ],
     "maker": "Solitaired"
+  },
+  {
+    "name": "Patches",
+    "slug": "patches",
+    "url": "https://www.linkedin.com/games/patches/",
+    "category": "Logic",
+    "description": "Split the grid into rectangles, one clue per patch — each clue fixes its shape and size.",
+    "how": "Every patch is a rectangle holding exactly one clue. A number tells you how many squares the patch covers, and a shape hint says whether it is a square, a wide strip or a tall strip. Drag from one corner to the opposite to draw a patch, and keep going until the whole grid is tiled with no overlaps and no gaps. A new board daily at midnight Pacific, harder as the week goes on.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free with LinkedIn",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "logic-puzzle",
+      "grid",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "LinkedIn"
+  },
+  {
+    "name": "Wordiply",
+    "slug": "wordiply",
+    "url": "https://www.wordiply.com/",
+    "category": "Word",
+    "description": "The Guardian gives you a starter word — find the longest word that contains it, in five tries.",
+    "how": "Each day brings a short starter word. You have five attempts to type a longer word that contains those letters in order, and longer answers score more. A word that uses every letter of the starter in one unbroken run earns a bonus, so the hunt is for one giant word, not five safe ones. A fresh starter every day.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "word-hunt",
+      "five-minute",
+      "phone-friendly",
+      "keyboard"
+    ],
+    "maker": "The Guardian"
+  },
+  {
+    "name": "Betweenle",
+    "slug": "betweenle",
+    "url": "https://betweenle.com/",
+    "category": "Word",
+    "description": "A secret five-letter word hides between two others in the dictionary — close the gap.",
+    "how": "You start with two five-letter words and the secret word sits somewhere between them alphabetically. Every guess is placed on the ladder and the boundary moves: guess too early and the lower bound rises, too late and the upper bound falls. Ten guesses to corner the exact word, with a new puzzle every day.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "word-hunt",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Sedecordle",
+    "slug": "sedecordle",
+    "url": "https://sedecordle.com/",
+    "category": "Word",
+    "description": "Sixteen Wordle boards at once, twenty-one guesses shared across all of them.",
+    "how": "Every guess you type is scored on all sixteen boards at the same time, so one word can crack several boards or waste a turn on all of them. The boards scroll as you solve, and the shared guess budget means early words have to gather letters for everyone. One new set of sixteen every day — the marathon version of the morning ritual.",
+    "minutes": 10,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "wordle-like",
+      "grid",
+      "phone-friendly",
+      "keyboard"
+    ]
+  },
+  {
+    "name": "Revealed",
+    "slug": "revealed",
+    "url": "https://www.merriam-webster.com/games/revealed",
+    "category": "Trivia and guessing",
+    "description": "An encyclopedia entry with the key words blacked out — name the topic using as few reveals as you can.",
+    "how": "Each day you get a short reference entry about a person, place or thing, with its most telling words redacted. You can uncover up to seven of the hidden words, or spend a hint to reveal a letter of the answer, but every reveal costs you. Type the topic as soon as the clues click — the fewer reveals, the better the score.",
+    "minutes": 4,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "trivia",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Merriam-Webster"
+  },
+  {
+    "name": "Parseword",
+    "slug": "parseword",
+    "url": "https://www.parseword.com/",
+    "category": "Word",
+    "description": "One cryptic-style clue a day, solved by transforming phrases — swap, reverse and combine words.",
+    "how": "A single clue describes a phrase you have to build by wordplay: take a word, reverse it, swap a letter, tuck one word inside another. You pick the operation and the words it acts on, step by step, until the phrase matches the definition. It teaches cryptic crossword mechanics by doing, one puzzle a day.",
+    "minutes": 4,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "crossword",
+      "word-hunt",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Iconeke",
+    "slug": "iconeke",
+    "url": "https://fontawesome.com/puzzle",
+    "category": "Trivia and guessing",
+    "description": "Font Awesome's daily puzzle made entirely of icons — sound them out, decode them, group them.",
+    "how": "Every day a fresh puzzle built only from icons: a rebus to sound out, a little story told in pictures, or a cluster of icons to sort into groups. Read the pictures like words, type or tap your answer, and come back tomorrow for a new set. Free, no account needed.",
+    "minutes": 3,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "guessing",
+      "trivia",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Font Awesome"
+  },
+  {
+    "name": "Listable",
+    "slug": "listable",
+    "url": "https://www.listabledaily.com/",
+    "category": "Trivia and guessing",
+    "description": "Reconstruct today's top-ten list from memory — graduated clues nudge you when you stall.",
+    "how": "Each day brings a themed top-ten list with every entry hidden. Type the items you can recall in any order and correct ones slot into their rank. When you stall, clues unlock in steps — a nudge first, then something more specific — so a half-remembered list can still be finished. One new list a day, plus an archive of past ones.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "trivia",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ]
+  },
+  {
+    "name": "Raddle",
+    "slug": "raddle",
+    "url": "https://raddle.quest/",
+    "category": "Word",
+    "description": "A daily word ladder with shuffled clues — work out which clue turns each rung into the next.",
+    "how": "You see the first and last words of a ladder and a pile of clues in no particular order. Each clue transforms one rung into the next — add, drop or swap a letter, anagram it, or follow a phrase — and only one clue fits each step. Match clue to rung, type the word, and climb to the bottom. Hints cost points, and past ladders live in the archive.",
+    "minutes": 5,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "word-hunt",
+      "guessing",
+      "five-minute",
+      "phone-friendly"
+    ],
+    "maker": "Sandy Weisz"
+  },
+  {
+    "name": "Anthropeum",
+    "slug": "anthropeum",
+    "url": "https://anthropeum.com/",
+    "category": "Geography",
+    "description": "Ten museum artifacts a day — pin where each was made and pick when, across 5,000 years.",
+    "how": "Ten real objects from museum open-access collections appear with no label: a pot, a mask, a piece of jade. For each one you drop a pin on the world map where you think it was made, then choose a period on the timeline. Points come from closeness on both, the reveal tells the object's story, and three hints a day help when a culture is unfamiliar. A new set of ten every day.",
+    "minutes": 8,
+    "phone": true,
+    "free": "Free, no sign-up",
+    "input": "both",
+    "added": "2026-12-16",
+    "sponsored": false,
+    "tags": [
+      "geography-map",
+      "history",
+      "guessing",
+      "phone-friendly"
+    ]
   }
 ]
