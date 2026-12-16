@@ -2154,13 +2154,28 @@ urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/privacy/", "/terms/", 
         "/games-like-wordle/"] + new_urls + [f"/games/{g['slug']}/" for g in GAMES] + \
        [f"/categories/{slugify(c)}/" for c in CATS]
 today = date.today().isoformat()
-sm = ['<?xml version="1.0" encoding="UTF-8"?>',
-      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for u in urls:
-    sm.append(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>")
-sm.append("</urlset>")
-write("sitemap.xml", "\n".join(sm))
-write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+def _urlset(us):
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in us:
+        out.append(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>")
+    out.append("</urlset>")
+    return "\n".join(out) + "\n"
+# Split sitemaps + index: fresh filenames bypass a stuck "Couldn't fetch"
+# entry for sitemap.xml in Search Console (2026-12-16).
+game_urls = [u for u in urls if u.startswith("/games/") and u != "/games/"]
+page_urls = [u for u in urls if u not in game_urls]
+write("sitemap.xml", _urlset(urls))
+write("sitemap-pages.xml", _urlset(page_urls))
+write("sitemap-games.xml", _urlset(game_urls))
+_idx = ['<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f"<sitemap><loc>{BASE}/sitemap-pages.xml</loc><lastmod>{today}</lastmod></sitemap>",
+        f"<sitemap><loc>{BASE}/sitemap-games.xml</loc><lastmod>{today}</lastmod></sitemap>",
+        "</sitemapindex>"]
+write("sitemap_index.xml", "\n".join(_idx) + "\n")
+write("robots.txt", "User-agent: *\nAllow: /\n"
+      f"Sitemap: {BASE}/sitemap_index.xml\nSitemap: {BASE}/sitemap.xml\n")
 write("manifest.json", json.dumps({
     "name": "Playpost — Every Daily Game. One Stop.",
     "short_name": "Playpost",
