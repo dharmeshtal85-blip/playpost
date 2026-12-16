@@ -1337,7 +1337,7 @@ b = f"""
 <h2>Who it is for</h2>
 <p>Players who want one good puzzle with their coffee instead of forty open tabs, and makers who want their daily game found by exactly those players. If that sounds like you, start with <a href="{BASE}/best-daily-games/">the best daily games</a> or read the <a href="{BASE}/faq/">FAQ</a>.</p>
 <h2>Find Playpost</h2>
-<p>Follow Playpost on <a href="https://www.instagram.com/dharmesh.yt/" rel="noopener">Instagram</a> and <a href="https://www.threads.com/@dharmeshtalpada_2007" rel="noopener">Threads</a>, or find us on <a href="https://foundplay.io/games/playpost-every-daily-game-one-stop" rel="noopener">Foundplay</a>.</p>
+<p>Follow Playpost on <a href="https://www.instagram.com/dharmesh.yt/" rel="noopener">Instagram</a>, <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads</a>, <a href="https://x.com/DharmeshTay87" rel="noopener">X</a>, <a href="https://bsky.app/profile/playpostdaily.bsky.social" rel="noopener">Bluesky</a> and <a href="https://in.pinterest.com/playpostdaily/" rel="noopener">Pinterest</a>, or find us on <a href="https://foundplay.io/games/playpost-every-daily-game-one-stop" rel="noopener">Foundplay</a>.</p>
 <p>Playpost is made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a>, a daily rare-answer road trip game. If you make a daily game, <a href="{BASE}/submit/">list it here for free</a>.</p>
 </div>
 """
