@@ -1005,7 +1005,7 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                               "width": 512, "height": 512},
                      "sameAs": ["https://www.instagram.com/dharmesh.yt/",
-                                "https://www.threads.com/@dharmeshtalpada_2007",
+                                "https://www.threads.com/@sherplay.gamer.free","https://x.com/DharmeshTay87","https://bsky.app/profile/playpostdaily.bsky.social","https://in.pinterest.com/playpostdaily/",
                                 "https://foundplay.io/games/playpost-every-daily-game-one-stop",
                                 "https://github.com/dharmeshtal85-blip/playpost"]}},
       {"@context": "https://schema.org", "@type": "ItemList", "name": "Daily games on Playpost",
@@ -1015,8 +1015,8 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
       {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
-write("index.html", page(f"Playpost — {len(GAMES)} Free Daily Games. One Stop.",
-      f"{len(GAMES)} free daily games in one place: Wordle-style word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each.",
+write("index.html", page(f"Playpost Game — {len(GAMES)} Free Daily Games to Play Today",
+      f"Play {len(GAMES)} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop daily at 6 AM Pacific.",
       "/", body, ld))
 
 # ---- game pages ----
@@ -1083,8 +1083,8 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "All daily
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
                             "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(GAMES)]},
       breadcrumbs([("Front page", "/"), ("All games", "/games/")])]
-write("games/index.html", page(f"All {len(GAMES)} Daily Games — Free to Play | Playpost",
-      f"Browse all {len(GAMES)} free daily games on Playpost: word puzzles, geography, rare-answer games, sports grids and more.",
+write("games/index.html", page(f"All {len(GAMES)} Free Daily Games to Play Today | Playpost",
+      f"Play all {len(GAMES)} free daily games today — word, geography, trivia, logic and sports. No download, no sign-up, new puzzle every day.",
       "/games/", b, ld))
 
 # ---- category pages ----
@@ -1348,7 +1348,7 @@ write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
        "mainEntity": {"@type": "Organization", "name": "Playpost", "url": BASE + "/",
         "logo": BASE + "/icon-512.png",
         "sameAs": ["https://www.instagram.com/dharmesh.yt/",
-                   "https://www.threads.com/@dharmeshtalpada_2007",
+                   "https://www.threads.com/@sherplay.gamer.free","https://x.com/DharmeshTay87","https://bsky.app/profile/playpostdaily.bsky.social","https://in.pinterest.com/playpostdaily/",
                    "https://foundplay.io/games/playpost-every-daily-game-one-stop",
                    "https://github.com/dharmeshtal85-blip/playpost"]}}]))
 
