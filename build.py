@@ -128,7 +128,7 @@ nav.main a.cta{color:var(--on-lime);background:var(--lime);font-weight:800}
 .hero-collage{position:relative;min-height:330px}
 .hero-collage a{position:absolute;display:block;width:62%;border-radius:16px;overflow:hidden;border:2px solid var(--lime);box-shadow:0 18px 44px rgba(0,0,0,.5);transition:transform .18s}
 .hero-collage a:hover{transform:rotate(0) scale(1.03)!important;z-index:5}
-.hero-collage img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.hero-collage img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220}
 .hero-collage a:nth-child(1){left:0;top:26px;transform:rotate(-4deg)}
 .hero-collage a:nth-child(2){right:0;top:0;transform:rotate(3deg);z-index:2}
 .hero-collage a:nth-child(3){left:19%;bottom:0;transform:rotate(-1.5deg);z-index:3}
@@ -157,7 +157,9 @@ display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 background:radial-gradient(circle,rgba(4,8,16,.55) 0 15px,transparent 16px);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
 .favbtn:hover{color:#fb7185}
 .favbtn.faved{color:#fb7185}
-.card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220;transition:transform .25s}
+.card:hover img.thumb{transform:scale(1.045)}
+.thumbwrap{overflow:hidden;background:#0b1220}
 .playpill{position:absolute;right:8px;bottom:8px;background:rgba(4,8,16,.72);color:#fff;
 font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px}
 .card .cardbody{padding:9px 11px 11px;display:flex;flex-direction:column;flex:1}
@@ -237,7 +239,7 @@ padding:7px 15px;font:650 13.5px inherit;cursor:pointer}
 .mcard{position:relative;min-width:0}
 .mcard.big{grid-column:span 2;grid-row:span 2}
 .mcard .mthumb{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-.mcard .mthumb img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.mcard .mthumb img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220}
 .mcard.big .mthumb,.mcard.big .mthumb img{height:100%}
 .mcard.big .mthumb img{aspect-ratio:auto;min-height:100%}
 .rankbadge{position:absolute;top:7px;left:7px;z-index:3;background:rgba(4,8,16,.72);color:#fff;
@@ -349,7 +351,7 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .sponshow-head a{margin-left:auto;color:var(--lime);font-weight:800;font-size:14px;text-decoration:none}
 .spongrid{display:grid;grid-template-columns:2.3fr 1fr;gap:14px;align-items:stretch}
 .sponbig{position:relative;display:grid;grid-template-columns:1.55fr 1fr;border-radius:22px;overflow:hidden;border:1px solid #3a5216;min-height:360px;text-decoration:none;background:var(--surface);box-shadow:0 18px 50px rgba(163,230,53,.08)}
-.sponbig img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}
+.sponbig img{width:100%;height:100%;min-height:360px;object-fit:cover;object-position:center;display:block;background:#0b1220}
 .sponbig .shade{display:none}
 .sponbig .sponbody{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:28px}
 .sponbig .sponkicker{font-size:11.5px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
