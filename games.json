@@ -3023,5 +3023,5160 @@
    "maths",
    "phone-friendly"
   ]
+ },
+ {
+  "name": "Airport Guessr",
+  "slug": "airport-guessr",
+  "url": "https://airportguessr.bytecatch.io/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the airport given its satellite image.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ace Attorneydle",
+  "slug": "ace-attorneydle",
+  "url": "https://aceattorneydle.fr",
+  "category": "Fandom",
+  "description": "Today's challenge: a collection of daily games related to Ace Attorney.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "AITA Guesser",
+  "slug": "aita-guesser",
+  "url": "https://muhashi.com/aita-guesser/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the verdict of Reddit AITA posts.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "23 Words",
+  "slug": "23-words",
+  "url": "https://wordnerd.co/23words",
+  "category": "Word",
+  "description": "Today's challenge: unscramble 23 words, one by one, without running out of time.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lettered",
+  "slug": "lettered",
+  "url": "https://lettered.io",
+  "category": "Word",
+  "description": "Today's challenge: move letter tiles on the board to spell out the hidden phrase.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flipsies",
+  "slug": "flipsies",
+  "url": "https://www.flipsies.dev",
+  "category": "Arcade",
+  "description": "Today's challenge: flip the objects so that they land upright on the target.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chessguessr",
+  "slug": "chessguessr",
+  "url": "https://www.chessguessr.com",
+  "category": "Logic",
+  "description": "Today's challenge: given a snapshot from a chess game, name the next 5 moves played.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Colordle",
+  "slug": "colordle",
+  "url": "https://colordle.ryantanen.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name today's color by its unique name. Very difficult, look at the list of useable colors in the instructions.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Auctimate",
+  "slug": "auctimate",
+  "url": "https://guessdash.com/auctimate",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name what the items in the auction lot sold for, 5 rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Curdle",
+  "slug": "curdle",
+  "url": "https://gumbo.systems/curdle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the cheese from the zoomed-in photo.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "food",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ballot Blocks",
+  "slug": "ballot-blocks",
+  "url": "https://ballotblocks.com",
+  "category": "Geography",
+  "description": "Today's challenge: name how the neighborhood voted in the U.S. 2024 presidential election based on how it appears on Google Streetview.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chrono USA",
+  "slug": "chrono-usa",
+  "url": "https://chrono.quest/us_history.html",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: put the USA events in chronological order in 3 tries or less.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Bells & Whistles",
+  "slug": "bells-whistles",
+  "url": "https://puzzmallow.com/bells",
+  "category": "Logic",
+  "description": "Today's challenge: fill the grid with bells and whistles, matching the group numbers on the rows and columns.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Actorle - Storyboard",
+  "slug": "actorle-storyboard",
+  "url": "https://actorle.com/storyboard",
+  "category": "Movies and music",
+  "description": "Today's challenge: rearrange the movie frames in chronological order.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Coindle",
+  "slug": "coindle",
+  "url": "https://muhashi.com/coindle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: get as many coin flips correct in a row as you can. Only one attempt per day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chemdle",
+  "slug": "chemdle",
+  "url": "https://www.chemdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: crack the daily organic chemistry problem.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Celtix",
+  "slug": "celtix",
+  "url": "https://www.andrewt.net/puzzles/celtix/",
+  "category": "Logic",
+  "description": "Today's challenge: divide the Celtic knot into separate loops, one for each color.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Batter Up",
+  "slug": "batter-up",
+  "url": "https://www.batter-up.app",
+  "category": "Sports",
+  "description": "Today's challenge: based on a silhouette video of their batting stance, name the MLB player.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Catfishing",
+  "slug": "catfishing",
+  "url": "https://catfishing.net",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the Wikipedia article by its categories. 10 rounds per day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cardle",
+  "slug": "cardle",
+  "url": "https://cardle.boxbox.autos",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: correctly identify the pictured car's make, model, and year.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Balatrodle",
+  "slug": "balatrodle",
+  "url": "https://www.balatrodle.com",
+  "category": "Fandom",
+  "description": "Today's challenge: name the Joker from the game Balatro.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Archiguessr",
+  "slug": "archiguessr",
+  "url": "https://archiguesser.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the name of the architecture, given a series of pictures.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "4 x 3",
+  "slug": "4-x-3",
+  "url": "https://www.hankgreen.com/fourbythree/",
+  "category": "Word",
+  "description": "Today's challenge: group the words into 4 categories of 3 words apiece. One word is shared by each group.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lexagon",
+  "slug": "lexagon",
+  "url": "https://lexagon.com",
+  "category": "Word",
+  "description": "Today's challenge: find words in the hexagon grid of letters. Use the clue to help you find the 'Lexagon', the longest word on the board.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Kinda Hard Golf",
+  "slug": "kinda-hard-golf",
+  "url": "https://kindahardgolf.com",
+  "category": "Arcade",
+  "description": "Today's challenge: a challenging daily golf game.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chessle",
+  "slug": "chessle",
+  "url": "https://jackli.gg/chessle",
+  "category": "Logic",
+  "description": "Today's challenge: name today's entire opening Chess sequence.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "ColorGuesser",
+  "slug": "colorguesser",
+  "url": "https://colorguesser.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the actual color that each of the color names represent.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Brickdle",
+  "slug": "brickdle",
+  "url": "https://www.brickdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the number of pieces in the pictured LEGO set.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Rinds",
+  "slug": "daily-rinds",
+  "url": "https://dailyrinds.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the daily mystery cheese.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "food",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Border guesser",
+  "slug": "border-guesser",
+  "url": "https://borderguesser.com",
+  "category": "Geography",
+  "description": "Today's challenge: name the country by its partially-drawn border, up to 50% drawn.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daydle",
+  "slug": "daydle",
+  "url": "https://daydle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year of a historical event that happened on this day in history.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "BrainBashers Daily 30 Seconds",
+  "slug": "brainbashers-daily-30-seconds",
+  "url": "https://www.brainbashers.com/30seconds.asp",
+  "category": "Logic",
+  "description": "Today's challenge: try to crack the arithmetic questions in 30 seconds, but it is okay if you go over.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Actorle TV",
+  "slug": "actorle-tv",
+  "url": "https://actorle.tv",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the TV actor based on the given information, with each name revealing matching information.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "BopMatch",
+  "slug": "bopmatch",
+  "url": "https://bopmatch.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: match the target artist with one of the same popularity - the closer the match, the higher your score! 5 new rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Collagedle",
+  "slug": "collagedle",
+  "url": "https://collagedle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: make a collage with the available supplies, then see what everyone else made.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Disordle",
+  "slug": "disordle",
+  "url": "https://disordle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: diagnose the patient with a disorder based on their symptoms.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cramdle",
+  "slug": "cramdle",
+  "url": "https://cramdle.com",
+  "category": "Logic",
+  "description": "Today's challenge: cram the objects into the smallest area possible, you have 90 seconds.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chrono NBA",
+  "slug": "chrono-nba",
+  "url": "https://chrono.quest/basketball.html",
+  "category": "Sports",
+  "description": "Today's challenge: put the NBA events in chronological order in 3 tries or less.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Centumth",
+  "slug": "centumth",
+  "url": "https://www.centumth.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the items ranked closest to #100 in today's category.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "CarGuesser",
+  "slug": "carguesser",
+  "url": "https://carguesser.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the brand, model, and year of a car given pictures of parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "7 Little Words",
+  "slug": "7-little-words",
+  "url": "https://7littlewords.com/7lw",
+  "category": "Word",
+  "description": "Today's challenge: combine tiles to create words matching the clues, 5 rounds everyday.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Neograms",
+  "slug": "neograms",
+  "url": "https://neograms.app",
+  "category": "Word",
+  "description": "Today's challenge: decode today's made-up language by finding patterns in the provided translations.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Minigolfle",
+  "slug": "minigolfle",
+  "url": "https://minigolfle.com",
+  "category": "Arcade",
+  "description": "Today's challenge: 2D retro minigolf game with 3 randomly generated levels each day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Echo Chess",
+  "slug": "echo-chess",
+  "url": "https://echochess.com",
+  "category": "Logic",
+  "description": "Today's challenge: crack the chess puzzle where you have to capture all black pieces to win and your piece becomes what it captures.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Crayondle",
+  "slug": "crayondle",
+  "url": "https://crayondle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the color of today's crayon.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Centroid",
+  "slug": "centroid",
+  "url": "https://centroidgame.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the center of mass of all the shapes in the grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Capitalibrate",
+  "slug": "capitalibrate",
+  "url": "https://guessdash.com/capitalibrate",
+  "category": "Geography",
+  "description": "Today's challenge: name the direction and distance from the starting capital to the target capital.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "New Yorker - Laugh Lines",
+  "slug": "new-yorker-laugh-lines",
+  "url": "https://www.newyorker.com/puzzles-and-games-dept/laugh-lines",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: place the New Yorker cartoons in chronological order.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "BrainBashers Daily Puzzle",
+  "slug": "brainbashers-daily-puzzle",
+  "url": "https://www.brainbashers.com/dailypuzzle.asp",
+  "category": "Logic",
+  "description": "Today's challenge: brainteaser from BrainBashers.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Anidle",
+  "slug": "anidle",
+  "url": "https://anidle.net",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the Anime by its specifications.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Crosstune",
+  "slug": "crosstune",
+  "url": "https://crosstune.io",
+  "category": "Movies and music",
+  "description": "Today's challenge: a music crossword puzzle where the clues include song audio.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "fridgle",
+  "slug": "fridgle",
+  "url": "https://fridgle.net",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: create a daily message using magnet-style words you might find on a fridge.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Doctordle",
+  "slug": "doctordle",
+  "url": "https://doctordle.org",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: diagnose the patient based on their symptoms and history.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Salami",
+  "slug": "daily-salami",
+  "url": "https://dailysalami.com",
+  "category": "Logic",
+  "description": "Today's challenge: figure out what the 3D object is based on its 2D slice.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chrono NFL",
+  "slug": "chrono-nfl",
+  "url": "https://chrono.quest/nfl.html",
+  "category": "Sports",
+  "description": "Today's challenge: put the NFL events in chronological order in 3 tries or less.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Planespottle",
+  "slug": "planespottle",
+  "url": "https://planespottle.bytecatch.io",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: given an image of an airplane, determine the make, type, and the airline it belongs to.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Clasherdle",
+  "slug": "clasherdle",
+  "url": "https://clasherdle.pixelcrux.com/",
+  "category": "Fandom",
+  "description": "Today's challenge: nameing game for Clash Royale.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Baddle",
+  "slug": "baddle",
+  "url": "https://tumblecricket.net/Baddle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: a roguelike where you name the arrangement of two armies on a battlefield, in Wordle-like fashion. Best played on desktop.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Absurdle",
+  "slug": "absurdle",
+  "url": "https://qntm.org/files/absurdle/absurdle.html",
+  "category": "Word",
+  "description": "Today's challenge: an adversarial version of Wordle that actively avoids giving you the answer.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Grid",
+  "slug": "word-grid",
+  "url": "https://wordgrid.clevergoat.com",
+  "category": "Word",
+  "description": "Today's challenge: fill the cells in the grid with words matching the criteria of both their row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Puttsies",
+  "slug": "puttsies",
+  "url": "https://www.puttsies.dev",
+  "category": "Arcade",
+  "description": "Today's challenge: nine daily holes of mini golf.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Enchant Worldle",
+  "slug": "enchant-worldle",
+  "url": "https://enchantworldle.com",
+  "category": "Logic",
+  "description": "Today's challenge: name the card from Magic the Gathering within 20 tries.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dialed - Color Game",
+  "slug": "dialed-color-game",
+  "url": "https://dialed.gg/color",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: they show you a color for 5 seconds, then you try to recreate it. Click the calendar for the daily mode.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cutle",
+  "slug": "cutle",
+  "url": "https://pfiffel.com/cutle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: cut today's shape as evenly as you can.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chartle",
+  "slug": "chartle",
+  "url": "https://chartle.cc",
+  "category": "Geography",
+  "description": "Today's challenge: name the country based on the chart.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Past Puzzle",
+  "slug": "past-puzzle",
+  "url": "https://www.pastpuzzle.de",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the correct year of the given events, you have 4 tries.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Buzzled",
+  "slug": "buzzled",
+  "url": "https://puzzmallow.com/buzzled",
+  "category": "Logic",
+  "description": "Today's challenge: color each hex cell black or yellow to satisfy the target sums along the edges.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "AniGuessr",
+  "slug": "aniguessr",
+  "url": "https://aniguessr.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: a collection of daily games related to Anime, or Japanese animation.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Jingle",
+  "slug": "daily-jingle",
+  "url": "https://dailyjingle.me",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the melody within 5 tries.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Horsle",
+  "slug": "horsle",
+  "url": "https://cabletwo.net/horsle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: wordle except the answer is always Horse.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "DOGDLE",
+  "slug": "dogdle",
+  "url": "https://dogdle.org",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the breeds of today's shelter dog that is looking for their forever home.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daydoku",
+  "slug": "daydoku",
+  "url": "https://www.daydoku.com",
+  "category": "Logic",
+  "description": "Today's challenge: place the polyominoes on the calendar so that every cell is covered except ones that correspond to today's date.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Walkoff",
+  "slug": "daily-walkoff",
+  "url": "https://www.dailywalkoff.com",
+  "category": "Sports",
+  "description": "Today's challenge: put each baseball player in the correct trivia column to walk-off the game!.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Crowdle.gg",
+  "slug": "crowdle-gg",
+  "url": "https://crowdle.gg",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the top four answers to today's prompt based on responses from 10,000 people.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Craft Connections",
+  "slug": "craft-connections",
+  "url": "https://craftconnections.net",
+  "category": "Fandom",
+  "description": "Today's challenge: create groups of 4 Minecraft items that have something in common.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Bibdle",
+  "slug": "bibdle",
+  "url": "https://bibdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the bible book that the verse is from.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Squishy Billiards",
+  "slug": "squishy-billiards",
+  "url": "https://squishybilliards.com",
+  "category": "Arcade",
+  "description": "Today's challenge: pool/Billiards game with special ball types. Avoid the balls with the caution triangle, sink the rest.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Kickoff League",
+  "slug": "kickoff-league",
+  "url": "https://kickoffleague.com",
+  "category": "Logic",
+  "description": "Today's challenge: recreate fictional soccer matches with chess pieces that can move and kick the ball!.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dialed - Color Toon",
+  "slug": "dialed-color-toon",
+  "url": "https://dialed.gg/color2",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the color of the cartoon, character, or logo from memory. Click the calendar for the daily mode.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dialed - Sound Game",
+  "slug": "dialed-sound-game",
+  "url": "https://dialed.gg/sound",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: listen to a tone and then recreate it from memory. Click the calendar for the daily mode.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Electle",
+  "slug": "electle",
+  "url": "https://electle.fun",
+  "category": "Geography",
+  "description": "Today's challenge: name the country and election year of the given parliament seating diagram.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ripple",
+  "slug": "ripple",
+  "url": "https://ripplegame.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the ripple effect of historical events.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Calcle",
+  "slug": "calcle",
+  "url": "https://calclegame.com",
+  "category": "Logic",
+  "description": "Today's challenge: name the numbers in the equation in 5 attempts or less.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Animdle",
+  "slug": "animdle",
+  "url": "https://animdle.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the anime opening or ending with a video clue that gets less blurry with each name.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Disney Heardle",
+  "slug": "disney-heardle",
+  "url": "https://www.disney.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the Disney song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LRNGdle",
+  "slug": "lrngdle",
+  "url": "https://lrngdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: roll a string of 7 English letters and score points based on its properties.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Doggle",
+  "slug": "doggle",
+  "url": "https://doggle.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name breed of the dog in the picture.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dialed - Shape Game",
+  "slug": "dialed-shape-game",
+  "url": "https://dialed.gg/shape",
+  "category": "Logic",
+  "description": "Today's challenge: recreate the shape from memory after watching how it was moved, rotated, and scaled. Click the calendar for the daily mode.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Factle Sports",
+  "slug": "factle-sports",
+  "url": "https://frontofficesports.com/trivia/factle-sports",
+  "category": "Sports",
+  "description": "Today's challenge: find and properly rank the top 5 answers for the given sports-related criteria. You have 5 namees to get it correct.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Fact or Fiction",
+  "slug": "daily-fact-or-fiction",
+  "url": "https://dailyfactorfiction.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name whether today's statement is fact or fiction.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Exodle",
+  "slug": "exodle",
+  "url": "https://exodle.astrelion.com",
+  "category": "Fandom",
+  "description": "Today's challenge: name the daily exotic weapon or armor piece from the game Destiny.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Clue Tube",
+  "slug": "clue-tube",
+  "url": "https://thecluetube.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the popular YouTube video based on its comments.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Alphalock",
+  "slug": "alphalock",
+  "url": "https://alphalockgame.net",
+  "category": "Word",
+  "description": "Today's challenge: word puzzle game inspired by Wordle and Mastermind.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stackdle",
+  "slug": "stackdle",
+  "url": "https://stackdle.dev",
+  "category": "Arcade",
+  "description": "Today's challenge: build the tallest stack of shapes without it falling over.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Hexcodle Mini",
+  "slug": "hexcodle-mini",
+  "url": "https://www.hexcodle.com/mini",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the 3-digit hex code of the shown color in 5 tries or less. Easier version of Hexcodle.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dialed - Time Game",
+  "slug": "dialed-time-game",
+  "url": "https://dialed.gg/time",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: await the duration and then recreate it from memory. Click the calendar for the daily mode.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Energle",
+  "slug": "energle",
+  "url": "https://energle.org",
+  "category": "Geography",
+  "description": "Today's challenge: name the country based on its electricity generation statistics.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "The Daily Headlines",
+  "slug": "the-daily-headlines",
+  "url": "https://www.daily-headlines.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year of each headline from the New York Times.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cancelwise",
+  "slug": "cancelwise",
+  "url": "https://cancelwise.com",
+  "category": "Logic",
+  "description": "Today's challenge: cancel numbers such that the remaining tiles add up to the target numbers.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Avatardle",
+  "slug": "avatardle",
+  "url": "https://avatardle.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: nameing game based on the show Avatar: The Last Airbender.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FlipList Daily",
+  "slug": "fliplist-daily",
+  "url": "https://playfliplist.com/daily/",
+  "category": "Movies and music",
+  "description": "Today's challenge: choose the right song title after listening to a short snippet, multiple choice, 7 rounds daily.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Luckle",
+  "slug": "luckle",
+  "url": "https://luckle.org",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: roll the dice until it lands on the target number. 3 rounds per day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Elemingle",
+  "slug": "elemingle",
+  "url": "https://elemingle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name today's element by swiping cards left, right or up.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FlashPopTiles",
+  "slug": "flashpoptiles",
+  "url": "https://flashpoptiles.com",
+  "category": "Logic",
+  "description": "Today's challenge: traverse the grid while changing either shape or color, never both!.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Futbol 11",
+  "slug": "futbol-11",
+  "url": "https://futbol11.com/",
+  "category": "Sports",
+  "description": "Today's challenge: a collection of daily games related to Soccer (Fútbol).",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Orbs",
+  "slug": "daily-orbs",
+  "url": "https://dailyorbs.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: try to get 6 orbs across four daily trivia puzzles.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Fortnitedle",
+  "slug": "fortnitedle",
+  "url": "https://www.fortnitedle.net",
+  "category": "Fandom",
+  "description": "Today's challenge: test your Fortnite knowledge in these daily games.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Coastle",
+  "slug": "coastle",
+  "url": "https://pkyu.github.io/coastle/",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the daily rollercoaster.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Antiwordle",
+  "slug": "antiwordle",
+  "url": "https://www.antiwordle.com",
+  "category": "Word",
+  "description": "Today's challenge: wordle except you're trying to avoid the secret word.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tiltanic",
+  "slug": "tiltanic",
+  "url": "https://tiltanic.com",
+  "category": "Arcade",
+  "description": "Today's challenge: move the boat through as many obstacles as you can by controlling the waves, similar to Flappy Bird.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mahjong Handle",
+  "slug": "mahjong-handle",
+  "url": "https://mahjong-handle.update.sh",
+  "category": "Logic",
+  "description": "Today's challenge: name the Riichi Mahjong hand in 6 tries.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Huedle",
+  "slug": "huedle",
+  "url": "https://www.huedle.uk",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: swap color tiles to rebuild today's gradient.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Estimania",
+  "slug": "estimania",
+  "url": "https://estimania.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the numbers behind five daily real-world facts.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flag Connections",
+  "slug": "flag-connections",
+  "url": "https://flagdoku.com/connections.html",
+  "category": "Geography",
+  "description": "Today's challenge: make groups of 4 flags that share something unique with the Flag of the Day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Timeline",
+  "slug": "timeline",
+  "url": "https://timeline.fromthethink.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year for each of the 6 historical events.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Circle Moon Puzzles",
+  "slug": "circle-moon-puzzles",
+  "url": "https://circle9puzzle.com",
+  "category": "Logic",
+  "description": "Today's challenge: a collection of fun daily logic games.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cartoonguessr",
+  "slug": "cartoonguessr",
+  "url": "https://cartoonguesser.pythonanywhere.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the cartoon character within 15 namees.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The Audio",
+  "slug": "guess-the-audio",
+  "url": "https://guesstheaudio.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the song from listening to small parts of it, getting a clue after each name.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Odle",
+  "slug": "odle",
+  "url": "https://www.odle.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: write an ode to today's subject using only the letters provided.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "list animals until failure",
+  "slug": "list-animals-until-failure",
+  "url": "https://rose.systems/animalist/#today",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: list as many animals of a given type as you can until time runs out.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gerrymandle",
+  "slug": "gerrymandle",
+  "url": "https://gerrymandle.com",
+  "category": "Logic",
+  "description": "Today's challenge: win the election for the given color by properly gerrymandering the grid into districts.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Futdoku",
+  "slug": "futdoku",
+  "url": "https://flagdoku.com/futdoku.html",
+  "category": "Sports",
+  "description": "Today's challenge: name 9 soccer players that fill the FUTDOKU grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Tens",
+  "slug": "daily-tens",
+  "url": "https://dailytens.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the top 10 items of today's category.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Framedle",
+  "slug": "framedle",
+  "url": "https://framedle.org",
+  "category": "Fandom",
+  "description": "Today's challenge: name the Warframe of the day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cosmeredle",
+  "slug": "cosmeredle",
+  "url": "https://cosmeredle.net",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the character from Brandon Sanderson's Cosmere universe by narrowing down their book, world, and abilities.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Beat Me At Boggle",
+  "slug": "beat-me-at-boggle",
+  "url": "https://beatmeatboggle.com",
+  "category": "Word",
+  "description": "Today's challenge: try to beat Ava at Boggle. They played the board yesterday, you play it today.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wantedle",
+  "slug": "wantedle",
+  "url": "https://wantedle.com",
+  "category": "Arcade",
+  "description": "Today's challenge: find the 'WANTED' character among all of the moving characters on the screen.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Matle",
+  "slug": "matle",
+  "url": "https://www.matle.io",
+  "category": "Logic",
+  "description": "Today's challenge: name the missing chess pieces on the board to match the checkmate from a real chess match.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Estimate Me",
+  "slug": "estimate-me",
+  "url": "https://estimate-me.aukspot.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: handmade and hand-counted estimation puzzles such as \"How many jelly beans are in this jar?\".",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flagdle",
+  "slug": "flagdle",
+  "url": "https://www.flagdle.org",
+  "category": "Geography",
+  "description": "Today's challenge: name the country by its flag.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TimeLine Game",
+  "slug": "timeline-game",
+  "url": "https://www.playtimelines.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: arrange the historical events in the order they happened.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Clue Raider",
+  "slug": "clue-raider",
+  "url": "https://clueraider.com",
+  "category": "Logic",
+  "description": "Today's challenge: find the hidden relic by placing each person based on their clues.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "CineLine",
+  "slug": "cineline",
+  "url": "https://www.playcineline.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: movie puzzle where you place films in chronological order.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 1950's",
+  "slug": "heardle-1950-s",
+  "url": "https://50s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 1950's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "PetGuessr",
+  "slug": "petguessr",
+  "url": "https://petguessr.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: pick the adoptable pet that has the name provided, 10 rounds daily.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Poopguessr",
+  "slug": "poopguessr",
+  "url": "https://poopguessr.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the animal based on their poop.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Hidden Mirrors",
+  "slug": "hidden-mirrors",
+  "url": "https://www.hidden-mirrors.com",
+  "category": "Logic",
+  "description": "Today's challenge: a unique daily symmetry game where you try to match the given pattern.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "I Called Game",
+  "slug": "i-called-game",
+  "url": "https://icalledgame.hoopgrids.com",
+  "category": "Sports",
+  "description": "Today's challenge: identify key details from an image of a historical NBA game to answer 6 questions.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Framedle.com",
+  "slug": "framedle-com",
+  "url": "https://framedle.com",
+  "category": "Fandom",
+  "description": "Today's challenge: a collection of daily games related to Warframe.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dungleon",
+  "slug": "dungleon",
+  "url": "https://www.dungleon.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the dungeon's composition in 6 namees.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Blockle",
+  "slug": "blockle",
+  "url": "https://blockle.au",
+  "category": "Word",
+  "description": "Today's challenge: fill a square grid with Tetris pieces to spell out words horizontally.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "picklechess",
+  "slug": "picklechess",
+  "url": "https://playpicklechess.com",
+  "category": "Logic",
+  "description": "Today's challenge: choose and place your own pieces, then play mini Chess.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Estimatle",
+  "slug": "estimatle",
+  "url": "https://estimatle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: five daily estimation-trivia questions with global stats.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flagdoku",
+  "slug": "flagdoku",
+  "url": "https://flagdoku.com",
+  "category": "Geography",
+  "description": "Today's challenge: fill in the grid with flags that meet the criteria of both the row and column corresponding to their cell.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TimeSwipe",
+  "slug": "timeswipe",
+  "url": "https://play.timeswipe.fun",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name if the event occurred before or after the given year. There are 10 events each day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cracked Sudoku",
+  "slug": "cracked-sudoku",
+  "url": "https://danielchasehooper.com/projects/cracked-sudoku/",
+  "category": "Logic",
+  "description": "Today's challenge: fill the cells with numbers 1-9 without repeating numbers in a dark-outlined group or along a colored run line.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cinema Circuit",
+  "slug": "cinema-circuit",
+  "url": "https://www.wfhgames.com/cinema-circuit",
+  "category": "Movies and music",
+  "description": "Today's challenge: connect the two movie actors in the fewest links possible.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 1960's",
+  "slug": "heardle-1960-s",
+  "url": "https://60s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 1960's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "RNGdle",
+  "slug": "rngdle",
+  "url": "https://www.rngdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: roll a random number between 0 and 1 million, earning points based on its patterns and properties.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Radiordle",
+  "slug": "radiordle",
+  "url": "https://www.radiordle.org",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: make the correct diagnosis based on the medical image and hints provided.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Footy",
+  "slug": "immaculate-footy",
+  "url": "https://www.sports-reference.com/immaculate-footy/",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with soccer players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Factle",
+  "slug": "factle",
+  "url": "https://frontofficesports.com/trivia/factle",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: find and properly rank the top 5 answers for the given criteria. You have 5 namees to get it correct.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gamedle Artwork",
+  "slug": "gamedle-artwork",
+  "url": "https://www.gamedle.wtf/artwork",
+  "category": "Fandom",
+  "description": "Today's challenge: name the video game by its artwork.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Face Guessr",
+  "slug": "face-guessr",
+  "url": "https://www.faceguesser.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the pixelated face of today's notable figure.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Blunderwall",
+  "slug": "blunderwall",
+  "url": "https://bythomas.co.uk/blunderwall",
+  "category": "Word",
+  "description": "Today's challenge: find the secret word on the Blunderwall in 4 tries.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pokle",
+  "slug": "pokle",
+  "url": "https://poklegame.com",
+  "category": "Logic",
+  "description": "Today's challenge: name the 5 board cards in this daily Texas Holdem challenge.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Factual",
+  "slug": "factual",
+  "url": "https://playfactual.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name where the last item goes on each of the 6 charts! Score points based on how close you were.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flagged",
+  "slug": "flagged",
+  "url": "https://gamebunny.app/flagged",
+  "category": "Geography",
+  "description": "Today's challenge: name the country from pieces of its flag, and collect every flag on your 3D globe. Daily handmade challenges.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Which year",
+  "slug": "which-year",
+  "url": "https://whichyr.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name which year each photo was taken.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dimension Flux",
+  "slug": "dimension-flux",
+  "url": "https://dimensionflux.com",
+  "category": "Logic",
+  "description": "Today's challenge: crack the interdimensional mystery given the helpful clues.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cliffhanger",
+  "slug": "cliffhanger",
+  "url": "https://jumoh.com/games/cliffhanger/",
+  "category": "Movies and music",
+  "description": "Today's challenge: hangman but it's always a movie title.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 1970's",
+  "slug": "heardle-1970-s",
+  "url": "https://70s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 1970's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Squigdle",
+  "slug": "squigdle",
+  "url": "https://squigdle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: arrange the squiggles, then doodle around them to make a piece of art. Then name it and see what others drew!.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stardle",
+  "slug": "stardle",
+  "url": "https://stardlegame.github.io/stardle",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: wordle except the secret word is related to Astronomy in some way.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jigsy",
+  "slug": "jigsy",
+  "url": "https://jigsy.app/daily/",
+  "category": "Logic",
+  "description": "Today's challenge: perfectly fill in the grid with shapes that you can scale and rotate. 3 difficult levels.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Grid: Baseball",
+  "slug": "immaculate-grid-baseball",
+  "url": "https://www.sports-reference.com/immaculate-grid/",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with baseball players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "GnarlyQ",
+  "slug": "gnarlyq",
+  "url": "https://gnarlyq.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: for each category, choose the five correct answers and dodge the traps.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gamedle Character",
+  "slug": "gamedle-character",
+  "url": "https://www.gamedle.wtf/characters",
+  "category": "Fandom",
+  "description": "Today's challenge: name the video game character by their artwork.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Facedle",
+  "slug": "facedle",
+  "url": "https://facedle.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the famous person in the partially covered picture.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Boggdle",
+  "slug": "boggdle",
+  "url": "https://simenmh.com/boggdle",
+  "category": "Word",
+  "description": "Today's challenge: search for the best 3 words you can find in the Boggle grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Prince Chazz",
+  "slug": "prince-chazz",
+  "url": "https://princechazz.com",
+  "category": "Logic",
+  "description": "Today's challenge: capture as many Chess pieces as you can without getting captured. You're playing as Prince Chazz, a piece that moves like a Queen.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Far Out",
+  "slug": "far-out",
+  "url": "https://www.faroutquiz.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: three daily estimation trivia questions. The closer you get, the higher your score.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flagle Game",
+  "slug": "flagle-game",
+  "url": "https://flagle-game.com",
+  "category": "Geography",
+  "description": "Today's challenge: name the hidden flag in six namees, revealing where your name overlaps with the solution after each try.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Yeardle",
+  "slug": "yeardle",
+  "url": "https://histordle.com/yeardle",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year based on the given historical events of that year.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dodeku",
+  "slug": "dodeku",
+  "url": "https://dodeku.com",
+  "category": "Logic",
+  "description": "Today's challenge: make the sum of each row and column match the numbers on the perimeter.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "faces",
+  "slug": "faces",
+  "url": "https://faces.wtf",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the names of the movie stars that are blended together into a single image.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 1980's",
+  "slug": "heardle-1980-s",
+  "url": "https://80s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 1980's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WikiRNG",
+  "slug": "wikirng",
+  "url": "https://wikirng.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: roll a random Wikipedia article and score points based on its properties.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wildlife Sudoku",
+  "slug": "wildlife-sudoku",
+  "url": "https://flagdoku.com/wildlife.html",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name 9 animals that properly fill in the grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LA Times Jigsaw",
+  "slug": "la-times-jigsaw",
+  "url": "https://www.latimes.com/games/jigsaw-puzzle",
+  "category": "Logic",
+  "description": "Today's challenge: jigsaw puzzle from the Los Angeles Times.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Grid: Hockey",
+  "slug": "immaculate-grid-hockey",
+  "url": "https://www.sports-reference.com/immaculate-grid/hockey",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with hockey players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Google Feud",
+  "slug": "google-feud",
+  "url": "https://googlefeud.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name how Google auto-completes the search query, click on \"Question of the Day\".",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gamedle Classic",
+  "slug": "gamedle-classic",
+  "url": "https://www.gamedle.wtf/classic",
+  "category": "Fandom",
+  "description": "Today's challenge: name the video game by its cover.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Forgeous",
+  "slug": "forgeous",
+  "url": "https://forgeous.fun",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: try to copy famous paintings as close as you can in 3 minutes!.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Boston Globe - Align",
+  "slug": "boston-globe-align",
+  "url": "https://www.bostonglobe.com/games/align/",
+  "category": "Word",
+  "description": "Today's challenge: swap tiles in the grid so that each row and column forms a word.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Puzzmo - Pile-Up Poker",
+  "slug": "puzzmo-pile-up-poker",
+  "url": "https://www.puzzmo.com/play/pile-up-poker",
+  "category": "Logic",
+  "description": "Today's challenge: make poker hands by placing cards onto the grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Fermi",
+  "slug": "fermi",
+  "url": "https://fermi.gg",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: three daily estimation questions from different categories.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flags Game",
+  "slug": "flags-game",
+  "url": "https://flagsgame.net",
+  "category": "Geography",
+  "description": "Today's challenge: name the country flag by its color composition.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Yearly Daily",
+  "slug": "yearly-daily",
+  "url": "https://coffeefirst.games/yearly-daily",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year of each of these events that all happened today's month and day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Domino Fit",
+  "slug": "domino-fit",
+  "url": "https://dominofit.isotropic.us",
+  "category": "Logic",
+  "description": "Today's challenge: fill the board with dominoes so that the dots add up in each row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Faustdle",
+  "slug": "faustdle",
+  "url": "https://faustdle.com/",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the One Piece character of the day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 1990's",
+  "slug": "heardle-1990-s",
+  "url": "https://90s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 1990's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lawndle",
+  "slug": "lawndle",
+  "url": "https://johalloran.dev/lawndle/",
+  "category": "Logic",
+  "description": "Today's challenge: mow today's lawn as efficiently as possible.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Grid: Men's Basketball",
+  "slug": "immaculate-grid-men-s-basketball",
+  "url": "https://www.sports-reference.com/immaculate-grid/basketball/mens",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with men's basketball players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jeopardiem",
+  "slug": "jeopardiem",
+  "url": "https://jeopardiem.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: answer 10 historical Jeopardy questions, then wager your winnings in Final Jeopardy.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gamedle Guess",
+  "slug": "gamedle-guess",
+  "url": "https://www.gamedle.wtf/guess",
+  "category": "Fandom",
+  "description": "Today's challenge: name the video game by its specifications.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gauntle",
+  "slug": "gauntle",
+  "url": "https://gauntle.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: complete 11 mini daily games in a row as quickly as you can.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Puzzmo - Really Bad Chess",
+  "slug": "puzzmo-really-bad-chess",
+  "url": "https://www.puzzmo.com/play/really-bad-chess",
+  "category": "Logic",
+  "description": "Today's challenge: checkmate the opponent's king in this randomized Chess variant.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Freehand",
+  "slug": "freehand",
+  "url": "https://freehand.fun",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: five perception-based estimation challenges, play them all to compete in the daily gauntlet.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "GeoConnections",
+  "slug": "geoconnections",
+  "url": "https://geoconnections.net",
+  "category": "Geography",
+  "description": "Today's challenge: group geography-related squares that share a common theme.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dot Hopper",
+  "slug": "dot-hopper",
+  "url": "https://dothopper.com",
+  "category": "Logic",
+  "description": "Today's challenge: remove dots by making them hop over each other. Try to end with as few dots as you can.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FilmLink",
+  "slug": "filmlink",
+  "url": "https://filmlink.io",
+  "category": "Movies and music",
+  "description": "Today's challenge: connect the movies by their cast, crew, or similar films.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 2000's",
+  "slug": "heardle-2000-s",
+  "url": "https://00s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 2000's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LINKR",
+  "slug": "linkr",
+  "url": "https://www.playlinkr.net",
+  "category": "Logic",
+  "description": "Today's challenge: link each pair of numbered points together in three daily puzzles.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Grid: Pro Football",
+  "slug": "immaculate-grid-pro-football",
+  "url": "https://www.sports-reference.com/immaculate-grid/football",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with pro football players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jeopardy 6",
+  "slug": "jeopardy-6",
+  "url": "https://www.jeopardy.com/play/j6",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: weekday jeopardy game where you answer 12 multiple choice questions.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gamedle Keywords",
+  "slug": "gamedle-keywords",
+  "url": "https://www.gamedle.wtf/keywords",
+  "category": "Fandom",
+  "description": "Today's challenge: name the video game by keywords.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The Book",
+  "slug": "guess-the-book",
+  "url": "https://guessthebook.app",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the book based on short snippets and details.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cascadle",
+  "slug": "cascadle",
+  "url": "https://cascadle.xyz",
+  "category": "Word",
+  "description": "Today's challenge: crack 5 linked Wordle puzzles, growing from 3 letters to 7 letters long.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ronin",
+  "slug": "ronin",
+  "url": "https://www.andrewt.net/puzzles/ronin/",
+  "category": "Logic",
+  "description": "Today's challenge: fill each region with Chess pieces such that no piece can attack a piece of the same type.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The Angle",
+  "slug": "guess-the-angle",
+  "url": "https://guesstheangle.wtf",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name today's angle in 4 namees or less.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Geodle",
+  "slug": "geodle",
+  "url": "https://geodle.me",
+  "category": "Geography",
+  "description": "Today's challenge: name today's mystery country within 7 namees.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Equations",
+  "slug": "equations",
+  "url": "https://www.equations-game.com",
+  "category": "Logic",
+  "description": "Today's challenge: find 5 groups of 3 numbers, each of which represents an equation.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flickle",
+  "slug": "flickle",
+  "url": "https://flickle.app",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the movie based on the given video clips.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 2010's",
+  "slug": "heardle-2010-s",
+  "url": "https://10s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 2010's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Loopy",
+  "slug": "loopy",
+  "url": "https://loopy.wtf",
+  "category": "Logic",
+  "description": "Today's challenge: make a loop based on the numbers in the grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Immaculate Grid: Women's Basketball",
+  "slug": "immaculate-grid-women-s-basketball",
+  "url": "https://www.sports-reference.com/immaculate-grid/basketball/womens",
+  "category": "Sports",
+  "description": "Today's challenge: fill out the grid with women's basketball players matching the criteria of each cell's row and column.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jinxed Daily Brew",
+  "slug": "jinxed-daily-brew",
+  "url": "https://jinxed.party",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: give valid answers to the prompts that others might not say. 3 rounds every day, 30 seconds per round. Press \"Daily Brew\" for today's game.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Genshindle",
+  "slug": "genshindle",
+  "url": "https://us.genshindle.com/",
+  "category": "Fandom",
+  "description": "Today's challenge: name the character from Genshin Impact.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The Logo",
+  "slug": "guess-the-logo",
+  "url": "https://guessthelogo.wtf",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the logo which becomes less blurry with each name.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Categories",
+  "slug": "categories",
+  "url": "https://categories.clevergoat.com",
+  "category": "Word",
+  "description": "Today's challenge: group the words in the grid into the 4 secret categories, like Connections or Conexo.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Royal Family",
+  "slug": "royal-family",
+  "url": "https://coffeefirst.games/royal-family",
+  "category": "Logic",
+  "description": "Today's challenge: place the chess pieces on the board so that each zone has a piece and no piece can attack another.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The House",
+  "slug": "guess-the-house",
+  "url": "https://guessthe.house",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the price of the house by its pictures and information.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Geografind",
+  "slug": "geografind",
+  "url": "https://coffeefirst.games/geografind",
+  "category": "Geography",
+  "description": "Today's challenge: name the mystery country in as few namees as possible, watch the map for hints after each name.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Fields",
+  "slug": "fields",
+  "url": "https://inkwellgames.com/games/fields",
+  "category": "Logic",
+  "description": "Today's challenge: fill the grid with colorful fields that never connect.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gaps",
+  "slug": "gaps",
+  "url": "https://gaps.wtf",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the movie based on the blanks and given information.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle 2020's",
+  "slug": "heardle-2020-s",
+  "url": "https://20s.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the 2020's song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Loopy River",
+  "slug": "loopy-river",
+  "url": "https://inkwellgames.com/games/loopy-river",
+  "category": "Logic",
+  "description": "Today's challenge: draw a single continuous loop that flows through every cell.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mcbirdle",
+  "slug": "mcbirdle",
+  "url": "https://kendisc.com/mcbirdle",
+  "category": "Sports",
+  "description": "Today's challenge: professional disc golfer nameing game.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "New Yorker - Catalogues",
+  "slug": "new-yorker-catalogues",
+  "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: arrange the items into the correct order in 5 namees.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "HOTSdle",
+  "slug": "hotsdle",
+  "url": "https://hotsdle.zgame.studio/",
+  "category": "Fandom",
+  "description": "Today's challenge: name the daily hero from Heroes of the Storm.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mirror Mirror",
+  "slug": "mirror-mirror",
+  "url": "https://mirrormirrorgame.com",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: draw a reflection of today's sketch as accurately as you can.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cell Tower",
+  "slug": "cell-tower",
+  "url": "https://www.andrewt.net/puzzles/cell-tower",
+  "category": "Word",
+  "description": "Today's challenge: divide the grid into regions such that each region represents a word.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Scrokkdle",
+  "slug": "scrokkdle",
+  "url": "https://scrokkle.io/daily",
+  "category": "Logic",
+  "description": "Today's challenge: build connected Poker hands on the board using the tiles given to you. Like Poker mixed with Scrabble.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "haggle",
+  "slug": "haggle",
+  "url": "https://haggle.gg",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the price for each of today's five products.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "GeoPaint",
+  "slug": "geopaint",
+  "url": "https://georankle.io/geopaint",
+  "category": "Geography",
+  "description": "Today's challenge: name the color missing from the country flag, 5 rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Five Fold",
+  "slug": "five-fold",
+  "url": "https://fivefold.ca",
+  "category": "Logic",
+  "description": "Today's challenge: fill in the 5x5 grid based on rules that change each day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Giffle - Friends",
+  "slug": "giffle-friends",
+  "url": "https://giffle.com/friends/",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the Friends episode based on short gifs taken from it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle Daily",
+  "slug": "heardle-daily",
+  "url": "https://www.heardle.info/daily/",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the song by listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mazetangle",
+  "slug": "mazetangle",
+  "url": "https://mazetangle.com",
+  "category": "Logic",
+  "description": "Today's challenge: go from the red tile to the blue tile in as many moves as possible.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "MLB Pickle",
+  "slug": "mlb-pickle",
+  "url": "https://www.mlbpickle.com",
+  "category": "Sports",
+  "description": "Today's challenge: name today's mystery MLB player within nine namees.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "HowLongToBeat Daily Challenge",
+  "slug": "howlongtobeat-daily-challenge",
+  "url": "https://howlongtobeat.com/play",
+  "category": "Fandom",
+  "description": "Today's challenge: name how long it takes to beat the given video game. Use power-ups if you need help.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "morsle",
+  "slug": "morsle",
+  "url": "https://morsle.fun",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the word played out loud in Morse code. You have 21 namees, but replaying the audio counts as a name. Features a very helpful cheatsheet.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chainagram",
+  "slug": "chainagram",
+  "url": "https://puzzletrail.games/puzzles/chainagram",
+  "category": "Word",
+  "description": "Today's challenge: make a chain linking two words together by changing one letter and making an anagram at each step.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Spellify",
+  "slug": "spellify",
+  "url": "https://edhrec.com/games/spellify",
+  "category": "Logic",
+  "description": "Today's challenge: name the daily card from Magic The Gathering after choosing up to 10 letters to reveal.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Halfsies",
+  "slug": "halfsies",
+  "url": "https://halfsies.dev",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: split the object into 2 pieces that weigh the same, 5 rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "GeoQuest",
+  "slug": "geoquest",
+  "url": "https://geoquest.gg",
+  "category": "Geography",
+  "description": "Today's challenge: locate today's countries on the world map.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Frogscotch",
+  "slug": "frogscotch",
+  "url": "https://frognoggin.com/games/frogscotch/today/",
+  "category": "Logic",
+  "description": "Today's challenge: rotate the frogs so that they jump on top of each other, causing them to disappear.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Giffle - Simpsons",
+  "slug": "giffle-simpsons",
+  "url": "https://giffle.com/simpsons/",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the Simpsons episode based on short gifs taken from it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle K-pop",
+  "slug": "heardle-k-pop",
+  "url": "https://kpop.heardledecades.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the K-pop song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mowkoban",
+  "slug": "mowkoban",
+  "url": "https://mowkoban.com/",
+  "category": "Logic",
+  "description": "Today's challenge: puzzle about mowing your lawn in the fewest number of moves.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "StatPad Game",
+  "slug": "statpad-game",
+  "url": "https://www.statpadgame.com",
+  "category": "Sports",
+  "description": "Today's challenge: select MLB players to maximize your score given today's stat category and row requirements.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Panigma",
+  "slug": "panigma",
+  "url": "https://panigma.fr",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the Wikipedia article based on its key categories, with assistance if you miss it. Like Catfishing, but easier.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Isaacle",
+  "slug": "isaacle",
+  "url": "https://isaacle.net",
+  "category": "Fandom",
+  "description": "Today's challenge: name the items from the game The Binding of Isaac in these daily quizzes.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Morsle (decipher.wiki)",
+  "slug": "morsle-decipher-wiki",
+  "url": "https://decipher.wiki/morsle",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: same as Wordle but you input your letters using Morse Code, a tool for beginners to learn Morse Code.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chainle",
+  "slug": "chainle",
+  "url": "https://chainle.io",
+  "category": "Word",
+  "description": "Today's challenge: name the word that best connects the clue words, scoring up to 1000 points per round. 5 rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sporcle - Chess Attack",
+  "slug": "sporcle-chess-attack",
+  "url": "https://www.sporcle.com/chess-attack/play",
+  "category": "Logic",
+  "description": "Today's challenge: checkmate the opponent in this 6x6 randomized Chess variant.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Housle",
+  "slug": "housle",
+  "url": "https://housle.house",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the price of the house, given pictures of parts of the house.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Geozee",
+  "slug": "geozee",
+  "url": "https://geozee.earth",
+  "category": "Geography",
+  "description": "Today's challenge: place each country in the category that fits it best. The better the match, the more points you get.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jihanki",
+  "slug": "jihanki",
+  "url": "https://puzzmallow.com/jihanki",
+  "category": "Logic",
+  "description": "Today's challenge: restock the vending machine by loading every product and obeying all the rules.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess The Movie",
+  "slug": "guess-the-movie",
+  "url": "https://guessthemovie.name",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the movie based on its screenshots and details.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Heardle TV Themes",
+  "slug": "heardle-tv-themes",
+  "url": "https://tv.heardledecades.xyz",
+  "category": "Movies and music",
+  "description": "Today's challenge: name the TV theme song from listening to small parts of it.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Nerdcube - Carom",
+  "slug": "nerdcube-carom",
+  "url": "https://www.nerdcube.games/carom",
+  "category": "Logic",
+  "description": "Today's challenge: reach the goal by sliding the pieces around the grid.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Time Machine (MLB)",
+  "slug": "time-machine-mlb",
+  "url": "https://boxscore.email/games/time-machine",
+  "category": "Sports",
+  "description": "Today's challenge: name the MLB season based on a single game's box score.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "PopCultured",
+  "slug": "popcultured",
+  "url": "https://histordle.com/popcultured",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: name the year given three pop culture items released that year.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Isaaconnect",
+  "slug": "isaaconnect",
+  "url": "https://isaaconnect.com",
+  "category": "Fandom",
+  "description": "Today's challenge: group items from The Binding of Isaac that share a common theme.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Picsey",
+  "slug": "picsey",
+  "url": "https://picsey.io",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: identify today's picture by flipping over as few tiles as possible.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chiddle",
+  "slug": "chiddle",
+  "url": "https://www.chiddle.net",
+  "category": "Word",
+  "description": "Today's challenge: try to find five high scoring words in the puzzle grid, like Boggle.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sudoker",
+  "slug": "sudoker",
+  "url": "https://sudoker.io",
+  "category": "Logic",
+  "description": "Today's challenge: rearrange the cards to create better Poker hands and maximize scores across rows and columns.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Magnitudle",
+  "slug": "magnitudle",
+  "url": "https://magnitudle.com/daily",
+  "category": "Trivia and guessing",
+  "description": "Today's challenge: estimation-trivia challenge, but you only get one name. Final score is based on magnitude.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "GlobeHoppr",
+  "slug": "globehoppr",
+  "url": "https://globehoppr.com",
+  "category": "Geography",
+  "description": "Today's challenge: travel from one world city to another by hopping across nearby cities.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Knotilus",
+  "slug": "knotilus",
+  "url": "https://knotil.us",
+  "category": "Logic",
+  "description": "Today's challenge: crack this daily puzzle by finding Fibonacci-like sequences from the given numbers.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Harrypotterdle",
+  "slug": "harrypotterdle",
+  "url": "https://www.harrypotterdle.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: a collection of daily games related to Harry Potter.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "MeloGuessr",
+  "slug": "meloguessr",
+  "url": "https://meloguessr.com",
+  "category": "Movies and music",
+  "description": "Today's challenge: click the geographic origin of the song that's playing, 5 rounds every day.",
+  "how": "A new puzzle drops every day and everyone gets the same one. Play it free in your browser, share your result, and come back tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
  }
 ]
