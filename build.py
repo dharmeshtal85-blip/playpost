@@ -439,6 +439,7 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .catpreview-note{display:none}.sponshow{margin-top:18px}.sponbig img{height:150px}.promote{margin-top:12px;padding:14px}
 .shelf{padding:15px;margin:18px 0}.playlist{padding:15px;margin:16px 0}.banner{padding:17px;margin-top:16px}
 .dropmail{padding:18px;margin-top:22px}.feature{padding:15px;margin-top:16px}footer{margin-top:40px}}
+@media(max-width:640px){.hero{padding-top:10px}.statstrip{margin-bottom:8px}.hero h1{font-size:32px;line-height:1.02}.hero p,.hero .searchbar,.hero-btns,.hero-collage{display:none}.quickbar{margin-top:10px}.section-head#trending{margin-top:16px}.section-head#trending+.section-note{display:none}.filterrow{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.filterrow::-webkit-scrollbar{display:none}.filterrow .fpill{flex:0 0 auto}}
 .footsocial{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 .footsocial a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted)}
 .footsocial a:hover{color:var(--lime);border-color:var(--lime)}
