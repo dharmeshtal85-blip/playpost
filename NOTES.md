@@ -152,3 +152,18 @@ Backlog done: 1 ratings, 3 bundles, 4 share card. Next: giscus comments
 - /submit-your-daily-game/ developer SEO page + FAQ schema.
 - Daily drop cron already checks GitHub issues for submissions daily —
   add legitimate ones in that drop with tags + original thumbnail.
+
+## Growth batch 5 (2026-12-17, Dharmesh: "Foundplay jesa kuch karo")
+Gap checked live: Foundplay 5,015 games / 16,261 players-week / 144-game drop
+vs Playpost 106 daily games. No copied games/content; legal feature parity:
+- Real 48h trending: date-bucketed Abacus play counters (<slug>-dYYYYMMDD,
+  Pacific day, counting from 2026-12-17), homepage "Trending 48h" sort +
+  new /trending/ chart (newest 18 ranked by 48h plays, honest zero state).
+- Player level on My Shelf (levels from total games played, progress bar),
+  honest catalogue stat strip in hero (games/phone/quick/sections).
+- /games/ browse filters: search, section, phone/keyboard, <=2/<=5 min,
+  new this week, sort newest/quickest/A-Z, live count.
+- Game pages: next-game link, maker claim/correct + broken-link report
+  (prefilled GitHub issues), similar games by shared tags.
+- Next-drop local time + reminder button; PWA install prompt + service
+  worker (network-first, offline fallback). Privacy updated for date counters.

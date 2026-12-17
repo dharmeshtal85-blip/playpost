@@ -258,3 +258,13 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .playlist .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .playlist .check{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
 .playlist .check.done{border-color:var(--lime);color:var(--lime)}
+.statstrip{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 2px}
+.statstrip span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;color:var(--muted)}
+.statstrip b{color:var(--lime)}
+.browsebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
+.browsebar input,.browsebar select{background:var(--surface);border:1.5px solid var(--line);color:#fff;border-radius:999px;padding:11px 16px;font:inherit;min-width:0}
+.browsebar input{flex:1 1 220px}.browsebar input:focus,.browsebar select:focus{border-color:var(--lime);outline:none}
+.claimrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.claimrow a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:650;color:var(--muted);text-decoration:none}
+.claimrow a:hover{color:var(--lime);border-color:var(--lime)}
+.leveline{color:var(--muted);font-size:14px;margin-top:12px}.leveline b{color:#fff}
