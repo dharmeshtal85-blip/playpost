@@ -204,3 +204,13 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
   dailydle.org/submit, dlearena.com/submit-a-game, dlecentral.com/submit,
   gamehub.ignlab.net/submit (all free; some ask email). Dev.to article is
   stale (106 games, broken /submit.html link) — update via browser.
+- Directory research addendum: best Playpost-itself target is
+  wordleverse.net/submit (Compilations category is for directories/portals;
+  also submit Milepost separately). Milepost form batch: playlin.io/submit,
+  tally.so/r/mOKOea (The Dles), dles.gg/submit-game, dailydle.org/submit,
+  dailies.games/submit, todaysdailies.com/submit, bestdaily.games/submit,
+  relaydle.com/submit (listing only, NOT the rail), dlelist.com/submit,
+  gamehub.ignlab.net/submit. GitHub issue guilyx/awesome-daily-minigames#249
+  opened (Milepost + Playpost hub ask). Product Hunt: account first (1-week
+  wait), launch later; Indie Hackers product page free. Skip SaaSHub/Uneed
+  until own domain; no Show HN for Playpost (directories off-topic there).
