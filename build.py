@@ -1075,10 +1075,13 @@ else loadCounts();
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-       "alternateName": ["Playpost Daily Games", "Playpost — Every Daily Game. One Stop."],
+       "alternateName": ["Playpost Daily Games", "Playpost Game", "Playpost Games",
+                         "Play Post", "playpostgame",
+                         "Playpost — Every Daily Game. One Stop."],
        "url": BASE + "/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
        "inLanguage": "en",
-       "publisher": {"@type": "Organization", "name": "Playpost", "url": BASE + "/",
+       "publisher": {"@type": "Organization", "name": "Playpost",
+                     "alternateName": ["Playpost Game", "Play Post"], "url": BASE + "/",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                               "width": 512, "height": 512},
                      "sameAs": ["https://www.instagram.com/dharmesh.yt/",
