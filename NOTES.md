@@ -167,3 +167,10 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
   (prefilled GitHub issues), similar games by shared tags.
 - Next-drop local time + reminder button; PWA install prompt + service
   worker (network-first, offline fallback). Privacy updated for date counters.
+
+## Big catalogue batch (2026-12-17, Dharmesh: "hamare me bhi game jyada karo")
+- 41 verified daily games added in one batch at his explicit order (exception to
+  single-drop timing): catalogue 106 -> 147. All URLs HTTP 200 checked same day,
+  original thumbnails only (og/icon from each game's own domain, manifest updated).
+- Future daily drop size raised: 8-10 games per drop (was 3-5), quality first —
+  never pad with non-daily/unverified games. Drop time unchanged 06:00 Pacific.
