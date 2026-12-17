@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Playpost widget</title>
+<style>body{margin:8px;background:transparent;font-family:Arial,Helvetica,sans-serif}</style>
+</head><body>
+<div id="w"></div>
+<script>
+(function(){var q=new URLSearchParams(location.search);
+var el=document.getElementById("w");
+el.setAttribute("data-playpost-widget","");
+el.setAttribute("data-mode",q.get("mode")==="today"?"today":"game");
+if(q.get("game"))el.setAttribute("data-game",q.get("game"));
+if(q.get("theme")==="light")el.setAttribute("data-theme","light");
+if(q.get("ref"))el.setAttribute("data-ref",q.get("ref"));})();
+</script>
+<script async src="https://dharmeshtal85-blip.github.io/playpost/assets/widget.js"></script>
+</body></html>

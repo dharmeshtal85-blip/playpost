@@ -363,3 +363,7 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .claimrow a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:650;color:var(--muted);text-decoration:none}
 .claimrow a:hover{color:var(--lime);border-color:var(--lime)}
 .leveline{color:var(--muted);font-size:14px;margin-top:12px}.leveline b{color:#fff}
+.prose ol{margin:0 0 12px 20px;color:#c8d4e6}.prose h3{font-size:18px;font-weight:750;color:#fff;margin:20px 0 6px}
+.prose input,.prose select,.prose textarea{background:var(--surface);border:1.5px solid var(--line);color:#fff;font:inherit}
+.prose input:focus,.prose select:focus,.prose textarea:focus{border-color:var(--lime);outline:none}
+.fine{font-size:13px;color:var(--faint)}

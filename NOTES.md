@@ -214,3 +214,23 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
   opened (Milepost + Playpost hub ask). Product Hunt: account first (1-week
   wait), launch later; Indie Hackers product page free. Skip SaaSHub/Uneed
   until own domain; no Show HN for Playpost (directories off-topic there).
+
+## Maker promotion kit (2026-12-17 night, Dharmesh: "Log hamari website per promotion karen")
+- /makers/ hub + 10-min checklist; /badge/ upgraded to personalised generator
+  (game picker ?game=slug, dark/light/lime/card, HTML+Markdown+SVG, ref tag);
+  /widget/ embed generator (game card or today's 5, dark/light, JS + iframe
+  /embed/ noindex) backed by assets/widget.js + assets/widget-data.json
+  (regenerated each build, same Pacific drop seed as homepage);
+  /share-kit/ ready posts (4 angles, X/Threads/Bluesky/WhatsApp intents,
+  maker disclosure baked in) + 1200x630 share-card PNG from game's own thumb;
+  /refer/ player + fellow-maker links, honest Abacus ref-<slug> count
+  (once/session, global ?ref handler in page(), pp_ref stored locally and
+  credited in submission issue body); /press-kit/ fact sheet/boilerplate/
+  logos/outreach templates. Fair-play rules on every tool page (own channels,
+  disclosure, no fake votes/plays, no traffic promises).
+- Entry points: footer Makers column, homepage maker feature, every game
+  page "Maker? Promote this listing", submit page next-steps, creators CTA.
+- Privacy (referral counters) + Terms (badge/widget licence) updated 17 Dec.
+- Outreach copy for Dharmesh: maker-outreach.md (permission-based only:
+  submitted/claimed/public-contact makers; thank-you, claim, spotlight).
+- Sitemap 752 pages. Kit code in maker_kit.py (exec'd by build.py).

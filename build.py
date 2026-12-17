@@ -466,6 +466,10 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .claimrow a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:650;color:var(--muted);text-decoration:none}
 .claimrow a:hover{color:var(--lime);border-color:var(--lime)}
 .leveline{color:var(--muted);font-size:14px;margin-top:12px}.leveline b{color:#fff}
+.prose ol{margin:0 0 12px 20px;color:#c8d4e6}.prose h3{font-size:18px;font-weight:750;color:#fff;margin:20px 0 6px}
+.prose input,.prose select,.prose textarea{background:var(--surface);border:1.5px solid var(--line);color:#fff;font:inherit}
+.prose input:focus,.prose select:focus,.prose textarea:focus{border-color:var(--lime);outline:none}
+.fine{font-size:13px;color:var(--faint)}
 """
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
@@ -541,7 +545,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
 <p>Analytics cookies count visitors. <a href="{BASE}/privacy/" style="color:var(--lime)">Privacy</a></p>
@@ -690,6 +694,16 @@ x.fillText(g.category+" · ~"+g.minutes+" min",150,y+102);
 var img=new Image();img.onload=function(){{x.save();rr(824,y+12,176,96,16);x.clip();
 x.drawImage(img,824,y+12,176,96);x.restore();one();}};img.onerror=one;
 img.src="{BASE}/assets/thumbs/"+g.slug+".webp";}});}};
+/* Maker referral: ?ref=<game-slug> counted once per session (Abacus total
+   only, no identity); remembered locally so a later submission can credit
+   the maker who invited them. */
+try{{var ppRef=new URLSearchParams(location.search).get("ref");
+if(ppRef&&/^[a-z0-9][a-z0-9-]{{1,59}}$/.test(ppRef)){{
+try{{localStorage.setItem("pp_ref",ppRef);}}catch(e){{}}
+if(!sessionStorage.getItem("pp_ref_counted")){{
+sessionStorage.setItem("pp_ref_counted","1");
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/ref-"+ppRef).catch(function(){{}});
+if(window.gtag)gtag("event","maker_referral",{{ref:ppRef}});}}}}}}catch(e){{}}
 window.ppCookieSettings=function(){{try{{localStorage.removeItem("pp_consent");}}catch(e){{}}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");}};
 (function(){{var choice=null;try{{choice=localStorage.getItem("pp_consent");}}catch(e){{}}
 var bar=document.getElementById("cookiebar");if(!bar)return;
@@ -948,6 +962,7 @@ body += f"""
 <p>List your game on Playpost for free, forever. It joins the next drop (6 AM or 6 PM Pacific) in front of people who play a puzzle every single morning — no account, no fee, two minutes to submit.</p>
 <a class="btn big" href="{BASE}/submit/">Submit your game — free</a>
 <a class="btn ghost" href="{BASE}/badge/">Get the Listed badge</a>
+<a class="btn ghost" href="{BASE}/makers/">Maker promotion kit</a>
 </div></div>
 """
 games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["category"],
@@ -1233,7 +1248,7 @@ for gi, g in enumerate(GAMES):
 <span class="stars" role="group" aria-label="Rate {esc(g['name'])} from 1 to 5 stars">{''.join(f'<button type="button" data-star-slug="{g["slug"]}" data-star="{v}" aria-label="{v} star{"s" if v > 1 else ""}">☆</button>' for v in range(1, 6))}</span>
 <span class="rate-note" id="rate-note-{g['slug']}">Loading ratings…</span></div>
 {sharebar(f"Today's daily game: {g['name']} — {g['description']}", BASE + '/games/' + g['slug'] + '/')}
-<div class="claimrow"><a href="{BASE}/games/{next_game['slug']}/">Next game: {esc(next_game['name'])} →</a><a href="{_issue}" rel="noopener">Maker? Claim / correct this listing</a><a href="{_report}" rel="noopener">Report a broken link</a></div>
+<div class="claimrow"><a href="{BASE}/games/{next_game['slug']}/">Next game: {esc(next_game['name'])} →</a><a href="{BASE}/makers/?game={g['slug']}">Maker? Promote this listing</a><a href="{_issue}" rel="noopener">Claim / correct this listing</a><a href="{_report}" rel="noopener">Report a broken link</a></div>
 </div></div>
 <div class="facts">
 <div><b>Section</b><span>{esc(g['category'])}</span></div>
@@ -1527,7 +1542,8 @@ b = f"""
 (function(){{
 function val(id){{return document.getElementById(id).value.trim();}}
 function bodyText(){{
-return "Game name: "+val("sf-name")+"\\nPlay link: "+val("sf-url")+"\\nCategory: "+val("sf-cat")+"\\nOne-line description: "+val("sf-desc")+"\\nMinutes to play: "+(val("sf-min")||"")+"\\nPhone-friendly: "+val("sf-phone")+"\\nMaker name: "+(val("sf-maker")||"")+"\\nContact email (optional): "+(val("sf-email")||"")+"\\n\\nI confirm this is my own game (or I have the right to submit it), it is free to play in the browser, and it gives everyone one puzzle a day.";
+var ref="";try{{ref=localStorage.getItem("pp_ref")||"";}}catch(e){{}}
+return "Game name: "+val("sf-name")+"\\nPlay link: "+val("sf-url")+"\\nCategory: "+val("sf-cat")+"\\nOne-line description: "+val("sf-desc")+"\\nMinutes to play: "+(val("sf-min")||"")+"\\nPhone-friendly: "+val("sf-phone")+"\\nMaker name: "+(val("sf-maker")||"")+"\\nContact email (optional): "+(val("sf-email")||"")+(ref?"\\nReferred by (Playpost maker link): "+ref:"")+"\\n\\nI confirm this is my own game (or I have the right to submit it), it is free to play in the browser, and it gives everyone one puzzle a day.";
 }}
 function refreshMail(){{document.getElementById("sf-mailto").href="mailto:?subject="+encodeURIComponent("Playpost game submission: "+(val("sf-name")||"my daily game"))+"&body="+encodeURIComponent(bodyText());}}
 ["sf-name","sf-url","sf-cat","sf-desc","sf-min","sf-phone","sf-maker","sf-email"].forEach(function(id){{document.getElementById(id).addEventListener("input",refreshMail);}});
@@ -1557,7 +1573,7 @@ window.open(issue,"_blank","noopener");
 <li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
 <h2>What happens next</h2>
-<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="{BASE}/creators/">maker page</a>, or removal at any time. After listing, grab the <a href="{BASE}/badge/">"Listed on Playpost" badge</a> for your own site.</p>
+<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="{BASE}/creators/">maker page</a>, or removal at any time. After listing, open the <a href="{BASE}/makers/">maker promotion kit</a> — badge, embed widget, ready-made posts and your referral link, so your own players bring the next ones.</p>
 <h2>Listing tips</h2>
 <ul>
 <li>Send the direct play link, not a landing page with a download wall.</li>
@@ -1601,7 +1617,7 @@ write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
 # ---- privacy, terms, 404 (launch checklist) ----
 b = f"""
 <section class="hero"><h1>Privacy policy</h1>
-<p>Last updated 13 December 2026. The short version: Playpost has no accounts, we do not sell anything about you, and most of what the site remembers never leaves your browser.</p></section>
+<p>Last updated 17 December 2026. The short version: Playpost has no accounts, we do not sell anything about you, and most of what the site remembers never leaves your browser.</p></section>
 <div class="prose">
 <h2>What Playpost is</h2>
 <p>Playpost is a directory of free daily games. The games themselves live on their makers' own websites — when you tap Play, you leave Playpost and that game's own privacy policy applies. Playpost is not affiliated with the games it lists.</p>
@@ -1611,6 +1627,8 @@ b = f"""
 <p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
 <h2>Play, upvote and rating counters</h2>
 <p>When you tap Play, upvote a game or give it a star rating, we increment a public counter for that game using the Abacus counter service. The counter records only totals — all-time plays, plays per day (used for the honest Trending 48h chart), upvotes and ratings. No name, no account, nothing that identifies you.</p>
+<h2>Maker referral links</h2>
+<p>Links shared by game makers may carry a <code>ref</code> tag naming their game. When you arrive through one, we increment a public counter for that game (once per browser session, totals only — the same Abacus service as play counts) and remember the tag in your browser so a later game submission can credit the maker who invited you. It does not identify you.</p>
 <h2>Newsletter</h2>
 <p>The Friday Post sign-up opens your own email app with a pre-written message; nothing is submitted to a server here. If you send that email, we use your address only to send the newsletter, and you can unsubscribe any time.</p>
 <h2>Submissions and contact</h2>
@@ -1626,7 +1644,7 @@ write("privacy/index.html", page("Privacy Policy | Playpost",
       "/privacy/", b, breadcrumbs([("Front page", "/"), ("Privacy policy", "/privacy/")])))
 b = f"""
 <section class="hero"><h1>Terms of use</h1>
-<p>Last updated 11 December 2026. Plain-language terms for using Playpost.</p></section>
+<p>Last updated 17 December 2026. Plain-language terms for using Playpost.</p></section>
 <div class="prose">
 <h2>The directory</h2>
 <p>Playpost lists free daily games and links to them on their makers' own websites. We do not host, copy or control those games, and Playpost is not affiliated with them. All game names, images and trademarks belong to their respective owners; listings use each game's own original image and descriptions written in our own words.</p>
@@ -1634,6 +1652,8 @@ b = f"""
 <p>Playpost is free to use. Please do not scrape the site in a way that burdens it, misrepresent listings as your own, or use the site for anything unlawful. Scores, streaks and availability of listed games are the makers' responsibility.</p>
 <h2>Makers: listings, claims and removal</h2>
 <p>Listing is free. If your game is listed and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a> and we will sort it out quickly. Sponsored placements, when they appear, are always labelled Sponsored.</p>
+<h2>Badges, widgets and maker promotion</h2>
+<p>Listed makers may use the Playpost badge, embed widget, share kit and referral links from the <a href="{BASE}/makers/">maker promotion kit</a> on their own sites and channels while their game is listed. Do not alter them to imply Playpost endorses, owns or guarantees your game, and do not use them for fake reviews, votes, plays or incentivised clicks. We may ask for a badge or widget to be removed if a listing is removed or the tools are misused.</p>
 <h2>No warranty</h2>
 <p>The site is provided "as is". We work to keep links working and descriptions accurate, but we cannot guarantee that every listed game is available, free of charge forever, or suitable for every player. Check each game's own site for its terms.</p>
 <h2>Privacy</h2>
@@ -2256,7 +2276,7 @@ b = f"""
 <div class="prose">
 <h2>Made a daily game?</h2>
 <p>List it on Playpost for free and get your own maker page here, in front of people who play a puzzle every single morning. Already listed and want your page claimed, corrected or removed? Open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a>. See also the <a href="{BASE}/spotlight/">creator spotlight</a>.</p>
-<p><a class="btn" href="{BASE}/submit/">Submit your game — free</a> <a class="btn ghost" href="{BASE}/badge/">Listed on Playpost badge</a></p>
+<p><a class="btn" href="{BASE}/submit/">Submit your game — free</a> <a class="btn ghost" href="{BASE}/makers/">Maker promotion kit</a></p>
 </div>
 """
 ld = [{"@context": "https://schema.org", "@type": "ItemList",
@@ -2414,28 +2434,10 @@ write("bundles/index.html", page("Daily Game Bundles — Curated Puzzle Sets | P
 new_urls.append("/bundles/")
 
 
-# ---- maker badge + developer SEO page ----
-badge_html = f'<a href="{BASE}/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:10px 16px;border-radius:999px;border:2px solid #b6f09c"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost" width="28" height="28" style="border-radius:50%">Listed on Playpost — daily games</a>'
-badge_esc = esc(badge_html)
-b = f"""
-<div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/submit/">Submit</a> / Badge</div>
-<section class="hero"><h1>The "Listed on Playpost" badge</h1>
-<p>Is your daily game listed on Playpost? Put this badge on your site — players who finish your puzzle can find their next one, and new players discover you here.</p></section>
-<div class="prose">
-<h2>Preview</h2>
-<p>{badge_html}</p>
-<h2>Copy this HTML into your site</h2>
-<p><textarea id="badge-code" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">{badge_esc}</textarea></p>
-<p><button class="btn" type="button" onclick="var t=document.getElementById('badge-code');t.select();navigator.clipboard&&navigator.clipboard.writeText(t.value);this.textContent='Copied ✓'">Copy badge code</button></p>
-<p>Want it to link straight to your game's Playpost page instead of the front page? Change the link to <code>{BASE}/games/your-game-slug/</code>. Not listed yet? <a href="{BASE}/submit/">Submit your game — free</a>, then come back for the badge. Claiming or correcting a listing: open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a>.</p>
-</div>
-"""
-ld = [breadcrumbs([("Front page", "/"), ("Submit your game", "/submit/"), ("Listed badge", "/badge/")])]
-write("badge/index.html", page("Listed on Playpost Badge for Game Makers | Playpost",
-      "Get the free Listed on Playpost badge for your daily game site: copy-paste HTML that links your players to more daily games.",
-      "/badge/", b, ld, keywords="listed on playpost badge, daily game badge, game maker badge"))
-new_urls.append("/badge/")
+# ---- maker promotion kit: hub, badge, widget, share kit, referral, press ----
+exec(open(os.path.join(ROOT, "maker_kit.py")).read())
 
+# ---- developer SEO page ----
 faq_dev = [
  ("How do I submit my daily game to Playpost?", "Fill the 2-minute form on the submit page. It opens a prefilled GitHub issue (or an email if you prefer). We check the link by hand and approved games join the next drop at 6 AM or 6 PM Pacific."),
  ("Does it cost anything to list my game?", "No. Listing is free forever. Optional Boost promotion may be offered later as readership grows, always labelled Sponsored and never required."),
@@ -2455,7 +2457,7 @@ b = f"""
 <li>Your own SEO page with category, tags, play time and phone-friendliness, plus a <a href="{BASE}/creators/">maker page</a>.</li>
 <li>Real play counts, upvotes and star ratings — honest numbers from zero, never faked.</li>
 <li>Players keep streaks, favourites and collections here, so a good game becomes part of their morning ritual.</li>
-<li>The free <a href="{BASE}/badge/">Listed on Playpost badge</a> for your own site.</li>
+<li>The free <a href="{BASE}/makers/">maker promotion kit</a> — personalised badge, embed widget, ready-made social posts, referral link and press kit, so your own players bring the next ones.</li>
 </ul>
 <h2>What we accept</h2>
 <p>Free browser games with one puzzle a day, the same for everyone, made by you. Word, geography, trivia, logic, sports, movies, music, fandom — if it resets daily and plays free, it fits. Full rules are on the <a href="{BASE}/submit/">submit page</a>.</p>

@@ -55,3 +55,10 @@ working search / Surprise me / Today's drop countdown / Trending counts.
 Data + builder live in `i18n.py` (exec'd by build.py). Game names/descriptions
 stay English with a localized note — most daily games are in English.
 Per-game-page translation (61 games x 8 languages) is a later phase.
+
+## Maker promotion kit
+`/makers/` hub, personalised `/badge/` generator, `/widget/` embed
+(`assets/widget.js` + generated `assets/widget-data.json`, iframe `/embed/`),
+`/share-kit/` ready posts + share card, `/refer/` referral links with honest
+Abacus `ref-<slug>` counts, `/press-kit/`. Code: `maker_kit.py` (exec'd by
+build.py). Outreach templates: `maker-outreach.md` — permission-based only.
