@@ -149,7 +149,7 @@ h2.section{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff;margin
 .section-note{color:var(--muted);font-size:14.5px;margin:4px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:14px}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
-display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+display:flex;flex-direction:column;transition:border-color .15s,transform .15s;content-visibility:auto;contain-intrinsic-size:auto 300px}
 .card:hover{border-color:var(--lime);transform:translateY(-3px)}
 .thumbwrap{position:relative;display:block}
 .cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
@@ -591,6 +591,7 @@ try{{var vd=JSON.parse(localStorage.getItem("pp_visit_days")||"[]");var tk=ppDay
 if(vd.indexOf(tk)===-1){{vd.push(tk);localStorage.setItem("pp_visit_days",JSON.stringify(vd.slice(-400)));}}}}catch(e){{}}
 window.ppShareSet=function(slugs,name){{var url="{BASE}/collection/?list="+slugs.join(",");
 if(name)url+="&name="+encodeURIComponent(name);
+url+="&utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share";
 var text="My daily games set on Playpost — "+slugs.length+" free puzzles a day:";
 return {{url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
 x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)}};}};
@@ -605,7 +606,8 @@ var defs=[["🌱","First play","Play 1 game",total>=1],["🔥","3-day streak","C
 ["🏅","7-day streak","A full week of daily games",best>=7],["⭐","14-day streak","Two weeks, no misses",best>=14],
 ["🏆","30-day streak","A month of morning puzzles",best>=30],["👑","100-day streak","Daily games royalty",best>=100]];
 return defs.map(function(d){{return {{icon:d[0],label:d[1],hint:d[2],earned:d[3]}};}});}};
-window.ppShareText=function(text,url){{return {{url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
+window.ppShareText=function(text,url){{url+=(url.indexOf("?")===-1?"?":"&")+"utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share";
+return {{url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
 x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)}};}};
 window.ppReminder=function(){{var f=new Intl.DateTimeFormat("en-CA",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}});
 var o={{}};f.formatToParts(new Date()).forEach(function(x){{o[x.type]=x.value;}});
@@ -728,6 +730,7 @@ def input_tag(g):
 
 def sharebar(text, url):
     import urllib.parse as _u
+    url += ("&" if "?" in url else "?") + "utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share"
     t = _u.quote(text); u = _u.quote(url)
     return (f'<div class="sharebar"><a href="https://wa.me/?text={t}%20{u}" rel="noopener">Share on WhatsApp</a>'
             f'<a href="https://twitter.com/intent/tweet?text={t}&url={u}" rel="noopener">Share on X</a>'
@@ -835,7 +838,7 @@ body = f"""
 <button type="button" class="fpill" data-tsort="newest">Newest</button></div>
 <div class="mosaic" id="trending-list">{trend_fallback}</div>
 <h2 class="section">Popular searches</h2>
-<div class="catlinks"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
+<div class="catlinks"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/no-sign-up-daily-games/">No sign-up games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-connections/">Games like Connections</a><a href="{BASE}/games-like-worldle/">Games like Worldle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/two-minute-games/">2-minute games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
 <p class="section-note" id="new-week-note" style="margin-top:0"></p>
 <div class="newstrip" id="new-week-strip"></div></div>
@@ -907,8 +910,15 @@ body = f"""
 """
 for c in CATS:
     games = [g for g in GAMES if g["category"] == c]
-    body += (f'<h2 class="section">{esc(c)}</h2><p class="section-note">{len(games)} daily games</p>'
-             f'<div class="grid">{"".join(card(g) for g in games)}</div>')
+    # Homepage preview only: rendering all 650+ cards made the front page
+    # >1.2 MB of HTML and hurt mobile loading. The full, crawlable lists
+    # remain on /games/ and each category page.
+    preview = sorted(games, key=lambda g: (not g.get("pick"),
+                                           -(int(g.get("added", "0").replace("-", "") or 0))))[:12]
+    body += (f'<div class="section-head"><h2>{esc(c)}</h2>'
+             f'<a href="{BASE}/categories/{slugify(c)}/">View all {len(games)} →</a></div>'
+             f'<p class="section-note">{len(games)} daily games — top picks and newest first</p>'
+             f'<div class="grid">{"".join(card(g) for g in preview)}</div>')
 body += f"""
 <div class="dropmail">
 <span class="cd-pill">● Next drop in <span id="drop-countdown-2">…</span></span>
@@ -1157,12 +1167,22 @@ else loadCounts();
 });
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
+_featured = []
+for _g in picks + newest:
+    if _g["slug"] not in {x["slug"] for x in _featured}:
+        _featured.append(_g)
+    if len(_featured) >= 24:
+        break
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
        "alternateName": ["Playpost Daily Games", "Playpost Game", "Playpost Games",
                          "Play Post", "playpostgame",
                          "Playpost — Every Daily Game. One Stop."],
        "url": BASE + "/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
        "inLanguage": "en",
+       "potentialAction": {"@type": "SearchAction",
+                           "target": {"@type": "EntryPoint",
+                                      "urlTemplate": BASE + "/games/?q={search_term_string}"},
+                           "query-input": "required name=search_term_string"},
        "publisher": {"@type": "Organization", "name": "Playpost",
                      "alternateName": ["Playpost Game", "Play Post"], "url": BASE + "/",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
@@ -1171,10 +1191,10 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
                                 "https://www.threads.com/@sherplay.gamer.free","https://x.com/DharmeshTay87","https://bsky.app/profile/playpostdaily.bsky.social","https://in.pinterest.com/playpostdaily/",
                                 "https://foundplay.io/games/playpost-every-daily-game-one-stop",
                                 "https://github.com/dharmeshtal85-blip/playpost"]}},
-      {"@context": "https://schema.org", "@type": "ItemList", "name": "Daily games on Playpost",
-       "numberOfItems": len(GAMES),
+      {"@context": "https://schema.org", "@type": "ItemList", "name": "Featured daily games on Playpost",
+       "numberOfItems": len(_featured),
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
-                            "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(GAMES)]},
+                            "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(_featured)]},
       {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
@@ -1299,6 +1319,8 @@ document.getElementById(id).addEventListener("change",apply);}});
 document.querySelectorAll("[data-bfilter]").forEach(function(b){{b.addEventListener("click",function(){{
 document.querySelectorAll("[data-bfilter]").forEach(function(x){{x.classList.remove("active");}});
 b.classList.add("active");filter=b.getAttribute("data-bfilter");apply();}});}});
+try{{var q0=new URLSearchParams(location.search).get("q");
+if(q0)document.getElementById("browse-search").value=q0.slice(0,80);}}catch(e){{}}
 apply();}})();</script>
 """
 ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "All daily games on Playpost",
@@ -1735,6 +1757,85 @@ new_urls.append(list_page(
      ("Why only two games?", "Because disclosure is still rare. We would rather keep this list short and true than guess about other makers' tools."),
      ("Can I get my AI-made game listed?", "Yes — submit it free and describe how AI was used. Honest disclosure is the only requirement for this page.")],
     why={g["slug"]: g.get("ai_note", "") for g in ai_games}))
+
+# High-intent SEO collections (2026-12-17 growth push). Curated and
+# original; account/time claims come from catalogue fields, not guesses.
+def _slugs(*slugs):
+    return [BY_SLUG[s] for s in slugs if s in BY_SLUG]
+
+new_urls.append(list_page(
+    "/no-sign-up-daily-games/",
+    "No Sign-Up Daily Games — Free in Your Browser | Playpost",
+    "Daily games you can start free in your browser with no sign-up and no download: Milepost, Clues by Sam, geography, word and logic puzzles.",
+    "No sign-up daily games",
+    ["Some daily games ask for an account before the fun starts. These picks are recorded in the Playpost catalogue as free with no sign-up, so you can open the game and play today's puzzle straight away.",
+     "Playpost itself has no account either. Your favourites, streak and shelf stay in your own browser, and every game below resets with a fresh puzzle each day."],
+    _slugs("milepost", "clues-by-sam", "globle-capitals", "satle", "wherecast",
+           "geonections", "subwaydle", "minute-cryptic", "middle-word-game",
+           "wordiply", "listable", "raddle", "conexo", "jumblie",
+           "daily-akari", "nonodaily"),
+    [("Do these games really need no account?", "They are the picks our catalogue records as free with no sign-up. A game may still offer optional extras or stats on its own site, but you should not need an account to start today's puzzle."),
+     ("Is Playpost itself free without sign-up?", "Yes. Playpost has no accounts and no download; favourites and streaks are stored only in your browser."),
+     ("Where can I find more quick games?", "Try the two-minute and five-minute collections, or browse today's newest daily games from the front page.")]))
+
+new_urls.append(list_page(
+    "/games-like-connections/",
+    "Games Like Connections — Free Daily Grouping Puzzles | Playpost",
+    "Finished Connections? Play free daily grouping and find-the-link games like Conexo, Geonections, Pinpoint, Strands and themed Connections variants.",
+    "Games like Connections",
+    ["Connections turns sixteen words into four hidden groups. When today's board is done, these daily games scratch the same itch: grouping, linking and spotting the category everyone else missed.",
+     "The list mixes close cousins, themed variants for geography, flags, football and Pokémon, and looser find-the-link puzzles. Playpost is not affiliated with The New York Times or Connections."],
+    _slugs("connections", "conexo", "geonections", "flag-connections",
+           "football-connections", "craft-connections", "pokennection",
+           "poconnections", "connections-game", "pinpoint", "strands",
+           "categories", "linkr", "filmlink"),
+    [("What is the closest free game to Connections?", "Start with Conexo for a close grouping format, then try themed boards such as Geonections, Flag Connections and Football Connections."),
+     ("Are these games free?", "The daily puzzle is free in the games listed here. Pinpoint is played with a LinkedIn account; several others start with no sign-up."),
+     ("What if I want a different word game?", "See our games-like-Wordle list for guessing, letter-hunt and grid word puzzles.")]))
+
+new_urls.append(list_page(
+    "/games-like-worldle/",
+    "Games Like Worldle — Daily Country & Map Games | Playpost",
+    "Games like Worldle and Globle: daily country outlines, flags, capitals, borders, satellite views and map guessing, free in your browser.",
+    "Games like Worldle",
+    ["Worldle gives you a country outline and a handful of guesses. These daily geography games change the clue: warmer-or-colder distance, flags, capitals, borders, routes, satellite photos and city skylines.",
+     "Most take three to five minutes and work well on a phone. Start with Globle for the classic distance game, then pick a clue type you have not tried."],
+    _slugs("worldle", "globle", "flagle", "travle", "statele", "tradle",
+           "countryle", "globle-capitals", "satle", "wherecast",
+           "geonections", "subwaydle", "geodle", "maptap",
+           "border-guesser", "coastle"),
+    [("What game is most like Worldle?", "Globle is the closest daily country-guessing ritual, using distance and direction instead of an outline. Flagle, Travle and Globle Capitals change the clue type."),
+     ("Can I play geography daily games on my phone?", "Yes — most picks here are tap-friendly and run in the phone browser with no app to install."),
+     ("Are Worldle alternatives free?", "Yes, the daily puzzle is free in every game on this page.")]))
+
+new_urls.append(list_page(
+    "/linkedin-games-alternatives/",
+    "LinkedIn Games Alternatives — Queens, Tango, Zip & More | Playpost",
+    "Play Queens, Tango, Zip, Pinpoint, Crossclimb and other LinkedIn-style daily puzzles, plus no-sign-up logic and word alternatives.",
+    "LinkedIn Games alternatives",
+    ["LinkedIn turned the coffee break into a daily puzzle league: Queens, Tango, Zip, Pinpoint, Crossclimb, Mini Sudoku, Patches and Wend. The first games below are those official LinkedIn titles as listed on Playpost.",
+     "After them come no-sign-up alternatives in the same spirit — logic grids, category clues, word ladders and cryptic clues — for days when you want another board without another account. Playpost is not affiliated with LinkedIn."],
+    _slugs("queens", "tango", "zip", "pinpoint", "crossclimb",
+           "mini-sudoku", "patches", "wend", "clues-by-sam", "daily-akari",
+           "nonodaily", "shikaku-of-the-day", "minute-cryptic", "wordiply",
+           "jumblie", "conexo"),
+    [("Do I need LinkedIn to play these games?", "The official Queens, Tango, Zip, Pinpoint, Crossclimb, Mini Sudoku, Patches and Wend listings are played with LinkedIn. The alternatives lower down are recorded as free with no sign-up."),
+     ("What is a good Queens alternative?", "Try Daily Akari, NonoDaily or Shikaku of the Day for another short logic grid, and Clues by Sam for deduction."),
+     ("What is a good Pinpoint alternative?", "Conexo and the games-like-Connections list cover category and grouping clues in a daily format.")]))
+
+_two_min = sorted([g for g in GAMES if g["minutes"] <= 2],
+                  key=lambda g: (g["minutes"], g["name"]))
+new_urls.append(list_page(
+    "/collections/two-minute-games/",
+    "2-Minute Daily Games — Quick Puzzles, Free | Playpost",
+    "Daily games that take about two minutes or less: Statele, Framed One Frame, Pinpoint, Minute Cryptic and more. Free, one puzzle a day.",
+    "2-minute daily games",
+    ["Two minutes is enough for a daily ritual. These are the shortest games in the Playpost catalogue — one small puzzle, a quick win or a near miss, and you are done until tomorrow.",
+     "Times are typical completion estimates from each listing, so a hard day can run longer. Need a little more room? The five-minute collection is the next shelf up."],
+    _two_min,
+    [("What is the quickest daily game?", "Framed One Frame, Statele and Pinpoint are among the fastest starts. Your actual time depends on the day's puzzle."),
+     ("Are 2-minute daily games free?", "Yes — every game here lists a free daily puzzle in the browser."),
+     ("Where are longer quick games?", "See Playpost's five-minute daily games collection for a slightly bigger coffee-break set.")]))
 
 # advertise
 reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"

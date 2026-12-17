@@ -174,3 +174,23 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
   original thumbnails only (og/icon from each game's own domain, manifest updated).
 - Future daily drop size raised: 8-10 games per drop (was 3-5), quality first —
   never pad with non-daily/unverified games. Drop time unchanged 06:00 Pacific.
+
+## Growth push (2026-12-17 night, Dharmesh: visitors must keep rising)
+- Homepage performance: category sections now preview top picks/newest 12
+  with View-all links (full lists remain /games/ + category pages); homepage
+  HTML 1.21 MB -> ~0.50 MB, images 697 -> 151, gzip ~131 KB -> ~70 KB.
+  Cards use content-visibility:auto. Homepage ItemList schema trimmed to
+  featured picks/newest; WebSite SearchAction -> /games/?q= (browse search
+  now reads q param).
+- New original SEO landing pages: /no-sign-up-daily-games/ (catalogue
+  records free/no-sign-up only), /games-like-connections/,
+  /games-like-worldle/, /linkedin-games-alternatives/ (official LinkedIn
+  titles labelled, then no-sign-up alternatives, non-affiliation stated),
+  /collections/two-minute-games/ (minutes<=2 only). Linked from homepage
+  Popular searches; all in sitemap (747 pages).
+- Share links (sharebar, ppShareText, ppShareSet) now carry
+  utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share
+  so GA attributes shared/social visits instead of Direct.
+- Promotion coordination sent to Playpost Promotion chat with per-platform
+  UTM pattern (utm_campaign=dec18_growth) and the 5 new page angles.
+  No visitor count promised — legal growth only.

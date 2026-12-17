@@ -46,7 +46,7 @@ h2.section{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff;margin
 .section-note{color:var(--muted);font-size:14.5px;margin:4px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:14px}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
-display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+display:flex;flex-direction:column;transition:border-color .15s,transform .15s;content-visibility:auto;contain-intrinsic-size:auto 300px}
 .card:hover{border-color:var(--lime);transform:translateY(-3px)}
 .thumbwrap{position:relative;display:block}
 .cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
