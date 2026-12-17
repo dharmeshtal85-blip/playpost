@@ -301,6 +301,26 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .mcard .mmeta span:nth-child(2){display:none}
 .grid{grid-template-columns:repeat(3,1fr)}
 }
+.promote{margin:18px 0 4px;border:1px solid var(--line);border-radius:20px;padding:20px;background:linear-gradient(135deg,var(--surface2),var(--surface))}
+.promote-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.promote-head h2{font-size:22px;font-weight:850;color:#fff;letter-spacing:-.5px}
+.promote-head span{color:var(--muted);font-size:13.5px}
+.promote-head a{margin-left:auto;color:var(--lime);font-weight:800;font-size:14px;text-decoration:none}
+.pricegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pricecard{display:block;border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;background:rgba(7,11,20,.45);transition:border-color .15s,transform .15s}
+.pricecard:hover{border-color:var(--lime);transform:translateY(-2px)}
+.pricecard.hot{border:2px solid var(--lime);background:linear-gradient(150deg,#1c2f0d,#101a2e 75%)}
+.pricecard .pname{font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pricecard.hot .pname{color:var(--lime)}
+.pricecard .pprice{font-size:38px;font-weight:850;color:#fff;line-height:1.1;margin-top:6px}
+.pricecard .pplays{color:var(--lime);font-weight:800;font-size:14.5px}
+.pricecard p{color:var(--muted);font-size:13.5px;margin-top:6px}
+@media(max-width:640px){.promote{padding:16px}.promote-head h2{font-size:19px}.promote-head span{display:none}
+.pricegrid{gap:8px}.pricecard{padding:13px 11px;border-radius:14px}.pricecard .pprice{font-size:27px}
+.pricecard p{display:none}.pricecard .pplays{font-size:12.5px}.pricecard .pname{font-size:10.5px}}
+.footsocial{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.footsocial a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted)}
+.footsocial a:hover{color:var(--lime);border-color:var(--lime)}
 .shelf{background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:18px;padding:20px;margin:26px 0}
 .shelf h2{font-size:24px;color:#fff}.shelf .stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .shelf .stat{background:rgba(7,11,20,.55);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}

@@ -404,6 +404,26 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .mcard .mmeta span:nth-child(2){display:none}
 .grid{grid-template-columns:repeat(3,1fr)}
 }
+.promote{margin:18px 0 4px;border:1px solid var(--line);border-radius:20px;padding:20px;background:linear-gradient(135deg,var(--surface2),var(--surface))}
+.promote-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.promote-head h2{font-size:22px;font-weight:850;color:#fff;letter-spacing:-.5px}
+.promote-head span{color:var(--muted);font-size:13.5px}
+.promote-head a{margin-left:auto;color:var(--lime);font-weight:800;font-size:14px;text-decoration:none}
+.pricegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pricecard{display:block;border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none;background:rgba(7,11,20,.45);transition:border-color .15s,transform .15s}
+.pricecard:hover{border-color:var(--lime);transform:translateY(-2px)}
+.pricecard.hot{border:2px solid var(--lime);background:linear-gradient(150deg,#1c2f0d,#101a2e 75%)}
+.pricecard .pname{font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pricecard.hot .pname{color:var(--lime)}
+.pricecard .pprice{font-size:38px;font-weight:850;color:#fff;line-height:1.1;margin-top:6px}
+.pricecard .pplays{color:var(--lime);font-weight:800;font-size:14.5px}
+.pricecard p{color:var(--muted);font-size:13.5px;margin-top:6px}
+@media(max-width:640px){.promote{padding:16px}.promote-head h2{font-size:19px}.promote-head span{display:none}
+.pricegrid{gap:8px}.pricecard{padding:13px 11px;border-radius:14px}.pricecard .pprice{font-size:27px}
+.pricecard p{display:none}.pricecard .pplays{font-size:12.5px}.pricecard .pname{font-size:10.5px}}
+.footsocial{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.footsocial a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted)}
+.footsocial a:hover{color:var(--lime);border-color:var(--lime)}
 .shelf{background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:18px;padding:20px;margin:26px 0}
 .shelf h2{font-size:24px;color:#fff}.shelf .stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .shelf .stat{background:rgba(7,11,20,.55);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}
@@ -515,7 +535,8 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <footer><div class="wrap cols">
 <div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38" loading="lazy">Play<span>post</span></a>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
-<p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p></div>
+<p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
+<div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
@@ -794,6 +815,13 @@ body = f"""
 <a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here</h3><p>The big slot every visitor sees first.</p><span class="price">Launch $39 · 250 plays →</span></a>
 <a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
 </div></div></section>
+<section class="promote" aria-label="Promote your daily game">
+<div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is free. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
+<div class="pricegrid">
+<a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">20 counted plays</span><p>A first taste of Playpost traffic.</p></a>
+<a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">75 counted plays</span><p>Homepage + your section page.</p></a>
+<a class="pricecard hot" href="{BASE}/advertise/"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">250 counted plays</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
+</div></section>
 
 <div class="section-head"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
 <p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
