@@ -120,10 +120,18 @@ nav.main a.cta{color:var(--on-lime);background:var(--lime);font-weight:800}
 .search-icon{background:var(--surface);border:1px solid var(--line);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;flex:0 0 auto}
 .search-icon:hover{border-color:var(--lime);color:var(--lime)}
 .dateline{display:flex;justify-content:space-between;gap:10px;font:11px/1 ui-monospace,Menlo,monospace;color:var(--faint);padding:9px 0 0}
-.hero{padding:34px 0 8px}
-.hero h1{font-size:clamp(34px,5.4vw,64px);font-weight:850;line-height:1.12;letter-spacing:-1px;color:#fff}
+.hero{padding:30px 0 4px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,66px);font-weight:850;line-height:1.04;letter-spacing:-1.5px;color:#fff}
 .hero h1 .lime{color:var(--lime)}
-.hero p{color:var(--muted);max-width:640px;margin:10px 0 0;font-size:16px}
+.hero p{color:var(--muted);max-width:520px;margin:12px 0 0;font-size:16.5px}
+.hero-collage{position:relative;min-height:330px}
+.hero-collage a{position:absolute;display:block;width:62%;border-radius:16px;overflow:hidden;border:2px solid var(--lime);box-shadow:0 18px 44px rgba(0,0,0,.5);transition:transform .18s}
+.hero-collage a:hover{transform:rotate(0) scale(1.03)!important;z-index:5}
+.hero-collage img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
+.hero-collage a:nth-child(1){left:0;top:26px;transform:rotate(-4deg)}
+.hero-collage a:nth-child(2){right:0;top:0;transform:rotate(3deg);z-index:2}
+.hero-collage a:nth-child(3){left:19%;bottom:0;transform:rotate(-1.5deg);z-index:3}
 .searchbar{max-width:620px;margin:20px 0 0;display:flex;gap:8px}
 .searchbar input{flex:1;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;
 padding:15px 22px;font-size:16px;color:#fff;outline:none;min-width:0}
@@ -334,19 +342,21 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .trend img.t-thumb{height:42px}.trend .rank-num{flex-basis:22px;font-size:19px}
 .trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
 
-.sponshow{margin:26px 0 8px}
+.sponshow{margin:30px 0 8px}
 .sponshow-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
-.sponshow-head h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.sponshow-head h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
 .sponshow-head span{color:var(--faint);font-size:13px}
 .sponshow-head a{margin-left:auto;color:var(--lime);font-weight:800;font-size:14px;text-decoration:none}
-.spongrid{display:grid;grid-template-columns:2.15fr 1fr;gap:14px}
-.sponbig{position:relative;display:block;border-radius:22px;overflow:hidden;border:2px solid #3a5216;min-height:430px;text-decoration:none;background:var(--surface)}
-.sponbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.sponbig .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,16,.05) 35%,rgba(4,8,16,.94) 88%)}
-.sponbig .sponbody{position:absolute;left:0;right:0;bottom:0;padding:26px}
-.sponbig h3{font-size:clamp(30px,4vw,46px);line-height:1.05;color:#fff;letter-spacing:-1px}
-.sponbig p{color:#d7e2f2;max-width:620px;margin-top:8px;font-size:16.5px}
-.sponbig .playbig{display:inline-block;margin-top:16px;background:var(--lime);color:var(--on-lime);font-weight:900;padding:14px 30px;border-radius:999px;font-size:17px}
+.spongrid{display:grid;grid-template-columns:2.3fr 1fr;gap:14px;align-items:stretch}
+.sponbig{position:relative;display:grid;grid-template-columns:1.55fr 1fr;border-radius:22px;overflow:hidden;border:1px solid #3a5216;min-height:360px;text-decoration:none;background:var(--surface);box-shadow:0 18px 50px rgba(163,230,53,.08)}
+.sponbig img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}
+.sponbig .shade{display:none}
+.sponbig .sponbody{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:28px}
+.sponbig .sponkicker{font-size:11.5px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.sponbig h3{font-size:clamp(28px,3vw,40px);line-height:1.08;color:#fff;letter-spacing:-1px;margin-top:10px}
+.sponbig p{color:var(--muted);margin-top:10px;font-size:15.5px}
+.sponbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.detailsbtn{display:inline-block;border:1.5px solid var(--line);color:#fff;font-weight:800;padding:12px 24px;border-radius:999px;font-size:15.5px;text-decoration:none}.detailsbtn:hover{border-color:var(--lime);color:var(--lime)}
+.sponbig .playbig{display:inline-block;text-decoration:none;background:var(--lime);color:var(--on-lime);font-weight:900;padding:13px 26px;border-radius:999px;font-size:16px}
 .sponlabel.big{font-size:13px;padding:6px 14px;top:16px;left:16px;background:var(--lime);color:var(--on-lime);font-weight:900}
 .sponside{display:grid;grid-template-rows:1fr 1fr;gap:14px}
 .sponbuy{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:22px;padding:22px;text-decoration:none;overflow:hidden;border:2px dashed #4a6b1f;background:linear-gradient(140deg,#16260a,#101a2e 70%)}
@@ -354,8 +364,46 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .sponbuy h3{font-size:26px;color:#fff;line-height:1.12}
 .sponbuy p{color:var(--muted);margin-top:7px;font-size:14.5px}
 .sponbuy .price{color:var(--lime);font-weight:900;font-size:19px;margin-top:12px}
-@media(max-width:860px){.spongrid{grid-template-columns:1fr}.sponbig{min-height:340px}.sponside{grid-template-rows:none;grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.mosaic{grid-template-columns:repeat(3,1fr)}.sponside{grid-template-columns:1fr}.sponbig{min-height:300px}.sponbig .sponbody{padding:18px}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:18px}.hero-collage{min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hero-collage a{position:static;width:auto;transform:none!important;border-width:1.5px;border-radius:12px}}
+@media(max-width:860px){.spongrid{grid-template-columns:1fr}.sponside{grid-template-rows:none;grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+.wrap{padding:0 14px}
+.dateline{display:none}
+.topbar-in{gap:8px;padding-top:9px;padding-bottom:9px}
+.logo{font-size:19px}.logo img{width:30px;height:30px}
+nav.main{gap:2px}nav.main a{padding:6px 6px;font-size:12.5px}
+nav.main a[href$="/submit/"]{display:none}
+.langsel{max-width:74px;padding:5px 4px;font-size:11.5px}
+.search-icon{width:32px;height:32px}
+.hero{padding:16px 0 2px}
+.statstrip{margin-bottom:12px;padding:6px 12px;font-size:12px;max-width:100%}
+.hero h1{font-size:37px;line-height:1.05}
+.hero p{font-size:14.5px;margin-top:8px}
+.searchbar{margin-top:14px}.searchbar input{padding:12px 18px;font-size:15px}
+.hero-btns{flex-wrap:nowrap;margin-top:10px;gap:8px}
+.hero-btns .btn{flex:1;text-align:center;padding:12px 8px;font-size:14.5px;white-space:nowrap}
+.hero-collage{display:block;position:relative;min-height:215px;margin-top:6px}.hero-collage a{position:absolute;width:60%}.hero-collage a:nth-child(1){left:0;top:22px;transform:rotate(-4deg)!important}.hero-collage a:nth-child(2){right:0;top:0;transform:rotate(3deg)!important}.hero-collage a:nth-child(3){left:20%;bottom:0;transform:rotate(-1.5deg)!important}
+.sponshow{margin:20px 0 4px}
+.sponshow-head{margin-bottom:9px}.sponshow-head span{display:none}
+.sponbig{grid-template-columns:1fr;min-height:0;border-radius:18px}
+.sponbig img{min-height:0;height:185px}
+.sponbig .sponbody{padding:16px 18px 18px}
+.sponbig h3{font-size:27px;margin-top:6px}
+.sponbig p{font-size:14px;margin-top:6px}
+.sponbtns{margin-top:14px}.sponbig .playbig{padding:11px 24px;font-size:15px}.detailsbtn{padding:10px 20px;font-size:14.5px}
+.sponside{grid-template-columns:1fr 1fr;gap:9px}
+.sponbuy{padding:14px;border-radius:16px}
+.sponbuy h3{font-size:16.5px;margin-top:10px}
+.sponbuy p{display:none}
+.sponbuy .price{font-size:14.5px;margin-top:8px}
+.sponlabel.big{font-size:10.5px;padding:4px 10px;top:10px;left:10px}
+.section-head{margin:26px 0 4px}.section-head h2{font-size:20px}
+h2.section{font-size:20px;margin:26px 0 4px}
+.section-note{font-size:13px}
+.mosaic{grid-template-columns:repeat(3,1fr);gap:8px}
+.mcard .mmeta span:nth-child(2){display:none}
+.grid{grid-template-columns:repeat(3,1fr)}
+}
 .shelf{background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:18px;padding:20px;margin:26px 0}
 .shelf h2{font-size:24px;color:#fff}.shelf .stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .shelf .stat{background:rgba(7,11,20,.55);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}
@@ -379,14 +427,16 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .stars button:disabled{cursor:default;opacity:.85}
 .rate-note{color:var(--muted);font-size:14px}
 .newstrip{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
-.newstrip .card{min-width:210px;max-width:210px;scroll-snap-align:start}
+.newstrip .card{min-width:300px;max-width:300px;scroll-snap-align:start}@media(max-width:640px){.newstrip .card{min-width:78vw;max-width:78vw}.newstrip .card p{display:block}}
 .playlist{margin:22px 0;padding:18px;border:1.5px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#101a2e,#12261a)}
 .playlist .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .playlist .check{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
 .playlist .check.done{border-color:var(--lime);color:var(--lime)}
-.statstrip{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 2px}
-.statstrip span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;color:var(--muted)}
-.statstrip b{color:var(--lime)}
+.statstrip{display:inline-flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--muted)}
+.statstrip .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);flex:0 0 auto}
+.statstrip a{color:var(--lime);font-weight:800;text-decoration:none}
+.statstrip b{color:#fff}
+@media(max-width:640px){.statstrip .hide-m{display:none}}
 .browsebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 6px}
 .browsebar input,.browsebar select{background:var(--surface);border:1.5px solid var(--line);color:#fff;border-radius:999px;padding:11px 16px;font:inherit;min-width:0}
 .browsebar input{flex:1 1 220px}.browsebar input:focus,.browsebar select:focus{border-color:var(--lime);outline:none}
@@ -471,8 +521,8 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
-<p>We use Google Analytics cookies to count visitors. In Europe, the UK and Switzerland they stay off until you accept; elsewhere they are on unless you decline. Your favourites, recent plays and upvotes stay in your own browser either way. See our <a href="{BASE}/privacy/" style="color:var(--lime)">privacy policy</a>.</p>
-<div class="row"><button type="button" class="accept" data-consent="granted">Accept analytics</button>
+<p>Analytics cookies count visitors. <a href="{BASE}/privacy/" style="color:var(--lime)">Privacy</a></p>
+<div class="row"><button type="button" class="accept" data-consent="granted">Accept</button>
 <button type="button" data-consent="denied">Decline</button></div></div>
 <script>
 (function(){{var d=new Date();var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
@@ -723,37 +773,43 @@ phone_count = sum(1 for g in GAMES if g.get("input") != "keyboard")
 quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
 <section class="hero">
+<div class="hero-grid"><div>
+<div class="statstrip" aria-label="Playpost catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Next drop 6 AM Pacific →</a></div>
 <h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
-<p>{len(GAMES)} free daily games in one place — word puzzles, geography, rare-answer games, sports grids and more. One puzzle a day, each. No download, no sign-up.</p>
-<div class="statstrip" aria-label="Playpost catalogue facts"><span><b>{len(GAMES)}</b> free daily games</span><span><b>{phone_count}</b> phone-friendly</span><span><b>{quick_count}</b> in 5 minutes or less</span><span><b>{len(CATS)}</b> sections</span><span>New drop <b>daily 6 AM Pacific</b></span></div>
-<div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search daily games… try Wordle, geography, movies" aria-label="Search daily games" autocomplete="off"></div>
-<div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/phone-daily-games/" style="margin-top:0">Browse phone games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install Playpost</button></div>
+<p>One puzzle a day, each. Play in your browser — no download, no sign-up.</p>
+<div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
+<div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/games/" style="margin-top:0">Browse all games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install</button></div>
+</div>
+<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "", eager=True)}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
+</div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
-<div>{sharebar(f"Every daily game in one place — {len(GAMES)} free daily games, no download:", BASE + "/")}</div>
 </section>
 <section class="sponshow" aria-label="Sponsored games">
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
 <div class="spongrid">
-<a class="sponbig" href="{ours["url"]}" rel="noopener" data-play="milepost">
-{thumb_img(ours, "", eager=True)}<span class="shade"></span><span class="sponlabel big">Sponsored — our game</span>
-<span class="sponbody"><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])} {esc(ours["how"])}</p><span class="playbig">▶ Play today's Milepost</span></span></a>
+<div class="sponbig">
+<a href="{ours["url"]}" rel="noopener" data-play="milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True)}</a><span class="sponlabel big">Sponsored</span>
+<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener" data-play="milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
 <div class="sponside">
-<a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here — homepage takeover</h3><p>The big slot every visitor sees first. Counted plays only, honest numbers.</p><span class="price">Launch $39 · 250 plays →</span></a>
-<a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your daily game</h3><p>Sponsored spots on the homepage and your section page, until your plays are delivered.</p><span class="price">From $5 · 20 plays →</span></a>
+<a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here</h3><p>The big slot every visitor sees first.</p><span class="price">Launch $39 · 250 plays →</span></a>
+<a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
 </div></div></section>
 
-<div class="section-head"><h2>❤️ Most loved right now</h2><a href="{BASE}/best-daily-games/">Full chart →</a></div>
-<p class="section-note" style="margin-top:0">The games readers actually play and upvote, ranked by real Playpost counts — plays plus upvotes, updated live. New games that people love climb here on their own. Counts are young and honest; no fake numbers. “Trending 48h” uses real plays from today and yesterday (Pacific) — counting started 17 Dec 2026, so it fills up as people play. <a href="{BASE}/trending/" style="color:var(--lime)">See the trending chart →</a></p>
-<div class="filterrow" id="trend-filter">
-<button type="button" class="fpill active" data-tfilter="all">All games</button>
-<button type="button" class="fpill" data-tfilter="phone">📱 Phone-friendly</button></div>
-<div class="filterrow" id="trend-sort" style="margin-top:-6px">
+<div class="section-head"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
+<p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
+<div class="filterrow" id="trend-sort">
 <button type="button" class="fpill active" data-tsort="loved">Most loved</button>
 <button type="button" class="fpill" data-tsort="recent">🔥 Trending 48h</button>
 <button type="button" class="fpill" data-tsort="plays">Most played</button>
 <button type="button" class="fpill" data-tsort="upvotes">Most upvoted</button>
 <button type="button" class="fpill" data-tsort="newest">Newest</button></div>
 <div class="mosaic" id="trending-list">{trend_fallback}</div>
+<h2 class="section">Popular searches</h2>
+<div class="catlinks"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
+<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
+<p class="section-note" id="new-week-note" style="margin-top:0"></p>
+<div class="newstrip" id="new-week-strip"></div></div>
+
 <div id="jumpback" hidden><h2 class="section">Welcome back — jump back in</h2>
 <p class="section-note">Games you played from Playpost recently.</p>
 <div class="grid" id="jumpback-grid"></div></div>
@@ -788,9 +844,6 @@ body = f"""
 </div>
 <p style="color:var(--faint);font-size:13px;margin-top:10px">The reminder is a calendar file: a 15-minute event every day at 6 AM Pacific, when the new drop lands. Shelf data never leaves this browser.</p>
 </section>
-<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
-<p class="section-note" id="new-week-note" style="margin-top:0"></p>
-<div class="newstrip" id="new-week-strip"></div></div>
 <section class="playlist" id="playlist" aria-label="Play 3 quick games">
 <h2>⚡ Play 3 quick games</h2>
 <p style="color:var(--muted)">No time to browse? We pick three five-minute daily games for today — play them, tick them off, done. About ten minutes, start to finish.</p>
@@ -813,8 +866,6 @@ body = f"""
 <div class="sharebar" id="drop-share"></div>
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
 <div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
-<h2 class="section">Popular searches</h2>
-<div class="catlinks"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <h2 class="section">Editor's picks</h2>
 <p class="section-note">The daily games we would hand to a friend first.</p>
 <div class="grid">{''.join(card(g) for g in picks)}</div>
@@ -867,7 +918,8 @@ games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["cat
 body += """
 <script>
 var PP_GAMES=__GAMES_JSON__;
-(function(){
+window.ppFavs=window.ppFavs||function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
+document.addEventListener("DOMContentLoaded",function(){
 function pacificParts(d){var f=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
 var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
@@ -985,7 +1037,7 @@ var fresh=PP_GAMES.filter(function(g){return g.added&&g.added>=cutKey&&g.added<=
 if(!fresh.length)return;
 document.getElementById("new-week").hidden=false;
 document.getElementById("new-week-note").textContent=
-fresh.length+" new daily game"+(fresh.length>1?"s":"")+" joined Playpost in the last 7 days — fresh puzzles, same morning ritual.";
+fresh.length+" new games this week.";
 document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(cardHtml).join("");
 ppMarkFavs();})();
 // Play 3 quick games playlist: 3 five-minute games, saved for today.
@@ -1071,7 +1123,7 @@ renderTrend();});});}
 var tl=document.getElementById("trending-list");
 if(tl&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();loadCounts();}});},{rootMargin:"300px"});io.observe(tl);}
 else loadCounts();
-})();
+});
 </script>
 """.replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
