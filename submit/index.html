@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Submit Your Daily Game — Free Listing | Playpost</title>
-<meta name="description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
+<meta name="description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Free forever.">
 <meta name="keywords" content="submit your daily game, list my game free, submit game directory, daily game submission">
 <link rel="canonical" href="https://dharmeshtal85-blip.github.io/playpost/submit/">
 <link rel="alternate" hreflang="en" href="https://dharmeshtal85-blip.github.io/playpost/submit/"><link rel="alternate" hreflang="x-default" href="https://dharmeshtal85-blip.github.io/playpost/submit/">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Playpost">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Submit Your Daily Game — Free Listing | Playpost">
-<meta property="og:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
+<meta property="og:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Free forever.">
 <meta property="og:url" content="https://dharmeshtal85-blip.github.io/playpost/submit/">
 <meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Playpost — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Submit Your Daily Game — Free Listing | Playpost">
-<meta name="twitter:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.">
+<meta name="twitter:description" content="Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Free forever.">
 <meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
 <link rel="apple-touch-icon" href="https://dharmeshtal85-blip.github.io/playpost/apple-touch-icon.png">
 <link rel="manifest" href="https://dharmeshtal85-blip.github.io/playpost/manifest.json">
@@ -51,7 +51,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <main class="wrap">
 
 <section class="hero"><h1>Submit your daily game — free</h1>
-<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next daily drop at 6 AM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
+<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next drop at 6 AM or 6 PM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
 <div class="prose">
 <h2>Submit in two minutes</h2>
 <form id="submit-form" novalidate style="display:grid;gap:12px;max-width:640px">
@@ -97,7 +97,7 @@ window.open(issue,"_blank","noopener");
 <li><b>Free daily game:</b> one puzzle a day (or a daily set), the same for every player, free in the browser, no download.</li>
 <li><b>Your own game,</b> or one you have the right to submit.</li>
 <li><b>Original thumbnail:</b> we fetch your game's own original image from your site (share image / logo / icon) — we never draw a fake one. Make sure your site has a good og:image.</li>
-<li><b>Next daily drop:</b> approved games are listed in the next drop at 6 AM Pacific, with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
+<li><b>Next daily drop:</b> approved games are listed in the next drop (6 AM or 6 PM Pacific), with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
 <li><b>Free forever:</b> listing never costs anything. Optional Boost promotion may come later as readership grows — always labelled Sponsored, never required.</li>
 <li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
@@ -193,8 +193,8 @@ var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Playpost//Daily Drop//EN","B
 "BEGIN:DAYLIGHT","TZOFFSETFROM:-0800","TZOFFSETTO:-0700","TZNAME:PDT","DTSTART:19700308T020000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU","END:DAYLIGHT",
 "BEGIN:STANDARD","TZOFFSETFROM:-0700","TZOFFSETTO:-0800","TZNAME:PST","DTSTART:19701101T020000","RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU","END:STANDARD","END:VTIMEZONE",
 "BEGIN:VEVENT","UID:playpost-daily-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T060000",
-"DTEND;TZID=America/Los_Angeles:"+ds+"T061500","RRULE:FREQ=DAILY","SUMMARY:Playpost — today's daily games are in",
-"DESCRIPTION:Fresh daily puzzles on Playpost: https://dharmeshtal85-blip.github.io/playpost/today/","URL:https://dharmeshtal85-blip.github.io/playpost/today/","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
+"DTEND;TZID=America/Los_Angeles:"+ds+"T061500","RRULE:FREQ=DAILY","SUMMARY:Playpost — morning drop is in",
+"DESCRIPTION:Fresh daily puzzles on Playpost: https://dharmeshtal85-blip.github.io/playpost/today/","URL:https://dharmeshtal85-blip.github.io/playpost/today/","END:VEVENT","BEGIN:VEVENT","UID:playpost-evening-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T180000","DTEND;TZID=America/Los_Angeles:"+ds+"T181500","RRULE:FREQ=DAILY","SUMMARY:Playpost — evening drop is in","DESCRIPTION:20 fresh daily games on Playpost: https://dharmeshtal85-blip.github.io/playpost/today/","URL:https://dharmeshtal85-blip.github.io/playpost/today/","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
 var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));
 a.download="playpost-daily-drop.ics";document.body.appendChild(a);a.click();a.remove();};
 window.ppFavs=function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};

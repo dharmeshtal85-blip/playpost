@@ -615,8 +615,8 @@ var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Playpost//Daily Drop//EN","B
 "BEGIN:DAYLIGHT","TZOFFSETFROM:-0800","TZOFFSETTO:-0700","TZNAME:PDT","DTSTART:19700308T020000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU","END:DAYLIGHT",
 "BEGIN:STANDARD","TZOFFSETFROM:-0700","TZOFFSETTO:-0800","TZNAME:PST","DTSTART:19701101T020000","RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU","END:STANDARD","END:VTIMEZONE",
 "BEGIN:VEVENT","UID:playpost-daily-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T060000",
-"DTEND;TZID=America/Los_Angeles:"+ds+"T061500","RRULE:FREQ=DAILY","SUMMARY:Playpost — today's daily games are in",
-"DESCRIPTION:Fresh daily puzzles on Playpost: {BASE}/today/","URL:{BASE}/today/","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
+"DTEND;TZID=America/Los_Angeles:"+ds+"T061500","RRULE:FREQ=DAILY","SUMMARY:Playpost — morning drop is in",
+"DESCRIPTION:Fresh daily puzzles on Playpost: {BASE}/today/","URL:{BASE}/today/","END:VEVENT","BEGIN:VEVENT","UID:playpost-evening-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T180000","DTEND;TZID=America/Los_Angeles:"+ds+"T181500","RRULE:FREQ=DAILY","SUMMARY:Playpost — evening drop is in","DESCRIPTION:20 fresh daily games on Playpost: {BASE}/today/","URL:{BASE}/today/","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
 var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{{type:"text/calendar"}}));
 a.download="playpost-daily-drop.ics";document.body.appendChild(a);a.click();a.remove();}};
 window.ppFavs=function(){{try{{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}}catch(e){{return[];}}}};
@@ -769,13 +769,13 @@ faq = [
     ("Do I need an account?", "Not for Playpost — there is nothing to sign up for here. A handful of listed games (the LinkedIn and some New York Times ones) ask for their own free account on their site."),
     ("How do I get my daily game listed?", "Listing is free. Head to the submit page and send us your game's link, a one-line description and its category. If it is a real daily game that plays free in the browser, it goes in."),
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
-    ("What time do daily games reset?", "Most daily games reset at midnight in the game's home timezone. New York Times games reset at midnight US Eastern, LinkedIn games follow your local midnight, and many indie games use midnight UTC or US Eastern. Playpost itself adds new listings daily at 6 AM Pacific — that is the Today's Drop time, separate from each game's own puzzle reset."),
+    ("What time do daily games reset?", "Most daily games reset at midnight in the game's home timezone. New York Times games reset at midnight US Eastern, LinkedIn games follow your local midnight, and many indie games use midnight UTC or US Eastern. Playpost itself adds new listings twice a day, at 6 AM and 6 PM Pacific — those are the drop times, separate from each game's own puzzle reset."),
     ("Are daily games free?", "Yes — the daily puzzle is free in every game listed on Playpost, with no download. A few games sell optional extras such as archives or hints on their own sites, and each Playpost listing says what is free."),
     ("What are the best daily word games?", "Start with Wordle for the classic five-letter guess, Connections for grouping words, Strands for a themed letter hunt, and Squaredle for finding every word in a grid. Our games-like-Wordle list compares eight of the best daily word games, all free."),
     ("What free games are like Wordle?", "Connections, Strands, Squaredle, Waffle, Octordle, Semantle, Contexto and Squardle are all free daily word games in the Wordle spirit. Each gives one new puzzle a day in your browser — see the full games-like-Wordle list on Playpost."),
     ("What daily games can I play on my phone?", "Tap-friendly games like Queens, Connections, Globle and Milepost play beautifully on a phone browser with no app to install. Our phone daily games collection lists the best thumb-friendly picks."),
     ("What daily games work on a Chromebook?", "Keyboard-friendly browser games such as Wordle, Queens, Nerdle, Globle and Squaredle run well on Chromebooks with nothing to install. See our Chromebook daily games collection for school-safe picks."),
-    ("How does Today's Drop work?", "Every day at 6 AM Pacific, Playpost drops a fresh set of five picks on the homepage — the same five for every visitor that day — and adds newly listed games to the catalogue. The countdown on the homepage shows exactly when the next drop lands."),
+    ("How does Today's Drop work?", "Twice a day, at 6 AM and 6 PM Pacific, Playpost drops new listings, and every morning a fresh set of five picks on the homepage — the same five for every visitor that day — and adds newly listed games to the catalogue. The countdown on the homepage shows exactly when the next drop lands."),
     ("How long does a daily game take?", "Most daily games take two to five minutes. That is the charm of the format: one puzzle with your coffee, compare scores with friends, and you are done until tomorrow."),
 ]
 def mcard(g, rank=None, big=False, sponsored=False, t=None):
@@ -797,7 +797,7 @@ quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
 <section class="hero">
 <div class="hero-grid"><div>
-<div class="statstrip" aria-label="Playpost catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Next drop 6 AM Pacific →</a></div>
+<div class="statstrip" aria-label="Playpost catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Drops 6 AM & 6 PM Pacific →</a></div>
 <h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
 <p>One puzzle a day, each. Play in your browser — no download, no sign-up.</p>
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
@@ -872,7 +872,7 @@ body = f"""
 <a class="btn ghost" style="margin-top:0" href="{BASE}/collection/">Make a shareable collection</a>
 <a class="btn ghost" style="margin-top:0" href="{BASE}/today/">Daily games today →</a>
 </div>
-<p style="color:var(--faint);font-size:13px;margin-top:10px">The reminder is a calendar file: a 15-minute event every day at 6 AM Pacific, when the new drop lands. Shelf data never leaves this browser.</p>
+<p style="color:var(--faint);font-size:13px;margin-top:10px">The reminder is a calendar file: 15-minute events every day at 6 AM and 6 PM Pacific, when the new drops land. Shelf data never leaves this browser.</p>
 </section>
 <section class="playlist" id="playlist" aria-label="Play 3 quick games">
 <h2>⚡ Play 3 quick games</h2>
@@ -891,7 +891,7 @@ body = f"""
 <p class="section-note">Find games by flavour, not just section — Wordle-like, grid puzzles, Pokémon, five-minute fixes.</p>
 <div class="tagcloud">{''.join(f'<a href="{BASE}/tags/{t}/">#{esc(tag_label(t))} <small>{len(tag_games(t))}</small></a>' for t in sorted(TAGS, key=lambda t: -len(tag_games(t)))[:14])}</div>
 <h2 class="section">Today's drop</h2>
-<div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New games drop daily at 6 AM Pacific<span id="next-drop-when"></span> — every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>. Five picks for today:</span> <button type="button" class="fpill" onclick="ppReminder()">⏰ Remind me</button></div><span class="countdown" id="drop-countdown" style="margin-left:auto">…</span></div>
+<div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New games drop twice a day, 6 AM & 6 PM Pacific<span id="next-drop-when"></span> — every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>. Five picks for today:</span> <button type="button" class="fpill" onclick="ppReminder()">⏰ Remind me</button></div><span class="countdown" id="drop-countdown" style="margin-left:auto">…</span></div>
 <div class="grid" id="drop-grid"></div>
 <div class="sharebar" id="drop-share"></div>
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
@@ -935,7 +935,7 @@ body += f"""
 <p class="section-note" style="margin-top:14px">More answers on reset times, free games and phone picks: <a href="{BASE}/faq/" style="color:var(--lime)">read the full daily games FAQ</a>.</p>
 <div class="feature"><div>
 <h2>Made a daily game? Submit it — free 🎮</h2>
-<p>List your game on Playpost for free, forever. It joins the next daily drop (6 AM Pacific) in front of people who play a puzzle every single morning — no account, no fee, two minutes to submit.</p>
+<p>List your game on Playpost for free, forever. It joins the next drop (6 AM or 6 PM Pacific) in front of people who play a puzzle every single morning — no account, no fee, two minutes to submit.</p>
 <a class="btn big" href="{BASE}/submit/">Submit your game — free</a>
 <a class="btn ghost" href="{BASE}/badge/">Get the Listed badge</a>
 </div></div>
@@ -1039,7 +1039,7 @@ var sh2=ppShareText(streakText,"__BASE__/today/");
 document.getElementById("shelf-share").innerHTML='<a href="'+sh2.wa+'" rel="noopener">Share my streak on WhatsApp</a>'+
 '<a href="'+sh2.x+'" rel="noopener">Share on X</a>'+
 '<button type="button" data-copy="'+streakText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy streak</button>';
-var dropText="Today's 5 free daily games on Playpost:\\n"+drop.map(function(g){return "▶ "+g.name;}).join("\\n")+"\\nNew drop every day at 6 AM Pacific:";
+var dropText="Today's 5 free daily games on Playpost:\\n"+drop.map(function(g){return "▶ "+g.name;}).join("\\n")+"\\nNew drops twice a day, 6 AM & 6 PM Pacific:";
 var sh3=ppShareText(dropText,"__BASE__/today/");
 document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
 '<a href="'+sh3.x+'" rel="noopener">Share on X</a>'+
@@ -1050,6 +1050,7 @@ function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
 var next=Date.UTC(+p.year,+p.month-1,+p.day,6,0,0);
+if(ptNow>=next)next=Date.UTC(+p.year,+p.month-1,+p.day,18,0,0);
 if(ptNow>=next)next+=864e5;
 var diff=(next-offset)-now.getTime();
 var h=Math.floor(diff/36e5),m=Math.floor(diff%36e5/6e4),sec=Math.floor(diff%6e4/1e3);
@@ -1178,7 +1179,7 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
 write("index.html", page(f"Playpost Game — {len(GAMES)} Free Daily Games to Play Today",
-      f"Play {len(GAMES)} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop daily at 6 AM Pacific.",
+      f"Play {len(GAMES)} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop twice a day, 6 AM & 6 PM Pacific.",
       "/", body, ld))
 
 # ---- game pages ----
@@ -1467,7 +1468,7 @@ b = f"""
 </div>
 <div class="feature"><div>
 <h2>Browse the full edition</h2>
-<p>Playpost lists {len(GAMES)} free daily games, with new games dropping daily at 6 AM Pacific.</p>
+<p>Playpost lists {len(GAMES)} free daily games, with new games dropping twice a day, 6 AM & 6 PM Pacific.</p>
 <a class="btn" href="{BASE}/">Browse all daily games</a>
 </div></div>
 """
@@ -1483,7 +1484,7 @@ write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Pla
 cat_options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in CATS)
 b = f"""
 <section class="hero"><h1>Submit your daily game — free</h1>
-<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next daily drop at 6 AM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
+<p>Listing on Playpost is <b>free forever</b>. Fill this in, tap submit, and your game joins the <b>next drop at 6 AM or 6 PM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
 <div class="prose">
 <h2>Submit in two minutes</h2>
 <form id="submit-form" novalidate style="display:grid;gap:12px;max-width:640px">
@@ -1529,7 +1530,7 @@ window.open(issue,"_blank","noopener");
 <li><b>Free daily game:</b> one puzzle a day (or a daily set), the same for every player, free in the browser, no download.</li>
 <li><b>Your own game,</b> or one you have the right to submit.</li>
 <li><b>Original thumbnail:</b> we fetch your game's own original image from your site (share image / logo / icon) — we never draw a fake one. Make sure your site has a good og:image.</li>
-<li><b>Next daily drop:</b> approved games are listed in the next drop at 6 AM Pacific, with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
+<li><b>Next daily drop:</b> approved games are listed in the next drop (6 AM or 6 PM Pacific), with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
 <li><b>Free forever:</b> listing never costs anything. Optional Boost promotion may come later as readership grows — always labelled Sponsored, never required.</li>
 <li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
@@ -1544,7 +1545,7 @@ window.open(issue,"_blank","noopener");
 </div>
 """
 write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playpost",
-      "Submit your daily game to Playpost free: fill the 2-minute form, join the next 6 AM Pacific drop, get your own page, maker page and badge. Free forever.",
+      "Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Free forever.",
       "/submit/", b, keywords="submit your daily game, list my game free, submit game directory, daily game submission"))
 
 b = f"""
@@ -1649,7 +1650,7 @@ def list_page(path, title, desc, h1, intro, games, faq_items, why=None):
 <h2 class="section">Questions, answered</h2>
 <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq_items)}</div>
 <div class="feature"><div><h2>Want the full edition?</h2>
-<p>Playpost lists {len(GAMES)} free daily games. New games drop daily at 6 AM Pacific.</p>
+<p>Playpost lists {len(GAMES)} free daily games. New games drop twice a day, 6 AM & 6 PM Pacific.</p>
 <a class="btn" href="{BASE}/">Browse all daily games</a></div></div>
 """
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1,
@@ -1676,7 +1677,7 @@ new_urls.append(list_page(
     five,
     [("What is the quickest daily game?", "Framed One Frame and Pinpoint take about a minute or two. Wordle, Queens and Globle are the classic three-minute trio."),
      ("Are five-minute games free?", "Yes — every game in this collection plays free in your browser with no download."),
-     ("When do new puzzles arrive?", "Each game resets once a day on its own schedule, and Playpost's own drop of new listings lands daily at 6 AM Pacific.")]))
+     ("When do new puzzles arrive?", "Each game resets once a day on its own schedule, and Playpost's own drops of new listings land twice a day, at 6 AM and 6 PM Pacific.")]))
 
 winter_slugs = ["boreen", "strands", "waffle", "tango", "queens", "milepost",
                 "framed", "metazooa", "spelling-bee", "globle"]
@@ -1906,7 +1907,7 @@ for d, anchor, heading, note, games in DIARY:
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Drop Diary</div>
 <section class="hero"><h1>The Drop Diary</h1>
-<p>Every Playpost drop, logged by date. New games land daily at 6 AM Pacific — this page is the record, newest first. Follow it by <a href="{BASE}/diary/feed.xml" style="color:var(--lime)">RSS</a> and never miss a drop.</p></section>
+<p>Every Playpost drop, logged by date. New games land twice a day, 6 AM & 6 PM Pacific — this page is the record, newest first. Follow it by <a href="{BASE}/diary/feed.xml" style="color:var(--lime)">RSS</a> and never miss a drop.</p></section>
 <div class="catlinks"><a href="{BASE}/tags/">Browse by tag</a><a href="{BASE}/games/">All daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 {entries_html}
 <div class="feature"><div>
@@ -1923,7 +1924,7 @@ ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Drop Diar
                     for d, anchor, heading, note, games in DIARY]},
       breadcrumbs([("Front page", "/"), ("Drop Diary", "/diary/")])]
 write("diary/index.html", page("Drop Diary — New Daily Games by Date | Playpost",
-      "The Playpost Drop Diary: every daily drop of new free daily games, logged by date, newest first. New games land daily at 6 AM Pacific.",
+      "The Playpost Drop Diary: every daily drop of new free daily games, logged by date, newest first. New games land twice a day, 6 AM & 6 PM Pacific.",
       "/diary/", b, ld))
 new_urls.append("/diary/")
 
@@ -1956,12 +1957,12 @@ for d, anchor, heading, note, games in DIARY:
 write("diary/feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       '<rss version="2.0"><channel><title>The Drop Diary — Playpost</title>'
       f"<link>{BASE}/diary/</link><description>Every Playpost drop of new daily games, by date. "
-      "New games land daily at 6 AM Pacific.</description>"
+      "New games land twice a day, 6 AM & 6 PM Pacific.</description>"
       f"{diary_items}</channel></rss>")
 write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       '<rss version="2.0"><channel><title>The Friday Post — Playpost</title>'
       f"<link>{BASE}/</link><description>The week's best daily games, every Friday. "
-      "New games drop daily at 6 AM Pacific.</description>"
+      "New games drop twice a day, 6 AM & 6 PM Pacific.</description>"
       f"{items}</channel></rss>")
 
 # ---- growth batch: shareable collections, /today/, creator pages ----
@@ -2041,9 +2042,9 @@ new_urls.append("/collection/")
 # with the same seed as the homepage so both always agree.
 today_faq = [
     ("What daily games can I play today?",
-     "Today's Drop above is five free daily games picked for today, the same five for every visitor, refreshed daily at 6 AM Pacific. Beyond the drop, every game on Playpost has a fresh puzzle today — Wordle, Connections, Queens, Globle, Krillion and dozens more, all free in your browser."),
+     "Today's Drop above is five free daily games picked for today, the same five for every visitor, refreshed daily at 6 AM Pacific, with a second drop of new listings at 6 PM Pacific. Beyond the drop, every game on Playpost has a fresh puzzle today — Wordle, Connections, Queens, Globle, Krillion and dozens more, all free in your browser."),
     ("When do today's daily games reset?",
-     "Playpost's drop lands at 6 AM Pacific every day. Each listed game also resets its own puzzle on its own schedule, usually midnight in its home timezone, so a fresh puzzle is waiting every morning wherever you live."),
+     "Playpost drops new listings twice a day, at 6 AM and 6 PM Pacific. Each listed game also resets its own puzzle on its own schedule, usually midnight in its home timezone, so a fresh puzzle is waiting every morning wherever you live."),
     ("Are today's daily games free?",
      "Yes. Every game listed on Playpost is free to play in your browser with no download. A few offer optional paid extras on their own sites, and each listing says what is free."),
     ("How long do today's puzzles take?",
@@ -2053,7 +2054,7 @@ b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Daily games today</div>
 <section class="hero"><h1>Daily games today</h1>
 <p><b style="color:#fff" id="today-date">Today</b> — five free daily games picked for today, the same five for everyone, plus the most loved puzzles on Playpost right now. One puzzle a day, each. No download, no sign-up.</p></section>
-<div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New picks and new listings land daily at 6 AM Pacific. Every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>.</span></div><span class="countdown" id="today-countdown" style="margin-left:auto">…</span></div>
+<div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New listings land twice a day, 6 AM & 6 PM Pacific; new picks every morning. Every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>.</span></div><span class="countdown" id="today-countdown" style="margin-left:auto">…</span></div>
 <h2 class="section">Today's five</h2>
 <p class="section-note" id="today-progress">Play them from here and they tick off on your shelf.</p>
 <div class="grid" id="today-grid"></div>
@@ -2069,7 +2070,7 @@ b = f"""
 <div class="cattiles">{''.join(f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}<span class="catlabel">{esc(c)}<small>{sum(1 for g in GAMES if g["category"] == c)} daily games</small></span></a>' for c in CATS)}</div>
 <div class="prose">
 <h2>Your daily games, every day</h2>
-<p>A daily game gives everyone the same puzzle once a day, then resets. That single rule makes a two-minute puzzle into a ritual you can share: compare scores, keep a streak, argue about the answer. Playpost collects {len(GAMES)} of them — word puzzles, geography, rare-answer games, sports grids, movies, music and fandom guessing — and drops five fresh picks here every morning at 6 AM Pacific.</p>
+<p>A daily game gives everyone the same puzzle once a day, then resets. That single rule makes a two-minute puzzle into a ritual you can share: compare scores, keep a streak, argue about the answer. Playpost collects {len(GAMES)} of them — word puzzles, geography, rare-answer games, sports grids, movies, music and fandom guessing — and drops five fresh picks here every morning at 6 AM Pacific, plus a second drop of new listings at 6 PM Pacific.</p>
 <p>Finished today's five? Browse <a href="{BASE}/best-daily-games/">the best daily games</a>, find <a href="{BASE}/games-like-wordle/">games like Wordle</a> or <a href="{BASE}/games-like-krillion/">rare-answer games like Krillion</a>, explore by <a href="{BASE}/tags/">tag</a>, or let <a href="{BASE}/">Surprise me</a> choose. Heart the games you love and they wait on your shelf tomorrow.</p>
 </div>
 <h2 class="section">Questions, answered</h2>
@@ -2096,7 +2097,7 @@ var done=drop.filter(function(g){{return played.indexOf(g.slug)>-1;}}).length;
 if(done)document.getElementById("today-progress").textContent=
 done===drop.length?"All five played today — see you tomorrow 🎉":done+" of today's five played. Keep going.";
 var grid=drop.map(function(g){{return (played.indexOf(g.slug)>-1?"🟩":"⬜")+" "+g.name;}}).join("\\n");
-var dropText="Today's 5 free daily games on Playpost ("+done+"/"+drop.length+" played):\\n"+grid+"\\nNew drop every day at 6 AM Pacific:";
+var dropText="Today's 5 free daily games on Playpost ("+done+"/"+drop.length+" played):\\n"+grid+"\\nNew drops twice a day, 6 AM & 6 PM Pacific:";
 var sh=ppShareText(dropText,"{BASE}/today/");
 document.getElementById("today-share").innerHTML='<a href="'+sh.wa+'" rel="noopener">Share today\\'s 5 on WhatsApp</a>'+
 '<a href="'+sh.x+'" rel="noopener">Share on X</a>'+
@@ -2107,6 +2108,7 @@ function tick(){{var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
 var next=Date.UTC(+p.year,+p.month-1,+p.day,6,0,0);
+if(ptNow>=next)next=Date.UTC(+p.year,+p.month-1,+p.day,18,0,0);
 if(ptNow>=next)next+=864e5;
 var diff=(next-offset)-now.getTime();
 var h=Math.floor(diff/36e5),m=Math.floor(diff%36e5/6e4),sec=Math.floor(diff%6e4/1e3);
@@ -2126,7 +2128,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList",
                       for q, a in today_faq]},
       breadcrumbs([("Front page", "/"), ("Daily games today", "/today/")])]
 write("today/index.html", page("Daily Games Today — Free Daily Puzzles | Playpost",
-      "Daily games today: five free daily puzzles picked for today, refreshed at 6 AM Pacific, plus the most loved daily games right now. No download, no sign-up.",
+      "Daily games today: five free daily puzzles picked for today, refreshed at 6 AM Pacific with a second drop at 6 PM Pacific, plus the most loved daily games right now. No download, no sign-up.",
       "/today/", b, ld,
       keywords="daily games today, free daily games, daily puzzle games, wordle today, daily games"))
 new_urls.append("/today/")
@@ -2334,7 +2336,7 @@ write("badge/index.html", page("Listed on Playpost Badge for Game Makers | Playp
 new_urls.append("/badge/")
 
 faq_dev = [
- ("How do I submit my daily game to Playpost?", "Fill the 2-minute form on the submit page. It opens a prefilled GitHub issue (or an email if you prefer). We check the link by hand and approved games join the next daily drop at 6 AM Pacific."),
+ ("How do I submit my daily game to Playpost?", "Fill the 2-minute form on the submit page. It opens a prefilled GitHub issue (or an email if you prefer). We check the link by hand and approved games join the next drop at 6 AM or 6 PM Pacific."),
  ("Does it cost anything to list my game?", "No. Listing is free forever. Optional Boost promotion may be offered later as readership grows, always labelled Sponsored and never required."),
  ("What kind of games does Playpost list?", "Free browser games with one puzzle a day (or a daily set), the same for every player: word games, geography, trivia, logic, sports grids, movies, music and more."),
  ("What thumbnail will my game get?", "Your game's own original image, fetched from your site (og:image, logo or icon). We never draw or invent thumbnails, so a good share image on your site helps."),
@@ -2348,7 +2350,7 @@ b = f"""
 <div class="prose">
 <h2>Why list on Playpost</h2>
 <ul>
-<li><b>{len(GAMES)} daily games already listed</b> across {len(CATS)} sections and 9 languages, with a new drop every day at 6 AM Pacific.</li>
+<li><b>{len(GAMES)} daily games already listed</b> across {len(CATS)} sections and 9 languages, with new drops twice a day, 6 AM & 6 PM Pacific.</li>
 <li>Your own SEO page with category, tags, play time and phone-friendliness, plus a <a href="{BASE}/creators/">maker page</a>.</li>
 <li>Real play counts, upvotes and star ratings — honest numbers from zero, never faked.</li>
 <li>Players keep streaks, favourites and collections here, so a good game becomes part of their morning ritual.</li>
@@ -2366,7 +2368,7 @@ ld = [{"@context": "https://schema.org", "@type": "FAQPage",
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_dev]},
       breadcrumbs([("Front page", "/"), ("Submit your daily game", "/submit-your-daily-game/")])]
 write("submit-your-daily-game/index.html", page("Submit Your Daily Game — Free Listing for Developers | Playpost",
-      "Developers: submit your daily game to Playpost free and reach morning puzzle players. Next 6 AM Pacific drop, own page, maker page and badge.",
+      "Developers: submit your daily game to Playpost free and reach morning puzzle players. Next drop (6 AM or 6 PM Pacific), own page, maker page and badge.",
       "/submit-your-daily-game/", b, ld,
       keywords="submit your daily game, submit game free, list my daily game, game directory submission, get players for my game"))
 new_urls.append("/submit-your-daily-game/")

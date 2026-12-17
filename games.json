@@ -12238,5 +12238,389 @@
    "five-minute",
    "phone-friendly"
   ]
+ },
+ {
+  "name": "Nekazu",
+  "slug": "nekazu",
+  "url": "https://nekazu.com/",
+  "category": "Logic",
+  "description": "A Sudoku-meets-Minesweeper number grid where every digit counts its own neighbours, new board daily.",
+  "how": "Fill the 6x6 grid with 0-3 so each number touches exactly that many identical numbers, diagonals included.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "PaintSwirl",
+  "slug": "paintswirl",
+  "url": "https://paintswirl.com/",
+  "category": "Trivia and guessing",
+  "description": "Match three target paint colours a day by mixing five real pigments.",
+  "how": "Pour red, yellow, blue, white and black paint into the tin, swirl, and get scored out of 100 per colour.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "PuckClue",
+  "slug": "puckclue",
+  "url": "https://puckclue.com/",
+  "category": "Sports",
+  "description": "Three daily NHL puzzles: Mystery Player, Career Path and Draft Day.",
+  "how": "Guess the NHL player from clues, his team stops, and his draft details, six tries each.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Ascendle",
+  "slug": "ascendle",
+  "url": "https://ascendlegame.com/",
+  "category": "Word",
+  "description": "Five five-letter word puzzles in one scored daily run.",
+  "how": "Solve five Wordle-style levels in sequence, with guess targets tightening as you climb.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Perfect 10",
+  "slug": "perfect-10",
+  "url": "https://perfect10game.com/",
+  "category": "Trivia and guessing",
+  "description": "A top-10 list game staged on a pixel balance beam, fresh list daily.",
+  "how": "Name all 10 ranked answers to the day's list before three wrong guesses wobble you off.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Moonward",
+  "slug": "moonward",
+  "url": "https://moonward.fun/",
+  "category": "Trivia and guessing",
+  "description": "Guess real survey percentages to fly a rocket to the Moon, eight questions a day.",
+  "how": "Answer with a percentage and a confidence call; closer guesses fly further.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Kabloom",
+  "slug": "kabloom",
+  "url": "https://kabloom.io/",
+  "category": "Trivia and guessing",
+  "description": "Daily trivia around a waking volcano: seven themed questions, 25 seconds each.",
+  "how": "Answer each question in time, never reusing an answer across the set.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Eraly",
+  "slug": "eraly",
+  "url": "https://eraly.net/",
+  "category": "Trivia and guessing",
+  "description": "A daily time-travel history game across five eras.",
+  "how": "Guess the year of seven historical moments, one timed guess each; closer years travel further.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Nonogram",
+  "slug": "nonogram",
+  "url": "https://browsergame.io/nonogram",
+  "category": "Logic",
+  "description": "A no-guess picture logic puzzle that grows through the week.",
+  "how": "Fill cells from row and column number clues to reveal the hidden picture.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Crab Dig",
+  "slug": "crab-dig",
+  "url": "https://browsergame.io/crabdig",
+  "category": "Logic",
+  "description": "Minesweeper on a beach, every daily board clearable by reasoning alone.",
+  "how": "Dig safe sand using number clues and mark hidden crabs with shells; dig a crab and the game ends.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Mirror Beam",
+  "slug": "mirror-beam",
+  "url": "https://dreamforge.ai/daily/glint/",
+  "category": "Logic",
+  "description": "Place mirrors to bounce a hidden sunbeam through every crystal, new puzzle daily.",
+  "how": "Position mirrors, press Shine to reveal the beam, and light all crystals within six shots.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Meowdoku",
+  "slug": "meowdoku",
+  "url": "https://meowdoku.gg/",
+  "category": "Logic",
+  "description": "Cat-placement logic puzzle with one shared 7x7 board a day.",
+  "how": "Seat one cat in every row, column and coloured region so no two cats touch.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Gossipdle",
+  "slug": "gossipdle",
+  "url": "https://www.gossipdle.com/",
+  "category": "Logic",
+  "description": "Daily gossip-themed deduction grid of 20 characters, difficulty rising through the week.",
+  "how": "Mark each character guilty or innocent only when clues prove it; each correct call reveals a new clue.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cluewright",
+  "slug": "cluewright",
+  "url": "https://cluewright.com/",
+  "category": "Logic",
+  "description": "Nine daily pencil puzzles (Sudoku, Bridges, Star Battle, word games) at six levels, no guessing needed.",
+  "how": "Pick a game and level; hints point to the next deduction without giving the answer.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "word-hunt",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Puzzlers",
+  "slug": "daily-puzzlers",
+  "url": "https://dailypuzzlers.com/",
+  "category": "Logic",
+  "description": "Six fresh puzzles daily: Crowns, Sudoku, Minesweeper, Nonogram, Word Search and Solitaire.",
+  "how": "Play today's board in any of the six games to keep your streak.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "word-hunt",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ninefold",
+  "slug": "ninefold",
+  "url": "https://playninefold.com/",
+  "category": "Word",
+  "description": "Nine letters, one hidden nine-letter word, three daily levels.",
+  "how": "Build words of 4+ letters using the centre tile and find the word that uses all nine.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Pair Down",
+  "slug": "pair-down",
+  "url": "https://pairdown.com/",
+  "category": "Word",
+  "description": "Daily word-subtraction puzzle from crossword constructors Jeff Chen and Jim Horne, Easy and Hard modes.",
+  "how": "Remove hidden letters from each word so a real word remains; the removed letters spell the secret phrase.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "bridj",
+  "slug": "bridj",
+  "url": "https://bridj.link/",
+  "category": "Word",
+  "description": "Connect two words with a bridge of your own words; a new pair every day.",
+  "how": "Type intermediate words that link the start word to the target word.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Wriddler",
+  "slug": "wriddler",
+  "url": "https://wriddler.com/",
+  "category": "Word",
+  "description": "Daily word-memory challenge with themed 3x3 grids and speed scoring.",
+  "how": "Memorise the nine-word grid in seconds, then rebuild it from the word pool in three tries.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Daily Word Search",
+  "slug": "daily-word-search",
+  "url": "https://splashscreen.games/game/daily-word-search",
+  "category": "Word",
+  "description": "Themed daily word search with a 30-day archive.",
+  "how": "Find eight themed words hidden in the day's 10x10 letter grid.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
  }
 ]
