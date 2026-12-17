@@ -1926,10 +1926,14 @@
   "slug": "ace-attorneydle",
   "name": "Ace Attorneydle",
   "page": "https://aceattorneydle.fr",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4498
+  "source": "https://aceattorneydle.fr/resources/img/AceAttorneydleLogo.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://aceattorneydle.fr/resources/img/AceAttorneydleLogo.png",
+  "bytes": 18960,
+  "kind": "logo/header img",
+  "orig_w": 3264,
+  "orig_h": 1135
  },
  {
   "slug": "aita-guesser",
@@ -2019,10 +2023,14 @@
   "slug": "curdle",
   "name": "Curdle",
   "page": "https://gumbo.systems/curdle/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2122
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "bytes": 6788,
+  "kind": "favicon-svg data-uri (emoji, og cheese.jpg 404)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "ballot-blocks",
@@ -2076,10 +2084,14 @@
   "slug": "coindle",
   "name": "Coindle",
   "page": "https://muhashi.com/coindle/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2424
+  "source": "https://coindle.muhashi.com/coin.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://coindle.muhashi.com/coin.svg",
+  "bytes": 7124,
+  "kind": "favicon-svg",
+  "orig_w": 36,
+  "orig_h": 36
  },
  {
   "slug": "chemdle",
@@ -2205,10 +2217,14 @@
   "slug": "chessle",
   "name": "Chessle",
   "page": "https://jackli.gg/chessle",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2604
+  "source": "https://jackli.gg/chessle/common/img/example.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://jackli.gg/chessle/common/img/example.png",
+  "bytes": 6080,
+  "kind": "game example img (JS bundle)",
+  "orig_w": 668,
+  "orig_h": 90
  },
  {
   "slug": "colorguesser",
@@ -2238,10 +2254,14 @@
   "slug": "daily-rinds",
   "name": "Daily Rinds",
   "page": "https://dailyrinds.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3240
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "bytes": 6788,
+  "kind": "favicon-svg data-uri (emoji, og-image.png 404)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "border-guesser",
@@ -2295,10 +2315,14 @@
   "slug": "bopmatch",
   "name": "BopMatch",
   "page": "https://bopmatch.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2988
+  "source": "https://bopmatch.com/assets/logo.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://bopmatch.com/assets/logo.svg",
+  "bytes": 8188,
+  "kind": "logo (JS bundle)",
+  "orig_w": 201,
+  "orig_h": 52
  },
  {
   "slug": "collagedle",
@@ -2400,10 +2424,14 @@
   "slug": "minigolfle",
   "name": "Minigolfle",
   "page": "https://minigolfle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2988
+  "source": "https://minigolfle.com/m.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://minigolfle.com/m.svg",
+  "bytes": 2000,
+  "kind": "favicon-svg",
+  "orig_w": 40,
+  "orig_h": 40
  },
  {
   "slug": "echo-chess",
@@ -2421,10 +2449,14 @@
   "slug": "crayondle",
   "name": "Crayondle",
   "page": "https://crayondle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3166
+  "source": "https://crayondle.com/og-image.png",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://crayondle.com/og-image.png",
+  "bytes": 10466,
+  "kind": "og:image (common path, unlinked)",
+  "orig_w": 1200,
+  "orig_h": 630
  },
  {
   "slug": "centroid",
@@ -2646,10 +2678,14 @@
   "slug": "cutle",
   "name": "Cutle",
   "page": "https://pfiffel.com/cutle/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 1852
+  "source": "https://pfiffel.com/cutle/tutorial.gif",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pfiffel.com/cutle/tutorial.gif",
+  "bytes": 7356,
+  "kind": "tutorial gif frame",
+  "orig_w": 261,
+  "orig_h": 260
  },
  {
   "slug": "chartle",
@@ -2844,10 +2880,14 @@
   "slug": "electle",
   "name": "Electle",
   "page": "https://electle.fun",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2206
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>",
+  "bytes": 5032,
+  "kind": "favicon-svg data-uri (emoji)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "ripple",
@@ -2865,10 +2905,14 @@
   "slug": "calcle",
   "name": "Calcle",
   "page": "https://calclegame.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2034
+  "source": "https://calclegame.com/favicon.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://calclegame.com/favicon.png",
+  "bytes": 5538,
+  "kind": "favicon (only original image on domain)",
+  "orig_w": 32,
+  "orig_h": 32
  },
  {
   "slug": "animdle",
@@ -3138,10 +3182,14 @@
   "slug": "daily-orbs",
   "name": "Daily Orbs",
   "page": "https://dailyorbs.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3112
+  "source": "https://dailyorbs.com/icons/icon-512.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://dailyorbs.com/icons/icon-512.png",
+  "bytes": 7070,
+  "kind": "manifest-icon 512",
+  "orig_w": 512,
+  "orig_h": 512
  },
  {
   "slug": "fortnitedle",
@@ -3159,10 +3207,14 @@
   "slug": "coastle",
   "name": "Coastle",
   "page": "https://pkyu.github.io/coastle/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2594
+  "source": "https://pkyu.github.io/coastle/assets/coastle_logo.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pkyu.github.io/coastle/assets/coastle_logo.png",
+  "bytes": 5772,
+  "kind": "logo/header img",
+  "orig_w": 1753,
+  "orig_h": 483
  },
  {
   "slug": "antiwordle",
@@ -3252,10 +3304,14 @@
   "slug": "circle-moon-puzzles",
   "name": "Circle Moon Puzzles",
   "page": "https://circle9puzzle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4820
+  "source": "https://circle9puzzle.com/images/icon-moon-shell.svg?v=414",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://circle9puzzle.com/images/icon-moon-shell.svg?v=414",
+  "bytes": 6944,
+  "kind": "logo/header img",
+  "orig_w": 200,
+  "orig_h": 200
  },
  {
   "slug": "cartoonguessr",
@@ -3381,10 +3437,14 @@
   "slug": "wantedle",
   "name": "Wantedle",
   "page": "https://wantedle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3134
+  "source": "https://wantedle.com/wantedle.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://wantedle.com/wantedle.svg",
+  "bytes": 4678,
+  "kind": "favicon-svg",
+  "orig_w": 200,
+  "orig_h": 200
  },
  {
   "slug": "matle",
@@ -3471,10 +3531,14 @@
   "slug": "petguessr",
   "name": "PetGuessr",
   "page": "https://petguessr.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3194
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>",
+  "bytes": 7294,
+  "kind": "favicon-svg data-uri (emoji)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "poopguessr",
@@ -3600,10 +3664,14 @@
   "slug": "cracked-sudoku",
   "name": "Cracked Sudoku",
   "page": "https://danielchasehooper.com/projects/cracked-sudoku/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4524
+  "source": "https://danielchasehooper.com/images/cracked-sudoku.png",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://danielchasehooper.com/images/cracked-sudoku.png",
+  "bytes": 30780,
+  "kind": "og:image (scheme-less in HTML)",
+  "orig_w": 1200,
+  "orig_h": 1200
  },
  {
   "slug": "cinema-circuit",
@@ -4137,10 +4205,14 @@
   "slug": "faustdle",
   "name": "Faustdle",
   "page": "https://faustdle.com/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2672
+  "source": "https://faustdle.com/assets/Faustdle-3-4-2025-CPzVYcvm.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://faustdle.com/assets/Faustdle-3-4-2025-CPzVYcvm.png",
+  "bytes": 11624,
+  "kind": "logo/header img",
+  "orig_w": 1024,
+  "orig_h": 383
  },
  {
   "slug": "heardle-1990-s",
@@ -4851,10 +4923,14 @@
   "slug": "mowkoban",
   "name": "Mowkoban",
   "page": "https://mowkoban.com/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3302
+  "source": "https://mowkoban.com/icon.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://mowkoban.com/icon.svg",
+  "bytes": 1538,
+  "kind": "manifest-icon svg",
+  "orig_w": 64,
+  "orig_h": 64
  },
  {
   "slug": "statpad-game",
@@ -4884,10 +4960,14 @@
   "slug": "isaacle",
   "name": "Isaacle",
   "page": "https://isaacle.net",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2408
+  "source": "https://isaacle.net/_next/static/media/backgroundImg.d0ea9b5e.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://isaacle.net/_next/static/media/backgroundImg.d0ea9b5e.png",
+  "bytes": 10084,
+  "kind": "background img (HTML preload)",
+  "orig_w": 2912,
+  "orig_h": 1850
  },
  {
   "slug": "morsle-decipher-wiki",
@@ -5265,10 +5345,14 @@
   "slug": "breadle",
   "name": "Breadle",
   "page": "https://breadle.us/Breadle_Home/Breadle_Classic/breadle-classic.html",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2562
+  "source": "https://breadle.us/assets/breadle-mug-cutout.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://breadle.us/assets/breadle-mug-cutout.png",
+  "bytes": 15244,
+  "kind": "homepage game img (logo files 404)",
+  "orig_w": 227,
+  "orig_h": 199
  },
  {
   "slug": "3doku",
@@ -5490,19 +5574,27 @@
   "slug": "jingle-rs",
   "name": "Jingle.rs",
   "page": "https://jingle.rs",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2618
+  "source": "https://jingle.rs/assets/background.jpg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://jingle.rs/assets/background.jpg",
+  "bytes": 5556,
+  "kind": "background img (JS bundle)",
+  "orig_w": 2085,
+  "orig_h": 1272
  },
  {
   "slug": "poemdle",
   "name": "Poemdle",
   "page": "https://poemdle.org",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2664
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>",
+  "bytes": 4878,
+  "kind": "favicon-svg data-uri (emoji)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "poconnections",
@@ -5868,19 +5960,27 @@
   "slug": "maplewordle",
   "name": "MapleWordle",
   "page": "https://www.maplewordle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3858
+  "source": "https://www.maplewordle.com/logo.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.maplewordle.com/logo.png",
+  "bytes": 5688,
+  "kind": "logo (JS bundle)",
+  "orig_w": 768,
+  "orig_h": 768
  },
  {
   "slug": "power-scadle",
   "name": "Power Scadle",
   "page": "https://powerscadle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3942
+  "source": "https://powerscadle.com/images/icon.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://powerscadle.com/images/icon.svg",
+  "bytes": 3370,
+  "kind": "og:image svg",
+  "orig_w": 32,
+  "orig_h": 32
  },
  {
   "slug": "cluewords",
@@ -5994,10 +6094,14 @@
   "slug": "perceptle",
   "name": "Perceptle",
   "page": "https://perceptle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2908
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>",
+  "bytes": 6844,
+  "kind": "favicon-svg data-uri (emoji)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "mathdle",
@@ -6087,10 +6191,14 @@
   "slug": "landmarkd",
   "name": "Landmarkd",
   "page": "https://www.landmarkdgame.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3150
+  "source": "https://www.landmarkdgame.com/assets/favicon-45n0wTcR.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.landmarkdgame.com/assets/favicon-45n0wTcR.svg",
+  "bytes": 5064,
+  "kind": "favicon-svg (og is wikimedia, excluded)",
+  "orig_w": 32,
+  "orig_h": 32
  },
  {
   "slug": "wherio",
@@ -6180,10 +6288,14 @@
   "slug": "spongedle",
   "name": "Spongedle",
   "page": "https://spongedle.onrender.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3370
+  "source": "https://spongedle.onrender.com/static/images/logo/logo.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://spongedle.onrender.com/static/images/logo/logo.svg",
+  "bytes": 8222,
+  "kind": "logo/header img",
+  "orig_w": 553,
+  "orig_h": 165
  },
  {
   "slug": "puzzmo-flipart",
@@ -6342,10 +6454,14 @@
   "slug": "the-daily-burgle",
   "name": "The Daily Burgle",
   "page": "https://www.thedailyburgle.app",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4210
+  "source": "https://www.thedailyburgle.app/burgle-icon.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.thedailyburgle.app/burgle-icon.svg",
+  "bytes": 7702,
+  "kind": "manifest-icon svg",
+  "orig_w": 511,
+  "orig_h": 511
  },
  {
   "slug": "rotaboxes",
@@ -6471,10 +6587,14 @@
   "slug": "timingle",
   "name": "Timingle",
   "page": "https://timingle.danielbrandao.dev",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2510
+  "source": "https://timingle.danielbrandao.dev/time.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://timingle.danielbrandao.dev/time.svg",
+  "bytes": 5622,
+  "kind": "favicon-svg",
+  "orig_w": 120,
+  "orig_h": 120
  },
  {
   "slug": "netflix-starstruck",
@@ -6588,10 +6708,14 @@
   "slug": "minesweepdle",
   "name": "Minesweepdle",
   "page": "https://www.minesweepdle.com/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4094
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💣</text></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💣</text></svg>",
+  "bytes": 6054,
+  "kind": "favicon-svg data-uri (emoji, og-image.png 404)",
+  "orig_w": 100,
+  "orig_h": 100
  },
  {
   "slug": "movie-to-movie",
@@ -6657,10 +6781,14 @@
   "slug": "pokerating",
   "name": "Pokerating",
   "page": "https://pokerating.com/puzzle",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3348
+  "source": "https://pokerating.com/static/images/PokemonArt/unown-question.png",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://pokerating.com/static/images/PokemonArt/unown-question.png",
+  "bytes": 5856,
+  "kind": "game art img (base href /static/)",
+  "orig_w": 397,
+  "orig_h": 800
  },
  {
   "slug": "talldle",
@@ -6702,10 +6830,14 @@
   "slug": "originle",
   "name": "Originle",
   "page": "https://originle.io",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2560
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='23' fill='none' stroke='#262a2b' stroke-width='9'/><circle cx='48' cy='14' r='9' fill='#ef873a'/></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='23' fill='none' stroke='#262a2b' stroke-width='9'/><circle cx='48' cy='14' r='9' fill='#ef873a'/></svg>",
+  "bytes": 7672,
+  "kind": "favicon-svg data-uri",
+  "orig_w": 64,
+  "orig_h": 64
  },
  {
   "slug": "real-bird-fake-bird",
@@ -6795,10 +6927,14 @@
   "slug": "the-daily-baffle",
   "name": "The Daily Baffle",
   "page": "https://dailybaffle.com",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3930
+  "source": "https://dailybaffle.com/favicon2.51c986ec.ico",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://dailybaffle.com/favicon2.51c986ec.ico",
+  "bytes": 4846,
+  "kind": "favicon ico",
+  "orig_w": 48,
+  "orig_h": 48
  },
  {
   "slug": "crossherd",
@@ -6981,10 +7117,14 @@
   "slug": "blueberry",
   "name": "Blueberry",
   "page": "https://circle9puzzle.com/blueberry",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2980
+  "source": "https://circle9puzzle.com/blueberry/icon.svg?v=414",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://circle9puzzle.com/blueberry/icon.svg?v=414",
+  "bytes": 3874,
+  "kind": "favicon-svg",
+  "orig_w": 32,
+  "orig_h": 32
  },
  {
   "slug": "showdle",
@@ -7062,10 +7202,14 @@
   "slug": "animeguess-moe",
   "name": "AnimeGuess.moe",
   "page": "https://www.animeguess.moe/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 4704
+  "source": "https://www.animeguess.moe/A_Favi.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.animeguess.moe/A_Favi.svg",
+  "bytes": 6546,
+  "kind": "favicon-svg",
+  "orig_w": 266,
+  "orig_h": 289
  },
  {
   "slug": "satpin",
@@ -7203,10 +7347,14 @@
   "slug": "shikakle",
   "name": "Shikakle",
   "page": "https://www.shikakle.com/",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 2754
+  "source": "https://www.shikakle.com/favicon.svg",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "https://www.shikakle.com/favicon.svg",
+  "bytes": 3040,
+  "kind": "apple-touch-icon svg",
+  "orig_w": 64,
+  "orig_h": 64
  },
  {
   "slug": "albumdle",
@@ -7320,10 +7468,14 @@
   "slug": "cross-totals",
   "name": "Cross Totals",
   "page": "https://dailyishgames.com/games/cross-totals",
-  "source": null,
-  "status": "name-only",
-  "reason": "no usable original image",
-  "bytes": 3532
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><rect x='3' y='9' width='58' height='52' rx='13' fill='#ffb382'/><path d='M3 23v-3A11 11 0 0 1 14 9h36a11 11 0 0 1 11 11v3z' fill='#3a3052'/><path d='M19 6v9m26-9v9' fill='none' stroke='#ffb382' stroke-width='5' stroke-linecap='round'/><path d='M13 44q9-13 19-4t19-5' fill='none' stroke='#332842' stroke-width='6' stroke-linecap='round'/></svg>",
+  "status": "original",
+  "reason": null,
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><rect x='3' y='9' width='58' height='52' rx='13' fill='#ffb382'/><path d='M3 23v-3A11 11 0 0 1 14 9h36a11 11 0 0 1 11 11v3z' fill='#3a3052'/><path d='M19 6v9m26-9v9' fill='none' stroke='#ffb382' stroke-width='5' stroke-linecap='round'/><path d='M13 44q9-13 19-4t19-5' fill='none' stroke='#332842' stroke-width='6' stroke-linecap='round'/></svg>",
+  "bytes": 6524,
+  "kind": "favicon-svg data-uri (site icon)",
+  "orig_w": 64,
+  "orig_h": 64
  },
  {
   "slug": "music-timeliner",

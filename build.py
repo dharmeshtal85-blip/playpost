@@ -107,7 +107,7 @@ CSS = """
 body{background:radial-gradient(900px 420px at 50% -80px,#14264a 0,var(--bg) 60%);color:var(--text);
 font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 14px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 18px}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(7,11,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .topbar-in{display:flex;align-items:center;gap:16px;padding-top:11px;padding-bottom:11px}
 .logo{display:inline-flex;align-items:center;gap:9px;font:800 23px/1 inherit;letter-spacing:-.5px;text-decoration:none;color:#fff;white-space:nowrap}
@@ -120,8 +120,8 @@ nav.main a.cta{color:var(--on-lime);background:var(--lime);font-weight:800}
 .search-icon{background:var(--surface);border:1px solid var(--line);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;flex:0 0 auto}
 .search-icon:hover{border-color:var(--lime);color:var(--lime)}
 .dateline{display:flex;justify-content:space-between;gap:10px;font:11px/1 ui-monospace,Menlo,monospace;color:var(--faint);padding:9px 0 0}
-.hero{padding:26px 0 6px}
-.hero h1{font-size:clamp(27px,5vw,44px);font-weight:850;line-height:1.12;letter-spacing:-1px;color:#fff}
+.hero{padding:34px 0 8px}
+.hero h1{font-size:clamp(34px,5.4vw,64px);font-weight:850;line-height:1.12;letter-spacing:-1px;color:#fff}
 .hero h1 .lime{color:var(--lime)}
 .hero p{color:var(--muted);max-width:640px;margin:10px 0 0;font-size:16px}
 .searchbar{max-width:620px;margin:20px 0 0;display:flex;gap:8px}
@@ -139,7 +139,7 @@ h2.section{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff;margin
 .section-head h2{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff}
 .section-head a{color:var(--lime);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 .section-note{color:var(--muted);font-size:14.5px;margin:4px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:14px}
 .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
 display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--lime);transform:translateY(-3px)}
@@ -225,7 +225,7 @@ font-weight:800;font-size:15.5px;cursor:pointer}
 padding:7px 15px;font:650 13.5px inherit;cursor:pointer}
 .fpill:hover{color:#fff;border-color:var(--lime)}
 .fpill.active{background:#fff;color:#0b1220;border-color:#fff;font-weight:800}
-.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mosaic{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .mcard{position:relative;min-width:0}
 .mcard.big{grid-column:span 2;grid-row:span 2}
 .mcard .mthumb{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
@@ -333,6 +333,29 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .trend img.t-thumb,.trend .t-thumbwrap{flex-basis:64px;width:64px}
 .trend img.t-thumb{height:42px}.trend .rank-num{flex-basis:22px;font-size:19px}
 .trend .t-desc{display:none}.trend .plays{display:none}.upvote{min-width:52px;padding:7px 8px}}
+
+.sponshow{margin:26px 0 8px}
+.sponshow-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sponshow-head h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.sponshow-head span{color:var(--faint);font-size:13px}
+.sponshow-head a{margin-left:auto;color:var(--lime);font-weight:800;font-size:14px;text-decoration:none}
+.spongrid{display:grid;grid-template-columns:2.15fr 1fr;gap:14px}
+.sponbig{position:relative;display:block;border-radius:22px;overflow:hidden;border:2px solid #3a5216;min-height:430px;text-decoration:none;background:var(--surface)}
+.sponbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sponbig .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,16,.05) 35%,rgba(4,8,16,.94) 88%)}
+.sponbig .sponbody{position:absolute;left:0;right:0;bottom:0;padding:26px}
+.sponbig h3{font-size:clamp(30px,4vw,46px);line-height:1.05;color:#fff;letter-spacing:-1px}
+.sponbig p{color:#d7e2f2;max-width:620px;margin-top:8px;font-size:16.5px}
+.sponbig .playbig{display:inline-block;margin-top:16px;background:var(--lime);color:var(--on-lime);font-weight:900;padding:14px 30px;border-radius:999px;font-size:17px}
+.sponlabel.big{font-size:13px;padding:6px 14px;top:16px;left:16px;background:var(--lime);color:var(--on-lime);font-weight:900}
+.sponside{display:grid;grid-template-rows:1fr 1fr;gap:14px}
+.sponbuy{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:22px;padding:22px;text-decoration:none;overflow:hidden;border:2px dashed #4a6b1f;background:linear-gradient(140deg,#16260a,#101a2e 70%)}
+.sponbuy.alt{background:linear-gradient(140deg,#2a1230,#101a2e 70%);border-color:#5b3a6e}
+.sponbuy h3{font-size:26px;color:#fff;line-height:1.12}
+.sponbuy p{color:var(--muted);margin-top:7px;font-size:14.5px}
+.sponbuy .price{color:var(--lime);font-weight:900;font-size:19px;margin-top:12px}
+@media(max-width:860px){.spongrid{grid-template-columns:1fr}.sponbig{min-height:340px}.sponside{grid-template-rows:none;grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.mosaic{grid-template-columns:repeat(3,1fr)}.sponside{grid-template-columns:1fr}.sponbig{min-height:300px}.sponbig .sponbody{padding:18px}.grid{grid-template-columns:repeat(3,1fr)}}
 .shelf{background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:18px;padding:20px;margin:26px 0}
 .shelf h2{font-size:24px;color:#fff}.shelf .stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .shelf .stat{background:rgba(7,11,20,.55);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:118px}
@@ -706,15 +729,18 @@ body = f"""
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search daily games… try Wordle, geography, movies" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/phone-daily-games/" style="margin-top:0">Browse phone games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install Playpost</button></div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
-<div class="herostrip">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="{esc(g["name"])}">{thumb_img(g, eager=(i == 0))}</a>' for i, g in enumerate([ours] + picks[:3]))}</div>
 <div>{sharebar(f"Every daily game in one place — {len(GAMES)} free daily games, no download:", BASE + "/")}</div>
 </section>
-<div class="feature">{thumb_img(ours, "feature-thumb", eager=True)}<div>
-<h2>{esc(ours["name"])}<span class="ours-label">Sponsored — our game</span></h2>
-<p>{esc(ours["description"])} {esc(ours["how"])}</p>
-<a class="btn" href="{ours["url"]}" rel="noopener" data-play="milepost">Play today's Milepost</a>
-<a class="btn ghost" href="{BASE}/games/milepost/">About the game</a>
-</div></div>
+<section class="sponshow" aria-label="Sponsored games">
+<div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
+<div class="spongrid">
+<a class="sponbig" href="{ours["url"]}" rel="noopener" data-play="milepost">
+{thumb_img(ours, "", eager=True)}<span class="shade"></span><span class="sponlabel big">Sponsored — our game</span>
+<span class="sponbody"><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])} {esc(ours["how"])}</p><span class="playbig">▶ Play today's Milepost</span></span></a>
+<div class="sponside">
+<a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here — homepage takeover</h3><p>The big slot every visitor sees first. Counted plays only, honest numbers.</p><span class="price">Launch $39 · 250 plays →</span></a>
+<a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your daily game</h3><p>Sponsored spots on the homepage and your section page, until your plays are delivered.</p><span class="price">From $5 · 20 plays →</span></a>
+</div></div></section>
 
 <div class="section-head"><h2>❤️ Most loved right now</h2><a href="{BASE}/best-daily-games/">Full chart →</a></div>
 <p class="section-note" style="margin-top:0">The games readers actually play and upvote, ranked by real Playpost counts — plays plus upvotes, updated live. New games that people love climb here on their own. Counts are young and honest; no fake numbers. “Trending 48h” uses real plays from today and yesterday (Pacific) — counting started 17 Dec 2026, so it fills up as people play. <a href="{BASE}/trending/" style="color:var(--lime)">See the trending chart →</a></p>
@@ -1634,7 +1660,7 @@ b = f"""
 <div class="plans">
 <div class="plan"><h3>Boost</h3><div class="price">$5</div><p><b>20 counted plays</b> from a sponsored spot, labelled Sponsored. A first taste of Playpost traffic.</p></div>
 <div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p><b>75 counted plays</b>, sponsored spots on the homepage and your game's section page.</p></div>
-<div class="plan"><h3>Launch</h3><div class="price">$39</div><p><b>250 counted plays</b> plus the homepage sponsored slot and a Creator Spotlight feature.</p></div>
+<div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p><b>250 counted plays</b> plus the <b>big homepage sponsored slot</b> (the first thing every visitor sees) and a Creator Spotlight feature.</p></div>
 </div>
 <div class="prose">
 <h2>How it works</h2>
