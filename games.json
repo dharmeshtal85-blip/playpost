@@ -12067,5 +12067,176 @@
    "five-minute",
    "phone-friendly"
   ]
+ },
+ {
+  "name": "The Flock",
+  "slug": "the-flock",
+  "url": "https://playtheflock.com/",
+  "category": "Trivia and guessing",
+  "description": "Five daily questions where the winning answer is the one most other players will pick.",
+  "how": "Forget being right — read the crowd. For each of today's five questions, guess what everyone else will guess, then see how closely you matched the flock.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Grillion",
+  "slug": "grillion",
+  "url": "https://grillion.harrys.monster/",
+  "category": "Rare answers",
+  "description": "Barbecue prompts where the more obscure your answer, the higher the smoke climbs.",
+  "how": "Six prompts a day, 20 seconds each. Name one thing that fits — obvious answers barely smoulder, rare ones send the smoke soaring. One attempt a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "food",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "OUTLIER",
+  "slug": "outlier",
+  "url": "https://w1ildcardd.github.io/outlier/",
+  "category": "Rare answers",
+  "description": "A daily word game where the most obscure valid answer digs deepest.",
+  "how": "Each prompt wants the answer nobody else would think of. The rarer your word, the deeper you descend — from surface all the way to the core.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Variant",
+  "slug": "variant",
+  "url": "https://variantdaily.com/",
+  "category": "Fandom",
+  "description": "Daily Marvel trivia where the rarest correct answer flies highest.",
+  "how": "Seven questions, 25 seconds each. Name anything that fits — every right answer counts, but an obscure one lifts you far higher than the obvious pick. An unofficial fan game.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "rare-answer",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "QB Dimes",
+  "slug": "qb-dimes",
+  "url": "https://qbdimes.io/",
+  "category": "Sports",
+  "description": "Be the quarterback for five plays a day: read the defence and find the open man.",
+  "how": "Everyone gets the same five snaps against defences modelled on real NFL tendencies. Spot the coverage, beat the pressure and throw on time — a perfect day is a 158.3 passer rating.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Thread",
+  "slug": "thread",
+  "url": "https://liminawordgame.com/thread/",
+  "category": "Word",
+  "description": "Find the hidden six-letter word; arrows show where your letters sit inside it.",
+  "how": "Type any six-letter word. Arrows join the letters that appear in the hidden word, in their true order, while absent letters grey out. No guess limit — a new word every midnight, local time.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ]
+ },
+ {
+  "name": "Daily Scuba",
+  "slug": "daily-scuba",
+  "url": "https://playdailyscuba.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily fish-trivia dive: free one fish a day and build your own aquarium.",
+  "how": "Answer the day's fish questions to release a new fish, then watch your tank fill up over time and open it to visitors.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Krillion Geo",
+  "slug": "krillion-geo",
+  "url": "https://krilliongeo.com/",
+  "category": "Geography",
+  "description": "Name a country, capital, river or city that fits — rarer geography scores more.",
+  "how": "Seven questions a day, the same for everyone, resetting at midnight your local time. Any valid place counts, but the one nobody else thought of scores highest.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "rare-answer",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Skyline",
+  "slug": "daily-skyline",
+  "url": "https://dailyskyline.muratoncu.com",
+  "category": "Logic",
+  "description": "One free 5x5 Skyscrapers logic puzzle a day, the same board for everyone.",
+  "how": "Place buildings of heights 1 to 5 so each row and column holds every height once, and the numbers outside show how many towers are visible from that side. No ads, streak included.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
  }
 ]
