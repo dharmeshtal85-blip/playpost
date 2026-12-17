@@ -320,6 +320,22 @@ h2.section{font-size:20px;margin:26px 0 4px}
 @media(max-width:640px){.promote{padding:16px}.promote-head h2{font-size:19px}.promote-head span{display:none}
 .pricegrid{gap:8px}.pricecard{padding:13px 11px;border-radius:14px}.pricecard .pprice{font-size:27px}
 .pricecard p{display:none}.pricecard .pplays{font-size:12.5px}.pricecard .pname{font-size:10.5px}}
+.quickbar{position:sticky;top:61px;z-index:45;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:9px 0;margin-top:14px;background:rgba(7,11,20,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quickbar::-webkit-scrollbar{display:none}
+.quickbar input{flex:0 0 190px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:10px 15px;color:#fff;font-size:14px;outline:none}
+.quickbar input:focus{border-color:var(--lime)}
+.quickbar a{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;text-decoration:none;font-size:13.5px;font-weight:750;color:var(--muted)}
+.quickbar a:hover,.quickbar a.hot{color:var(--on-lime);background:var(--lime);border-color:var(--lime)}
+.scrollrow{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.scrollrow::-webkit-scrollbar{display:none}.scrollrow a{flex:0 0 auto}
+[id^="cat-"],#browse,#trending{scroll-margin-top:122px}
+@media(max-width:640px){.quickbar{top:51px;margin:8px -14px 0;padding:8px 14px}.quickbar input{flex-basis:158px;padding:9px 13px}.quickbar a{padding:8px 12px;font-size:13px}
+.hero{padding-top:12px}.hero h1{font-size:34px}.hero p{font-size:14px}.searchbar{margin-top:11px}.searchbar input{padding:11px 16px}
+.hero-collage{min-height:168px;margin-top:2px}.hero-btns .btn{padding:10px 8px}
+.section-head{margin:22px 0 3px}h2.section{margin:22px 0 3px}.section-note{margin-bottom:10px}
+.catpreview-note{display:none}.sponshow{margin-top:18px}.sponbig img{height:150px}.promote{margin-top:12px;padding:14px}
+.shelf{padding:15px;margin:18px 0}.playlist{padding:15px;margin:16px 0}.banner{padding:17px;margin-top:16px}
+.dropmail{padding:18px;margin-top:22px}.feature{padding:15px;margin-top:16px}footer{margin-top:40px}}
 .footsocial{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 .footsocial a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted)}
 .footsocial a:hover{color:var(--lime);border-color:var(--lime)}

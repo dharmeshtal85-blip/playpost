@@ -423,6 +423,22 @@ h2.section{font-size:20px;margin:26px 0 4px}
 @media(max-width:640px){.promote{padding:16px}.promote-head h2{font-size:19px}.promote-head span{display:none}
 .pricegrid{gap:8px}.pricecard{padding:13px 11px;border-radius:14px}.pricecard .pprice{font-size:27px}
 .pricecard p{display:none}.pricecard .pplays{font-size:12.5px}.pricecard .pname{font-size:10.5px}}
+.quickbar{position:sticky;top:61px;z-index:45;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:9px 0;margin-top:14px;background:rgba(7,11,20,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quickbar::-webkit-scrollbar{display:none}
+.quickbar input{flex:0 0 190px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:10px 15px;color:#fff;font-size:14px;outline:none}
+.quickbar input:focus{border-color:var(--lime)}
+.quickbar a{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;text-decoration:none;font-size:13.5px;font-weight:750;color:var(--muted)}
+.quickbar a:hover,.quickbar a.hot{color:var(--on-lime);background:var(--lime);border-color:var(--lime)}
+.scrollrow{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.scrollrow::-webkit-scrollbar{display:none}.scrollrow a{flex:0 0 auto}
+[id^="cat-"],#browse,#trending{scroll-margin-top:122px}
+@media(max-width:640px){.quickbar{top:51px;margin:8px -14px 0;padding:8px 14px}.quickbar input{flex-basis:158px;padding:9px 13px}.quickbar a{padding:8px 12px;font-size:13px}
+.hero{padding-top:12px}.hero h1{font-size:34px}.hero p{font-size:14px}.searchbar{margin-top:11px}.searchbar input{padding:11px 16px}
+.hero-collage{min-height:168px;margin-top:2px}.hero-btns .btn{padding:10px 8px}
+.section-head{margin:22px 0 3px}h2.section{margin:22px 0 3px}.section-note{margin-bottom:10px}
+.catpreview-note{display:none}.sponshow{margin-top:18px}.sponbig img{height:150px}.promote{margin-top:12px;padding:14px}
+.shelf{padding:15px;margin:18px 0}.playlist{padding:15px;margin:16px 0}.banner{padding:17px;margin-top:16px}
+.dropmail{padding:18px;margin-top:22px}.feature{padding:15px;margin-top:16px}footer{margin-top:40px}}
 .footsocial{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 .footsocial a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:13px;font-weight:700;color:var(--muted)}
 .footsocial a:hover{color:var(--lime);border-color:var(--lime)}
@@ -824,6 +840,20 @@ body = f"""
 </div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
+<nav class="quickbar" aria-label="Quick search and categories"><input id="pp-quick-search" type="search" maxlength="80" placeholder="🔎 Search games" aria-label="Quick search daily games" autocomplete="off"><a class="hot" href="#trending">🔥 Trending</a><a href="#browse">Categories</a>{''.join(f'<a href="#cat-{slugify(c)}">{esc(c)}</a>' for c in CATS)}<a href="{BASE}/games/">All {len(GAMES)} games →</a></nav>
+<div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
+<p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
+<div class="filterrow" id="trend-sort">
+<button type="button" class="fpill active" data-tsort="loved">Most loved</button>
+<button type="button" class="fpill" data-tsort="recent">🔥 Trending 48h</button>
+<button type="button" class="fpill" data-tsort="plays">Most played</button>
+<button type="button" class="fpill" data-tsort="upvotes">Most upvoted</button>
+<button type="button" class="fpill" data-tsort="newest">Newest</button></div>
+<div class="mosaic" id="trending-list">{trend_fallback}</div>
+<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
+<p class="section-note" id="new-week-note" style="margin-top:0"></p>
+<div class="newstrip" id="new-week-strip"></div></div>
+
 <section class="sponshow" aria-label="Sponsored games">
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
 <div class="spongrid">
@@ -842,21 +872,8 @@ body = f"""
 <a class="pricecard hot" href="{BASE}/advertise/"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">250 counted plays</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
 </div></section>
 
-<div class="section-head"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
-<p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
-<div class="filterrow" id="trend-sort">
-<button type="button" class="fpill active" data-tsort="loved">Most loved</button>
-<button type="button" class="fpill" data-tsort="recent">🔥 Trending 48h</button>
-<button type="button" class="fpill" data-tsort="plays">Most played</button>
-<button type="button" class="fpill" data-tsort="upvotes">Most upvoted</button>
-<button type="button" class="fpill" data-tsort="newest">Newest</button></div>
-<div class="mosaic" id="trending-list">{trend_fallback}</div>
 <h2 class="section">Popular searches</h2>
-<div class="catlinks"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/no-sign-up-daily-games/">No sign-up games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-connections/">Games like Connections</a><a href="{BASE}/games-like-worldle/">Games like Worldle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/two-minute-games/">2-minute games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
-<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
-<p class="section-note" id="new-week-note" style="margin-top:0"></p>
-<div class="newstrip" id="new-week-strip"></div></div>
-
+<div class="catlinks scrollrow"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/no-sign-up-daily-games/">No sign-up games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-connections/">Games like Connections</a><a href="{BASE}/games-like-worldle/">Games like Worldle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/two-minute-games/">2-minute games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <div id="jumpback" hidden><h2 class="section">Welcome back — jump back in</h2>
 <p class="section-note">Games you played from Playpost recently.</p>
 <div class="grid" id="jumpback-grid"></div></div>
@@ -866,6 +883,12 @@ body = f"""
 <div id="favourites" hidden><h2 class="section">Your favourites</h2>
 <p class="section-note">Games you saved with the heart button. Share them as your own morning set:</p>
 <div class="grid" id="favourites-grid"></div><div class="sharebar" id="fav-share"></div></div>
+<h2 class="section" id="browse">Browse categories</h2>
+<p class="section-note">Pick a section. Every game is free and resets daily.</p>
+<div class="cattiles">{''.join(f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}<span class="catlabel">{esc(c)}<small>{sum(1 for g in GAMES if g["category"] == c)} daily games</small></span></a>' for c in CATS)}</div>
+<div class="section-head"><h2>Browse by tag</h2><a href="{BASE}/tags/">All tags →</a></div>
+<p class="section-note">Find games by flavour, not just section — Wordle-like, grid puzzles, Pokémon, five-minute fixes.</p>
+<div class="tagcloud">{''.join(f'<a href="{BASE}/tags/{t}/">#{esc(tag_label(t))} <small>{len(tag_games(t))}</small></a>' for t in sorted(TAGS, key=lambda t: -len(tag_games(t)))[:14])}</div>
 <section class="shelf" id="shelf" aria-label="My shelf">
 <h2>📚 My shelf</h2>
 <p style="color:var(--muted)">Your daily ritual, kept in your own browser — no account. Play a game from Playpost and it ticks itself off here.</p>
@@ -901,12 +924,6 @@ body = f"""
 </div>
 <p style="color:var(--faint);font-size:13px;margin-top:10px" id="playlist-note">Your three stay saved for today in this browser. Tap Pick again any time for a fresh three.</p>
 </section>
-<h2 class="section" id="browse">Browse categories</h2>
-<p class="section-note">Pick a section. Every game is free and resets daily.</p>
-<div class="cattiles">{''.join(f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}<span class="catlabel">{esc(c)}<small>{sum(1 for g in GAMES if g["category"] == c)} daily games</small></span></a>' for c in CATS)}</div>
-<div class="section-head"><h2>Browse by tag</h2><a href="{BASE}/tags/">All tags →</a></div>
-<p class="section-note">Find games by flavour, not just section — Wordle-like, grid puzzles, Pokémon, five-minute fixes.</p>
-<div class="tagcloud">{''.join(f'<a href="{BASE}/tags/{t}/">#{esc(tag_label(t))} <small>{len(tag_games(t))}</small></a>' for t in sorted(TAGS, key=lambda t: -len(tag_games(t)))[:14])}</div>
 <h2 class="section">Today's drop</h2>
 <div class="dropcard"><div><b style="color:#fff">Next drop in</b><br><span style="color:var(--muted);font-size:14px">New games drop twice a day, 6 AM & 6 PM Pacific<span id="next-drop-when"></span> — every drop is logged in the <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a>. Five picks for today:</span> <button type="button" class="fpill" onclick="ppReminder()">⏰ Remind me</button></div><span class="countdown" id="drop-countdown" style="margin-left:auto">…</span></div>
 <div class="grid" id="drop-grid"></div>
@@ -928,10 +945,10 @@ for c in CATS:
     # >1.2 MB of HTML and hurt mobile loading. The full, crawlable lists
     # remain on /games/ and each category page.
     preview = sorted(games, key=lambda g: (not g.get("pick"),
-                                           -(int(g.get("added", "0").replace("-", "") or 0))))[:12]
-    body += (f'<div class="section-head"><h2>{esc(c)}</h2>'
+                                           -(int(g.get("added", "0").replace("-", "") or 0))))[:6]
+    body += (f'<div class="section-head" id="cat-{slugify(c)}"><h2>{esc(c)}</h2>'
              f'<a href="{BASE}/categories/{slugify(c)}/">View all {len(games)} →</a></div>'
-             f'<p class="section-note">{len(games)} daily games — top picks and newest first</p>'
+             f'<p class="section-note catpreview-note">{len(games)} daily games — top picks and newest first</p>'
              f'<div class="grid">{"".join(card(g) for g in preview)}</div>')
 body += f"""
 <div class="dropmail">
@@ -975,6 +992,8 @@ body += """
 var PP_GAMES=__GAMES_JSON__;
 window.ppFavs=window.ppFavs||function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
 document.addEventListener("DOMContentLoaded",function(){
+var quickSearch=document.getElementById("pp-quick-search"),mainSearch=document.getElementById("pp-search");
+if(quickSearch&&mainSearch){quickSearch.addEventListener("input",function(){mainSearch.value=quickSearch.value;mainSearch.dispatchEvent(new Event("input",{bubbles:true}));var r=document.getElementById("search-results");if(r&&quickSearch.value.trim())r.scrollIntoView({behavior:"smooth",block:"start"});});}
 function pacificParts(d){var f=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
 var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
