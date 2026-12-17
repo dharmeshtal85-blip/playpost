@@ -194,3 +194,13 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
 - Promotion coordination sent to Playpost Promotion chat with per-platform
   UTM pattern (utm_campaign=dec18_growth) and the 5 new page angles.
   No visitor count promised — legal growth only.
+- Backlinks refreshed: GitHub profile README 106 -> 654 games + no-sign-up
+  page link (UTM github/profile); Milepost cross-links 71 -> 654 games
+  (UTM milepost/crosslink), live verified.
+- Directory submissions for Milepost (game directories accept a game, not
+  Playpost the directory): GitHub issues opened AdoryVo/lists#326 and
+  aukspot/dles#237 with maker disclosure. Form-based directories still to
+  submit via browser: relaydle.com/submit, dlelist.com/submit,
+  dailydle.org/submit, dlearena.com/submit-a-game, dlecentral.com/submit,
+  gamehub.ignlab.net/submit (all free; some ask email). Dev.to article is
+  stale (106 games, broken /submit.html link) — update via browser.
