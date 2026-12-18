@@ -576,7 +576,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">Threads @sherplay.gamer.free</a></div></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost Daily badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost Daily</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer">Milepost</a></div>
 </div></footer>
@@ -907,7 +907,7 @@ body = f"""
 </div></section>
 
 <h2 class="section">Popular searches</h2>
-<div class="catlinks scrollrow"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/no-sign-up-daily-games/">No sign-up games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-connections/">Games like Connections</a><a href="{BASE}/games-like-worldle/">Games like Worldle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/two-minute-games/">2-minute games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
+<div class="catlinks scrollrow"><a href="{BASE}/trending/">Trending daily games</a><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/daily-word-games/">Daily word games</a><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><a href="{BASE}/no-sign-up-daily-games/">No sign-up games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-connections/">Games like Connections</a><a href="{BASE}/games-like-worldle/">Games like Worldle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/ai-made-daily-games/">AI-made games</a><a href="{BASE}/collections/two-minute-games/">2-minute games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 <div id="jumpback" hidden><h2 class="section">Welcome back — jump back in</h2>
 <p class="section-note">Games you played from Playpost recently.</p>
 <div class="grid" id="jumpback-grid"></div></div>
@@ -1915,6 +1915,34 @@ new_urls.append(list_page(
      ("Are 2-minute daily games free?", "Yes — every game here lists a free daily puzzle in the browser."),
      ("Where are longer quick games?", "See Playpost's five-minute daily games collection for a slightly bigger coffee-break set.")]))
 
+new_urls.append(list_page(
+    "/daily-word-games/",
+    "Daily Word Games — Best Free Word Puzzles Today | Playpost",
+    "The best daily word games to play free today: Wordle, Connections, Strands, Spelling Bee, Squaredle and more. One fresh word puzzle a day, in your browser.",
+    "Daily word games",
+    ["Daily word games are the original morning ritual: one fresh puzzle, the same for everyone, finished with your coffee and argued about all day. This page is our curated best-of — sixteen picks that cover guessing, grouping, letter hunts, crosswords and cryptic clues, so there is always a board that fits your mood.",
+     "Playpost lists 236 word games in its full catalogue, and the complete Word category page has every one of them. Start here if you want the proven favourites first: Wordle for the classic five-letter guess, Connections and Strands for finding hidden links, Spelling Bee and Squaredle when you want a longer letter hunt, and Minute Cryptic or Clues by Sam when one clever clue is enough."],
+    _slugs("wordle", "connections", "strands", "spelling-bee", "the-mini",
+           "squaredle", "minute-cryptic", "clues-by-sam", "waffle", "conexo",
+           "wordiply", "jumblie", "raddle", "categories", "crossclimb", "wend"),
+    [("What are the best daily word games?", "Wordle, Connections and Strands are the three most players start with. Add Spelling Bee for a longer letter hunt, The Mini for a two-minute crossword, and Squaredle when you want a bigger grid."),
+     ("Are daily word games free to play?", "Yes — every game here is free to start in your browser with no download. Crossclimb and Wend are played with a LinkedIn account, and a few others offer optional extras on their own sites."),
+     ("How many word games does Playpost list?", "Playpost lists 236 word games in total. This page is the curated shortlist; the full Word category page has the complete list.")]))
+
+new_urls.append(list_page(
+    "/daily-puzzle-games/",
+    "Daily Puzzle Games — Best Free Puzzles Today | Playpost",
+    "The best daily puzzle games to play free today: Queens, Wordle, Connections, Globle, Nerdle, Milepost and more. Logic, word and geography puzzles, one a day.",
+    "Daily puzzle games",
+    ["Daily puzzle games turn five spare minutes into a small daily win: one fresh board, the same for everyone, and a score worth comparing. This curated list mixes the three flavours players come back for — logic grids like Queens, Tango and Zip, word classics like Wordle and Connections, and geography guessing with Globle and Worldle.",
+     "Every pick here is free to start in your browser — the LinkedIn titles need a LinkedIn account — and resets with a new puzzle each day, so the ritual never repeats itself. Nerdle covers the numbers, Pinpoint and Framed test what you know from a handful of clues, Daily Akari and NonoDaily reward patient deduction, and Milepost — our own game — scores you on how rare your answers are."],
+    _slugs("queens", "nerdle", "globle", "milepost", "pinpoint", "tango",
+           "zip", "wordle", "connections", "strands", "mini-sudoku",
+           "patches", "framed", "worldle", "daily-akari", "nonodaily"),
+    [("What are the best daily puzzle games?", "Queens, Wordle and Connections are the classic daily trio. Add Globle for geography, Nerdle for numbers, and Tango or Zip for a quick logic grid."),
+     ("Are daily puzzle games free?", "Yes — every game here is free to start in your browser with no download. Queens, Tango, Zip, Pinpoint, Mini Sudoku and Patches are played with a LinkedIn account."),
+     ("How long does a daily puzzle take?", "Most picks here take two to five minutes. Pinpoint is one of the fastest; Daily Akari and NonoDaily are the ones to savour.")]))
+
 # advertise
 reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "?title=Reserve+a+Boost%3A+GAME+NAME"
@@ -2576,7 +2604,8 @@ new_urls.append("/trending/")
 # it is genuinely useful to readers, not a link dump.
 _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games today"),
     ("/games/", f"All {len(GAMES)} daily games"), ("/trending/", "Trending daily games"),
-    ("/best-daily-games/", "Best daily games"), ("/no-sign-up-daily-games/", "No sign-up daily games"),
+    ("/best-daily-games/", "Best daily games"), ("/daily-word-games/", "Daily word games"),
+    ("/daily-puzzle-games/", "Daily puzzle games"), ("/no-sign-up-daily-games/", "No sign-up daily games"),
     ("/collections/two-minute-games/", "2-minute daily games"),
     ("/games-like-wordle/", "Games like Wordle"), ("/games-like-connections/", "Games like Connections"),
     ("/games-like-worldle/", "Games like Worldle"), ("/games-like-krillion/", "Games like Krillion"),
