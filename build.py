@@ -1741,17 +1741,17 @@ new_urls.append(list_page(
      ("Are five-minute games free?", "Yes — every game in this collection plays free in your browser with no download."),
      ("When do new puzzles arrive?", "Each game resets once a day on its own schedule, and Playpost's own drops of new listings land twice a day, at 6 AM and 6 PM Pacific.")]))
 
-winter_slugs = ["boreen", "strands", "waffle", "tango", "queens", "milepost",
-                "framed", "metazooa", "spelling-bee", "globle"]
+winter_slugs = ["advent-of-puzzles", "boreen", "strands", "waffle", "tango",
+                "queens", "milepost", "framed", "metazooa", "spelling-bee", "globle"]
 new_urls.append(list_page(
     "/collections/christmas-daily-games/",
     "Christmas & Winter Daily Games — December Picks | Playpost",
-    "Cozy daily games for December mornings: winter picks from Playpost's catalogue, free in your browser, one puzzle a day.",
+    "Advent of Puzzles plus cozy daily games for December mornings: Christmas & winter picks from Playpost's catalogue, free in your browser, one puzzle a day.",
     "Christmas & winter daily games",
-    ["Honest label first: our catalogue does not list a genuinely Christmas-themed daily game yet — if you make one, submit it and it will headline this page. Until then, these are our December picks: the coziest daily games for dark mornings, hot drinks and a few quiet minutes.",
+    ["One real Christmas daily game headlines this page: Advent of Puzzles, a December advent calendar with a new logic puzzle behind every door until Christmas Day. The rest are our December picks — the coziest daily games for dark mornings, hot drinks and a few quiet minutes.",
      "Slow word hunts, gentle logic, an Irish country road and a road trip across America. All free, all one puzzle a day."],
     [BY_SLUG[s] for s in winter_slugs],
-    [("Are these Christmas games?", "Not themed ones — this is our honest winter collection of cozy daily games for December. Makers of real Christmas daily games can submit free and get listed here."),
+    [("Are these Christmas games?", "Advent of Puzzles is — a new advent-calendar logic puzzle every day until Christmas. The rest are our honest winter collection of cozy daily games for December. Makers of more Christmas daily games can submit free and get listed here."),
      ("What makes a good winter daily game?", "Short, gentle and warm: a puzzle that pairs with coffee and does not punish a sleepy brain. Strands, Waffle and Tango are the softest starts."),
      ("Are they free?", "Yes, every pick plays free in your browser.")]))
 
