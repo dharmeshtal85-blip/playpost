@@ -114,10 +114,10 @@ a{color:inherit}
 .logo span{color:var(--lime)}
 .logo img{width:38px;height:38px;border-radius:50%;display:block;flex:0 0 auto}
 nav.main{display:flex;gap:4px;align-items:center;margin-left:auto}
-nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 11px;border-radius:999px;color:var(--muted);white-space:nowrap}
+nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;padding:11px 11px;border-radius:999px;color:var(--muted);white-space:nowrap}
 nav.main a:hover{color:var(--lime)}
 nav.main a.cta{color:var(--on-lime);background:var(--lime);font-weight:800}
-.search-icon{background:var(--surface);border:1px solid var(--line);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;flex:0 0 auto}
+.search-icon{background:var(--surface);border:1px solid var(--line);color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;flex:0 0 auto}
 .search-icon:hover{border-color:var(--lime);color:var(--lime)}
 .dateline{display:flex;justify-content:space-between;gap:10px;font:11px/1 ui-monospace,Menlo,monospace;color:var(--faint);padding:9px 0 0}
 .hero{padding:30px 0 4px}
@@ -167,7 +167,7 @@ font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px}
 .card p{font-size:13.5px;color:var(--muted);margin-top:4px}
 .meta{font-size:12px;color:var(--faint);margin-top:auto;padding-top:10px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.chip{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface2);
+.chip{font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:999px;background:var(--surface2);
 border:1px solid var(--line);color:var(--muted)}
 .chip.lime{color:var(--lime);border-color:#3a5216}
 a.chip{text-decoration:none}
@@ -205,7 +205,7 @@ text-decoration:none;font-size:14px;font-weight:650;color:var(--muted)}
 .cattile img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover}
 .cattile .catlabel{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;
 background:linear-gradient(transparent,rgba(4,8,16,.92));color:#fff;font-weight:800;font-size:14.5px}
-.cattile .catlabel small{display:block;font-weight:600;font-size:11.5px;color:var(--lime)}
+.cattile .catlabel small{display:block;font-weight:600;font-size:12px;color:var(--lime)}
 .banner{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-radius:18px;padding:24px;margin-top:22px;
 border:1px solid var(--line);background:linear-gradient(120deg,#123524,#0d2b3a)}
 .banner h2{font-size:26px;font-weight:800;color:#fff}
@@ -232,7 +232,7 @@ font-weight:800;font-size:15.5px;cursor:pointer}
 .dropmail .fine a{color:var(--lime)}
 .filterrow{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 14px}
 .fpill{background:var(--surface);border:1px solid var(--line);color:var(--muted);border-radius:999px;
-padding:7px 15px;font:650 13.5px inherit;cursor:pointer}
+padding:11px 16px;font:650 13.5px inherit;cursor:pointer}
 .fpill:hover{color:#fff;border-color:var(--lime)}
 .fpill.active{background:#fff;color:#0b1220;border-color:#fff;font-weight:800}
 .mosaic{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
@@ -246,10 +246,10 @@ padding:7px 15px;font:650 13.5px inherit;cursor:pointer}
 font-weight:800;font-size:12px;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;padding:0 4px}
 .sponlabel{position:absolute;top:8px;left:8px;z-index:3;background:rgba(4,8,16,.72);color:#fff;
 font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px}
-.mcard .mname{display:block;font-size:13.5px;font-weight:700;color:#fff;text-decoration:none;margin-top:7px;
+.mcard .mname{display:block;font-size:13.5px;font-weight:700;color:#fff;text-decoration:none;margin-top:3px;padding:5px 0;
 white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mcard .mmeta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--faint);margin-top:3px}
-.mcard .mmeta .upvote{min-width:0;padding:3px 9px;font-size:12px;border-radius:999px;margin-left:auto}
+.mcard .mmeta .upvote{min-width:0;padding:8px 11px;font-size:12px;border-radius:999px;margin-left:auto}
 .mcard.big .mname{font-size:16px}
 .faq h3{font-size:17px;font-weight:750;color:#fff;margin:20px 0 4px}
 .faq p{color:var(--muted)}
@@ -318,7 +318,7 @@ padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .langs{font-size:13px;line-height:2}.langs a{color:var(--lime);font-weight:700}
 .langsel{background:var(--surface);border:1px solid var(--line);color:#fff;border-radius:999px;
-padding:6px 8px;font:600 12.5px inherit;cursor:pointer;max-width:104px}
+padding:10px 8px;min-height:44px;font:600 12.5px inherit;cursor:pointer;max-width:104px}
 .stamp{display:none}
 .postmark{display:none}
 [hidden]{display:none!important}
@@ -427,7 +427,7 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .quickbar::-webkit-scrollbar{display:none}
 .quickbar input{flex:0 0 190px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:10px 15px;color:#fff;font-size:14px;outline:none}
 .quickbar input:focus{border-color:var(--lime)}
-.quickbar a{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;text-decoration:none;font-size:13.5px;font-weight:750;color:var(--muted)}
+.quickbar a{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:11px 14px;text-decoration:none;font-size:13.5px;font-weight:750;color:var(--muted)}
 .quickbar a:hover,.quickbar a.hot{color:var(--on-lime);background:var(--lime);border-color:var(--lime)}
 .scrollrow{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
 .scrollrow::-webkit-scrollbar{display:none}.scrollrow a{flex:0 0 auto}
@@ -487,6 +487,12 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .prose input,.prose select,.prose textarea{background:var(--surface);border:1.5px solid var(--line);color:#fff;font:inherit}
 .prose input:focus,.prose select:focus,.prose textarea:focus{border-color:var(--lime);outline:none}
 .fine{font-size:13px;color:var(--faint)}
+.skiplink{position:absolute;left:-9999px;top:0;background:var(--lime);color:var(--on-lime);font-weight:800;padding:12px 20px;border-radius:0 0 12px 0;z-index:99}
+.skiplink:focus{left:0}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.prose a,.section-note a,footer p a{text-decoration:underline;text-underline-offset:3px}
+footer .cols a{display:inline-block;padding:5px 0}
+.section-head a,.crumbs a,.statstrip a{padding:6px 2px;display:inline-block}
 """
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
@@ -536,6 +542,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="{BASE}/feed.xml">
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
+<link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
@@ -546,17 +553,18 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 {ld}
 </head>
 <body>
+<a class="skiplink" href="#main">Skip to games</a>
 <header class="topbar"><div class="wrap topbar-in">
-<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost Daily logo" width="38" height="38">Playpost<span>&nbsp;Daily</span></a>
+<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38">Playpost<span>&nbsp;Daily</span></a>
 <nav class="main"><a href="{BASE}/#browse">Browse</a><a class="hide-m" href="{BASE}/advertise/">Advertise</a><a href="{BASE}/submit/">Submit</a><a class="cta hide-m" href="{BASE}/submit/">Submit your game</a>
 <button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value">{''.join(f'<option value="{BASE}{lang_path(c)}"{" selected" if c == lang else ""}>{name}</option>' for c, name, _ in LANGS_META)}</select></nav>
 </div></header>
 <div class="wrap"><div class="dateline"><span id="dateline">Today's edition</span><span id="edition"></span></div></div>
-<main class="wrap">
+<main class="wrap" id="main">
 {body}
 </main>
 <footer><div class="wrap cols">
-<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy">Playpost<span>&nbsp;Daily</span></a>
+<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy">Playpost<span>&nbsp;Daily</span></a>
 <p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
@@ -751,9 +759,26 @@ def thumb_url(g):
     return f'{BASE}/assets/thumbs/{g["slug"]}.webp'
 
 def thumb_img(g, cls="thumb", eager=False):
+    # srcset: phones/small cards get the 320w copy of the game's own original
+    # thumbnail (assets/thumbs-320/, auto-made below), big/retina the 640w.
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<img class="{cls}" src="{thumb_url(g)}" width="640" height="400" {load} '
+    return (f'<img class="{cls}" src="{thumb_url(g)}" '
+            f'srcset="{BASE}/assets/thumbs-320/{g["slug"]}.webp 320w, {thumb_url(g)} 640w" '
+            f'sizes="(max-width:640px) 50vw, 320px" width="640" height="400" {load} decoding="async" '
             f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">')
+
+# Make any missing 320w thumbnail copies (new drops) from the originals.
+try:
+    from PIL import Image as _Img
+    import os as _os
+    _os.makedirs("assets/thumbs-320", exist_ok=True)
+    for _g in GAMES:
+        _dst = f'assets/thumbs-320/{_g["slug"]}.webp'
+        if not _os.path.exists(_dst):
+            with _Img.open(f'assets/thumbs/{_g["slug"]}.webp') as _t:
+                _t.convert("RGB").resize((320, 200), _Img.LANCZOS).save(_dst, quality=78, method=4)
+except Exception as _e:
+    print("thumb-320 generation skipped:", _e)
 
 def input_tag(g):
     return {"phone": "Phone-friendly", "keyboard": "Keyboard",
@@ -837,7 +862,7 @@ body = f"""
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/games/" style="margin-top:0">Browse all games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install</button></div>
 </div>
-<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "", eager=True)}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
+<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "")}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
 </div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
@@ -957,7 +982,7 @@ body += f"""
 <h2>Never miss<span class="lime">a drop.</span></h2>
 <p><b style="color:#fff">The Friday Post</b> — the week's best daily games, by email every Friday.</p>
 <form id="friday-form" novalidate><input type="email" id="friday-email" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="254" required>
-<span class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="friday-website" tabindex="-1" autocomplete="off"></label></span>
+<span class="hp"><label>Leave this empty<input type="text" id="friday-website" tabindex="-1" autocomplete="off"></label></span>
 <button type="submit">Sign me up</button></form>
 <p class="fine" id="friday-error" role="alert" hidden></p>
 <p class="fine">One email a week. Unsubscribe anytime. Signing up opens your email app to confirm — or follow the <a href="{BASE}/feed.xml">RSS feed</a> instead.</p>
@@ -1557,7 +1582,7 @@ b = f"""
 <label>Phone-friendly?<br><select id="sf-phone" style="width:100%;padding:12px;border-radius:12px"><option value="Yes">Yes — works on phones</option><option value="Keyboard">Needs a keyboard</option><option value="Both">Both phone and keyboard</option></select></label>
 <label>Your name / maker name (optional)<br><input id="sf-maker" type="text" maxlength="80" placeholder="For your maker page" style="width:100%;padding:12px;border-radius:12px"></label>
 <label>Your email (optional, only so we can reply)<br><input id="sf-email" type="email" maxlength="254" placeholder="you@example.com" style="width:100%;padding:12px;border-radius:12px"></label>
-<span class="hp" aria-hidden="true"><label>Leave this empty<input type="text" id="sf-website" tabindex="-1" autocomplete="off"></label></span>
+<span class="hp"><label>Leave this empty<input type="text" id="sf-website" tabindex="-1" autocomplete="off"></label></span>
 <p class="fine" id="sf-error" role="alert" hidden></p>
 <button class="btn big" type="submit">Submit via GitHub — free</button>
 <p class="fine">No GitHub account? <a id="sf-mailto" href="mailto:?subject=Playpost%20game%20submission" style="color:var(--lime)">Send it by email instead</a> — the form above fills the email for you.</p>
@@ -2616,8 +2641,8 @@ write("manifest.json", json.dumps({
               {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
-write("sw.js", """const CACHE="playpost-v1";
-const CORE=["/playpost/","/playpost/style.css","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem.webp"];
+write("sw.js", """const CACHE="playpost-v2";
+const CORE=["/playpost/","/playpost/style.css","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
@@ -2626,5 +2651,8 @@ self.addEventListener("fetch",e=>{
     .catch(()=>caches.match(e.request).then(m=>m||caches.match("/playpost/"))));
 });
 """)
-write("style.css", CSS.strip() + "\n")
+import re as _re
+_css = _re.sub(r"/\*.*?\*/", "", CSS, flags=_re.S)
+_css = "\n".join(_l.strip() for _l in _css.splitlines() if _l.strip())
+write("style.css", _css + "\n")
 print(f"Built {len(urls)} pages, {len(GAMES)} games, {len(CATS)} categories")
