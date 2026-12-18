@@ -13002,5 +13002,5752 @@
    "trivia",
    "five-minute"
   ]
+ },
+ {
+  "name": "Lex.Games - Mini Crossword",
+  "slug": "lex-games-mini-crossword",
+  "url": "https://lex.games/mini/",
+  "category": "Word",
+  "description": "A bite-size crossword with a fresh numbered grid to solve each day.",
+  "how": "Fill the small grid from its clues, using crossing answers to confirm tricky entries. A new mini arrives daily, so it works as a quick coffee-break solve.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LA Times Mini",
+  "slug": "la-times-mini",
+  "url": "https://www.latimes.com/games/mini-crossword",
+  "category": "Word",
+  "description": "A compact crossword from a major newspaper that you can finish in a short break.",
+  "how": "Fill the small grid from the clues, using crossing answers to check yourself as you go. A fresh mini appears each day, so the challenge is solving it cleanly and quickly.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Crosshare",
+  "slug": "crosshare",
+  "url": "https://crosshare.org",
+  "category": "Word",
+  "description": "A small crossword set by a community of puzzle makers, refreshed every day.",
+  "how": "Fill the mini grid from the clues, using crossing answers to check your guesses. A new puzzle is posted daily, so the challenge stays short and fresh.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Amountle",
+  "slug": "amountle",
+  "url": "https://amountle.dev",
+  "category": "Trivia and guessing",
+  "description": "Watch objects drop into a container and estimate how many landed inside.",
+  "how": "Each round shows items falling in, then you enter your best count before time expires. Five rounds make up the daily set, and your combined score shows how sharp your eye was.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "PoopleGame.fun",
+  "slug": "pooplegame-fun",
+  "url": "https://pooplegame.fun/",
+  "category": "Word",
+  "description": "A playful four-letter ladder where every path ends at the word POOP.",
+  "how": "Start from the day's word and swap one letter at a time, keeping a real word at every step, until you reach POOP. Hints are there if you get stuck, and practice ladders sit alongside the daily one.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TimeTurtle",
+  "slug": "timeturtle",
+  "url": "https://timeturtle.org/",
+  "category": "Trivia and guessing",
+  "description": "Place five moments from the past on a timeline stretching back to year one.",
+  "how": "For each event, drag a slider to the year you think it happened and see how close you landed. Five moments a day make a short test of your feel for history.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Age of the Day",
+  "slug": "age-of-the-day",
+  "url": "https://ageoftheday.com/",
+  "category": "Trivia and guessing",
+  "description": "Ten nostalgia questions that try to pin down how old you really are.",
+  "how": "Answer questions about snacks, cartoons, old phones and classic adverts, then get an estimated age on a shareable result card. The same ten questions face everyone each day, with a streak to protect.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Krillion Space",
+  "slug": "krillion-space",
+  "url": "https://krilion.app/",
+  "category": "Trivia and guessing",
+  "description": "A daily space trivia challenge that feeds into a galaxy built by all players.",
+  "how": "Answer the day's space-themed questions and watch your choices shape a shared galaxy alongside everyone else's. A fresh challenge arrives daily, so regulars can compare how they did.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Play Higher Lower",
+  "slug": "play-higher-lower",
+  "url": "https://playhigherlower.com/daily",
+  "category": "Trivia and guessing",
+  "description": "Pick which of two real-world figures is the bigger number.",
+  "how": "Each matchup pits things like film earnings against country populations, and you call higher or lower. Everyone gets the same board each day, making scores easy to compare with friends.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mini Golf Club",
+  "slug": "mini-golf-club",
+  "url": "https://minigolfclub.io/daily",
+  "category": "Arcade",
+  "description": "A 3D mini golf hole in the browser, with a new course layout every day.",
+  "how": "Aim and power your shots to sink the ball in as few strokes as you can. The daily hole is the same for every player, and retries are unlimited if a putt goes wrong.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TravelGuessr",
+  "slug": "travelguessr",
+  "url": "https://travelguessr.com/",
+  "category": "Geography",
+  "description": "Four holiday-style photos a day, and you have to work out where each was taken.",
+  "how": "Study the clues in each picture, then place your guess for its location. There are four rounds in the daily set, and a new set arrives the next day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Double Cross",
+  "slug": "double-cross",
+  "url": "https://everhall.ca/",
+  "category": "Word",
+  "description": "A small crossword with a twist: every clue card covers two possible answers.",
+  "how": "Each card gives clues for two slots of the same length, and the crossing letters reveal which answer belongs in which place. A new 7x7 grid is posted every morning.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "features",
+  "slug": "features",
+  "url": "https://features.games/",
+  "category": "Logic",
+  "description": "An untangling puzzle where you move dots until none of the connecting lines cross.",
+  "how": "Drag the dots around each board to straighten out the web of lines, watching for special dots that are frozen, fused or linked. Several boards are shared each day, with a fresh set tomorrow.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Emoji Guessing Game",
+  "slug": "emoji-guessing-game",
+  "url": "https://www.500toolbox.com/tools/games/emoji-guess",
+  "category": "Trivia and guessing",
+  "description": "One emoji clue a day stands in for a film, show, dish or familiar phrase.",
+  "how": "Work out what the emojis are hinting at and name it before the timer runs down, with three lives to spare. A new daily clue is set for everyone, alongside classic rounds if you want more.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "movies",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Batter Hurry!",
+  "slug": "batter-hurry",
+  "url": "https://webgamesdaily.com/batter-hurry",
+  "category": "Trivia and guessing",
+  "description": "A pancake-themed quiz where slow answers let breakfast burn.",
+  "how": "Type answers to five questions, racing the heat so as many pancakes as possible survive. The five questions change daily, and you can replay for practice afterwards.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "food",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Noillirk (Puffer Party edition)",
+  "slug": "noillirk-puffer-party-edition",
+  "url": "https://pufferparty.org/noillirk/",
+  "category": "Rare answers",
+  "description": "A category game that rewards picking the answer most people would know.",
+  "how": "For each of seven categories on the shared daily board, name the most familiar answer that fits. A new board is set each day, with other modes if you want to keep playing.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Play Size Comparison",
+  "slug": "play-size-comparison",
+  "url": "https://playsizecomparison.com/",
+  "category": "Trivia and guessing",
+  "description": "A scale-judging game built around 3D models of creatures, landmarks and places.",
+  "how": "Each round asks you to judge how big something really is compared with what is around it. Five rounds make up the daily run, getting trickier as you go.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "OverwatchDLE",
+  "slug": "overwatchdle",
+  "url": "https://overwatchdle.day",
+  "category": "Fandom",
+  "description": "A daily guessing game for Overwatch fans, built around heroes and maps.",
+  "how": "Use attribute clues to name the hero of the day, or study a zoomed-in map image that pulls back after each wrong guess. New puzzles land daily and everyone gets the same ones.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Close Hue",
+  "slug": "close-hue",
+  "url": "https://closehue.com",
+  "category": "Trivia and guessing",
+  "description": "You are given a colour's name and must pick the swatch that matches it.",
+  "how": "Choose the shade you think the name describes, and you are scored on how close your pick was. Five colours make up each day's challenge.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Year To Beat",
+  "slug": "year-to-beat",
+  "url": "https://yeartobeat.com",
+  "category": "Movies and music",
+  "description": "Hear five songs and pin down the year each one was released.",
+  "how": "Listen to each track and choose the year you think it came out, across five rounds. Everyone gets the same songs that day, and a new set arrives tomorrow.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WordSearchClub Daily",
+  "slug": "wordsearchclub-daily",
+  "url": "https://wordsearchclub.com/daily/",
+  "category": "Word",
+  "description": "A themed letter grid hiding a list of words to track down.",
+  "how": "Scan the grid in every direction to spot each listed word and mark it off. The theme and grid change daily, and there is a printable version if you prefer paper.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Football Krillion",
+  "slug": "football-krillion",
+  "url": "https://footballkrillion.net/",
+  "category": "Rare answers",
+  "description": "Seven World Cup prompts where obscure correct names earn the most points.",
+  "how": "For each prompt, name a player or team that fits, with 30 seconds on the clock. The less obvious your correct answer, the higher it scores, and the seven questions reset daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Quorbit",
+  "slug": "quorbit",
+  "url": "https://iquorbit.com/",
+  "category": "Trivia and guessing",
+  "description": "A short daily quiz mixing Indian and world general knowledge.",
+  "how": "Answer the day's set of trivia questions, including a pinpoint round and a closest-guess bonus. A fresh quiz lands every day, so each visit is a quick one-shot test.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "SizeGuess",
+  "slug": "sizeguess",
+  "url": "https://sizeguess.com/",
+  "category": "Trivia and guessing",
+  "description": "Judge how big real objects are by resizing them next to a known reference.",
+  "how": "Drag each object to the size you believe it really is, then see the true measurement and how close you landed. Five rounds make up the daily set.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Castme",
+  "slug": "castme",
+  "url": "https://castme.wtf",
+  "category": "Movies and music",
+  "description": "Name the film or series from the faces of the people who starred in it.",
+  "how": "You get six tries to identify the title, with the cast as your evidence. A new movie or show is chosen every day, and streaks reward coming back.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tilt",
+  "slug": "tilt",
+  "url": "https://tilt.day",
+  "category": "Trivia and guessing",
+  "description": "A daily estimation game about matching weights on a balance scale.",
+  "how": "Each round shows something heavy and asks how many of a smaller item would match it. You make your best judgement across five rounds, then see how close your eye for weight was. A fresh set arrives every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Numgrove",
+  "slug": "numgrove",
+  "url": "https://numgrove.com/",
+  "category": "Logic",
+  "description": "A daily number-tree puzzle built around adding and multiplying.",
+  "how": "You place numbers into a branching tree so each branch works out correctly. Three difficulty levels give you a short warm-up or a tougher workout. The tree is replaced with a new one daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Riddle of the Day",
+  "slug": "riddle-of-the-day",
+  "url": "https://brainbreaklab.com/riddle-of-the-day/",
+  "category": "Trivia and guessing",
+  "description": "A short daily riddle made for children, with a hint if you get stuck.",
+  "how": "Read today's riddle and try to work out the answer before revealing it. A hint is there when you need a nudge, and separate tracks suit younger and older kids. A new riddle appears each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "NBA Krillion",
+  "slug": "nba-krillion",
+  "url": "https://guessnbaplayer.com/play/nba-krillion",
+  "category": "Rare answers",
+  "description": "A timed basketball trivia game that rewards naming players nobody else thinks of.",
+  "how": "Seven prompts each give you 25 seconds to name an NBA player who fits. Obvious stars score little, while obscure correct picks earn far more. The seven prompts refresh daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "sports",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Enginillion",
+  "slug": "enginillion",
+  "url": "https://enginillion.org/",
+  "category": "Rare answers",
+  "description": "A daily engineering trivia game where uncommon correct answers score best.",
+  "how": "You face seven engineering prompts with 25 seconds for each one. Rarer valid answers push you deeper into the pixel laboratory and score more. Come back tomorrow for a new set, or keep going in endless mode.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Triptych",
+  "slug": "triptych",
+  "url": "https://triptychgame.app/",
+  "category": "Trivia and guessing",
+  "description": "A daily art game about spotting the movement behind three paintings.",
+  "how": "Five rounds each show a trio of artworks. Name the movement they share, and identify the artist too if you want the bonus star. A new gallery of rounds is set every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Plot-Hole",
+  "slug": "plot-hole",
+  "url": "https://plot-hole.com",
+  "category": "Movies and music",
+  "description": "A daily film-guessing game built around five gradually clearer clues.",
+  "how": "The clues start deliberately vague and become more obvious as you go. Naming the movie early earns more points, so it pays to trust a hunch. One new film is hidden each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sudoku",
+  "slug": "sudoku",
+  "url": "https://greatest.games/g/sudoku",
+  "category": "Logic",
+  "description": "The classic 9x9 number grid, with four fresh difficulties every day.",
+  "how": "Fill each row, column and box with the digits 1 to 9 without repeats. Notes mode helps you track candidates, and each difficulty is timed separately. New grids arrive daily at every level.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "NeuroSprint",
+  "slug": "neurosprint",
+  "url": "https://playneurosprint.vercel.app",
+  "category": "Arcade",
+  "description": "A two-minute daily brain benchmark made of three quick micro-tests.",
+  "how": "Reaction speed, flashing numbers and sequence memory are each tested in turn. Everyone gets the same seeded challenge on a given day, so scores are directly comparable. Your combined Brain Score resets with tomorrow's tests.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wardle",
+  "slug": "wardle",
+  "url": "https://wardlegame.com/",
+  "category": "Fandom",
+  "description": "A War Thunder guessing game where clues point to one hidden tank, plane or ship.",
+  "how": "Each guess narrows down the day's vehicle using the feedback you get. A fresh vehicle is set daily, so streaks build across visits.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "vocalstim",
+  "slug": "vocalstim",
+  "url": "https://vocalstim.app",
+  "category": "Movies and music",
+  "description": "A music timing game built around the moment a singer's voice enters a familiar song.",
+  "how": "You hear an intro that fades before the vocal starts and tap when you think the singing begins. Three songs are set each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Think in Odds",
+  "slug": "think-in-odds",
+  "url": "https://thinkinodds.com/",
+  "category": "Logic",
+  "description": "A daily probability question that tests how well you judge chance.",
+  "how": "You work through one problem, opening hints if you need them, then read a worked explanation. A new question arrives every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "BLJdle",
+  "slug": "bljdle",
+  "url": "https://bljdle.com/",
+  "category": "Arcade",
+  "description": "A Super Mario 64-inspired challenge about climbing stairs with backwards long jumps.",
+  "how": "You repeat the famous movement trick against a 15-second clock to get as high as possible. The daily challenge lets you compare your climb with other players.",
+  "minutes": 2,
+  "phone": false,
+  "free": "Free",
+  "input": "keyboard",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "video-games",
+   "five-minute",
+   "keyboard"
+  ]
+ },
+ {
+  "name": "GuessCrowd",
+  "slug": "guesscrowd",
+  "url": "https://guesscrowd.com/",
+  "category": "Trivia and guessing",
+  "description": "A survey game about predicting what most people would answer.",
+  "how": "Five prompts appear each day and you have 20 seconds for each one. Your picks are then ranked against the crowd's choices.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ballpark",
+  "slug": "ballpark",
+  "url": "https://ballparkdaily.com/",
+  "category": "Trivia and guessing",
+  "description": "An estimation game where you answer number questions with a range instead of a single figure.",
+  "how": "Five questions are shared by everyone each day and you set a range on a slider for each. A narrow range that still holds the true answer earns more.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mini Golf",
+  "slug": "mini-golf",
+  "url": "https://golf.dayplaygames.com/",
+  "category": "Arcade",
+  "description": "A browser mini-golf round with a new nine-hole course selection every day.",
+  "how": "You putt through one hole from each of nine courses in the shared daily round. There is also a live six-hole duel option against a friend.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Murder",
+  "slug": "daily-murder",
+  "url": "https://dailymurder.com",
+  "category": "Logic",
+  "description": "A murder-mystery deduction puzzle with a new case every day.",
+  "how": "Witness clues help you work out the killer using a grid of suspects, weapons and places. The puzzle is designed to be solved by logic rather than luck.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess the News",
+  "slug": "guess-the-news",
+  "url": "https://guessthenews.com",
+  "category": "Word",
+  "description": "A headline game where one word is blanked out of a real news story.",
+  "how": "You read today's headline and try to fill the missing word. A fresh headline puzzle appears daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ohrwurmdle",
+  "slug": "ohrwurmdle",
+  "url": "https://statt-land-song.ch/ohrwurmdle",
+  "category": "Movies and music",
+  "description": "A blink-length burst of a well-known track is all you get to identify the song.",
+  "how": "Listen to a fraction of a second of audio, then try to name the performer, the track title and its release year within six attempts. A different song is set each day, so everyone faces the same tiny clip.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "ArrowGame",
+  "slug": "arrowgame",
+  "url": "https://arrowgame.app/",
+  "category": "Logic",
+  "description": "Clear a board of arrows by tapping each one only when nothing blocks its way out.",
+  "how": "Study which arrows have a clear exit path and remove them in the right order so the board empties. Alongside a large level campaign there is a shared daily Boss puzzle for everyone to tackle.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Seekade",
+  "slug": "seekade",
+  "url": "https://seekade.com/",
+  "category": "Word",
+  "description": "A compact word search built around a fresh video-game theme each day.",
+  "how": "Hunt through the letter grid for hidden words connected to the day's gaming theme. The theme changes daily, giving regulars a new set of terms to track down.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "video-games",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Kegillion",
+  "slug": "kegillion",
+  "url": "https://kegillion.org/",
+  "category": "Rare answers",
+  "description": "Campus-life trivia where the less obvious your correct answer, the better you score.",
+  "how": "Answer seven timed prompts about student life, aiming for valid answers that few other players will think of. A new set arrives daily with a shared leaderboard, and rarer answers earn more points.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Bigger vs",
+  "slug": "bigger-vs",
+  "url": "https://biggervs.com/",
+  "category": "Trivia and guessing",
+  "description": "Scale everyday objects up or down until they match their true size next to a reference.",
+  "how": "Each round shows a real object beside a fixed comparison item, and you resize it to what you believe is its actual scale. Five rounds make up the daily game, after which you see how close your estimates landed.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Footle",
+  "slug": "footle",
+  "url": "https://balliq.app/footle",
+  "category": "Sports",
+  "description": "A football-flavoured word game where six tries must uncover the mystery player's surname.",
+  "how": "Type surnames as guesses and use feedback plus hints covering nationality, position, age, club and shirt number to narrow it down. One new footballer is picked every midnight for all players.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Letteripher",
+  "slug": "letteripher",
+  "url": "https://letteripher.com",
+  "category": "Word",
+  "description": "Reveal a set of hidden words in one category by calling letters, hangman-style.",
+  "how": "Guess letters to uncover every word in the day's category before your lives run out. A new category and word set appear daily, so each game tests a different corner of your vocabulary.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gisnep",
+  "slug": "gisnep",
+  "url": "https://gisnep.com",
+  "category": "Word",
+  "description": "A dropquote puzzle where fallen letters rebuild a fresh quotation.",
+  "how": "Letters sit in columns above the grid and you drop each one into place to spell out the day's quote. Working out which letters belong where gradually reveals the full saying.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sound of Sliver",
+  "slug": "sound-of-sliver",
+  "url": "https://soundofsliver.com",
+  "category": "Movies and music",
+  "description": "Name ten songs a day from clips as short as a blink.",
+  "how": "Hear a tiny snippet, then match it to its title and artist using the click wheel, with faster answers keeping more points. The ten daily songs run from easy to hard under a new theme each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rulebreaker",
+  "slug": "rulebreaker",
+  "url": "https://bludle.com/rulebreaker/",
+  "category": "Logic",
+  "description": "Bend cipher rules until the day's scrambled phrase reads clearly.",
+  "how": "Build and reorder transformation rules, tuning them while the encrypted text updates live. When the phrase finally resolves into plain language, you have cracked the daily cipher.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lex.Games - Lexicogs",
+  "slug": "lex-games-lexicogs",
+  "url": "https://lex.games/lexicogs/",
+  "category": "Word",
+  "description": "Clues are answered by snapping together chunks of letters.",
+  "how": "Combine the letter blocks to build each answer that fits its clue, in the style of 7 Little Words. A new numbered puzzle is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Freestyle",
+  "slug": "freestyle",
+  "url": "https://playfreestyle.co",
+  "category": "Word",
+  "description": "A rhyming challenge built around one featured word a day.",
+  "how": "Find words that rhyme with today's word while hitting the syllable target. The featured word changes daily, so each day brings a new set of rhymes to hunt for.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Definitions",
+  "slug": "definitions",
+  "url": "https://pzlgames.com/games/definitions/",
+  "category": "Word",
+  "description": "Three dictionary meanings have been shuffled, and you must put them right.",
+  "how": "Swap words around to rebuild each definition, helped by Wordle-style feedback on your placements. Three definitions are set for each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gazettle",
+  "slug": "gazettle",
+  "url": "https://gazettle.app",
+  "category": "Word",
+  "description": "A vintage-newspaper page holding three different daily word puzzles.",
+  "how": "Pick your flavour: guess by letters, guess by meaning, or build a chain of connected words. All three puzzles refresh daily inside the same paper.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "guessing",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Squares",
+  "slug": "squares",
+  "url": "https://squares.org",
+  "category": "Word",
+  "description": "A Boggle-style hunt for as many words as the letter grid can give you.",
+  "how": "Connect neighbouring letters to spell words and clear as much of the board as you can. The grid is replaced daily, so yesterday's routes will not help.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Plausible",
+  "slug": "plausible",
+  "url": "https://plausiblegame.com/en",
+  "category": "Word",
+  "description": "Spot the genuine meaning of an obscure word among definitions other players invented.",
+  "how": "Read the day's unusual word and pick which definition is the real one. You can also write a convincing fake for a future word, which becomes part of another day's puzzle.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Summit",
+  "slug": "summit",
+  "url": "https://summitgame.io",
+  "category": "Word",
+  "description": "Climb from a starting word to a target word through linked steps.",
+  "how": "Move one related word at a time, trying to reach the summit word in as few links as possible. There are five climbs a day, the same for every player.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rebusly",
+  "slug": "rebusly",
+  "url": "https://www.rebusly.com",
+  "category": "Word",
+  "description": "A picture puzzle built from a story in today's news.",
+  "how": "Decode the visual clues into the phrase they represent, then read the news coverage behind it. Because it follows the headlines, the puzzle is different every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Vox Daily Crossword",
+  "slug": "vox-daily-crossword",
+  "url": "https://www.vox.com/21523212/crossword-puzzles-free-daily-printable",
+  "category": "Word",
+  "description": "Vox's free daily crossword, published every day except Sunday.",
+  "how": "Work through the clues and fill the grid in the browser, or print it out if you prefer paper. It is aimed at curious solvers rather than crossword specialists. A new puzzle appears each day apart from Sundays.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "trivia",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tagline",
+  "slug": "tagline",
+  "url": "https://www.merriam-webster.com/games/tagline",
+  "category": "Word",
+  "description": "A Merriam-Webster word game where seven letters solve three phrases.",
+  "how": "Each day brings a fresh set of seven letters. Use them to answer three clue phrases across three rounds. The letters and puzzles change daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordly",
+  "slug": "wordly",
+  "url": "https://greatest.games/g/wordly",
+  "category": "Word",
+  "description": "A six-letter, six-guess daily word game with an optional strict hard mode.",
+  "how": "Guess the hidden six-letter word and use the colour feedback to narrow it down. Hard mode forces you to honour every clue you have already revealed. A new word is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordga",
+  "slug": "wordga",
+  "url": "https://wordga.com/daily",
+  "category": "Word",
+  "description": "A word scramble where seven letters hide as many words as you can find.",
+  "how": "You build words of four letters or more from the day's letters. A new set is set daily, with other modes if you want more.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "PIVOT",
+  "slug": "pivot",
+  "url": "https://pivotthegame.com",
+  "category": "Word",
+  "description": "A tile puzzle where the answer word is known but getting its letters into place is the challenge.",
+  "how": "You rotate letters until today's word sits in the gold row. A new tile arrangement is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LA Times Crossword",
+  "slug": "la-times-crossword",
+  "url": "https://www.latimes.com/games/daily-crossword",
+  "category": "Word",
+  "description": "The Los Angeles Times' full-size daily crossword, free to solve in the browser.",
+  "how": "Fill the grid using the across and down clues, checking crossings as you go. A brand-new puzzle is published every day.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LA Times Word Search",
+  "slug": "la-times-word-search",
+  "url": "https://www.latimes.com/games/wordsearch",
+  "category": "Word",
+  "description": "A themed daily word search from the Los Angeles Times with words running in all directions.",
+  "how": "Scan the letter grid and mark each listed word wherever it hides, forwards, backwards or diagonally. A new theme and grid arrive each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Whereabouts?",
+  "slug": "whereabouts",
+  "url": "https://whereabouts.earth/daily/",
+  "category": "Geography",
+  "description": "Five pins land somewhere on Earth and you must name the country under each one.",
+  "how": "Look at where each point sits on the world map and guess which country it falls inside. The five locations are refreshed daily, so the challenge is shared by everyone that day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Bridge",
+  "slug": "word-bridge",
+  "url": "https://bludle.com/wordbridge/",
+  "category": "Word",
+  "description": "One missing word completes two familiar phrases at once, and you have three tries to find it.",
+  "how": "Look at the two words on the board and think of a single word that pairs naturally with both to form well-known compounds or phrases. A fresh pairing is set every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Polygonle",
+  "slug": "polygonle",
+  "url": "https://www.polygonle.com",
+  "category": "Word",
+  "description": "A Wordle-style guesser where shapes above each column hint at the letters.",
+  "how": "You have six tries to find the hidden word, and each distinct shape over a column stands for a particular letter. The shape clues give the familiar guessing loop a geometric twist, with a new word daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Unolingo",
+  "slug": "unolingo",
+  "url": "https://games.usatoday.com/games/uclick-unolingo",
+  "category": "Word",
+  "description": "A crossword with no clues, solved by using every letter of the alphabet once.",
+  "how": "Work out where each letter belongs so the grid reads correctly across and down, with each letter used exactly one time. A new grid is served up each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "LA Times Wordflower",
+  "slug": "la-times-wordflower",
+  "url": "https://www.latimes.com/games/wordflower",
+  "category": "Word",
+  "description": "Build as many words as you can from seven letters arranged like petals.",
+  "how": "Every word you make must include the centre letter, and longer finds push you toward the top rank. A new set of letters blooms each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pimantle",
+  "slug": "pimantle",
+  "url": "https://semantle.pimanrul.es",
+  "category": "Word",
+  "description": "A semantic guessing game where words are scored by meaning, not spelling.",
+  "how": "Type guesses and see how close each one sits to the secret word in meaning, plotted on a graph. Other players' guesses are visible too, which can spark ideas. One secret word is chosen daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Combinations",
+  "slug": "combinations",
+  "url": "https://combinations.org",
+  "category": "Word",
+  "description": "Build as many words as you can from the letters sitting in the daily grid.",
+  "how": "Combine the grid's letters into valid words to pile up points, chasing the maximum score the board allows. A new letter grid is served each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stat Mini Crossword",
+  "slug": "stat-mini-crossword",
+  "url": "https://www.statnews.com/stat-mini-crossword/",
+  "category": "Word",
+  "description": "A bite-size weekday crossword from STAT News, often leaning into health and science topics.",
+  "how": "Solve the small grid from its clues, with many answers touching medicine or research. New puzzles appear Monday through Friday.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "MapGame",
+  "slug": "mapgame",
+  "url": "https://mapgame.net",
+  "category": "Geography",
+  "description": "Hunt for a hidden country on the map, one hint at a time.",
+  "how": "Guess a country and receive a fresh hint after each attempt to narrow down where the target sits. A new hidden country waits every day, so streaks reward steady map knowledge.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "ZoomOut",
+  "slug": "zoomout",
+  "url": "https://zoomout.videoludid.com",
+  "category": "Fandom",
+  "description": "Identify a video game from a heavily zoomed-in screenshot detail.",
+  "how": "Study the cropped image and name the game it came from, with the view giving you more to work with as you guess. One screenshot puzzle is served each day for players to crack.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Viewdle",
+  "slug": "viewdle",
+  "url": "https://viewdle.org",
+  "category": "Geography",
+  "description": "Work out which country a daily scenic view belongs to.",
+  "how": "Look at the day's view and guess the country, with six tries to get it right. Each guess helps you zero in before the attempts run out.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Seesaw",
+  "slug": "word-seesaw",
+  "url": "https://wordseesaw.com/",
+  "category": "Word",
+  "description": "Swap letters between rows until every line answers its clue.",
+  "how": "Trade pairs of letters across the grid so each row becomes the word its clue describes. Solve the daily board in as few swaps as you can to chase the best score.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordpaths",
+  "slug": "wordpaths",
+  "url": "https://kindaneatgames.com/wordpaths/",
+  "category": "Word",
+  "description": "Trace word paths that between them cover every letter on the board.",
+  "how": "Draw routes from filled dots to open rings, spelling words without letting paths cross. The daily board is complete once every letter belongs to a path.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Hashi",
+  "slug": "daily-hashi",
+  "url": "https://coffeehourgames.com/daily-hashi/",
+  "category": "Logic",
+  "description": "Connect numbered islands with bridges into one single network.",
+  "how": "Draw bridges so each island ends up with exactly as many connections as its number shows, and every island links into one web. Boards grow from small and easy early in the week to large and tricky by Sunday.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lacey's Web",
+  "slug": "lacey-s-web",
+  "url": "https://lieofsight.com/web",
+  "category": "Logic",
+  "description": "Rebuild a spider's web so every knot holds its exact number of threads.",
+  "how": "Spin threads between knots until each knot's count matches its number and the whole web hangs together as one piece. A fresh web is spun daily for you to restore.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WitLocked Daily Lock",
+  "slug": "witlocked-daily-lock",
+  "url": "https://witlocked.com/puzzles/daily-lock",
+  "category": "Logic",
+  "description": "A mini escape room where story scenes hide the clues to a lock.",
+  "how": "Search the illustrated scene, connect the visual clues you find, and work out how to open the day's lock. Optional hints help if a connection escapes you, and a new lock arrives each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "mystery",
+   "logic-puzzle",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Hungerillion",
+  "slug": "hungerillion",
+  "url": "https://hungerillion.net/",
+  "category": "Rare answers",
+  "description": "Seven timed Hunger Games prompts where obscure correct answers score most.",
+  "how": "Name characters, places or events that fit each prompt before the clock runs down, with rarer valid answers lifting your mockingjay higher. The seven rounds refresh daily, and an unlimited mode is there for extra practice.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FoodieGame",
+  "slug": "foodiegame",
+  "url": "https://www.foodiegame.org/",
+  "category": "Geography",
+  "description": "Guess which country each dish comes from using ingredients and hints.",
+  "how": "Look at a dish, weigh its ingredients and the hints on offer, then pinpoint its home country. A new set of plates is served daily to test your food geography.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "food",
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Colorecall",
+  "slug": "colorecall",
+  "url": "https://www.colorecall.com/",
+  "category": "Arcade",
+  "description": "A daily memory test built around remembering exact colours.",
+  "how": "Study the colours shown to you, then recreate them from memory as closely as you can. Two shapes and two colours keep each day's challenge short but surprisingly intense.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tenpai Daily Riichi Puzzle",
+  "slug": "tenpai-daily-riichi-puzzle",
+  "url": "https://tenpai.gg/puzzles",
+  "category": "Logic",
+  "description": "Choose the right discard from a real riichi mahjong position.",
+  "how": "Study the hand, pick the tile you would throw away, then compare your choice against the engine's verdict. A new daily position lets mahjong players sharpen their judgement one decision at a time.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chronogram",
+  "slug": "chronogram",
+  "url": "https://chronogram.chat",
+  "category": "Trivia and guessing",
+  "description": "Chat with AI reconstructions of famous historical figures and name who they are.",
+  "how": "Ask questions and use the replies to work out which figure from history you are talking to. Identifying them is the goal, so clever questioning beats random guessing.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Afterglow",
+  "slug": "afterglow",
+  "url": "https://greatest.games/g/afterglow",
+  "category": "Arcade",
+  "description": "Memorise five colours, then rebuild each one with sliders.",
+  "how": "Colours appear one at a time, and afterwards you recreate each from memory using hue, saturation and brightness controls. Scoring is based on how close your shade lands, with a fresh set every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TubeCount",
+  "slug": "tubecount",
+  "url": "https://tubecount.com",
+  "category": "Trivia and guessing",
+  "description": "Estimate a YouTube video's view count from its thumbnail alone.",
+  "how": "Judge the thumbnail, enter how many views you think the video earned, and see how far off you were. A new video features each day, with streak and binge modes for longer sessions.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rulemiss",
+  "slug": "rulemiss",
+  "url": "https://webgamesdaily.com/rulemiss",
+  "category": "Logic",
+  "description": "Pick the answer that satisfies exactly two of three given rules.",
+  "how": "Each daily case lists three rules and four choices across topics like music, movies, sport and geography. Only one option breaks exactly one rule, and finding it is the whole challenge.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "MusicVidle",
+  "slug": "musicvidle",
+  "url": "https://www.musicvidle.com",
+  "category": "Movies and music",
+  "description": "Stills from a music video are your only clues to the song.",
+  "how": "Look through selected frames from the video and name the track they come from. One song is featured each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stars",
+  "slug": "stars",
+  "url": "https://inkwellgames.com/games/stars",
+  "category": "Logic",
+  "description": "Place stars on a grid so that none of them touch each other.",
+  "how": "Decide where each star goes, keeping them apart while satisfying the puzzle's layout. A new board is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Songdle",
+  "slug": "songdle",
+  "url": "https://statt-land-song.ch/songdle",
+  "category": "Movies and music",
+  "description": "A short clip plays, and you must name the artist, title and year.",
+  "how": "Listen to the day's mystery song and fill in who made it, what it is called and when it came out. Everyone hears the same song each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "BeeHints Daily",
+  "slug": "beehints-daily",
+  "url": "https://www.beehints.com/play",
+  "category": "Word",
+  "description": "A seven-letter hive where every word must include the centre letter.",
+  "how": "Build as many words as you can from the hive letters, always using the middle one, and look for the pangram that uses them all. A fresh hive arrives daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Bulkle",
+  "slug": "bulkle",
+  "url": "https://www.outletpicks.com/bulkle",
+  "category": "Logic",
+  "description": "Five everyday products, several pack sizes each: spot the best value.",
+  "how": "For each product, compare the sizes on offer and pick the one that costs least per unit, knowing the biggest pack is sometimes a trap. Five products are lined up each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Numberlink",
+  "slug": "daily-numberlink",
+  "url": "https://coffeehourgames.com/daily-numberlink/",
+  "category": "Logic",
+  "description": "Join matching numbers with paths that never cross and leave no square empty.",
+  "how": "Draw a route between each pair of identical numbers so the paths fill the whole grid without overlapping. The daily puzzle grows harder through the week, from a small Monday grid to a 10x10 on Sunday.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lie of Sight",
+  "slug": "lie-of-sight",
+  "url": "https://lieofsight.com/",
+  "category": "Logic",
+  "description": "A family mystery where one person's account of what they saw cannot be true.",
+  "how": "Move the family members around the room to test each statement about who could see what, then accuse the liar. A new case is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Chartered",
+  "slug": "chartered",
+  "url": "https://playchartered.com/",
+  "category": "Geography",
+  "description": "Five moments from history must be placed on a map and dated.",
+  "how": "Drop a pin where each event happened and guess the year it took place. Five events make up the daily challenge.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "history",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Krillion Marvel",
+  "slug": "krillion-marvel",
+  "url": "https://krillionmarvel.org/",
+  "category": "Rare answers",
+  "description": "Timed Marvel trivia that pays out more for answers few other players find.",
+  "how": "Answer seven MCU prompts against the clock, aiming for correct responses that are as uncommon as possible. A new set of seven clues arrives each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "movies",
+   "fandom-characters",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Clocked",
+  "slug": "clocked",
+  "url": "https://playclocked.com/",
+  "category": "Trivia and guessing",
+  "description": "Twenty general-knowledge questions and five minutes on the clock.",
+  "how": "Type answers in any order you like and each correct one slots into its place. A fresh set of twenty questions is posted daily, so scores can be compared with everyone else's.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "keyboard",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ]
+ },
+ {
+  "name": "DrawShapes",
+  "slug": "drawshapes",
+  "url": "https://drawshapes.io/",
+  "category": "Arcade",
+  "description": "Memorise a shape in three seconds, then redraw it in one stroke.",
+  "how": "Each of the five shapes flashes up briefly, then you draw it from memory as a single continuous line and get scored on the match. A new set of shapes is served daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "NintenDoku",
+  "slug": "nintendoku",
+  "url": "https://www.n-puzzle.com/en/nintendoku",
+  "category": "Fandom",
+  "description": "A 3x3 grid where every cell needs a Nintendo game fitting two categories.",
+  "how": "Pick a game that satisfies both its row and column conditions for each of the nine cells, choosing from thousands of titles. The grid changes daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "grid",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FaceGrid",
+  "slug": "facegrid",
+  "url": "https://facegrid.app",
+  "category": "Trivia and guessing",
+  "description": "A famous face hides behind a grid of tiles that you reveal piece by piece.",
+  "how": "Uncover cells to see more of the face, then name the person as early as you dare. One face is featured each day and your score can be shared.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "fandom-characters",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Angler",
+  "slug": "angler",
+  "url": "https://greatest.games/g/angler",
+  "category": "Logic",
+  "description": "Guess the day's angle in no more than four attempts.",
+  "how": "Each guess earns higher-or-lower guidance plus a hot-or-cold rating of how close you are. One angle is set for everyone each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Weatherdle",
+  "slug": "weatherdle",
+  "url": "https://weatherdle.org",
+  "category": "Geography",
+  "description": "A week of real weather data is the clue to a mystery city.",
+  "how": "Study seven days of conditions and use up to six guesses to name the city they belong to. A new city is chosen daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tally Game",
+  "slug": "tally-game",
+  "url": "https://tally-game.com",
+  "category": "Logic",
+  "description": "Group the numbers on the board so every group adds up to exactly ten.",
+  "how": "Connect small sets of numbers that total ten until the whole board is used with nothing left over. A new board is served daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "maths",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pipcross",
+  "slug": "pipcross",
+  "url": "https://puzzmallow.com/pipcross",
+  "category": "Logic",
+  "description": "Fit nine dice into a grid so their spots match the row and column clues.",
+  "how": "Place each die where its pips satisfy the nonogram-style numbers around the edges. One arrangement solves the day's puzzle, and a new one appears tomorrow.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "NYNR",
+  "slug": "nynr",
+  "url": "https://nynr.day/",
+  "category": "Word",
+  "description": "Trace words across a nine-letter grid like a phone lock-screen pattern.",
+  "how": "Arrange the word of the day on the 3x3 grid, then swipe through letters to form words and reach nine points. The letters reset daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Numle",
+  "slug": "numle",
+  "url": "https://martintale.com/numle/",
+  "category": "Logic",
+  "description": "Crack a hidden five-digit number in six guesses or fewer.",
+  "how": "Each guess tells you how your digits compare, letting you narrow the number down. A new target number is set every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dusty's Rounds",
+  "slug": "dusty-s-rounds",
+  "url": "https://lieofsight.com/dusty",
+  "category": "Logic",
+  "description": "Program a robot vacuum with a short loop of moves that cleans the whole room.",
+  "how": "Give Dusty a few instructions that repeat until every crumb is gone, knowing a bump skips the next move. A new room layout arrives daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Little Plot",
+  "slug": "little-plot",
+  "url": "https://littleplotgame.com/",
+  "category": "Logic",
+  "description": "Place twelve buildings on a small shared board to build the best little town.",
+  "how": "Each placement scores around the terrain and the buildings already standing nearby, so order matters. Everyone builds on the same plot that day, with a new town tomorrow.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Fartherle",
+  "slug": "fartherle",
+  "url": "https://gameseachday.com/fartherle",
+  "category": "Rare answers",
+  "description": "Pin a country on the world map for each of five clues, favouring the less obvious picks.",
+  "how": "Read a clue and drop a pin on any country that fits; a miss scores nothing while rarer correct countries score more. Five fresh clues make the daily game.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ballometry",
+  "slug": "ballometry",
+  "url": "https://www.ballometry.com/",
+  "category": "Sports",
+  "description": "Draw the missing stretch of real sports statistics charts from memory.",
+  "how": "Sketch where you think the data line goes, then compare it with the actual figures across five charts. Your closeness builds a score out of 500, with a new set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Floored",
+  "slug": "floored",
+  "url": "https://playfloored.com/",
+  "category": "Trivia and guessing",
+  "description": "Hunt for one exact spot in five ranked lists, guided by higher-or-lower feedback.",
+  "how": "Guess any item on a list to learn its rank, then adjust up or down until you land on the target position. Five new lists are dealt daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Perfect Game",
+  "slug": "perfect-game",
+  "url": "https://www.n-puzzle.com/en/perfect-game",
+  "category": "Fandom",
+  "description": "Pick the strongest Nintendo titles across three rounds to assemble your ideal game.",
+  "how": "Each round offers cards to choose from by sales or review score, and your picks combine into a cover you keep. The line-up changes daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Picguessr",
+  "slug": "picguessr",
+  "url": "https://picguessr.io",
+  "category": "Fandom",
+  "description": "Recognise as many pop-culture characters as you can before the timer ends.",
+  "how": "Name the characters shown from films, anime, games and TV as quickly as possible. A daily challenge gives everyone the same race against the clock.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "movies",
+   "video-games",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sections",
+  "slug": "sections",
+  "url": "https://www.sectionspuzzle.com/welcome/adoryvo",
+  "category": "Logic",
+  "description": "A number grid cut into sections, where each section holds its own run of digits.",
+  "how": "Blue bars split rows and columns, and a section of three cells can only contain 1, 2 and 3 with no repeats. Fill the whole grid to solve the day's puzzle.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "World Clue",
+  "slug": "world-clue",
+  "url": "https://worldclue.com",
+  "category": "Geography",
+  "description": "Identify a country or region from hints about its people, culture and economy.",
+  "how": "Work through clues spanning geography, demographics and politics until you can name the place. A new mystery country is chosen every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sequences",
+  "slug": "sequences",
+  "url": "https://www.dailyfastgames.com/sequences/",
+  "category": "Logic",
+  "description": "Work out what number comes next in today's sequence.",
+  "how": "Study the pattern in the numbers and enter the value that continues it. A fresh sequence is posted daily for a very quick brain test.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pivots",
+  "slug": "pivots",
+  "url": "https://playpivots.com",
+  "category": "Logic",
+  "description": "A one-dimensional cube puzzle about sorting a board in sections.",
+  "how": "You pivot parts of the board at a time to shuffle pieces toward their sorted order. Planning several pivots ahead matters more than moving quickly. A new daily board keeps the challenge fresh.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Terraformation",
+  "slug": "terraformation",
+  "url": "https://puzzmallow.com/terraformation",
+  "category": "Logic",
+  "description": "A daily hex-grid logic puzzle about giving a planet the right terrain.",
+  "how": "Fill the hexagonal planet with terrain types while obeying the colour and pattern rules. Deduction from neighbouring cells gradually pins down the whole surface. A new planet is generated each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Patchdle",
+  "slug": "patchdle",
+  "url": "https://patchdle.com",
+  "category": "Fandom",
+  "description": "Guess which video game a set of real patch notes belongs to.",
+  "how": "Read genuine update notes and name the game they came from within six tries. Each wrong guess brings you closer to the giveaway detail. A different game's notes are featured daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Afterchime Daily",
+  "slug": "afterchime-daily",
+  "url": "https://afterchime.com/daily",
+  "category": "Logic",
+  "description": "A musical logic puzzle about timing cells so bells ring on the beat.",
+  "how": "Light cells that wake their neighbours on set beats, arranging the chain so the day's bells sound at the right moment. Each solved day adds four notes to a weekly song. A new puzzle lands at midnight UTC.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "music",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Fibs' Laser Chase",
+  "slug": "fibs-laser-chase",
+  "url": "https://lieofsight.com/laser",
+  "category": "Logic",
+  "description": "A daily mirror puzzle about bouncing laser dots to a cat and a dog.",
+  "how": "Two lasers shine into a living room and you rotate mirrors to steer each beam. You get three shots a day to land the red dots where Fibs and Rex want them. The room layout changes daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "One Step Late",
+  "slug": "one-step-late",
+  "url": "https://arkai.win/games/one-step-late/",
+  "category": "Logic",
+  "description": "A daily movement puzzle where your shadow copies your previous move.",
+  "how": "You step freely, but your shadow repeats the move you made one turn earlier and cannot avoid holes. Get yourself to the sun and your shadow to the moon on the same turn. Three new boards arrive every day, identical for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "guessNow",
+  "slug": "guessnow",
+  "url": "https://guessnow.fun/",
+  "category": "Trivia and guessing",
+  "description": "A history game about dating real archival photographs.",
+  "how": "Study each of five genuine old photographs and slide to the year you think it was taken. The photo's provenance is revealed after each guess, and your health pool shrinks with big misses. A new set is served daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Nanizo",
+  "slug": "nanizo",
+  "url": "https://nanizo.com/en/daily/",
+  "category": "Trivia and guessing",
+  "description": "Ten trivia questions a day, one attempt, scored on speed and accuracy.",
+  "how": "Everyone answers the same ten questions, and you only get a single run at them. Fast correct answers climb the world and country leaderboards. Pick a nickname and play, with a fresh set tomorrow.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Play Color Guesser",
+  "slug": "play-color-guesser",
+  "url": "https://playcolorguesser.com/",
+  "category": "Trivia and guessing",
+  "description": "A fast colour-memory game featuring logos, flags, crests and characters.",
+  "how": "A familiar image appears in grey and you have 20 seconds to pick its exact colour from memory. Pikachu, football crests, flags and logos all take turns. Daily challenges sit alongside unlimited play.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "pokemon",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rankdle",
+  "slug": "rankdle",
+  "url": "https://rankdle.com",
+  "category": "Fandom",
+  "description": "Guess a player's competitive rank from clips of their gameplay.",
+  "how": "Watch highlights from games like League of Legends, Valorant, chess and Rocket League, then call the player's rank or Elo. New clips arrive every day. It is a good test of whether you can read skill from play alone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Toon Tone Fun",
+  "slug": "toon-tone-fun",
+  "url": "https://toon-tone.fun",
+  "category": "Fandom",
+  "description": "Rebuild a cartoon character's exact colour from memory with three sliders.",
+  "how": "Adjust hue, saturation and brightness until the shade matches the famous character you remember. Your score is based on measured colour distance, so closer really is better. A new character colour is set daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Spectra",
+  "slug": "spectra",
+  "url": "https://spectra.quest",
+  "category": "Logic",
+  "description": "A daily deduction puzzle about sorting items by a hidden measure.",
+  "how": "Arrange the items from high to low, then use the feedback after each submission to work out what metric you are actually ranking by. The hidden scale is the real puzzle. A new set arrives every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Beat Darwin",
+  "slug": "beat-darwin",
+  "url": "https://beatdarwin.com",
+  "category": "Trivia and guessing",
+  "description": "A daily animal-identification game using a photo and biodiversity hints.",
+  "how": "Look at the picture of today's species and use the hints to name it. Each clue narrows down where it lives and what it is. A different animal is featured every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "ReHeardle",
+  "slug": "reheardle",
+  "url": "https://reheardle.com",
+  "category": "Movies and music",
+  "description": "A song-guessing game based on short snippets of a track's intro.",
+  "how": "You listen to a small part of the song and name it, with more audio revealed as you guess. You have up to six tries on the daily song.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wallstreetle",
+  "slug": "wallstreetle",
+  "url": "https://wallstreetle.com",
+  "category": "Trivia and guessing",
+  "description": "A finance guessing game about identifying the company behind a stock.",
+  "how": "Charts and hints about the day's stock help you name the company or ticker. A new stock challenge is set daily across market categories.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Vexle",
+  "slug": "vexle",
+  "url": "https://vexle.org",
+  "category": "Geography",
+  "description": "A flag game where you draw a country's flag from memory.",
+  "how": "You recreate the day's flag using the drawing tools, then see how close you came. A different flag is chosen every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Scrimp",
+  "slug": "scrimp",
+  "url": "https://playscrimp.com/",
+  "category": "Word",
+  "description": "A word-packing puzzle where clued answers must squeeze into a row that is too short for them.",
+  "how": "The words are given through clues and you fit them into the shortest row of tiles you can. A new packing puzzle arrives daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Blind Corners",
+  "slug": "blind-corners",
+  "url": "https://arkai.win/games/blind-corners/",
+  "category": "Logic",
+  "description": "A deduction puzzle about hidden mirrors inside a dark box.",
+  "how": "You fire beams in from the edges and note where they come back out, then mark where the mirrors must sit. Three new boxes are set daily for everyone.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Ink Side Down",
+  "slug": "ink-side-down",
+  "url": "https://arkai.win/games/ink-side-down/",
+  "category": "Logic",
+  "description": "A rolling-cube puzzle where one inked face prints the squares it lands on.",
+  "how": "You roll the cube across the board so ink only touches the marked squares. Three fresh boards are shared each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Regionle",
+  "slug": "regionle",
+  "url": "https://gameseachday.com/regionle",
+  "category": "Logic",
+  "description": "A Star Battle-style grid puzzle about placing stars without conflicts.",
+  "how": "You put one star in each row, column and coloured region of an 8x8 grid, keeping stars from touching. A new grid, plus a larger two-star version, appears daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Emoji Flicks",
+  "slug": "emoji-flicks",
+  "url": "https://simplegamestoday.com/emoji-flicks/",
+  "category": "Movies and music",
+  "description": "A film quiz where emoji clues stand in for a movie title.",
+  "how": "You start with one emoji plus the genre and year, and each wrong guess reveals another. You have six guesses to name the day's film.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Minecraft Krillion",
+  "slug": "minecraft-krillion",
+  "url": "https://minecraftkrillion.net/",
+  "category": "Rare answers",
+  "description": "A Minecraft rare-answer quiz where unusual correct answers dig you deeper.",
+  "how": "Seven prompts run against a 25-second clock each, and rarer valid answers move you further toward bedrock. A new set is set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "video-games",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Spaceillion",
+  "slug": "spaceillion",
+  "url": "https://spaceillion.com/",
+  "category": "Rare answers",
+  "description": "A rare-answer trivia game that launches a pixel rocket with your answers.",
+  "how": "Seven prompts allow 25 seconds each, and rarer correct answers send the rocket farther. A fresh launch is set every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Prompt Duel",
+  "slug": "prompt-duel",
+  "url": "https://prompt-duel-delta.vercel.app/?daily",
+  "category": "Trivia and guessing",
+  "description": "An AI picture game where you describe an image and a model tries to repaint it.",
+  "how": "You get 60 seconds to describe the day's AI-generated picture in words. An AI judge scores how closely the repainted version matches.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "KINO",
+  "slug": "kino",
+  "url": "http://www.dailykino.com",
+  "category": "Movies and music",
+  "description": "A screen-title guessing game using clues and a poster that slowly comes into focus.",
+  "how": "Five clues point to one film or TV show while the blurred poster sharpens. A new title is set daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sportiz",
+  "slug": "sportiz",
+  "url": "https://playsportiz.com",
+  "category": "Sports",
+  "description": "A sports guessing game about naming a mystery athlete from career clues.",
+  "how": "Six clues and ten attempts help you identify the player across sports like football, cricket, tennis, F1 and golf. New athletes are set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Earlier",
+  "slug": "earlier",
+  "url": "https://playearlier.com",
+  "category": "Trivia and guessing",
+  "description": "A history game about which of two events happened first.",
+  "how": "Three questions each day ask you to pick the earlier event. The aim is a perfect three out of three.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Brandle",
+  "slug": "brandle",
+  "url": "https://www.capitalle.app/brandle",
+  "category": "Trivia and guessing",
+  "description": "A logo game where a blurred brand mark hides the company name.",
+  "how": "You have eight tries to identify the brand, with hints about its industry, country and founding year. A new logo appears daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Zeldle",
+  "slug": "zeldle",
+  "url": "https://zeldle.xyz",
+  "category": "Fandom",
+  "description": "A Zelda-themed Wordle-style guessing game for fans of the series.",
+  "how": "You guess the day's Zelda answer and use the feedback to narrow it down. A fresh puzzle is set daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WhereTaken USA",
+  "slug": "wheretaken-usa",
+  "url": "https://wheretakenusa.teuteuf.fr",
+  "category": "Geography",
+  "description": "A photograph taken somewhere in America, and your job is to name the state.",
+  "how": "Study the photo for clues about landscape, signs and scenery, then pick the US state you think it was taken in, with bonus rounds to follow. A new photo challenge appears daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "QueenSweep",
+  "slug": "queensweep",
+  "url": "https://playqueensweep.com",
+  "category": "Logic",
+  "description": "Minesweeper-style number clues point the way to eight queens hidden on the board.",
+  "how": "Use the numbers as hints about where queens sit nearby and deduce all eight positions without guessing blindly. The board is regenerated as a fresh daily logic puzzle.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mentle",
+  "slug": "mentle",
+  "url": "https://mentle.gg",
+  "category": "Logic",
+  "description": "Twenty mental-arithmetic problems against the clock, graded like a school test.",
+  "how": "Work through addition, subtraction, multiplication and division questions as fast as you can type the answers. A new sheet of twenty problems is set every day and your result is graded against other players.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordclips",
+  "slug": "wordclips",
+  "url": "https://kindaneatgames.com/wordclips/",
+  "category": "Word",
+  "description": "Rotate two-letter pieces until every row of the board spells a four-letter word.",
+  "how": "Arrange and turn the letter pairs, using the day's theme and one fixed pair as anchors, so each row becomes a real word. A new arrangement puzzle is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Dad's Garden Hose",
+  "slug": "dad-s-garden-hose",
+  "url": "https://lieofsight.com/hose",
+  "category": "Logic",
+  "description": "Twist hose pieces a quarter turn at a time so every flower bed gets watered and nothing leaks.",
+  "how": "Rotate each section of hose to route the water to all the beds while keeping leaks at zero and the cat's bed dry. A new garden layout arrives every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "The Kid's Treasure Map",
+  "slug": "the-kid-s-treasure-map",
+  "url": "https://lieofsight.com/treasure",
+  "category": "Logic",
+  "description": "A backyard minesweeper where the numbers count buried treasure instead of bombs.",
+  "how": "Read each number as a count of treasure in the surrounding squares and flag every hidden spot using pure deduction, with no guessing needed. A fresh map is drawn daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rex's Fetch",
+  "slug": "rex-s-fetch",
+  "url": "https://lieofsight.com/fetch",
+  "category": "Logic",
+  "description": "Walk the dog across every square of the yard exactly once on his way to the ball.",
+  "how": "Draw a route that visits each square a single time without ever crossing Rex's own trail, ending at his ball. A new yard puzzle is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gachanime",
+  "slug": "gachanime",
+  "url": "https://gachanime.gg/en/personnage-mystere",
+  "category": "Fandom",
+  "description": "Eight guesses to unmask the day's mystery anime character.",
+  "how": "Name characters and compare seven clues such as their series, genres, role and rarity to close in on the answer. One character is chosen daily and is the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Minellion Games",
+  "slug": "minellion-games",
+  "url": "https://minelliongames.com/",
+  "category": "Rare answers",
+  "description": "Minecraft trivia where uncommon correct answers dig you deeper toward bedrock.",
+  "how": "Answer seven timed prompts about Minecraft, favouring valid picks other players are unlikely to choose, since rarer answers dig further down. The seven prompts refresh daily, with extra practice modes if you want more.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "video-games",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WikiCards Trivia",
+  "slug": "wikicards-trivia",
+  "url": "https://playwikicards.com/trivia-questions/",
+  "category": "Trivia and guessing",
+  "description": "Twenty general-knowledge questions a day, each answer traceable to its source.",
+  "how": "Work through questions spanning geography, history, science, arts and sport, checking the linked source for every answer. A new set of twenty is generated daily from Wikidata facts.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "history",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Guess the Animal Game",
+  "slug": "guess-the-animal-game",
+  "url": "https://guesstheanimalgame.com/",
+  "category": "Trivia and guessing",
+  "description": "Work out which wild animal is hiding behind the clues before your guesses run out.",
+  "how": "Name animals and use feedback on classification, continent, habitat and size, plus silhouette and call clues, to narrow the field. A different mystery animal is picked each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "StatBox",
+  "slug": "statbox",
+  "url": "https://statbox.cc",
+  "category": "Sports",
+  "description": "A mystery NBA, MLB or NFL player revealed one stat at a time.",
+  "how": "Guess who the player is from their stat line, with each wrong answer unlocking another fact about them. A new player puzzle is posted every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "pictetra",
+  "slug": "pictetra",
+  "url": "https://pictetra.com",
+  "category": "Trivia and guessing",
+  "description": "Ten pictures, four choices each, and only ten seconds to decide what you are looking at.",
+  "how": "For each image, pick the correct option from four before the short timer runs out. Ten fresh pictures make up the daily set, with an endless streak mode for extra rounds.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Weather Darts",
+  "slug": "weather-darts",
+  "url": "http://www.weatherdarts.com",
+  "category": "Geography",
+  "description": "Pick cities whose current temperatures add up to the target without going over.",
+  "how": "Choose places around the world and total their live temperatures, aiming to land exactly on the daily target since overshooting busts your score. The target changes each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "maths",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Flipple",
+  "slug": "flipple",
+  "url": "https://flipple.clevergoat.com",
+  "category": "Word",
+  "description": "Turn one word into another by changing a single letter at a time.",
+  "how": "You are shown a start word and a target, and each step may alter just one letter. A new pair arrives daily, so the shortest route is yours to find.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lex.Games - Square Dance",
+  "slug": "lex-games-square-dance",
+  "url": "https://lex.games/squaredance",
+  "category": "Word",
+  "description": "Build words from letter groups while adding a letter to each one.",
+  "how": "Take each group of letters and form a word, making sure every word gains an extra letter along the way. A fresh numbered puzzle appears daily from the Lex.Games stable.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Scramble",
+  "slug": "scramble",
+  "url": "https://playscramble.vercel.app/?daily=1",
+  "category": "Word",
+  "description": "Squeeze as many valid words as possible out of a scrambled letter grid.",
+  "how": "Find words row by row, following each row's tile-colour rules for which letters you may use. The daily grid rewards hunting down every last word, and an unlimited mode sits beside it.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stacked",
+  "slug": "stacked",
+  "url": "https://stacked.clevergoat.com",
+  "category": "Word",
+  "description": "Uncover hidden groups of words that share something in common.",
+  "how": "Sort the words into connected sets sized from one up to five, revealing the link behind each group. A new stack of groups is dealt every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Ladder",
+  "slug": "word-ladder",
+  "url": "https://wordladder.com",
+  "category": "Word",
+  "description": "Climb from a start word to a target word one letter change at a time.",
+  "how": "Every step must land on a valid word, so plan a route that keeps each rung legal. Easy, medium and hard ladders refresh daily for different appetites.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordloop",
+  "slug": "wordloop",
+  "url": "https://word-loop.com",
+  "category": "Word",
+  "description": "Arrange word segments around a circle so neighbouring pairs form words.",
+  "how": "Place each segment on the loop such that every adjoining pair spells a valid word. New loops are published daily, and the circle only closes when everything fits.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tiler",
+  "slug": "tiler",
+  "url": "https://gamebunny.app/tiler",
+  "category": "Word",
+  "description": "Piece patterned tiles together to rebuild intertwined words.",
+  "how": "Assemble tiles with unique designs so the words woven through them read correctly again. You can play the daily puzzle in English or use it to pick up French words.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Slate - Pears",
+  "slug": "slate-pears",
+  "url": "https://slate.com/games/pears",
+  "category": "Word",
+  "description": "Make words from letters arranged around a pear, then chase the longest one.",
+  "how": "Form words using the letters circling each pear; every four words reveals the pear itself for a shot at the longest possible word. Slate publishes a fresh dated puzzle each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Zaggle",
+  "slug": "zaggle",
+  "url": "https://playzaggle.com",
+  "category": "Word",
+  "description": "Trace hidden words through a 4x4 grid of letters.",
+  "how": "Follow the clues and draw paths across neighbouring tiles to spell each concealed word. A new grid and clue set arrive daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Middle Word",
+  "slug": "middle-word",
+  "url": "https://pzlgames.com/games/middleword/",
+  "category": "Word",
+  "description": "Find the hidden word that sits alphabetically between two others.",
+  "how": "You get ten guesses, and each one tells you where it falls relative to the secret word in dictionary order. Narrowing the gap between your bounds is how you corner the daily answer.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Slideword",
+  "slug": "slideword",
+  "url": "https://greatest.games/g/slideword",
+  "category": "Word",
+  "description": "Slide rows and columns of a 5x5 grid until all five rows spell words.",
+  "how": "Shift whole lines of the scrambled board, tapping for clues when you need them, with easy and hard modes on offer. A new grid drops daily, and careless slides can lock you out.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Huewords",
+  "slug": "huewords",
+  "url": "https://huewords.snellman.net",
+  "category": "Word",
+  "description": "A partitioned grid to fill with five-letter words from given letter groups.",
+  "how": "Choose letters from the groups provided and arrange them so every section of the grid forms a proper word. A new puzzle is published daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lexicle",
+  "slug": "lexicle",
+  "url": "https://lexicle.com",
+  "category": "Word",
+  "description": "The secret word is found through meaning rather than letter clues.",
+  "how": "Guess words and judge how close their meanings are to the hidden target until you land on it. One target word is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Searchle",
+  "slug": "searchle",
+  "url": "https://searchle.net",
+  "category": "Word",
+  "description": "A search-engine autocomplete prompt hides the word of the day.",
+  "how": "Work out how the search phrase is completed to reveal the secret word. A new prompt is set daily for the whole family to try.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Stackle",
+  "slug": "stackle",
+  "url": "https://www.stackle.fun",
+  "category": "Word",
+  "description": "Stack eight words high, changing one letter and rearranging the rest each time.",
+  "how": "Each new word in the stack swaps out a single letter from the one below and scrambles the others into a fresh word. A new stack is set daily, with past puzzles kept to play.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word to your Mother",
+  "slug": "word-to-your-mother",
+  "url": "https://w2ym.org",
+  "category": "Word",
+  "description": "Two starting Wordle guesses and their results frame today's challenge.",
+  "how": "From the two given words and how they scored, work out every Wordle answer that could still fit. A new pair frames the puzzle each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wrodeo",
+  "slug": "wrodeo",
+  "url": "https://wrodeo.com",
+  "category": "Word",
+  "description": "A literary passage is partly hidden, and you guess it back word by word.",
+  "how": "Some letters are already shown; fill in the missing words to restore the full quote or extract. A new passage is featured each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordgy",
+  "slug": "wordgy",
+  "url": "https://wordgy.com",
+  "category": "Word",
+  "description": "Five missing words each pair with the word beneath their tile.",
+  "how": "Find the word that forms a familiar phrase or compound with each given word, completing all five. The chain is set once a day for a high score.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Netflix - Bonza",
+  "slug": "netflix-bonza",
+  "url": "https://www.netflix.com/tudum/puzzled/bonza/daily",
+  "category": "Word",
+  "description": "Letter fragments join together into themed words, crossword-jigsaw style.",
+  "how": "Fit the pieces together so they spell words that all share the day's theme. A new themed puzzle appears daily and no Netflix account is needed.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "crossword",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "CHN LNK",
+  "slug": "chn-lnk",
+  "url": "https://thechnlnk.com",
+  "category": "Word",
+  "description": "A chain of linked words with first its consonants, then its vowels, to find.",
+  "how": "Guess the missing consonants across the chain, then do the same for the vowels, to complete every connected word. A new chain is posted daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Petalgrams",
+  "slug": "petalgrams",
+  "url": "https://petalgrams.com",
+  "category": "Word",
+  "description": "Spell words from a flower's petals and chase the pangrams.",
+  "how": "Use the letters on the petals to make words, with more letters appearing as you progress and seven pangrams hidden in each puzzle. A fresh flower blooms daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "pictle",
+  "slug": "pictle",
+  "url": "https://pictle.org/",
+  "category": "Word",
+  "description": "One picture hides behind five cards, and each guess opens another.",
+  "how": "Name the single English word the image represents within four tries, knowing a wrong guess still reveals more of the picture. One shared challenge is set each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tessera",
+  "slug": "tessera",
+  "url": "https://www.tesserapuzzle.com",
+  "category": "Word",
+  "description": "Swap tiles on a 4x4 letter grid until every row and column spells a word.",
+  "how": "Exchange letter tiles around the small grid so all four rows read as words, and the columns do too. Everyone gets the same puzzle each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Perfect Pitch Puzzle",
+  "slug": "perfect-pitch-puzzle",
+  "url": "https://www.perfectpitchpuzzle.com",
+  "category": "Movies and music",
+  "description": "Hear a short tune, then identify the first six notes that were played.",
+  "how": "Listen carefully and pick out the opening notes in order, training your ear as you go. A new tune is set daily in a Wordle-style format.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cyphr",
+  "slug": "cyphr",
+  "url": "https://cyphrgame.com",
+  "category": "Word",
+  "description": "Seven encrypted words stacked in a pyramid, decoded letter by letter.",
+  "how": "Guess letters to reveal words row by row, starting at the top and using what you learn below. A new pyramid drops at midnight each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "grid",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Karat",
+  "slug": "karat",
+  "url": "https://karat.auronymous.com",
+  "category": "Word",
+  "description": "Rotate the rings of a golden ingot until every side spells a word.",
+  "how": "Turn the rings within 24 moves so each face reads as a valid word. The starting arrangement is the day's puzzle.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "One Word Search",
+  "slug": "one-word-search",
+  "url": "https://puzzlist.com/onewordsearch/",
+  "category": "Word",
+  "description": "Find the single hidden five-letter word buried in a grid of letters.",
+  "how": "The word can run horizontally, vertically, diagonally or backwards, and finding it reveals another to hunt. The grid is refreshed daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sexaginta-quattuordle",
+  "slug": "sexaginta-quattuordle",
+  "url": "https://64ordle.au/?mode=daily",
+  "category": "Word",
+  "description": "Sixty-four Wordle boards solved at the same time with seventy guesses.",
+  "how": "Every guess is tested against all 64 hidden words at once, so progress comes in waves. A new set of boards is available each day.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "guessing",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Summit Game",
+  "slug": "summit-game",
+  "url": "https://summit-puzzle.me",
+  "category": "Word",
+  "description": "Arrange scattered letters into five interlocking words that form a summit.",
+  "how": "Use the starting clue to place letters so every interlocked word reads correctly. A new clue-free arrangement is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Waffle",
+  "slug": "word-waffle",
+  "url": "https://wordwaffle.org",
+  "category": "Word",
+  "description": "Swap letters on a waffle-shaped board until six words read across and down.",
+  "how": "You have 15 swaps to untangle the scrambled letters into the hidden words. A fresh board is served every day, with an unlimited mode beside it.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Daily Analogy",
+  "slug": "daily-analogy",
+  "url": "https://dailyanalogy.com",
+  "category": "Word",
+  "description": "Five analogy questions a day spanning different categories.",
+  "how": "Work out how the first pair of words relates, then apply the same relationship to complete each analogy. New rounds arrive daily, alongside odd-one-out and connection modes.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cobble",
+  "slug": "cobble",
+  "url": "https://wilf.live/cobble/",
+  "category": "Word",
+  "description": "Split today's letters into exactly two words that use every letter.",
+  "how": "Rearrange the given letters until two valid words consume the whole set with nothing spare. The letter set changes daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Netflix - Crossover",
+  "slug": "netflix-crossover",
+  "url": "https://www.netflix.com/tudum/puzzled/crossover/daily",
+  "category": "Word",
+  "description": "Swap letters and emojis around until the words match their clues.",
+  "how": "Rearrange the pieces so each row forms the clued word, emoji included. It is a daily puzzle on Netflix's Tudum site and needs no Netflix account.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WordWavr",
+  "slug": "wordwavr",
+  "url": "https://wordwavr.app",
+  "category": "Word",
+  "description": "A five-letter guessing game where each attempt bends into a wave.",
+  "how": "Guess the hidden word in up to six tries, comparing the wave patterns your guesses create. A new word rides in daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rackdle",
+  "slug": "rackdle",
+  "url": "https://rackdle.fun",
+  "category": "Word",
+  "description": "Find the single best Scrabble move from a real tournament position.",
+  "how": "Study the board and your rack, place your best play, and get graded against every possible move. One new position is set each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Vowelkit",
+  "slug": "vowelkit",
+  "url": "https://www.vowelkit.com/daily",
+  "category": "Word",
+  "description": "Guess the five-letter word of the day within six tries.",
+  "how": "Each attempt narrows down the hidden word, and everyone plays the same puzzle that day. Extra modes stretch from three to eleven letters if you want more.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tilbo",
+  "slug": "tilbo",
+  "url": "https://tilbo.fun",
+  "category": "Word",
+  "description": "A falling-block twist on word guessing, matching letters against words already placed.",
+  "how": "Enter words that line up with the letters on the board to clear your way through it. A new board is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "wordle-like",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "regexle.com",
+  "slug": "regexle-com",
+  "url": "https://regexle.com",
+  "category": "Logic",
+  "description": "Fill a hexagon with character strings that satisfy the patterns around its edges.",
+  "how": "Each row and diagonal must match the regular expression listed beside it, so every cell is constrained from several directions. A new hexagon is the day's puzzle, best tackled with a keyboard.",
+  "minutes": 8,
+  "phone": false,
+  "free": "Free",
+  "input": "keyboard",
+  "added": "2026-12-17",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "keyboard"
+  ]
+ },
+ {
+  "name": "Duolock Game",
+  "slug": "duolock-game",
+  "url": "https://www.duolockgame.net",
+  "category": "Word",
+  "description": "Two word-lock puzzles solved at the same time, plus a number mode.",
+  "how": "Work on a pair of Alphalock word puzzles simultaneously, using clues from both. A Padlock mode swaps letters for numbers if you prefer digits. Fresh puzzles are set daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lex.Games - By A Vowel",
+  "slug": "lex-games-by-a-vowel",
+  "url": "https://lex.games/byavowel/",
+  "category": "Word",
+  "description": "Unjumble five words by slipping a different vowel into each one.",
+  "how": "Each of the five scrambled words needs one unique vowel inserted to become a real word. Figuring out which vowel belongs where is the whole trick. A new handmade set appears daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Quickflip",
+  "slug": "quickflip",
+  "url": "https://puzzmallow.com/quickflip",
+  "category": "Word",
+  "description": "Flip tiles to build an eight-letter word, avoiding the decoy answer.",
+  "how": "Two different words can be formed from the tiles, but the clue points to only one correct answer. Flip quickly and commit to the right one. A new tile set is dealt each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Spell Bee",
+  "slug": "spell-bee",
+  "url": "https://www.spell-bee.com/game-daily.html",
+  "category": "Word",
+  "description": "A daily spelling-bee game built around seven letters and a centre letter.",
+  "how": "Make as many words as you can from the seven letters, always including the middle one. Longer words score more, so hunt for the big finds. The daily letter set resets each day for a fresh contest.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Thirdle",
+  "slug": "thirdle",
+  "url": "https://thirdle.org",
+  "category": "Word",
+  "description": "Three Wordle-style puzzles crossed together into one daily challenge.",
+  "how": "Solve three hidden words at once where the boards intersect, so each answer helps the others. It is Wordle with extra interlocking pressure. A new triple puzzle arrives daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word500",
+  "slug": "word500",
+  "url": "https://word500.com/game?mode=daily",
+  "category": "Word",
+  "description": "A hard-mode daily word guesser that only tells you how many letters landed.",
+  "how": "You have eight tries, but feedback is just counts of letters in the right and wrong places, with no positions revealed. It is built for power players who find normal Wordle too generous. One puzzle is set each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "logic-puzzle",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sortdle",
+  "slug": "sortdle",
+  "url": "https://sortdle.com",
+  "category": "Word",
+  "description": "A water-sort puzzle where the liquids are letters that must spell words.",
+  "how": "Pour letters between tubes until each colour's letters form a real word. You need to finish without running out of moves, so plan the pours. One free puzzle is served daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Zip",
+  "slug": "word-zip",
+  "url": "https://www.wfhgames.com/word-zip",
+  "category": "Word",
+  "description": "Build words by alternating between two separate pools of letters.",
+  "how": "Every word you make must zip back and forth between the two letter pools. Finding as many valid words as you can is the goal. New pools are set each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Netflix - Waywords",
+  "slug": "netflix-waywords",
+  "url": "https://www.netflix.com/tudum/puzzled/waywords/daily",
+  "category": "Word",
+  "description": "A themed emoji word-search where found words trace a path to treasure.",
+  "how": "Hunt for hidden words in the grid, guided by the day's theme and emoji clues. The words you find form a path leading to the treasure. No Netflix account is needed, and a new puzzle appears daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "The Magical Ferry",
+  "slug": "the-magical-ferry",
+  "url": "https://magicalferry.com",
+  "category": "Logic",
+  "description": "A daily river-crossing puzzle with pixel-art passengers who may not get along.",
+  "how": "Ferry every passenger and their belongings across the water in trips. Some combinations cannot be left together, so the order of crossings matters. A new crossing problem is set every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lettergrams",
+  "slug": "lettergrams",
+  "url": "https://puzzlist.com/lettergrams",
+  "category": "Word",
+  "description": "A daily tile game about building connected words for points.",
+  "how": "Place letter tiles to form connected words and score as much as you can. Longer, cleverer placements earn more than obvious short words. A fresh daily quest resets the board.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Jumble",
+  "slug": "jumble",
+  "url": "https://greatest.games/g/jumble",
+  "category": "Word",
+  "description": "Swap tiles in a 5x5 waffle grid to untangle six interlocking words.",
+  "how": "The scrambled grid hides six five-letter words crossing each other. Swap tiles to fix them all in 15 swaps or fewer. A new scrambled grid arrives daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "YouTakeTwo",
+  "slug": "youtaketwo",
+  "url": "https://www.youtaketwo.com",
+  "category": "Word",
+  "description": "Place the day's letters on a grid to build a Scrabble-style crossword.",
+  "how": "Arrange the letters you are given into valid crossing words on the board. A number mode swaps words for arithmetic expressions if you want a maths twist. The letter set changes daily.",
+  "minutes": 7,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Eightile",
+  "slug": "eightile",
+  "url": "https://eightile.com",
+  "category": "Word",
+  "description": "A timed unscramble game where the words keep growing by one letter.",
+  "how": "You solve each scrambled word as a new letter is added, working toward the eight-letter word. The daily game gives you five minutes.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lex.Games - Conlextions",
+  "slug": "lex-games-conlextions",
+  "url": "https://lex.games/connections/",
+  "category": "Word",
+  "description": "A Connections-style grouping game from Lex.Games.",
+  "how": "You sort words into sets that share a common thread. A new handmade grouping puzzle is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Quintessential",
+  "slug": "quintessential",
+  "url": "https://quintessential.fun",
+  "category": "Word",
+  "description": "A themed jumble with five horizontal words to sort out by swapping letters.",
+  "how": "You deduce the five words of the day in as few swaps as possible. The theme changes with each daily puzzle.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Spellie",
+  "slug": "spellie",
+  "url": "https://spelliegame.com",
+  "category": "Word",
+  "description": "A kid-friendly Wordle-style spelling game with three difficulty levels.",
+  "how": "Young spellers guess the word and use the letter feedback to home in on the answer. A new word is set daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tracell",
+  "slug": "tracell",
+  "url": "https://tracellgame.com",
+  "category": "Word",
+  "description": "A phrase puzzle where small letter grids must be arranged to reveal hidden text.",
+  "how": "You place 2x2 letter blocks into the grid until the phrase reads correctly. A new hidden phrase is set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordcrux",
+  "slug": "wordcrux",
+  "url": "https://wordcrux.com",
+  "category": "Word",
+  "description": "A mini crossword with a sting: too many wrong guesses end the run.",
+  "how": "You fill the small grid from clues while choosing your guesses carefully. A new mini crossword appears daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Traindle",
+  "slug": "traindle",
+  "url": "https://www.traindle.io",
+  "category": "Word",
+  "description": "A timed word-chain game built on familiar compound phrases.",
+  "how": "You link words so each one pairs with the next, like chain reaction into reaction time. The daily chain runs against a 60-second clock.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "New Yorker - Shuffalo",
+  "slug": "new-yorker-shuffalo",
+  "url": "https://www.newyorker.com/puzzles-and-games-dept/shuffalo",
+  "category": "Word",
+  "description": "The New Yorker's anagram game where the letter wheel grows after every solve.",
+  "how": "You make a word using all the letters, then a new letter joins the set for the next round. A fresh wheel is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "The Daily Spell",
+  "slug": "the-daily-spell",
+  "url": "https://www.the-daily-spell.com/today",
+  "category": "Word",
+  "description": "A headline unscramble with a short fictional story behind it.",
+  "how": "You drop letters into place to rebuild today's made-up headline. A new puzzle and story arrive every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Letterinth",
+  "slug": "letterinth",
+  "url": "https://letterinth.com",
+  "category": "Word",
+  "description": "A word maze where a quote is traced through a grid of letters.",
+  "how": "Starting at the centre, you visit each letter once to spell out the hidden quote. A new maze is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Zanagrams",
+  "slug": "zanagrams",
+  "url": "https://pzlgames.com/games/zanagrams/",
+  "category": "Word",
+  "description": "A letter-grid hunt for every word hidden among the tiles.",
+  "how": "You trace connected letters to uncover the day's hidden words. A fresh grid is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Quartiles",
+  "slug": "quartiles",
+  "url": "https://quartileswordgame.com",
+  "category": "Word",
+  "description": "A word-building game about combining letter chunks into whole words.",
+  "how": "You join the day's letter segments in different ways to make as many words as you can. Daily puzzles sit alongside extra levels.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Zigzag",
+  "slug": "zigzag",
+  "url": "https://greatest.games/g/zigzag",
+  "category": "Word",
+  "description": "A column word puzzle where each word takes one letter from every column.",
+  "how": "You trace a path across the 4x5 grid to spell words, hunting clued bonus words and freebies. A perfect score is 100 on the daily grid.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Emoji Test",
+  "slug": "emoji-test",
+  "url": "https://emojitest.com/en",
+  "category": "Word",
+  "description": "Emoji clues hint at a hidden word you have five tries to spell out.",
+  "how": "Read the emoji sequence, guess the word it represents, and use green and yellow letter hints to refine your next attempt. A new emoji puzzle is posted daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lex.Games - Six Appeal",
+  "slug": "lex-games-six-appeal",
+  "url": "https://lex.games/six/",
+  "category": "Word",
+  "description": "A six-letter Wordle variant where your guesses do not even need to be real words.",
+  "how": "Probe the hidden six-letter answer with any letter combinations you like, using the colour feedback to home in on the genuine word. A new answer is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rhyme Time",
+  "slug": "rhyme-time",
+  "url": "https://www.rhymetime.co",
+  "category": "Word",
+  "description": "Three hidden words that all rhyme with each other are waiting to be named.",
+  "how": "Use the clues to work out each word, knowing the trio shares the same rhyming sound. A fresh rhyming set is served daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Squeezy",
+  "slug": "squeezy",
+  "url": "https://imsqueezy.com",
+  "category": "Word",
+  "description": "Slot extra letters into given words to make new ones and uncover a secret answer.",
+  "how": "Insert the supplied letters into each word so it becomes a different valid word, gradually revealing the hidden word, phrase or name. A new puzzle is published every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Chain",
+  "slug": "word-chain",
+  "url": "https://wordnerd.co/wordchain",
+  "category": "Word",
+  "description": "Bridge two unrelated words with a chain of words that link step by step.",
+  "how": "Add words between the starting pair so each neighbouring pair is meaningfully related, completing the connection. A new pair to link is set daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "WordLink",
+  "slug": "wordlink",
+  "url": "https://playwordlink.com",
+  "category": "Word",
+  "description": "Shuffle a set of words into a chain where every neighbouring pair forms a two-word phrase.",
+  "how": "Rearrange the words until each adjacent pairing reads as a familiar phrase, completing one unbroken chain. A new chain puzzle arrives each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordspan",
+  "slug": "wordspan",
+  "url": "https://puzzmallow.com/wordspan",
+  "category": "Word",
+  "description": "Alphabetical clues tell you how the hidden word's letters sit relative to each other.",
+  "how": "Guess five-letter words and read feedback about where neighbouring letters fall in the alphabet to triangulate the answer. A new word is chosen daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tiled Words",
+  "slug": "tiled-words",
+  "url": "https://tiledwords.com",
+  "category": "Word",
+  "description": "Rotate and shuffle tiles to rebuild a crossword that has fallen apart.",
+  "how": "Move the tiles around to uncover clues and reconnect the words until the broken crossword is whole again. A fresh broken grid is served every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wordfall",
+  "slug": "wordfall",
+  "url": "https://play-wordfall.com",
+  "category": "Word",
+  "description": "Drag through adjacent letters to form words and clear as much of the board as possible.",
+  "how": "Select neighbouring letters to spell valid words, removing them from the board and aiming to leave as few letters behind as you can. A new board appears daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "FoxiMax",
+  "slug": "foximax",
+  "url": "https://foximax.com",
+  "category": "Word",
+  "description": "Guess letters to reveal a secret word, knowing each miss adds another word to solve.",
+  "how": "Call letters to uncover the hidden word, but every wrong guess stacks an extra word onto your pile. A new secret word is set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Uncrossy",
+  "slug": "uncrossy",
+  "url": "https://uncrossy.com",
+  "category": "Word",
+  "description": "Slide crossed words around the grid to form new words and eventually empty the board.",
+  "how": "Uncross and rearrange the words in the grid, building fresh words as you go until the board is cleared. A new board is available daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rung",
+  "slug": "rung",
+  "url": "https://dailyrung.com",
+  "category": "Trivia and guessing",
+  "description": "Five clues slide from cryptic to obvious, and guessing early earns more points.",
+  "how": "Read the descending clues for one hidden everyday answer and decide when to commit, since a wrong guess burns two rungs. One new answer is set every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Wormle",
+  "slug": "wormle",
+  "url": "https://wormle.com",
+  "category": "Word",
+  "description": "Steer a worm through the letter grid to spell out the day's themed words.",
+  "how": "Guide the worm's path across the grid so the letters it passes through spell the themed answers. A new themed puzzle is published daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Minecraftle",
+  "slug": "minecraftle",
+  "url": "https://minecraftle.zachmanson.com",
+  "category": "Fandom",
+  "description": "Guess the Minecraft crafting recipe behind the day's puzzle.",
+  "how": "Work out which items belong in the crafting grid and where they go to produce the target item. Minecraft players get a fresh recipe to reconstruct each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Orbits",
+  "slug": "orbits",
+  "url": "https://www.playorbits.com",
+  "category": "Word",
+  "description": "Arrange eight words in a circle so each neighbour forms a compound or phrase.",
+  "how": "Order the words into a loop where every adjacent pair connects, wrapping back to the start. The set of eight changes daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pixletters",
+  "slug": "pixletters",
+  "url": "https://pixletters.com",
+  "category": "Word",
+  "description": "A word-guessing game where every letter is drawn as a pixel grid.",
+  "how": "Instead of plain letters, each character is represented in pixels, and colour clues guide your guesses. Reading the pixel patterns is half the challenge. A new word is hidden daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cadgy",
+  "slug": "cadgy",
+  "url": "https://cadgy.net",
+  "category": "Word",
+  "description": "A five-column word game about picking one letter from each column.",
+  "how": "You select letters across the columns to form five-letter words, from common to obscure. A new set of columns is set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Yellow Yellow",
+  "slug": "yellow-yellow",
+  "url": "https://yellowyellow.xyz/",
+  "category": "Word",
+  "description": "Wordle turned on its head: you win only when every tile turns yellow.",
+  "how": "Find a five-letter anagram of the secret word with none of its letters in their original position, so all tiles show yellow. A new secret word is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Survivle",
+  "slug": "survivle",
+  "url": "https://lazyguyy.github.io/survivle",
+  "category": "Word",
+  "description": "A Wordle where the goal is to avoid guessing the answer for as long as possible.",
+  "how": "Keep making valid guesses that use everything the feedback has told you, while steering clear of the secret word itself to survive seven or more rounds. The daily word is shared by all players.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Thingdle",
+  "slug": "thingdle",
+  "url": "https://thingdle.app/en/thingdle",
+  "category": "Trivia and guessing",
+  "description": "One riddle, two hints and six tries to name an everyday object.",
+  "how": "Read the day's riddle and guess the object, with feedback on its attributes after each attempt. A new riddle lands every morning, free and without sign-up.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Runedle",
+  "slug": "runedle",
+  "url": "https://runedle.com",
+  "category": "Fandom",
+  "description": "Guess today's RuneScape NPC from the clues.",
+  "how": "A different non-player character from RuneScape is hidden each day. Use the hints to narrow down who it is. Old School knowledge helps, but the clues carry you a long way.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "fandom-characters",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Terradle",
+  "slug": "terradle",
+  "url": "https://www.terradle.com",
+  "category": "Fandom",
+  "description": "A Terraria guessing game centred on the day's weapon.",
+  "how": "You name the weapon and use the feedback to narrow down the answer. A fresh weapon is chosen daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Zonday",
+  "slug": "zonday",
+  "url": "https://zonday.app",
+  "category": "Trivia and guessing",
+  "description": "Guess what an Amazon product actually costs.",
+  "how": "Look at the day's item and estimate its price as closely as you can. A new product is featured daily.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Compoundle",
+  "slug": "compoundle",
+  "url": "https://compoundle.com",
+  "category": "Trivia and guessing",
+  "description": "Invest, short or pass on a real company from market history.",
+  "how": "Study the historical data for the day's stock and decide whether to back it, bet against it or sit out. A new company is featured each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Nookle",
+  "slug": "nookle",
+  "url": "https://nookle.net",
+  "category": "Fandom",
+  "description": "Guess the day's Animal Crossing villager, Wordle-style.",
+  "how": "Each guess reveals how close your chosen villager is, helping you narrow the roster down. A new villager is hiding every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sporcle - Daily Acrostic",
+  "slug": "sporcle-daily-acrostic",
+  "url": "https://www.sporcle.com/acrostic/todays-acrostic",
+  "category": "Word",
+  "description": "Sporcle's daily acrostic, where clue answers build a hidden quotation.",
+  "how": "Solve the clues and transfer their letters into the grid to reveal the quote and its source. A numbered new puzzle appears each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Timdle Math",
+  "slug": "timdle-math",
+  "url": "https://timdle.com/math",
+  "category": "Logic",
+  "description": "Sort eight mathematical expressions onto a number line from smallest to largest.",
+  "how": "Judge tricky comparisons, like whether the square root of ten beats pi, and place each expression in order. A new set is served daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Pell Puzzles",
+  "slug": "pell-puzzles",
+  "url": "https://pell.achromath.com",
+  "category": "Logic",
+  "description": "A daily 6x6 grid deduction puzzle about drawing paths between markers.",
+  "how": "Draw paths connecting the O's and X's so the entire grid is filled correctly. Logic, not guessing, determines where each path can go. A new grid is published daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Timdle Music",
+  "slug": "timdle-music",
+  "url": "https://timdle.com/music",
+  "category": "Movies and music",
+  "description": "Hear a song snippet and place the hit on a release-year timeline.",
+  "how": "Nine mystery songs must be ordered by when they came out, judging from short audio clips. It takes about two minutes and needs no account. A new timeline is set every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Cine2Nerdle",
+  "slug": "cine2nerdle",
+  "url": "https://www.cinenerdle2.app",
+  "category": "Movies and music",
+  "description": "A daily film grid linking movies by shared actors and plot points.",
+  "how": "Organise the grid of films using what connects them, from cast members to story details. Head-to-head battles against friends are available alongside the daily puzzle. New grids test film knowledge every day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "movies",
+   "grid",
+   "trivia",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "TF2dle",
+  "slug": "tf2dle",
+  "url": "https://www.tf2dle.com",
+  "category": "Fandom",
+  "description": "A Team Fortress 2 guessing game covering weapons, maps, cosmetics and effects.",
+  "how": "Attributes of the hidden item help you work out what it is. A new daily answer is set for fans to identify.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "guessing",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "word.golf",
+  "slug": "word-golf",
+  "url": "https://word.golf",
+  "category": "Word",
+  "description": "A word-association game linking a starting word to a target word.",
+  "how": "You pick related words from the grid to build a path between the two. Five rounds are set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sporcle - Boxed In",
+  "slug": "sporcle-boxed-in",
+  "url": "https://www.sporcle.com/boxed-in/play",
+  "category": "Word",
+  "description": "A Sporcle daily about putting a word search back together.",
+  "how": "You rebuild today's word-search grid piece by piece. A new boxed puzzle appears every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Video Game Bandle",
+  "slug": "video-game-bandle",
+  "url": "https://www.vgbandle.app",
+  "category": "Movies and music",
+  "description": "A MIDI band plays a video-game tune one instrument at a time while you guess the game and song.",
+  "how": "Listen as instruments are layered in and name both the game and its track as early as you can. A new song is performed daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Tile Knight",
+  "slug": "tile-knight",
+  "url": "https://tileknight.com",
+  "category": "Logic",
+  "description": "Clear every tile on the board without ever stepping onto an empty square.",
+  "how": "Plan your route across the board so each move lands on a tile that still needs clearing, borrowing ideas from chess and Sudoku-style puzzles. A new board is set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "RINARIN",
+  "slug": "rinarin",
+  "url": "https://www.rinarin.app",
+  "category": "Word",
+  "description": "A daily letter-grid puzzle hiding four intersecting words to uncover from a given pool of letters.",
+  "how": "Study the grid and the letters you are given, then work out the four words woven through it. The crossings between words help confirm each find. A fresh grid arrives every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Virian",
+  "slug": "virian",
+  "url": "https://words.virian.tech",
+  "category": "Word",
+  "description": "A gentle daily English crossword with comfortable, easy-to-read presentation, aimed at older solvers.",
+  "how": "Fill the grid from the clues, using crossing answers to check yourself as you go. A new crossword is published each day, designed for a calm, unhurried solve.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Vendy",
+  "slug": "vendy",
+  "url": "https://playvendy.com",
+  "category": "Word",
+  "description": "Two hidden words overlap in a Venn diagram and their letters are all jumbled together.",
+  "how": "Untangle which letters belong to each word, remembering the shared middle section counts for both, until both answers fall into place. A new pair of overlapping words appears every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Mapster",
+  "slug": "mapster",
+  "url": "https://mapster.teuteuf.fr",
+  "category": "Geography",
+  "description": "Sketch a country's outline from memory and see how close your border lands.",
+  "how": "Draw the shape freehand, then compare it against the real borders for a closeness score. A different country is picked each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Salad",
+  "slug": "word-salad",
+  "url": "https://wordsalad.online",
+  "category": "Word",
+  "description": "Find every themed word hidden in a 4x4 letter grid.",
+  "how": "The day's theme decides which words count, and all of them are tucked into the small grid. It is tougher than it looks, so work the grid systematically. A new theme and grid arrive daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Even Distance",
+  "slug": "even-distance",
+  "url": "https://tenminute.games/even-distance",
+  "category": "Geography",
+  "description": "A geography game about finding a city midway between two others.",
+  "how": "You name a city as close as possible to equidistant from the pair shown. Three daily pairs rise in difficulty.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "8mal5",
+  "slug": "8mal5",
+  "url": "https://www.8mal5.de",
+  "category": "Word",
+  "description": "A German Wordle with umlauts, ß and word lengths from four to nine letters.",
+  "how": "Guess the hidden German word using the usual colour feedback, with longer words and special characters in play. A new daily word is set alongside an unlimited mode.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Word Peaks",
+  "slug": "word-peaks",
+  "url": "https://vegeta897.github.io/word-peaks",
+  "category": "Word",
+  "description": "A Wordle-style hunt where each guess tells you whether the answer's letters sit higher or lower in the alphabet.",
+  "how": "You get six tries at the hidden word, and instead of the usual colour clues each guess shows if its letters come before or after the answer's letters alphabetically. Use those highs and lows to narrow the range letter by letter. A new word is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Reversle",
+  "slug": "reversle",
+  "url": "https://reversle.net",
+  "category": "Word",
+  "description": "Wordle turned inside out: the answer is given and the earlier guesses are the mystery.",
+  "how": "You are shown the solution word together with the colour pattern of a finished game, and must reconstruct the guess words that would have produced it, working backwards row by row. A fresh backwards puzzle is set each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Toddle",
+  "slug": "toddle",
+  "url": "https://toddle-puzzle.web.app",
+  "category": "Word",
+  "description": "Grow a four-letter starter into the secret word or phrase.",
+  "how": "You begin with a clue and a four-letter word whose letters appear in the answer in the same order, then add letters as you guess. A new puzzle is posted daily, and using fewer letters makes for a better solve.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Vowel Play",
+  "slug": "vowel-play",
+  "url": "https://bythomas.co.uk/vowelplay",
+  "category": "Word",
+  "description": "Words are shown with their vowels stripped out.",
+  "how": "Work out which vowels belong where to restore each word in full. A new set is published daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Nerdcube - Dabble",
+  "slug": "nerdcube-dabble",
+  "url": "https://www.nerdcube.games/dabble",
+  "category": "Word",
+  "description": "Build words on a small Scrabble-style board for the highest score.",
+  "how": "Arrange your letters on the custom board to rack up as many points as possible. A new daily board is set each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Langle",
+  "slug": "langle",
+  "url": "https://langle.uk",
+  "category": "Trivia and guessing",
+  "description": "Name the world language behind a few example sentences.",
+  "how": "Read the samples and guess which language they are written in, across three difficulty levels. A new language is featured every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Lirdle",
+  "slug": "lirdle",
+  "url": "https://lirdle.com",
+  "category": "Word",
+  "description": "Wordle with a twist: every feedback line contains exactly one lie.",
+  "how": "Guess the hidden word as usual, but one tile in each row is lying to you. Working out which clue to distrust is the real game. A new lying puzzle is set daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "wordle-like",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Quizmoji",
+  "slug": "quizmoji",
+  "url": "https://quizmoji.com",
+  "category": "Trivia and guessing",
+  "description": "An emoji clue game where answers are given as pairs of emojis.",
+  "how": "You read each clue and respond with the matching emoji combination. New puzzles are set every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Rewordio",
+  "slug": "rewordio",
+  "url": "https://rewordio.com",
+  "category": "Word",
+  "description": "A letter-stack puzzle where columns of letters must be moved to solve clues.",
+  "how": "You shift stacks between columns until the clued words fall into place. A new unscramble is set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Redividers - Storylines",
+  "slug": "redividers-storylines",
+  "url": "https://storylines.redividers.app",
+  "category": "Word",
+  "description": "A daily word puzzle where one answer is split apart to complete the rest of a little storyline.",
+  "how": "First find the word that fits the opening blank, then split it into pieces that fill the remaining blanks. Each day brings a new storyline to piece back together.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Phrasle",
+  "slug": "phrasle",
+  "url": "https://phrasle.com",
+  "category": "Word",
+  "description": "A hidden phrase is revealed one guessed letter at a time, hangman style.",
+  "how": "Pick letters and watch every matching spot in the phrase fill in, using the emerging words to narrow down what remains. One new phrase is set daily for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Shinro Garden",
+  "slug": "shinro-garden",
+  "url": "https://shinro-garden.daily-game.page/",
+  "category": "Logic",
+  "description": "Plant a dozen flowers in a garden grid using arrow and counting clues.",
+  "how": "Use the arrows and numbers around the beds to deduce exactly where the twelve flowers belong, placing them so every clue is satisfied. A new garden layout is published each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "relatle.io",
+  "slug": "relatle-io",
+  "url": "https://relatle.io",
+  "category": "Movies and music",
+  "description": "A music connection game that asks you to travel from one artist to another through related acts.",
+  "how": "Start with the given artist and pick a related artist to step to, chaining your way toward the target. Fewer steps make for a better run. A new pair of artists is set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Sporcle - Steps",
+  "slug": "sporcle-steps",
+  "url": "https://www.sporcle.com/steps/play",
+  "category": "Word",
+  "description": "A daily word-ladder puzzle whose first and last words together form a familiar phrase.",
+  "how": "Change the starting word step by step until you reach the final word, which pairs with the first to make a phrase. A new ladder is published each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "OEC Connectrade",
+  "slug": "oec-connectrade",
+  "url": "https://oec.world/en/games/connectrade",
+  "category": "Geography",
+  "description": "A grouping puzzle about world trade, sorting exported products by the country they belong with.",
+  "how": "Form groups of four products that are each associated with one of the given countries. Work through the board until every product is matched to its country. A new trade puzzle is set each day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Threepeat",
+  "slug": "threepeat",
+  "url": "https://onelook.com/threepeat",
+  "category": "Word",
+  "description": "A word game where the same three letters complete three different words, over three rounds a day.",
+  "how": "Each round gives you word fragments that all share one set of three letters; find the letters that finish every word. Three rounds are served every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Weakdle",
+  "slug": "weakdle",
+  "url": "https://dentotino.com/weakdle",
+  "category": "Fandom",
+  "description": "A Pokémon type puzzle that reveals a type only through how it fares against attacking types.",
+  "how": "Study the weakness and resistance clues for today's hidden type and work out which Pokémon type fits them. A new type is set each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "pokemon",
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "SongSwipe",
+  "slug": "songswipe",
+  "url": "https://play.songswipe.fun",
+  "category": "Movies and music",
+  "description": "A music trivia game about judging whether songs came out before or after a given year.",
+  "how": "Each day brings ten songs; for every one, decide if it was released before or after the year shown. A fresh set of tracks arrives daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Gridogram",
+  "slug": "gridogram",
+  "url": "https://www.gridogram.com",
+  "category": "Word",
+  "description": "A daily letter-grid puzzle where tracing hidden words gradually reveals a quotation.",
+  "how": "Find and trace words in the grid of letters to uncover the day's hidden quote piece by piece. A new quote and grid are published each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Krillion auf Deutsch",
+  "slug": "krillion-auf-deutsch",
+  "url": "https://krillion.de/",
+  "category": "Rare answers",
+  "description": "A German daily quiz of seven trivia questions where obscure correct answers score the most.",
+  "how": "Answer seven original questions against the clock; the less obvious your correct answer, the more points it earns, up to a hundred. A new set of questions arrives each day, free in the browser with no sign-up.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "World Cup Time Machine",
+  "slug": "world-cup-time-machine",
+  "url": "https://wctm.app",
+  "category": "Sports",
+  "description": "A football drafting game that builds an all-time World Cup XI from eighty years of real squads.",
+  "how": "Spin the wheel and draft legends from different World Cups onto one team, then play through the group stage and knockouts. Each day brings a new tournament to try to win with your XI.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "OEC Tradle",
+  "slug": "oec-tradle",
+  "url": "https://oec.world/en/games/tradle",
+  "category": "Geography",
+  "description": "A country's export basket is the clue to naming the country itself.",
+  "how": "Study what the mystery place sells to the world and guess which country, state or region those exports belong to, refining your answer with each attempt. A new exporting place is featured every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "words for days",
+  "slug": "words-for-days",
+  "url": "https://wordsfordays.com",
+  "category": "Word",
+  "description": "Combine words alchemy-style to craft your way toward a daily objective.",
+  "how": "Merge words together to create new ones, experimenting with combinations until you reach the day's goal. A new objective is set daily, so each day's crafting takes a different direction.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Weakdoku",
+  "slug": "weakdoku",
+  "url": "https://weakdoku.dentotino.com",
+  "category": "Fandom",
+  "description": "Fill a grid with Pokémon that match the type weaknesses in their row and column.",
+  "how": "Each cell describes weaknesses from its row and column headings, and you must name a Pokémon that fits both. A new grid is set daily for trainers to complete.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "pokemon",
+   "grid",
+   "fandom-characters",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Riffdle",
+  "slug": "riffdle",
+  "url": "https://www.synthia.space/riffdle",
+  "category": "Movies and music",
+  "description": "Listen to a musical riff and work out the notes it is made of.",
+  "how": "Play the riff, then guess its notes one by one, using your ear to piece the melody together. A new riff is featured daily to solve.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Per Night",
+  "slug": "per-night",
+  "url": "https://pernight.app",
+  "category": "Trivia and guessing",
+  "description": "One real hotel, six guesses, and a nightly rate to pin down.",
+  "how": "Look over the day's hotel and estimate what a single night there costs, adjusting your guesses as you learn whether you are too high or too low. A different real hotel is featured every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Listed",
+  "slug": "listed",
+  "url": "https://listed.fun",
+  "category": "Trivia and guessing",
+  "description": "Photos and clues from a property listing, with its sale price to guess.",
+  "how": "Study the pictures and details of the home, then estimate what it sold for, using feedback to home in on the real figure. A new property is listed each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Streetfighterdle",
+  "slug": "streetfighterdle",
+  "url": "https://streetfighterdle.net",
+  "category": "Fandom",
+  "description": "A daily guessing game for Street Fighter fans, built around one hidden fighter.",
+  "how": "Guess characters to narrow down the day's secret Street Fighter character in as few tries as possible. A new fighter is chosen every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Country Caravan",
+  "slug": "country-caravan",
+  "url": "https://tenminute.games/country-caravan",
+  "category": "Geography",
+  "description": "A border-hopping geography game about building the most valuable chain of neighbouring countries.",
+  "how": "Cross six land borders from the starting country, choosing each next country to maximise the chain's people, land or GDP. A new starting point and chain challenge arrive each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "logic-puzzle",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ]
+ },
+ {
+  "name": "Primel",
+  "slug": "primel",
+  "url": "https://converged.yt/primel",
+  "category": "Logic",
+  "description": "Wordle's colour clues, but the answer is a five-digit prime number.",
+  "how": "Guess five-digit primes and use the colour feedback on each digit to narrow down the hidden number within six attempts. A new prime is set daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ]
  }
 ]
