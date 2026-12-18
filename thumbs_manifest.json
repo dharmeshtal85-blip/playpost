@@ -1028,7 +1028,7 @@
  },
  {
   "slug": "pokedle",
-  "name": "Pokédle",
+  "name": "Pok\u00e9dle",
   "page": "https://pokedle.net/",
   "source": "https://pokedle.net/favicon.ico",
   "status": "original",
@@ -2023,10 +2023,10 @@
   "slug": "curdle",
   "name": "Curdle",
   "page": "https://gumbo.systems/curdle/",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83e\uddc0</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83e\uddc0</text></svg>",
   "bytes": 6788,
   "kind": "favicon-svg data-uri (emoji, og cheese.jpg 404)",
   "orig_w": 100,
@@ -2254,10 +2254,10 @@
   "slug": "daily-rinds",
   "name": "Daily Rinds",
   "page": "https://dailyrinds.com",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83e\uddc0</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧀</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83e\uddc0</text></svg>",
   "bytes": 6788,
   "kind": "favicon-svg data-uri (emoji, og-image.png 404)",
   "orig_w": 100,
@@ -2880,10 +2880,10 @@
   "slug": "electle",
   "name": "Electle",
   "page": "https://electle.fun",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83c\udfdb\ufe0f</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83c\udfdb\ufe0f</text></svg>",
   "bytes": 5032,
   "kind": "favicon-svg data-uri (emoji)",
   "orig_w": 100,
@@ -3531,10 +3531,10 @@
   "slug": "petguessr",
   "name": "PetGuessr",
   "page": "https://petguessr.com",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udc3e</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udc3e</text></svg>",
   "bytes": 7294,
   "kind": "favicon-svg data-uri (emoji)",
   "orig_w": 100,
@@ -5587,10 +5587,10 @@
   "slug": "poemdle",
   "name": "Poemdle",
   "page": "https://poemdle.org",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udcdc</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udcdc</text></svg>",
   "bytes": 4878,
   "kind": "favicon-svg data-uri (emoji)",
   "orig_w": 100,
@@ -6094,10 +6094,10 @@
   "slug": "perceptle",
   "name": "Perceptle",
   "page": "https://perceptle.com",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udc41\ufe0f</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udc41\ufe0f</text></svg>",
   "bytes": 6844,
   "kind": "favicon-svg data-uri (emoji)",
   "orig_w": 100,
@@ -6708,10 +6708,10 @@
   "slug": "minesweepdle",
   "name": "Minesweepdle",
   "page": "https://www.minesweepdle.com/",
-  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💣</text></svg>",
+  "source": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udca3</text></svg>",
   "status": "original",
   "reason": null,
-  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💣</text></svg>",
+  "final_image_url": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>\ud83d\udca3</text></svg>",
   "bytes": 6054,
   "kind": "favicon-svg data-uri (emoji, og-image.png 404)",
   "orig_w": 100,
@@ -12176,5 +12176,979 @@
   "orig_h": 64,
   "bytes": 9408,
   "white_frac": 0.0
+ },
+ {
+  "slug": "silly-bakery",
+  "name": "Silly Bakery",
+  "page": "https://sillybakery.com/",
+  "source": "https://sillybakery.com/og/home.png",
+  "status": "og",
+  "bytes": 17520
+ },
+ {
+  "slug": "signal-survey",
+  "name": "Signal Survey",
+  "page": "https://hitgames.io/games/signal-survey/",
+  "source": "https://hitgames.io/assets/signal-survey.webp",
+  "status": "og",
+  "bytes": 49234
+ },
+ {
+  "slug": "trench-signal",
+  "name": "Trench Signal",
+  "page": "https://hitgames.io/games/trench-signal/",
+  "source": "https://hitgames.io/assets/trench-signal.webp",
+  "status": "og",
+  "bytes": 12854
+ },
+ {
+  "slug": "crosseights-daily",
+  "name": "CrossEights Daily",
+  "page": "https://crosseightsdaily.com/",
+  "source": "https://crosseights.com/og-image.jpg",
+  "status": "og",
+  "bytes": 19736
+ },
+ {
+  "slug": "weightle",
+  "name": "Weightle",
+  "page": "https://weightle.org/",
+  "source": "https://weightle.org/og-preview.jpg",
+  "status": "og",
+  "bytes": 9402
+ },
+ {
+  "slug": "puzzledoku",
+  "name": "Puzzledoku",
+  "page": "https://puzzledoku.com/daily/",
+  "source": "https://puzzledoku.com/og/daily.png",
+  "status": "og",
+  "bytes": 19994
+ },
+ {
+  "slug": "stanillion",
+  "name": "Stanillion",
+  "page": "https://stanillion.com/",
+  "source": "https://stanillion.com/assets/og.png?v=2",
+  "status": "og",
+  "bytes": 43086
+ },
+ {
+  "slug": "minillion",
+  "name": "Minillion",
+  "page": "https://minillion.co/",
+  "source": "https://minillion.co/og-image.png",
+  "status": "og",
+  "bytes": 21174
+ },
+ {
+  "slug": "goonle",
+  "name": "Goonle",
+  "page": "https://goonle.fun/",
+  "source": "https://goonle.fun/og.png",
+  "status": "og",
+  "bytes": 12350
+ },
+ {
+  "slug": "anasplit",
+  "name": "Anasplit",
+  "page": "https://gameseachday.com/anasplit",
+  "source": "https://gameseachday.com/_a/share.95da3c5a56.png",
+  "status": "og",
+  "bytes": 11186
+ },
+ {
+  "slug": "peakillion",
+  "name": "Peakillion",
+  "page": "https://gameseachday.com/peakillion",
+  "source": "https://gameseachday.com/_a/share.95da3c5a56.png",
+  "status": "og",
+  "bytes": 11186
+ },
+ {
+  "slug": "howbigle",
+  "name": "Howbigle",
+  "page": "https://gameseachday.com/howbigle",
+  "source": "https://gameseachday.com/_a/share.95da3c5a56.png",
+  "status": "og",
+  "bytes": 11186
+ },
+ {
+  "slug": "instinctle",
+  "name": "Instinctle",
+  "page": "https://gameseachday.com/instinctle",
+  "source": "https://gameseachday.com/_a/share.95da3c5a56.png",
+  "status": "og",
+  "bytes": 11186
+ },
+ {
+  "slug": "animal-guessing-game",
+  "name": "Animal Guessing Game",
+  "page": "https://gameseachday.com/animal-guessing-game",
+  "source": "https://gameseachday.com/_a/share.95da3c5a56.png",
+  "status": "og",
+  "bytes": 11186
+ },
+ {
+  "slug": "terraday",
+  "name": "Terraday",
+  "page": "https://terraday.io/",
+  "source": "https://terraday.io/ad7fn/share.2f8ee57bad.png",
+  "status": "og",
+  "bytes": 14478
+ },
+ {
+  "slug": "wordle-music",
+  "name": "Wordle Music",
+  "page": "https://guessingsong.com/wordle-music",
+  "source": "https://guessingsong.com/opengraph-image",
+  "status": "og",
+  "bytes": 9362
+ },
+ {
+  "slug": "warmer-warmer",
+  "name": "Warmer Warmer",
+  "page": "https://warmerwarmer.com/",
+  "source": "https://warmerwarmer.com/og/default.en.jpg?v=eb2c2090d3",
+  "status": "og",
+  "bytes": 33164
+ },
+ {
+  "slug": "collapse",
+  "name": "Collapse",
+  "page": "https://thisdailypuzzle.com/collapse",
+  "source": "https://thisdailypuzzle.com/og/collapse.png",
+  "status": "og",
+  "bytes": 14826
+ },
+ {
+  "slug": "relicguessr",
+  "name": "RelicGuessr",
+  "page": "https://relicguessr.com/",
+  "source": "https://relicguessr.com/og-image.png",
+  "status": "og",
+  "bytes": 12704
+ },
+ {
+  "slug": "krillion-geography",
+  "name": "Krillion Geography",
+  "page": "https://krilliongeography.com/",
+  "source": "https://krilliongeography.com/assets/og-card.png",
+  "status": "og",
+  "bytes": 24152
+ },
+ {
+  "slug": "futbolhub",
+  "name": "FutbolHUB",
+  "page": "https://futbolhub.es/",
+  "source": "https://www.futbolhub.es/img/og/hub.jpg",
+  "status": "og",
+  "bytes": 68800
+ },
+ {
+  "slug": "footbillion",
+  "name": "Footbillion",
+  "page": "https://footbillion.co/",
+  "source": "https://footbillion.co/og/?page=home",
+  "status": "og",
+  "bytes": 13322
+ },
+ {
+  "slug": "ball-iq-daily-7",
+  "name": "Ball IQ Daily 7",
+  "page": "https://balliq.app/daily-football-quiz/",
+  "source": "https://balliq.app/og-image-q.png",
+  "status": "og",
+  "bytes": 8096
+ },
+ {
+  "slug": "puzzliday",
+  "name": "Puzzliday",
+  "page": "https://puzzliday.com/",
+  "source": "https://img.puzzliday.com/s_660l3c2b2v3p6i/share.cd5d6d2424.png",
+  "status": "og",
+  "bytes": 11270
+ },
+ {
+  "slug": "daily-stacks",
+  "name": "Daily Stacks",
+  "page": "https://partypocket.itch.io/daily-stacks",
+  "source": "https://img.itch.zone/aW1nLzMzMjYyNjc4LnBuZw==/original/YXCPty.png",
+  "status": "og",
+  "bytes": 21150
+ },
+ {
+  "slug": "detour-maze",
+  "name": "Detour Maze",
+  "page": "https://caen.games/en/mayowase-meiro",
+  "source": "https://caen.games/images/games/mayowase-meiro-ogp.webp",
+  "status": "og",
+  "bytes": 20476
+ },
+ {
+  "slug": "geosports",
+  "name": "GeoSports",
+  "page": "https://geosports.app/",
+  "source": "https://geosports.app/favicon.ico",
+  "status": "original",
+  "bytes": 4024
+ },
+ {
+  "slug": "drafted-daily-guess",
+  "name": "Drafted Daily Guess",
+  "page": "https://playdrafted.app/daily-games",
+  "source": "https://playdrafted.app/favicon.ico",
+  "status": "original",
+  "bytes": 2310
+ },
+ {
+  "slug": "ballknw-daily-games",
+  "name": "BALLKNW Daily Games",
+  "page": "https://www.ballknw.com/daily-football-games.html",
+  "source": "https://www.ballknw.com/assets/og-image.png",
+  "status": "og",
+  "bytes": 7018
+ },
+ {
+  "slug": "medical-krillion",
+  "name": "Medical Krillion",
+  "page": "https://medicalkrillion.com/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2984
+ },
+ {
+  "slug": "terrarum",
+  "name": "Terrarum",
+  "page": "https://terrarum.org/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2026
+ },
+ {
+  "slug": "couscous",
+  "name": "Couscous",
+  "page": "https://couscous.ai/play/daily",
+  "source": "https://couscous.ai/og/daily-en.jpg",
+  "status": "og",
+  "bytes": 23734
+ },
+ {
+  "slug": "relic",
+  "name": "RELIC",
+  "page": "https://minty.red/relic/",
+  "source": "https://minty.red/images/og/relic.png",
+  "status": "og",
+  "bytes": 10590
+ },
+ {
+  "slug": "foxes",
+  "name": "Foxes",
+  "page": "https://arling.sk/games/foxes/",
+  "source": "https://arling.sk/games/foxes/og.png",
+  "status": "og",
+  "bytes": 17792
+ },
+ {
+  "slug": "iqmog-daily-logic-puzzle",
+  "name": "IQMog Daily Logic Puzzle",
+  "page": "https://www.iqmog.com/daily-logic-puzzle/",
+  "source": "https://www.iqmog.com/api/tests/logic-puzzles/card?locale=en",
+  "status": "og",
+  "bytes": 10196
+ },
+ {
+  "slug": "ted-spellcheck",
+  "name": "TED - Spellcheck",
+  "page": "https://www.ted.com/games/spellcheck",
+  "source": "https://games-prod.tedcdn.com/games/spellcheck/favicon.ico",
+  "status": "original",
+  "bytes": 2332
+ },
+ {
+  "slug": "verticle",
+  "name": "Verticle",
+  "page": "https://verticle.netlify.app",
+  "source": "https://verticle.netlify.app/favicon.ico",
+  "status": "original",
+  "bytes": 3624
+ },
+ {
+  "slug": "passportle",
+  "name": "Passportle",
+  "page": "https://passportle.lordos.tech",
+  "source": "https://passportle.lordos.tech/logo192.png",
+  "status": "original",
+  "bytes": 3380
+ },
+ {
+  "slug": "three-magic-words",
+  "name": "Three Magic Words",
+  "page": "https://www.threemagicwords.app/play",
+  "source": "https://www.threemagicwords.app/favicon.png",
+  "status": "original",
+  "bytes": 4646
+ },
+ {
+  "slug": "babelle",
+  "name": "Babelle",
+  "page": "https://babelle.terrylaire.fr/",
+  "source": "https://babelle.terrylaire.fr/logo192.png",
+  "status": "original",
+  "bytes": 2910
+ },
+ {
+  "slug": "balance-grid",
+  "name": "Balance Grid",
+  "page": "https://playbalancegrid.com/daily/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2758
+ },
+ {
+  "slug": "wrdlink",
+  "name": "WRDLINK",
+  "page": "https://www.wrdlink.io",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2210
+ },
+ {
+  "slug": "jumble-daily",
+  "name": "Jumble Daily",
+  "page": "https://fun.chicagotribune.com/game/tca-jumble-daily/",
+  "source": "https://fun.chicagotribune.com/assets/reach/images/ot_persistent_cookie.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 8088
+ },
+ {
+  "slug": "puzzmo-memoku",
+  "name": "Puzzmo - Memoku",
+  "page": "https://www.puzzmo.com/play/memoku",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "scores",
+  "name": "Scores",
+  "page": "https://scores.lol/",
+  "source": "https://scores.lol/og-image.png",
+  "status": "og",
+  "bytes": 5504
+ },
+ {
+  "slug": "popidle",
+  "name": "PopIdle",
+  "page": "https://popidle.the-sound.co.uk/",
+  "source": "https://popidle.the-sound.co.uk/assets/images/banners/PopIdle.jpg",
+  "status": "og",
+  "bytes": 15554
+ },
+ {
+  "slug": "the-daily-hue",
+  "name": "The Daily Hue",
+  "page": "https://thedailyhue.com",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2746
+ },
+ {
+  "slug": "dowsle",
+  "name": "Dowsle",
+  "page": "https://dowsle.com",
+  "source": "https://dowsle.com/img/share.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 2512
+ },
+ {
+  "slug": "oh-my-stars",
+  "name": "Oh My Stars",
+  "page": "https://astroblurbs.work/games/ohmystars",
+  "source": "https://astroblurbs.work/favicon.ico",
+  "status": "original",
+  "bytes": 3424
+ },
+ {
+  "slug": "tftdle",
+  "name": "TFTdle",
+  "page": "https://tftdle.gg/classic",
+  "source": "https://tftdle.gg/favicon.ico",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 6342
+ },
+ {
+  "slug": "wordamid",
+  "name": "Wordamid",
+  "page": "https://www.wordamid.com",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2550
+ },
+ {
+  "slug": "griddle",
+  "name": "Griddle",
+  "page": "https://griddlegame.io",
+  "source": "https://griddlegame.io/griddle_favicon.20241027.1.ico",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 516
+ },
+ {
+  "slug": "tic-tac-word",
+  "name": "Tic-Tac-Word",
+  "page": "https://www.tictacword.com",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2688
+ },
+ {
+  "slug": "puzzmo-bongo",
+  "name": "Puzzmo - Bongo",
+  "page": "https://www.puzzmo.com/game/bongo",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "language-tree",
+  "name": "Language Tree",
+  "page": "https://languagetree.app",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3108
+ },
+ {
+  "slug": "puzzmo-crossword",
+  "name": "Puzzmo - Crossword",
+  "page": "https://www.puzzmo.com/play/crossword",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "puzzmo-spelltower",
+  "name": "Puzzmo - Spelltower",
+  "page": "https://www.puzzmo.com/play/spelltower",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "puzzmo-typeshift",
+  "name": "Puzzmo - Typeshift",
+  "page": "https://www.puzzmo.com/play/typeshift",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "mr-troove",
+  "name": "Mr. Troove",
+  "page": "https://www.mrtroove.com/en",
+  "source": "https://www.mrtroove.com/build/front/images/favicons/favicon.c8c33978.ico",
+  "status": "original",
+  "bytes": 3858
+ },
+ {
+  "slug": "whentaken",
+  "name": "WhenTaken",
+  "page": "https://whentaken.com",
+  "source": "https://whentaken.com/android-chrome-512x512.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 8916
+ },
+ {
+  "slug": "tuneguessr",
+  "name": "TuneGuessr",
+  "page": "https://www.tuneguessr.net/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2764
+ },
+ {
+  "slug": "kinship",
+  "name": "Kinship",
+  "page": "https://playkinship.com/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 1976
+ },
+ {
+  "slug": "parlorbox",
+  "name": "Parlorbox",
+  "page": "https://parlorbox.com/",
+  "source": "https://parlorbox.com/icon.png?144479b448af22f2",
+  "status": "original",
+  "bytes": 1834
+ },
+ {
+  "slug": "campsite",
+  "name": "Campsite",
+  "page": "https://campsite.daily-game.page/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2384
+ },
+ {
+  "slug": "cosmorandom",
+  "name": "CosmoRandom",
+  "page": "https://cosmorandom.space/daily/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3308
+ },
+ {
+  "slug": "puzzmo-weather-memoku",
+  "name": "Puzzmo - Weather Memoku",
+  "page": "https://www.puzzmo.com/play/weather-memoku",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "gradientle",
+  "name": "Gradientle",
+  "page": "https://gradientle.pages.dev",
+  "source": "https://storage.ko-fi.com/cdn/brandasset/v2/kofi_symbol.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 7416
+ },
+ {
+  "slug": "clueroll",
+  "name": "ClueRoll",
+  "page": "https://clueroll.com/",
+  "source": "https://clueroll.com/favicon.ico?v=1",
+  "status": "original",
+  "bytes": 3660
+ },
+ {
+  "slug": "jaardle",
+  "name": "Jaardle",
+  "page": "https://jaardle.com/",
+  "source": "https://jaardle.com/favicon-96.png?v=2",
+  "status": "original",
+  "bytes": 3320
+ },
+ {
+  "slug": "griddable",
+  "name": "Griddable",
+  "page": "https://griddable.co.uk",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2428
+ },
+ {
+  "slug": "puzzmo-circuits",
+  "name": "Puzzmo - Circuits",
+  "page": "https://www.puzzmo.com/play/circuits",
+  "source": "https://www.puzzmo.com/favicon-32.png",
+  "status": "original",
+  "bytes": 3748
+ },
+ {
+  "slug": "guess-the-phrase",
+  "name": "Guess The Phrase",
+  "page": "https://guessthephrase.xyz",
+  "source": "https://guessthephrase.xyz/gtp192.png",
+  "status": "original",
+  "bytes": 2918
+ },
+ {
+  "slug": "shrinkle",
+  "name": "Shrinkle",
+  "page": "https://shrinkle.org",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 2040
+ },
+ {
+  "slug": "wordsmyth",
+  "name": "WordSmyth",
+  "page": "https://playwordsmyth.com",
+  "source": "https://playwordsmyth.com/favicon.ico",
+  "status": "original",
+  "bytes": 2926
+ },
+ {
+  "slug": "throughword",
+  "name": "ThroughWord",
+  "page": "https://throughword.app",
+  "source": "https://throughword.app/throughwordico.ico",
+  "status": "original",
+  "bytes": 2514
+ },
+ {
+  "slug": "smixed",
+  "name": "Smixed",
+  "page": "https://smixed.com",
+  "source": "https://smixed.com/images/webp/Smix-Icon.webp",
+  "status": "original",
+  "bytes": 7788
+ },
+ {
+  "slug": "werdel",
+  "name": "werdel",
+  "page": "https://bennw.github.io/werdel/#daily",
+  "source": "https://bennw.github.io/werdel/img/logo_32x32.png",
+  "status": "original",
+  "bytes": 1748
+ },
+ {
+  "slug": "steppedupdle",
+  "name": "SteppedUpdle",
+  "page": "https://steppedupdle.com",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3334
+ },
+ {
+  "slug": "daily-train-puzzle",
+  "name": "Daily train puzzle",
+  "page": "https://griffinley.com/harold-miller/inglenook/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3458
+ },
+ {
+  "slug": "regexle",
+  "name": "Regexle",
+  "page": "https://regexle.ithea.de",
+  "source": "https://regexle.ithea.de/favicon.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 6070
+ },
+ {
+  "slug": "rational-route",
+  "name": "Rational Route",
+  "page": "https://vxxqv.github.io/rational-route/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3142
+ },
+ {
+  "slug": "whentaken-movies",
+  "name": "WhenTaken Movies",
+  "page": "https://movies.whentaken.com",
+  "source": "https://movies.whentaken.com/android-chrome-512x512.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 8916
+ },
+ {
+  "slug": "wikipedia-speedrun",
+  "name": "Wikipedia Speedrun",
+  "page": "https://wikispeedruns.com",
+  "source": "https://wikispeedruns.com/static/assets/logodark.png",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 7984
+ },
+ {
+  "slug": "worchle",
+  "name": "Worchle",
+  "page": "https://www.worchle.com",
+  "source": "https://www.worchle.com/favicon.ico",
+  "status": "original",
+  "reason": "no usable original image",
+  "bytes": 7256
+ },
+ {
+  "slug": "birdle",
+  "name": "Birdle",
+  "page": "https://www.play-birdle.com",
+  "source": "https://www.play-birdle.com/static/birdle/favicon.81d1a1839bdc.png",
+  "status": "original",
+  "bytes": 516
+ },
+ {
+  "slug": "lingule",
+  "name": "Lingule",
+  "page": "https://lingule.xyz",
+  "source": "https://lingule.xyz/logo192.png",
+  "status": "original",
+  "bytes": 1988
+ },
+ {
+  "slug": "silly-little-codes",
+  "name": "Silly Little Codes",
+  "page": "https://playsillylittlegames.com/codes",
+  "source": "https://www.playsillylittlegames.com/favicon.ico?favicon.2vob68tjqpejf.ico",
+  "status": "original",
+  "bytes": 1978
+ },
+ {
+  "slug": "meccha-chameleon",
+  "name": "Meccha Chameleon",
+  "page": "https://kmufti.com/chameleon/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 3994
+ },
+ {
+  "slug": "guardian-quick-crossword",
+  "name": "The Guardian - Quick Crossword",
+  "page": "https://www.theguardian.com/crosswords/series/quick",
+  "source": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon-512.png",
+  "status": "original",
+  "bytes": 4942
+ },
+ {
+  "slug": "quizl",
+  "name": "Quizl",
+  "page": "https://quizl.io",
+  "source": "https://quizl.io/favicon.ico",
+  "status": "original",
+  "bytes": 1862
+ },
+ {
+  "slug": "letroso",
+  "name": "Letroso",
+  "page": "https://letroso.com/en/daily",
+  "source": "https://letroso.com/favicon.ico",
+  "status": "original",
+  "bytes": 3262
+ },
+ {
+  "slug": "numble",
+  "name": "Numble",
+  "page": "https://numble.wtf",
+  "source": "https://numble.wtf/favicon.ico",
+  "status": "original",
+  "bytes": 3378
+ },
+ {
+  "slug": "locatle",
+  "name": "Locatle",
+  "page": "https://locatle.strct.net",
+  "source": "https://locatle.strct.net/favicon-32x32.png",
+  "status": "original",
+  "bytes": 3418
+ },
+ {
+  "slug": "landmarkr",
+  "name": "Landmarkr",
+  "page": "https://www.landmarkr.app",
+  "source": "https://www.landmarkr.app/favicon-32.png",
+  "status": "original",
+  "bytes": 1812
+ },
+ {
+  "slug": "seadle",
+  "name": "Seadle",
+  "page": "https://seadle.muhashi.com",
+  "source": "https://seadle.muhashi.com/favicon.ico",
+  "status": "original",
+  "bytes": 2444
+ },
+ {
+  "slug": "padlock",
+  "name": "Padlock",
+  "page": "https://www.padlockgame.net",
+  "source": "https://www.padlockgame.net/other_site_icons/PadLockPlay.png",
+  "status": "og",
+  "bytes": 7398
+ },
+ {
+  "slug": "zebra-puzzles",
+  "name": "Zebra Puzzles",
+  "page": "https://www.zebrapuzzles.com/",
+  "source": "https://www.zebrapuzzles.com/favicon.ico?favicon.40291ba9.ico",
+  "status": "original",
+  "bytes": 2066
+ },
+ {
+  "slug": "mcdle",
+  "name": "Mcdle",
+  "page": "https://www.mcdle.net",
+  "source": "https://www.mcdle.net/pwa-192x192.png",
+  "status": "og",
+  "bytes": 5862
+ },
+ {
+  "slug": "palwordle",
+  "name": "Palwordle",
+  "page": "https://palwordle.net",
+  "source": "https://palwordle.net/favicon.webp",
+  "status": "original",
+  "bytes": 9100
+ },
+ {
+  "slug": "royaledle",
+  "name": "Royaledle",
+  "page": "https://royaledle.com",
+  "source": "https://royaledle.com/logo.webp",
+  "status": "og",
+  "bytes": 17742
+ },
+ {
+  "slug": "valodle",
+  "name": "Valodle",
+  "page": "https://valodle.eu",
+  "source": "https://valodle.eu/icon.jpg",
+  "status": "og",
+  "bytes": 3354
+ },
+ {
+  "slug": "wowdle",
+  "name": "Wowdle",
+  "page": "https://www.wowdle.app",
+  "source": "https://www.wowdle.app/favicon.ico",
+  "status": "original",
+  "bytes": 4196
+ },
+ {
+  "slug": "enclose-horse-daily",
+  "name": "enclose.horse",
+  "page": "https://enclose.horse",
+  "source": "https://enclose.horse/og-image.png?v=3",
+  "status": "og",
+  "bytes": 27482
+ },
+ {
+  "slug": "crossword-club",
+  "name": "Crossword Club",
+  "page": "https://crosswordclub.com/puzzles/",
+  "source": "https://media.crosswordclub.com/s3:inbox-media-offload.crosswordclub.com/wp-content/uploads/2022/08/favicon-32x32-1.png?width=32",
+  "status": "original",
+  "bytes": 2294
+ },
+ {
+  "slug": "cryptle",
+  "name": "cryptle",
+  "page": "https://cryptle.xyz",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 1960
+ },
+ {
+  "slug": "doople",
+  "name": "Doople",
+  "page": "https://www.dooplepuzzle.com",
+  "source": "https://www.dooplepuzzle.com/favicon.ico",
+  "status": "original",
+  "bytes": 3308
+ },
+ {
+  "slug": "ted-letterbrew",
+  "name": "TED - Letterbrew",
+  "page": "https://www.ted.com/games/letter-brew",
+  "source": "https://pa.tedcdn.com/apple-touch-icon.png",
+  "status": "original",
+  "bytes": 2940
+ },
+ {
+  "slug": "guardian-cryptic-crossword",
+  "name": "Guardian Cryptic Crossword",
+  "page": "https://www.theguardian.com/crosswords/series/cryptic",
+  "source": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon-512.png",
+  "status": "original",
+  "bytes": 4942
+ },
+ {
+  "slug": "trms",
+  "name": "trms",
+  "page": "https://impliedampersand.itch.io/trms",
+  "source": "https://img.itch.zone/aW1nLzI0MDg2MTI1LmdpZg==/originalm/14XnQU.gif",
+  "status": "og",
+  "bytes": 3628
+ },
+ {
+  "slug": "triplet",
+  "name": "Triplet",
+  "page": "https://triplet.daily-game.page/",
+  "source": null,
+  "status": "name-only",
+  "reason": "no usable original image",
+  "bytes": 1640
+ },
+ {
+  "slug": "sunset",
+  "name": "Sunset",
+  "page": "https://sunset.daily-game.page/",
+  "source": "https://sunset.daily-game.page/favicon-32.png",
+  "status": "original",
+  "bytes": 2670
+ },
+ {
+  "slug": "mapcade",
+  "name": "Mapcade",
+  "page": "https://mapcade.app/",
+  "source": "https://mapcade.app/og/home.jpg",
+  "status": "og",
+  "bytes": 21618
+ },
+ {
+  "slug": "world-flag-games",
+  "name": "World Flag Games",
+  "page": "https://worldflagmap.com/games/daily/",
+  "source": "https://worldflagmap.com/assets/images/world-flag-map-social.png",
+  "status": "og",
+  "bytes": 20034
+ },
+ {
+  "slug": "loldoku",
+  "name": "LoLdoku",
+  "page": "https://www.loldoku.gg/",
+  "source": "https://www.loldoku.gg/opengraph-image?97d6a88272d8d0bb",
+  "status": "og",
+  "bytes": 13132
+ },
+ {
+  "slug": "how-expensive",
+  "name": "How expensive?",
+  "page": "https://howexpensive.roughly.is/",
+  "source": "https://roughly.is/_og/howexpensive.png",
+  "status": "og",
+  "bytes": 11436
+ },
+ {
+  "slug": "brainilab-daily",
+  "name": "BrainiLab Daily",
+  "page": "https://brainilabgames.com/daily-quiz/",
+  "source": "https://brainilabgames.com/assets/brand/og-card.png",
+  "status": "og",
+  "bytes": 10096
+ },
+ {
+  "slug": "pokequizz",
+  "name": "Pokequizz",
+  "page": "https://pokequizz.com/en/",
+  "source": "https://pokequizz.com/pokequizz-og-1200x630.jpg",
+  "status": "og",
+  "bytes": 12914
+ },
+ {
+  "slug": "witlet",
+  "name": "Witlet",
+  "page": "https://witlet.day/",
+  "source": "https://witlet.day/social/home-v3.png",
+  "status": "og",
+  "bytes": 18934
  }
 ]
