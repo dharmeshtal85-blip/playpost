@@ -42,7 +42,7 @@ def paste_round(im,img,x,y,w,h,r=28):
     im.paste(img,(x,y),mask)
 
 def logo_img(w=880):
-    im=Image.open(os.path.join(BASE,'assets/playpost-logo.webp')).convert('RGB')
+    im=Image.open(os.path.join(BASE,'assets/playpost-daily-logo.png')).convert('RGB')
     return im.resize((w,int(w*im.height/im.width)),Image.LANCZOS)
 
 thumbs=sorted(glob.glob(os.path.join(BASE,'assets/thumbs','*.webp')))
@@ -71,7 +71,7 @@ for i,(c,dur) in enumerate(zip(counts,durs)):
     frac=(c-9)/52
     d.rounded_rectangle([90,1420,990,1460],radius=20,fill=(35,48,70))
     d.rounded_rectangle([90,1420,90+int(900*frac),1460],radius=20,fill=LIME)
-    center_text(im,'PLAYPOST',1560,72,WHITE)
+    center_text(im,'PLAYPOST DAILY',1560,72,WHITE)
     scenes.append((im,float(dur)))
 rapid=sum(d for _,d in scenes)
 # Grid freeze

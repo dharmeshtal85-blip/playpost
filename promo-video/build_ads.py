@@ -66,7 +66,7 @@ def grid(im,slugs,y,cols=3,tw=300,gap=24):
     return y+rows*th+(rows-1)*gap
 
 def logo_img(w=880):
-    im=Image.open(os.path.join(BASE,'assets/playpost-logo.webp')).convert('RGB')
+    im=Image.open(os.path.join(BASE,'assets/playpost-daily-logo.png')).convert('RGB')
     return im.resize((w,int(w*im.height/im.width)),Image.LANCZOS)
 
 def emblem(w=420):
@@ -130,7 +130,7 @@ def scenes_ad3():
     im=bg(); center_text(im,'WORD • LOGIC\nGEOGRAPHY • TRIVIA',420,84,WHITE)
     center_text(im,'61 daily games in total',760,64,LIME); grid(im,ALL[:6],940); s.append(im)
     im=bg(); em=emblem(400); im.paste(em,((W-400)//2,360))
-    center_text(im,'Every daily game.\nOne stop.',880,84,WHITE); pill(im,'PLAYPOST',1160,size=52); s.append(im)
+    center_text(im,'Every daily game.\nOne stop.',880,84,WHITE); pill(im,'PLAYPOST DAILY',1160,size=52); s.append(im)
     s.append(endcard()); return s
 
 def scenes_ad4():

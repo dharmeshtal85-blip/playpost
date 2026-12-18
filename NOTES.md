@@ -8,8 +8,12 @@ maker revenue — do not prompt purchase now). "Playpost" is the short/alternate
 name (alternateName first entry). Root homepage, /playpost/, all 8 language
 homepages, manifest (name + short_name "Playpost Daily"), og:site_name,
 application-name, header/footer wordmark, About/press/maker kit carry the
-primary name; body copy may still say Playpost for short. Logo image still
-reads PLAYPOST GAME — new logo only after showing Dharmesh first.
+primary name; body copy may still say Playpost for short. Logo updated
+2026-12-18 (Dharmesh: same stamp emblem, add DAILY): emblem now reads
+PLAYPOST DAILY top+bottom. Master assets/playpost-daily-logo.png, profile
+assets/playpost-daily-profile.png (round-crop safe), transparent
+assets/playpost-daily-logo-transparent.png for reels/photos. All promotion
+reels/photos must carry the Playpost Daily name + this logo.
 
 ## PAYMENT THRESHOLD — CURRENT RULE (Dharmesh, 2026-12-18)
 "1000 game per ham paise se chalu kar denge" — supersedes the 2026-12-17
