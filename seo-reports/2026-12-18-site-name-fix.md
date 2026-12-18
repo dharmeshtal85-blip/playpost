@@ -34,3 +34,17 @@ Still needed — Google Search Console (browser, Dharmesh account):
 Long-term: own domain (playpostdaily.com, deferred) makes the site name
 fully ours; until then root homepage carries the Playpost name for the
 whole github.io subdomain (Milepost pages will share it — one name per subdomain).
+
+## Update 2026-12-18 11:01 IST — primary name is now Playpost Daily
+Dharmesh ordered: "Play post daily Naam rakhna Hai pata Hai Na kyunki hamen
+domen bhi to lena hai". Primary name flipped from Playpost to **Playpost
+Daily** (future domain playpostdaily.com, not bought yet) so Google's site
+name matches the domain from day one. "Playpost" is now the first
+alternateName, then Playpost Daily Games / Playpost Game / Playpost Games /
+Play Post / playpostgame. Applied consistently: root homepage (title, H1,
+og:site_name, application-name, WebSite + Organization JSON-LD), /playpost/
+(build.py head meta, header/footer wordmark, homepage title + schema, About,
+sitemap hub H1, manifest name/short_name), all 8 language homepages (i18n.py
+titles + schema), maker kit / press kit identity copy. Logo image unchanged
+(still PLAYPOST GAME) — new logo needs Dharmesh's approval first. Google will
+pick the name up on its own recrawl schedule; no date can be promised.

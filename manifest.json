@@ -1,6 +1,6 @@
 {
-  "name": "Playpost \u2014 Every Daily Game. One Stop.",
-  "short_name": "Playpost",
+  "name": "Playpost Daily \u2014 Every Daily Game. One Stop.",
+  "short_name": "Playpost Daily",
   "description": "Every daily game worth your coffee break, in one edition.",
   "start_url": "/playpost/",
   "scope": "/playpost/",

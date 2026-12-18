@@ -9,7 +9,7 @@ LANG_ORDER = ["de", "es", "hi", "pt", "fr", "it", "nl", "ja"]
 LANGS = {
 "de": {
  "locale": "de_DE",
- "title": "Tägliche Spiele kostenlos — Alle Daily Games | Playpost",
+ "title": "Tägliche Spiele kostenlos — Alle Daily Games | Playpost Daily",
  "desc": "{n} kostenlose tägliche Spiele an einem Ort: Worträtsel, Geografie-Spiele, Logikspiele und kostenlose Browsergames. Ein Rätsel pro Tag, ohne Download.",
  "keywords": "tägliche Spiele, daily games, kostenlose Browsergames, Worträtsel, Rätsel des Tages, Spiele ohne Download, Handyspiele kostenlos",
  "h1": "Kostenlose tägliche Spiele.<br>Finde eins. <span class=\"lime\">Spiel es.</span>",
@@ -53,7 +53,7 @@ LANGS = {
 },
 "es": {
  "locale": "es_ES",
- "title": "Juegos diarios gratis — Todos los Daily Games | Playpost",
+ "title": "Juegos diarios gratis — Todos los Daily Games | Playpost Daily",
  "desc": "{n} juegos diarios gratuitos en un solo lugar: puzles de palabras, geografía, lógica y juegos gratis en el navegador. Un puzle al día, sin descargar.",
  "keywords": "juegos diarios, daily games, juegos gratis, puzle del día, juegos de palabras, juegos sin descargar, juegos para móvil gratis",
  "h1": "Juegos diarios gratis.<br>Encuentra uno. <span class=\"lime\">Juégalo.</span>",
@@ -97,7 +97,7 @@ LANGS = {
 },
 "hi": {
  "locale": "hi_IN",
- "title": "रोज़ के मुफ़्त डेली गेम्स — सभी एक जगह | Playpost",
+ "title": "रोज़ के मुफ़्त डेली गेम्स — सभी एक जगह | Playpost Daily",
  "desc": "{n} मुफ़्त डेली गेम्स एक ही जगह: शब्द पहेली, भूगोल, तर्क और ब्राउज़र गेम्स। रोज़ एक नई पहेली, बिना डाउनलोड, बिना साइन-अप।",
  "keywords": "डेली गेम्स, रोज के गेम, मुफ्त गेम, शब्द पहेली, daily games, free games, बिना डाउनलोड गेम, मोबाइल गेम",
  "h1": "मुफ़्त डेली गेम्स।<br>एक चुनो। <span class=\"lime\">खेलो।</span>",
@@ -141,7 +141,7 @@ LANGS = {
 },
 "pt": {
  "locale": "pt_BR",
- "title": "Jogos diários grátis — Todos os Daily Games | Playpost",
+ "title": "Jogos diários grátis — Todos os Daily Games | Playpost Daily",
  "desc": "{n} jogos diários gratuitos em um só lugar: palavras, geografia, lógica e jogos grátis no navegador. Um desafio por dia, sem baixar nada.",
  "keywords": "jogos diários, daily games, jogos grátis, desafio do dia, jogos de palavras, jogos sem baixar, jogos para celular grátis",
  "h1": "Jogos diários grátis.<br>Encontre um. <span class=\"lime\">Jogue.</span>",
@@ -185,7 +185,7 @@ LANGS = {
 },
 "fr": {
  "locale": "fr_FR",
- "title": "Jeux quotidiens gratuits — Tous les Daily Games | Playpost",
+ "title": "Jeux quotidiens gratuits — Tous les Daily Games | Playpost Daily",
  "desc": "{n} jeux quotidiens gratuits au même endroit : mots, géographie, logique et jeux gratuits dans le navigateur. Un puzzle par jour, sans téléchargement.",
  "keywords": "jeux quotidiens, daily games, jeux gratuits, puzzle du jour, jeux de mots, jeux sans téléchargement, jeux mobiles gratuits",
  "h1": "Jeux quotidiens gratuits.<br>Trouves-en un. <span class=\"lime\">Joue.</span>",
@@ -229,7 +229,7 @@ LANGS = {
 },
 "it": {
  "locale": "it_IT",
- "title": "Giochi giornalieri gratuiti — Tutti i Daily Games | Playpost",
+ "title": "Giochi giornalieri gratuiti — Tutti i Daily Games | Playpost Daily",
  "desc": "{n} giochi giornalieri gratuiti in un unico posto: parole, geografia, logica e giochi gratis nel browser. Un puzzle al giorno, senza download.",
  "keywords": "giochi giornalieri, daily games, giochi gratis, puzzle del giorno, giochi di parole, giochi senza download, giochi per cellulare gratis",
  "h1": "Giochi giornalieri gratuiti.<br>Trovane uno. <span class=\"lime\">Gioca.</span>",
@@ -273,7 +273,7 @@ LANGS = {
 },
 "nl": {
  "locale": "nl_NL",
- "title": "Gratis dagelijkse spellen — Alle Daily Games | Playpost",
+ "title": "Gratis dagelijkse spellen — Alle Daily Games | Playpost Daily",
  "desc": "{n} gratis dagelijkse spellen op één plek: woordpuzzels, aardrijkskunde, logica en gratis browserspellen. Eén puzzel per dag, zonder download.",
  "keywords": "dagelijkse spellen, daily games, gratis spellen, puzzel van de dag, woordpuzzels, spellen zonder download, gratis mobiele spellen",
  "h1": "Gratis dagelijkse spellen.<br>Vind er één. <span class=\"lime\">Speel.</span>",
@@ -317,7 +317,7 @@ LANGS = {
 },
 "ja": {
  "locale": "ja_JP",
- "title": "無料のデイリーゲーム — すべてのDaily Games | Playpost",
+ "title": "無料のデイリーゲーム — すべてのDaily Games | Playpost Daily",
  "desc": "無料のデイリーゲーム{n}本が一か所に。言葉パズル、地理、ロジック、ブラウザゲームなど。1日1問、ダウンロード不要。",
  "keywords": "デイリーゲーム, daily games, 無料ゲーム, 今日のパズル, 言葉パズル, ダウンロード不要ゲーム, スマホゲーム無料",
  "h1": "無料のデイリーゲーム。<br>見つけて、<span class=\"lime\">遊ぼう。</span>",
@@ -557,11 +557,12 @@ def lang_home(lang):
           .replace("__T_JSON__", json.dumps(t_js, ensure_ascii=False))
           .replace("__BASE__", BASE))
     # Same WebSite name/url as the subdomain root homepage (Google site name).
-    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-           "alternateName": ["Playpost Daily", "Playpost Game"],
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost Daily",
+           "alternateName": ["Playpost", "Playpost Daily Games", "Playpost Game", "Playpost Games", "Play Post", "playpostgame"],
            "url": "https://dharmeshtal85-blip.github.io/", "inLanguage": lang,
            "description": t["desc"].format(n=n),
-           "publisher": {"@type": "Organization", "name": "Playpost",
+           "publisher": {"@type": "Organization", "name": "Playpost Daily",
+                         "alternateName": ["Playpost", "Playpost Game", "Play Post"],
                          "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                                   "width": 512, "height": 512}}},
           {"@context": "https://schema.org", "@type": "ItemList",

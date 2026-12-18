@@ -513,12 +513,12 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="canonical" href="{url}">
 {hreflang}
 <meta name="robots" content="{robots or 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}">
-<meta name="author" content="Playpost">
-<meta name="application-name" content="Playpost">
-<meta name="apple-mobile-web-app-title" content="Playpost">
+<meta name="author" content="Playpost Daily">
+<meta name="application-name" content="Playpost Daily">
+<meta name="apple-mobile-web-app-title" content="Playpost Daily">
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Playpost">
+<meta property="og:site_name" content="Playpost Daily">
 <meta property="og:locale" content="{dict((c, loc) for c, _, loc in LANGS_META).get(lang, 'en_US')}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -526,14 +526,14 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <meta property="og:image" content="{og_image or BASE + '/og-image.png'}">
 <meta property="og:image:width" content="{640 if og_image else 1200}">
 <meta property="og:image:height" content="{400 if og_image else 630}">
-<meta property="og:image:alt" content="Playpost — every daily game, one stop">
+<meta property="og:image:alt" content="Playpost Daily — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_image or BASE + '/og-image.png'}">
 <link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
 <link rel="manifest" href="{BASE}/manifest.json">
-<link rel="alternate" type="application/rss+xml" title="Playpost — new daily games" href="{BASE}/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="{BASE}/feed.xml">
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 <link rel="stylesheet" href="{BASE}/style.css">
@@ -547,7 +547,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
-<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38">Play<span>post</span></a>
+<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost Daily logo" width="38" height="38">Playpost<span>&nbsp;Daily</span></a>
 <nav class="main"><a href="{BASE}/#browse">Browse</a><a class="hide-m" href="{BASE}/advertise/">Advertise</a><a href="{BASE}/submit/">Submit</a><a class="cta hide-m" href="{BASE}/submit/">Submit your game</a>
 <button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value">{''.join(f'<option value="{BASE}{lang_path(c)}"{" selected" if c == lang else ""}>{name}</option>' for c, name, _ in LANGS_META)}</select></nav>
 </div></header>
@@ -556,13 +556,13 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 {body}
 </main>
 <footer><div class="wrap cols">
-<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost logo" width="38" height="38" loading="lazy">Play<span>post</span></a>
-<p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
+<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy">Playpost<span>&nbsp;Daily</span></a>
+<p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost Daily badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost Daily</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
 <p>Analytics cookies count visitors. <a href="{BASE}/privacy/" style="color:var(--lime)">Privacy</a></p>
@@ -831,7 +831,7 @@ quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
 <section class="hero">
 <div class="hero-grid"><div>
-<div class="statstrip" aria-label="Playpost catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Drops 6 AM & 6 PM Pacific →</a></div>
+<div class="statstrip" aria-label="Playpost Daily catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Drops 6 AM & 6 PM Pacific →</a></div>
 <h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
 <p>One puzzle a day, each. Play in your browser — no download, no sign-up.</p>
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
@@ -1211,9 +1211,10 @@ for _g in picks + newest:
 # Google site name is taken from the subdomain ROOT homepage, not this
 # /playpost/ subdirectory (Google: no subdirectory site names). The root
 # https://dharmeshtal85-blip.github.io/ is the real Playpost homepage with
-# the same WebSite name; keep name/url/alternateName identical there and here.
-ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-       "alternateName": ["Playpost Daily", "Playpost Daily Games", "Playpost Game",
+# the same WebSite name (Playpost Daily, matching the future playpostdaily.com
+# domain; Dharmesh 2026-12-18); keep name/url/alternateName identical there and here.
+ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost Daily",
+       "alternateName": ["Playpost", "Playpost Daily Games", "Playpost Game",
                          "Playpost Games", "Play Post", "playpostgame"],
        "url": "https://dharmeshtal85-blip.github.io/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
        "inLanguage": "en",
@@ -1221,22 +1222,22 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
                            "target": {"@type": "EntryPoint",
                                       "urlTemplate": BASE + "/games/?q={search_term_string}"},
                            "query-input": "required name=search_term_string"},
-       "publisher": {"@type": "Organization", "name": "Playpost",
-                     "alternateName": ["Playpost Daily", "Playpost Game", "Play Post"], "url": BASE + "/",
+       "publisher": {"@type": "Organization", "name": "Playpost Daily",
+                     "alternateName": ["Playpost", "Playpost Game", "Play Post"], "url": BASE + "/",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                               "width": 512, "height": 512},
                      "sameAs": ["https://www.instagram.com/dharmesh.yt/",
                                 "https://www.threads.com/@sherplay.gamer.free","https://x.com/DharmeshTay87","https://bsky.app/profile/playpostdaily.bsky.social","https://in.pinterest.com/playpostdaily/",
                                 "https://foundplay.io/games/playpost-every-daily-game-one-stop",
                                 "https://github.com/dharmeshtal85-blip/playpost"]}},
-      {"@context": "https://schema.org", "@type": "ItemList", "name": "Featured daily games on Playpost",
+      {"@context": "https://schema.org", "@type": "ItemList", "name": "Featured daily games on Playpost Daily",
        "numberOfItems": len(_featured),
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
                             "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(_featured)]},
       {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
-write("index.html", page(f"Playpost Game — {len(GAMES)} Free Daily Games to Play Today",
+write("index.html", page(f"Playpost Daily — {len(GAMES)} Free Daily Games to Play Today",
       f"Play {len(GAMES)} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop twice a day, 6 AM & 6 PM Pacific.",
       "/", body, ld))
 
@@ -1610,26 +1611,27 @@ write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playp
       "/submit/", b, keywords="submit your daily game, list my game free, submit game directory, daily game submission"))
 
 b = f"""
-<section class="hero"><h1>About Playpost</h1>
+<section class="hero"><h1>About Playpost Daily</h1>
 <p>Every daily game. One stop.</p></section>
 <div class="prose">
 <p>Daily games are the best habit the internet has produced in years: one puzzle, a few minutes, the same challenge for everyone, then done until tomorrow. The trouble is keeping track of them. There are hundreds now, scattered across the web, and the good ones are easy to miss.</p>
-<p>Playpost is a directory of {len(GAMES)} free daily games, organised like a morning paper — sections for word games, geography, rare-answer games, sports grids and more, with a new edition every day. We link out to each game on its own site; the games themselves belong to their makers, and Playpost is not affiliated with them.</p>
+<p>Playpost Daily (Playpost for short) is a directory of {len(GAMES)} free daily games, organised like a morning paper — sections for word games, geography, rare-answer games, sports grids and more, with a new edition every day. We link out to each game on its own site; the games themselves belong to their makers, and Playpost is not affiliated with them.</p>
 <p>Game makers: if your game is listed here and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a> and we will sort it out quickly. All game names belong to their respective owners.</p>
-<h2>How Playpost works</h2>
+<h2>How Playpost Daily works</h2>
 <p>Every morning the edition refreshes: Today's Drop highlights a handful of games, the trending chart shows what readers actually played, and new submissions join their sections. Each listing links straight to the maker's own site, where the game plays free in the browser. Playpost never hosts or copies a game — we are the newsstand, not the newspaper. Listings use each game's own original image, descriptions are written in our own words, and sponsored spots, when they appear, are always labelled Sponsored.</p>
 <h2>Who it is for</h2>
 <p>Players who want one good puzzle with their coffee instead of forty open tabs, and makers who want their daily game found by exactly those players. If that sounds like you, start with <a href="{BASE}/best-daily-games/">the best daily games</a> or read the <a href="{BASE}/faq/">FAQ</a>.</p>
-<h2>Find Playpost</h2>
-<p>Follow Playpost on <a href="https://www.instagram.com/dharmesh.yt/" rel="noopener">Instagram</a>, <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads</a>, <a href="https://x.com/DharmeshTay87" rel="noopener">X</a>, <a href="https://bsky.app/profile/playpostdaily.bsky.social" rel="noopener">Bluesky</a> and <a href="https://in.pinterest.com/playpostdaily/" rel="noopener">Pinterest</a>, or find us on <a href="https://foundplay.io/games/playpost-every-daily-game-one-stop" rel="noopener">Foundplay</a>.</p>
-<p>Playpost is made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a>, a daily rare-answer road trip game. If you make a daily game, <a href="{BASE}/submit/">list it here for free</a>.</p>
+<h2>Find Playpost Daily</h2>
+<p>Follow Playpost Daily on <a href="https://www.instagram.com/dharmesh.yt/" rel="noopener">Instagram</a>, <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads</a>, <a href="https://x.com/DharmeshTay87" rel="noopener">X</a>, <a href="https://bsky.app/profile/playpostdaily.bsky.social" rel="noopener">Bluesky</a> and <a href="https://in.pinterest.com/playpostdaily/" rel="noopener">Pinterest</a>, or find us on <a href="https://foundplay.io/games/playpost-every-daily-game-one-stop" rel="noopener">Foundplay</a>.</p>
+<p>Playpost Daily is made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a>, a daily rare-answer road trip game. If you make a daily game, <a href="{BASE}/submit/">list it here for free</a>.</p>
 </div>
 """
-write("about/index.html", page("About Playpost — Every Daily Game. One Stop.",
-      f"Playpost is a directory of {len(GAMES)} free daily games, organised like a morning paper. One puzzle a day, each.",
-      "/about/", b, [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Playpost",
+write("about/index.html", page("About Playpost Daily — Every Daily Game. One Stop.",
+      f"Playpost Daily is a directory of {len(GAMES)} free daily games, organised like a morning paper. One puzzle a day, each.",
+      "/about/", b, [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Playpost Daily",
        "url": BASE + "/about/",
-       "mainEntity": {"@type": "Organization", "name": "Playpost", "url": BASE + "/",
+       "mainEntity": {"@type": "Organization", "name": "Playpost Daily",
+        "alternateName": ["Playpost", "Playpost Game", "Play Post"], "url": BASE + "/",
         "logo": BASE + "/icon-512.png",
         "sameAs": ["https://www.instagram.com/dharmesh.yt/",
                    "https://www.threads.com/@sherplay.gamer.free","https://x.com/DharmeshTay87","https://bsky.app/profile/playpostdaily.bsky.social","https://in.pinterest.com/playpostdaily/",
@@ -2555,10 +2557,10 @@ _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games to
     ("/makers/", "Maker promotion kit"), ("/badge/", "Listed on Playpost badge"),
     ("/widget/", "Embed widget"), ("/share-kit/", "Share kit"), ("/refer/", "Referral link"),
     ("/press-kit/", "Press kit"), ("/advertise/", "Advertise / Boost"),
-    ("/about/", "About Playpost"), ("/privacy/", "Privacy policy"), ("/terms/", "Terms of use")])]
+    ("/about/", "About Playpost Daily"), ("/privacy/", "Privacy policy"), ("/terms/", "Terms of use")])]
 _sm_body = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Sitemap</div>
-<section class="hero"><h1>Sitemap — every page on Playpost</h1>
+<section class="hero"><h1>Sitemap — every page on Playpost Daily</h1>
 <p>All {len(GAMES)} daily games A–Z, plus every category, tag and guide. Looking for a game by name? Find it here, or use <a href="{BASE}/games/">search on the all-games page</a>.</p></section>
 """
 for _h, _links in _sm_sections:
@@ -2566,7 +2568,7 @@ for _h, _links in _sm_sections:
         f'<a href="{BASE}{u}">{esc(t)}</a>' for u, t in _links) + "</div>"
 _sm_body += '<h2 class="section">Every daily game, A–Z</h2><div class="tagcloud">' + "".join(
     f'<a href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>' for g in sorted(GAMES, key=lambda g: g["name"].lower())) + "</div>"
-write("sitemap/index.html", page("Sitemap — Every Daily Game A–Z | Playpost",
+write("sitemap/index.html", page("Sitemap — Every Daily Game A–Z | Playpost Daily",
       f"Every page on Playpost: all {len(GAMES)} free daily games A-Z, categories, tags and guides.",
       "/sitemap/", _sm_body, [breadcrumbs([("Front page", "/"), ("Sitemap", "/sitemap/")])]))
 new_urls.append("/sitemap/")
@@ -2599,8 +2601,8 @@ write("sitemap_index.xml", "\n".join(_idx) + "\n")
 write("robots.txt", "User-agent: *\nAllow: /\n"
       f"Sitemap: {BASE}/sitemap_index.xml\nSitemap: {BASE}/sitemap.xml\n")
 write("manifest.json", json.dumps({
-    "name": "Playpost — Every Daily Game. One Stop.",
-    "short_name": "Playpost",
+    "name": "Playpost Daily — Every Daily Game. One Stop.",
+    "short_name": "Playpost Daily",
     "description": "Every daily game worth your coffee break, in one edition.",
     "start_url": "/playpost/",
     "scope": "/playpost/",

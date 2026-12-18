@@ -64,7 +64,7 @@ _RULES = """
 b = _kit("""
 <div class="crumbs"><a href="__BASE__/">Front page</a> / Makers</div>
 <section class="hero"><h1>Maker promotion kit</h1>
-<p>Your game is listed on Playpost. Now let your own players bring the next ones — badge, widget, ready-made posts and a referral link, all free, all yours to share.</p>
+<p>Your game is listed on Playpost Daily. Now let your own players bring the next ones — badge, widget, ready-made posts and a referral link, all free, all yours to share.</p>
 <p><a class="btn big" href="__BASE__/submit/">Not listed yet? Submit free</a>
 <a class="btn ghost" href="__BASE__/badge/">Get your badge</a></p></section>
 <div class="plans">
@@ -85,12 +85,12 @@ b = _kit("""
 </div>
 """) + _RULES
 ld = [{"@context": "https://schema.org", "@type": "WebPage",
-       "name": "Playpost Maker Promotion Kit", "url": BASE + "/makers/",
+       "name": "Playpost Daily Maker Promotion Kit", "url": BASE + "/makers/",
        "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost."},
       breadcrumbs([("Front page", "/"), ("Makers", "/makers/")])]
 write("makers/index.html", page(
-    "Maker Promotion Kit — Badge, Widget & Share Tools | Playpost",
-    "Daily game makers: promote your Playpost listing yourself with a free personalised badge, embed widget, ready-made social posts, referral link and press kit.",
+    "Maker Promotion Kit — Badge, Widget & Share Tools | Playpost Daily",
+    "Daily game makers: promote your Playpost Daily listing yourself with a free personalised badge, embed widget, ready-made social posts, referral link and press kit.",
     "/makers/", b, ld,
     keywords="promote my daily game, game maker promotion, listed badge, embed widget, share kit, referral link"))
 new_urls.append("/makers/")
@@ -484,10 +484,10 @@ new_urls.append("/refer/")
 b = _kit("""
 <div class="crumbs"><a href="__BASE__/">Front page</a> / <a href="__BASE__/makers/">Makers</a> / Press kit</div>
 <section class="hero"><h1>Press & outreach kit</h1>
-<p>Everything a blog, newsletter or directory needs to write about Playpost — and polite templates for makers introducing their own game.</p></section>
+<p>Everything a blog, newsletter or directory needs to write about Playpost Daily — and polite templates for makers introducing their own game.</p></section>
 <div class="prose">
 <h2>Fact sheet</h2><ul>
-<li><b>What:</b> Playpost — a directory of __COUNT__ free daily games in one place. Every daily game. One stop.</li>
+<li><b>What:</b> Playpost Daily — a directory of __COUNT__ free daily games in one place. Every daily game. One stop.</li>
 <li><b>How it works:</b> players browse sections (word, geography, logic, trivia, sports, movies, music, fandom), tap Play, and land on the maker's own site. Playpost never hosts or copies games.</li>
 <li><b>Drops:</b> new listings twice a day, 6 AM &amp; 6 PM Pacific. Listing is free for makers until the catalogue reaches 1,000 games; payments open at 1,000.</li>
 <li><b>Languages:</b> English, Deutsch, Español, हिन्दी, Português, Français, Italiano, Nederlands, 日本語.</li>
@@ -495,13 +495,13 @@ b = _kit("""
 <li><b>Contact:</b> GitHub issues on <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">github.com/dharmeshtal85-blip/playpost</a>, X <a href="https://x.com/DharmeshTay87" rel="noopener">@DharmeshTay87</a>, Threads <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">@sherplay.gamer.free</a>.</li>
 </ul>
 <h2>Boilerplate (copy freely)</h2>
-<p><textarea id="press-boiler" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">Playpost is a free directory of __COUNT__ daily games — word puzzles, geography, trivia, logic and more — organised like a morning paper. Every game plays free in the browser on its maker's own site, with new listings dropping twice a day. Every daily game. One stop.</textarea></p>
+<p><textarea id="press-boiler" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">Playpost Daily is a free directory of __COUNT__ daily games — word puzzles, geography, trivia, logic and more — organised like a morning paper. Every game plays free in the browser on its maker's own site, with new listings dropping twice a day. Every daily game. One stop.</textarea></p>
 <p><button class="btn" type="button" data-label="Copy boilerplate" onclick="ppCopy('press-boiler',this)">Copy boilerplate</button></p>
 <h2>Logos & images</h2>
 <p><a class="btn ghost" href="__BASE__/assets/logo-emblem.webp" download>Logo emblem (WebP)</a>
 <a class="btn ghost" href="__BASE__/icon-512.png" download>App icon 512 (PNG)</a>
 <a class="btn ghost" href="__BASE__/og-image.png" download>Share image 1200×630 (PNG)</a></p>
-<p class="fine">Use the logo to link to Playpost or to show your game is listed. Do not redraw it or imply Playpost owns or endorses your game.</p>
+<p class="fine">Use the logo to link to Playpost Daily or to show your game is listed. Do not redraw it or imply Playpost owns or endorses your game.</p>
 <h2>Outreach templates (for makers)</h2>
 <p>Write to people who already cover daily games or already follow you. One personal line beats a blast — and always say the game is yours.</p>
 <h3>To a newsletter / blog</h3>
@@ -526,8 +526,8 @@ function ppCopy(id,btn){var t=document.getElementById(id);t.select();
 """) + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Press kit", "/press-kit/")])]
 write("press-kit/index.html", page(
-    "Press Kit — Playpost Daily Games Directory",
-    "Playpost press kit: fact sheet, boilerplate, logos and polite outreach templates for blogs, newsletters, directories and game makers.",
+    "Press Kit — Playpost Daily, Daily Games Directory",
+    "Playpost Daily press kit: fact sheet, boilerplate, logos and polite outreach templates for blogs, newsletters, directories and game makers.",
     "/press-kit/", b, ld,
     keywords="playpost press kit, daily games directory press, media kit"))
 new_urls.append("/press-kit/")

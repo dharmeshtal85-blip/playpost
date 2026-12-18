@@ -1,4 +1,15 @@
-# Playpost — internal notes (2026-12-11)
+# Playpost Daily — internal notes (2026-12-11)
+
+## PRIMARY NAME — Playpost Daily (Dharmesh, 2026-12-18)
+"Play post daily Naam rakhna Hai... kyunki hamen domen bhi to lena hai" —
+primary site/brand name is **Playpost Daily** so the Google site name matches
+the future domain **playpostdaily.com** (domain NOT bought yet; buy later from
+maker revenue — do not prompt purchase now). "Playpost" is the short/alternate
+name (alternateName first entry). Root homepage, /playpost/, all 8 language
+homepages, manifest (name + short_name "Playpost Daily"), og:site_name,
+application-name, header/footer wordmark, About/press/maker kit carry the
+primary name; body copy may still say Playpost for short. Logo image still
+reads PLAYPOST GAME — new logo only after showing Dharmesh first.
 
 ## PAYMENT THRESHOLD — CURRENT RULE (Dharmesh, 2026-12-18)
 "1000 game per ham paise se chalu kar denge" — supersedes the 2026-12-17
