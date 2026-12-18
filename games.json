@@ -21004,5 +21004,27 @@
    "logic-puzzle",
    "phone-friendly"
   ]
+ },
+ {
+  "name": "3Pick2",
+  "slug": "3pick2",
+  "url": "https://3pick2.com",
+  "category": "Trivia and guessing",
+  "description": "Three tempting options, you keep two and drop one — then the game roasts your choice and twists the story.",
+  "how": "Every day brings one dilemma with three options that all sound good, each hiding a catch. Pick the two you would keep and drop the third, get a sarcastic roast and a plot twist for your picks, then send a shareable link so friends can guess what you chose. Same dilemma for everyone, no login, in five languages.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-18",
+  "sponsored": false,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "maker": "3Pick2",
+  "maker_url": "https://3pick2.com"
  }
 ]

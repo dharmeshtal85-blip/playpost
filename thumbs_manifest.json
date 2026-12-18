@@ -13150,5 +13150,18 @@
   "source": "https://witlet.day/social/home-v3.png",
   "status": "og",
   "bytes": 18934
+ },
+ {
+  "slug": "3pick2",
+  "name": "3Pick2",
+  "page": "https://3pick2.com",
+  "source": "https://3pick2.com/social/en/daily/2026-12-18.png",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://3pick2.com/social/en/daily/2026-12-18.png",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 100691,
+  "white_frac": 0.0
  }
 ]
