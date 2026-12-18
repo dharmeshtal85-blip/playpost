@@ -2101,12 +2101,12 @@ for d, anchor, heading, note, games in DIARY:
 write("diary/feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       '<rss version="2.0"><channel><title>The Drop Diary — Playpost</title>'
       f"<link>{BASE}/diary/</link><description>Every Playpost drop of new daily games, by date. "
-      "New games land twice a day, 6 AM & 6 PM Pacific.</description>"
+      "New games land twice a day, 6 AM &amp; 6 PM Pacific.</description>"
       f"{diary_items}</channel></rss>")
 write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
       '<rss version="2.0"><channel><title>The Friday Post — Playpost</title>'
       f"<link>{BASE}/</link><description>The week's best daily games, every Friday. "
-      "New games drop twice a day, 6 AM & 6 PM Pacific.</description>"
+      "New games drop twice a day, 6 AM &amp; 6 PM Pacific.</description>"
       f"{items}</channel></rss>")
 
 # ---- growth batch: shareable collections, /today/, creator pages ----
