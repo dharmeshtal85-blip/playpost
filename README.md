@@ -63,8 +63,10 @@ Per-game-page translation (61 games x 8 languages) is a later phase.
 Abacus `ref-<slug>` counts, `/press-kit/`. Code: `maker_kit.py` (exec'd by
 build.py). Outreach templates: `maker-outreach.md` — permission-based only.
 
-## 1,000-game payment threshold (Dharmesh, 2026-12-18)
-Free listings/drops continue until the catalogue reaches exactly 1,000
-games. At 1,000, payment/sponsor goes live and no free new uploads after
-that — everything paid. A crossing drop adds only enough to hit exactly
-1,000, then reports for activation. (Supersedes the earlier 1,200 rule.)
+## Listing free, paisa sirf Boost se (Dharmesh, 2026-12-18 17:13 IST)
+Listing is always free; the only paid option is Boost/sponsored promotion
+($5/20, $15/75, $39/250 counted plays). Catalogue crossed 1,000 on
+2026-12-18 (1,092 games). Free drops continue normally (20 games/drop).
+Boost payment not wired yet — PayPal Business chosen, bank link + KYC
+pending with Dharmesh; site copy says payments opening soon, reserve via
+GitHub issue. (Supersedes the earlier 1,000/1,200 paid-listing rules.)

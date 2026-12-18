@@ -834,7 +834,7 @@ faq = [
     ("What is a daily game?", "A daily game gives everyone the same puzzle once a day, then resets at midnight. Wordle is the famous example. Because everyone plays the same puzzle, scores are easy to compare and share — and because there is only one a day, it takes minutes, not hours."),
     ("Are all the games on Playpost free?", "Yes. Every game listed here can be played free in your browser with no download. A few offer optional paid extras on their own sites, and each listing says so."),
     ("Do I need an account?", "Not for Playpost — there is nothing to sign up for here. A handful of listed games (the LinkedIn and some New York Times ones) ask for their own free account on their site."),
-    ("How do I get my daily game listed?", "Listing is free until the catalogue reaches 1,000 games. Head to the submit page and send us your game's link, a one-line description and its category. If it is a real daily game that plays free in the browser, it goes in."),
+    ("How do I get my daily game listed?", "Listing is always free. Head to the submit page and send us your game's link, a one-line description and its category. If it is a real daily game that plays free in the browser, it goes in."),
     ("When do the puzzles reset?", "Each game keeps its own schedule — most reset at midnight in their home timezone, so a fresh puzzle is usually waiting every morning wherever you are."),
     ("What time do daily games reset?", "Most daily games reset at midnight in the game's home timezone. New York Times games reset at midnight US Eastern, LinkedIn games follow your local midnight, and many indie games use midnight UTC or US Eastern. Playpost itself adds new listings twice a day, at 6 AM and 6 PM Pacific — those are the drop times, separate from each game's own puzzle reset."),
     ("Are daily games free?", "Yes — the daily puzzle is free in every game listed on Playpost, with no download. A few games sell optional extras such as archives or hints on their own sites, and each Playpost listing says what is free."),
@@ -899,7 +899,7 @@ body = f"""
 <a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
 </div></div></section>
 <section class="promote" aria-label="Promote your daily game">
-<div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is free until we reach 1,000 games. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
+<div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is always free — you only pay for Boost. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
 <div class="pricegrid">
 <a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">20 counted plays</span><p>A first taste of Playpost traffic.</p></a>
 <a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">75 counted plays</span><p>Homepage + your section page.</p></a>
@@ -1578,7 +1578,7 @@ write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Pla
 cat_options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in CATS)
 b = f"""
 <section class="hero"><h1>Submit your daily game — free</h1>
-<p>Listing on Playpost is <b>free until the catalogue reaches 1,000 games</b> — after that, new listings and promotion become paid. Fill this in, tap submit, and your game joins the <b>next drop at 6 AM or 6 PM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
+<p>Listing on Playpost Daily is <b>always free</b> — you only pay if you want a Boost to appear in sponsored spots. Fill this in, tap submit, and your game joins the <b>next drop at 6 AM or 6 PM Pacific</b> in front of people who play a puzzle every morning. No account with us, no fee.</p></section>
 <div class="prose">
 <h2>Submit in two minutes</h2>
 <form id="submit-form" novalidate style="display:grid;gap:12px;max-width:640px">
@@ -1626,7 +1626,7 @@ window.open(issue,"_blank","noopener,noreferrer");
 <li><b>Your own game,</b> or one you have the right to submit.</li>
 <li><b>Original thumbnail:</b> we fetch your game's own original image from your site (share image / logo / icon) — we never draw a fake one. Make sure your site has a good og:image.</li>
 <li><b>Next daily drop:</b> approved games are listed in the next drop (6 AM or 6 PM Pacific), with their own page, category, tags and a place in Today's Drop and the Drop Diary.</li>
-<li><b>Free until 1,000 games:</b> listing costs nothing while the catalogue grows to 1,000 games. At 1,000, payments open and new listings/promotion become paid — always labelled Sponsored.</li>
+<li><b>Listing is always free:</b> listing costs nothing. The only paid option is Boost — sponsored spots, always labelled Sponsored.</li>
 <li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
 <h2>What happens next</h2>
@@ -1640,7 +1640,7 @@ window.open(issue,"_blank","noopener,noreferrer");
 </div>
 """
 write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playpost",
-      "Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Free until the catalogue reaches 1,000 games.",
+      "Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Listing is always free; you only pay for optional Boost promotion.",
       "/submit/", b, keywords="submit your daily game, list my game free, submit game directory, daily game submission"))
 
 b = f"""
@@ -1702,14 +1702,14 @@ write("privacy/index.html", page("Privacy Policy | Playpost",
       "/privacy/", b, breadcrumbs([("Front page", "/"), ("Privacy policy", "/privacy/")])))
 b = f"""
 <section class="hero"><h1>Terms of use</h1>
-<p>Last updated 17 December 2026. Plain-language terms for using Playpost.</p></section>
+<p>Last updated 18 December 2026. Plain-language terms for using Playpost.</p></section>
 <div class="prose">
 <h2>The directory</h2>
 <p>Playpost lists free daily games and links to them on their makers' own websites. We do not host, copy or control those games, and Playpost is not affiliated with them. All game names, images and trademarks belong to their respective owners; listings use each game's own original image and descriptions written in our own words.</p>
 <h2>Using the site</h2>
 <p>Playpost is free to use. Please do not scrape the site in a way that burdens it, misrepresent listings as your own, or use the site for anything unlawful. Scores, streaks and availability of listed games are the makers' responsibility.</p>
 <h2>Makers: listings, claims and removal</h2>
-<p>Listing is free until the catalogue reaches 1,000 games; after that, new listings and promotion are paid. If your game is listed and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener noreferrer">GitHub page</a> and we will sort it out quickly. Sponsored placements, when they appear, are always labelled Sponsored.</p>
+<p>Listing is always free; the only paid option is Boost promotion in sponsored spots. If your game is listed and you would like the listing updated, claimed or removed, open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener noreferrer">GitHub page</a> and we will sort it out quickly. Sponsored placements, when they appear, are always labelled Sponsored.</p>
 <h2>Badges, widgets and maker promotion</h2>
 <p>Listed makers may use the Playpost badge, embed widget, share kit and referral links from the <a href="{BASE}/makers/">maker promotion kit</a> on their own sites and channels while their game is listed. Do not alter them to imply Playpost endorses, owns or guarantees your game, and do not use them for fake reviews, votes, plays or incentivised clicks. We may ask for a badge or widget to be removed if a listing is removed or the tools are misused.</p>
 <h2>No warranty</h2>
@@ -1949,7 +1949,7 @@ reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "&body=Game+name%3A%0APlay+link%3A%0APlan+(Boost%2FBoost+Plus%2FLaunch)%3A%0A")
 b = f"""
 <section class="hero"><h1>Advertise on Playpost</h1>
-<p>Listing is free until the catalogue reaches 1,000 games. Boost is how a listed game buys counted plays from Playpost readers — the people who play a puzzle every single morning.</p></section>
+<p>Listing is always free. Boost is how a listed game buys counted plays from Playpost readers — the people who play a puzzle every single morning.</p></section>
 <div class="plans">
 <div class="plan"><h3>Boost</h3><div class="price">$5</div><p><b>20 counted plays</b> from a sponsored spot, labelled Sponsored. A first taste of Playpost traffic.</p></div>
 <div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p><b>75 counted plays</b>, sponsored spots on the homepage and your game's section page.</p></div>
@@ -1963,7 +1963,7 @@ b = f"""
 <li>Plays not delivered are refunded. No fake counts, ever — our trending chart runs on the same honest counter.</li>
 </ul>
 <h2>Payments opening soon</h2>
-<p>Playpost is young and growing, so card payments are not switched on yet — they open when the catalogue reaches 1,000 games, and new listings/promotion become paid from then. Reserve a Boost now and you will be first in line — and first to hear the launch price — when payments open. Reserving costs nothing.</p>
+<p>Boost payments are opening soon — card payment is not switched on yet. Until the payment button is live, contact us through the GitHub issue below (or by email) to reserve a Boost, and you will be first in line when payments open. Reserving costs nothing, and listing your game stays free either way.</p>
 <p><a class="btn" href="{reserve}" rel="noopener noreferrer">Reserve a Boost</a></p>
 </div>
 """
@@ -2526,7 +2526,7 @@ exec(open(os.path.join(ROOT, "maker_kit.py")).read())
 # ---- developer SEO page ----
 faq_dev = [
  ("How do I submit my daily game to Playpost?", "Fill the 2-minute form on the submit page. It opens a prefilled GitHub issue (or an email if you prefer). We check the link by hand and approved games join the next drop at 6 AM or 6 PM Pacific."),
- ("Does it cost anything to list my game?", "Not yet. Listing is free until the catalogue reaches 1,000 games; at 1,000, payments open and new listings/promotion become paid, always labelled Sponsored."),
+ ("Does it cost anything to list my game?", "No. Listing is always free. The only paid option is Boost — sponsored promotion, always labelled Sponsored."),
  ("What kind of games does Playpost list?", "Free browser games with one puzzle a day (or a daily set), the same for every player: word games, geography, trivia, logic, sports grids, movies, music and more."),
  ("What thumbnail will my game get?", "Your game's own original image, fetched from your site (og:image, logo or icon). We never draw or invent thumbnails, so a good share image on your site helps."),
  ("Can I claim or remove my listing?", "Yes. Open an issue on the Playpost GitHub page to claim your maker page, correct details, or have the listing removed at any time."),

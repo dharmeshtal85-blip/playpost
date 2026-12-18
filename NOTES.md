@@ -15,13 +15,17 @@ assets/playpost-daily-profile.png (round-crop safe), transparent
 assets/playpost-daily-logo-transparent.png for reels/photos. All promotion
 reels/photos must carry the Playpost Daily name + this logo.
 
-## PAYMENT THRESHOLD — CURRENT RULE (Dharmesh, 2026-12-18)
-"1000 game per ham paise se chalu kar denge" — supersedes the 2026-12-17
-1,200-game rule. When the catalogue reaches exactly 1,000 games,
-payment/sponsor goes live and NO free new uploads after that — everything
-paid. A drop crossing 1,000 adds only enough games to reach exactly 1,000,
-then reports for payment activation. Do not activate early. Catalogue was
-674 on 2026-12-18 morning (326 to go).
+## LISTING FREE, PAISA SIRF BOOST SE — CURRENT RULE (Dharmesh, 2026-12-18 17:13 IST)
+"Listing free rakho, paisa sirf Boost se lo" — supersedes the earlier
+2026-12-18 1,000-game paid-listing rule and the 2026-12-17 1,200-game rule.
+Catalogue crossed 1,000 on 2026-12-18 afternoon (big drop 974 -> 1,092).
+Listing is ALWAYS free; the only paid option is Boost/sponsored promotion
+($5/20, $15/75, $39/250 counted plays). Free drops continue normally
+(20 games/drop, both drops). Payment NOT wired yet: PayPal Business is the
+chosen route, Dharmesh's PayPal account is ready but bank account is NOT
+linked and KYC is pending — no payment button until that is done; site copy
+says Boost payments opening soon, reserve via GitHub issue/email. Maker
+submission rule: a new manual submission is reported FIRST in main chat.
 
 - Live: https://dharmeshtal85-blip.github.io/playpost/ (GitHub Pages, repo dharmeshtal85-blip/playpost)
 - Catalogue: 61 games, 8 categories (Word 14, Geography 9, Fandom 8, Logic 7,
@@ -166,8 +170,8 @@ Backlog done: 1 ratings, 3 bundles, 4 share card. Next: giscus comments
 - /submit/ upgraded: 2-min form (name, URL, category, description, minutes,
   phone, maker name/email optional, honeypot) -> prefilled GitHub issue;
   mailto fallback auto-filled. Rules on page: free daily game, own game,
-  original thumbnail fetched by us, next 6 AM Pacific drop, free until 1,000 games,
-  Boost later labelled Sponsored.
+  original thumbnail fetched by us, next 6 AM Pacific drop, listing always free (2026-12-18 decision),
+  Boost paid promotion labelled Sponsored.
 - Homepage big "Submit your game — free" CTA + footer Makers links +
   creators page CTA.
 - /badge/ "Listed on Playpost" embed HTML (logo pill linking back) with
