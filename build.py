@@ -110,9 +110,13 @@ a{color:inherit}
 .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(7,11,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .topbar-in{display:flex;align-items:center;gap:16px;padding-top:11px;padding-bottom:11px}
-.logo{display:inline-flex;align-items:center;gap:9px;font:800 23px/1 inherit;letter-spacing:-.5px;text-decoration:none;color:#fff;white-space:nowrap}
-.logo span{color:var(--lime)}
-.logo img{width:38px;height:38px;border-radius:50%;display:block;flex:0 0 auto}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff;white-space:nowrap}
+.logo img{width:38px;height:38px;border-radius:50%;display:block;flex:0 0 auto;box-shadow:0 0 0 1px var(--line),0 4px 14px rgba(0,0,0,.45)}
+.wm{display:inline-flex;align-items:center;gap:8px;line-height:1}
+.wm-main{font:900 24px/1 inherit;letter-spacing:-.6px;text-transform:uppercase;color:#fff}
+.wm-main::after{content:".";color:var(--lime)}
+.wm-daily{background:linear-gradient(135deg,var(--lime),var(--lime-dark));color:var(--on-lime);font:800 11px/1 inherit;letter-spacing:.18em;text-transform:uppercase;padding:6px 8px 6px 10px;border-radius:999px;box-shadow:0 3px 10px rgba(163,230,53,.28);transform:translateY(-1px)}
+.logo:hover .wm-daily{filter:brightness(1.08)}
 nav.main{display:flex;gap:4px;align-items:center;margin-left:auto}
 nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;padding:11px 11px;border-radius:999px;color:var(--muted);white-space:nowrap}
 nav.main a:hover{color:var(--lime)}
@@ -322,7 +326,7 @@ padding:10px 8px;min-height:44px;font:600 12.5px inherit;cursor:pointer;max-widt
 .stamp{display:none}
 .postmark{display:none}
 [hidden]{display:none!important}
-@media(max-width:640px){.logo{font-size:20px;gap:7px}.logo img{width:32px;height:32px}nav.main a{padding:6px 7px;font-size:12.5px}
+@media(max-width:640px){.logo{gap:7px}.logo img{width:30px;height:30px}.wm{gap:6px}.wm-main{font-size:17px;letter-spacing:-.4px}.wm-daily{font-size:9px;padding:5px 6px 5px 8px}nav.main a{padding:6px 7px;font-size:12.5px}
 nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32px}
 .dateline{font-size:10px}.grid{grid-template-columns:repeat(3,1fr);gap:8px}
 .card{border-radius:11px}.card h3{font-size:12.5px}.card p{display:none}
@@ -372,7 +376,8 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .wrap{padding:0 14px}
 .dateline{display:none}
 .topbar-in{gap:8px;padding-top:9px;padding-bottom:9px}
-.logo{font-size:19px}.logo img{width:30px;height:30px}
+.logo{gap:7px}.logo img{width:30px;height:30px}.wm{gap:6px}.wm-main{font-size:17px}.wm-daily{font-size:9px;padding:5px 6px 5px 8px}
+@media(max-width:400px){.logo{gap:6px}.logo img{width:26px;height:26px}.wm{gap:5px}.wm-main{font-size:15px}.wm-daily{font-size:8.5px;letter-spacing:.14em;padding:4px 5px 4px 7px}.langsel{max-width:64px}}
 nav.main{gap:2px}nav.main a{padding:6px 6px;font-size:12.5px}
 nav.main a[href$="/submit/"]{display:none}
 .langsel{max-width:74px;padding:5px 4px;font-size:11.5px}
@@ -555,7 +560,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <body>
 <a class="skiplink" href="#main">Skip to games</a>
 <header class="topbar"><div class="wrap topbar-in">
-<a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38">Playpost<span>&nbsp;Daily</span></a>
+<a class="logo" href="{BASE}/" aria-label="Playpost Daily — home"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38"><span class="wm"><span class="wm-main">Playpost</span> <span class="wm-daily">Daily</span></span></a>
 <nav class="main"><a href="{BASE}/#browse">Browse</a><a class="hide-m" href="{BASE}/advertise/">Advertise</a><a href="{BASE}/submit/">Submit</a><a class="cta hide-m" href="{BASE}/submit/">Submit your game</a>
 <button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value">{''.join(f'<option value="{BASE}{lang_path(c)}"{" selected" if c == lang else ""}>{name}</option>' for c, name, _ in LANGS_META)}</select></nav>
 </div></header>
@@ -564,7 +569,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 {body}
 </main>
 <footer><div class="wrap cols">
-<div><a class="logo" href="{BASE}/"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy">Playpost<span>&nbsp;Daily</span></a>
+<div><a class="logo" href="{BASE}/" aria-label="Playpost Daily — home"><img src="{BASE}/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy"><span class="wm"><span class="wm-main">Playpost</span> <span class="wm-daily">Daily</span></span></a>
 <p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
