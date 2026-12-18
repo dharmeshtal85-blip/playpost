@@ -529,14 +529,14 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{og_image or BASE + '/og-image.png'}">
+<meta property="og:image" content="{og_image or BASE + '/og-image-daily.png'}">
 <meta property="og:image:width" content="{640 if og_image else 1200}">
 <meta property="og:image:height" content="{400 if og_image else 630}">
 <meta property="og:image:alt" content="Playpost Daily — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{og_image or BASE + '/og-image.png'}">
+<meta name="twitter:image" content="{og_image or BASE + '/og-image-daily.png'}">
 <link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
 <link rel="manifest" href="{BASE}/manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="{BASE}/feed.xml">

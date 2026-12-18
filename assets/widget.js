@@ -60,7 +60,7 @@ function render(el,data){
    +'<div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;margin-top:6px">'
    +'<a href="'+BASE+'/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
    +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
-   +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost — '
+   +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost Daily — '
    +data.count+' free daily games</a></div>';
  }
  el.innerHTML=html;}

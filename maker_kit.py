@@ -86,7 +86,7 @@ b = _kit("""
 """) + _RULES
 ld = [{"@context": "https://schema.org", "@type": "WebPage",
        "name": "Playpost Daily Maker Promotion Kit", "url": BASE + "/makers/",
-       "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost."},
+       "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost Daily."},
       breadcrumbs([("Front page", "/"), ("Makers", "/makers/")])]
 write("makers/index.html", page(
     "Maker Promotion Kit — Badge, Widget & Share Tools | Playpost Daily",
@@ -98,7 +98,7 @@ new_urls.append("/makers/")
 # ---- /badge/ upgraded: personalised generator ----
 b = _kit("""
 <div class="crumbs"><a href="__BASE__/">Front page</a> / <a href="__BASE__/makers/">Makers</a> / Badge</div>
-<section class="hero"><h1>The "Listed on Playpost" badge</h1>
+<section class="hero"><h1>The "Listed on Playpost Daily" badge</h1>
 <p>Put it where players finish your puzzle. It links to your Playpost page, carries your referral tag, and sends finishers to their next daily game.</p></section>
 <div class="prose">
 __PICKER__
@@ -124,19 +124,19 @@ function badgeHtml(){
  var url=BASE+(g?"/games/"+slug+"/":"/")+"?utm_source=maker_badge&utm_medium=badge&utm_campaign=maker_promotion&utm_content="+slug+"&ref="+slug;
  var logo=BASE+"/assets/logo-emblem.webp";
  if(theme==="card"){
-  var thumb=g?BASE+"/assets/thumbs/"+slug+".webp":BASE+"/og-image.png";
+  var thumb=g?BASE+"/assets/thumbs/"+slug+".webp":BASE+"/og-image-daily.png";
   return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-block;width:280px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;border:2px solid #a3e635;border-radius:16px;overflow:hidden">'
-   +'<img src="'+thumb+'" alt="'+name+' on Playpost" width="280" height="175" style="display:block;width:100%;height:auto">'
+   +'<img src="'+thumb+'" alt="'+name+' on Playpost Daily" width="280" height="175" style="display:block;width:100%;height:auto">'
    +'<span style="display:flex;align-items:center;gap:8px;padding:12px 14px;font-weight:700">'
    +'<img src="'+logo+'" alt="Playpost" width="24" height="24" style="border-radius:50%">'
-   +name+' — listed on Playpost</span></a>';}
+   +name+' — listed on Playpost Daily</span></a>';}
  var styles={dark:"background:#0b1220;color:#fff;border:2px solid #a3e635",
   light:"background:#ffffff;color:#0b1220;border:2px solid #0b1220",
   lime:"background:#a3e635;color:#16260a;border:2px solid #a3e635"};
  return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;'+styles[theme]
   +';text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:10px 16px;border-radius:999px">'
   +'<img src="'+logo+'" alt="Playpost" width="28" height="28" style="border-radius:50%">'
-  +(g?name+" — listed on Playpost":"Listed on Playpost — daily games")+'</a>';}
+  +(g?name+" — listed on Playpost Daily":"Listed on Playpost Daily — daily games")+'</a>';}
 function render(){
  var h=badgeHtml();
  document.getElementById("badge-preview").innerHTML=h;
@@ -145,7 +145,7 @@ document.addEventListener("pp-kit-game",render);
 document.getElementById("badge-theme").addEventListener("change",render);
 document.getElementById("badge-md-btn").addEventListener("click",function(){
  var g=ppKitGame(),slug=g?g.slug:"your-game";
- var md="[![Listed on Playpost]("+BASE+"/assets/logo-emblem.webp)]("+BASE+(g?"/games/"+slug+"/":"/")
+ var md="[![Listed on Playpost Daily]("+BASE+"/assets/logo-emblem.webp)]("+BASE+(g?"/games/"+slug+"/":"/")
   +"?utm_source=maker_badge&utm_medium=readme&utm_campaign=maker_promotion&ref="+slug+")";
  if(navigator.clipboard)navigator.clipboard.writeText(md);
  this.textContent="Copied ✓";var b=this;setTimeout(function(){b.textContent="Copy Markdown (README)";},1800);});
@@ -154,7 +154,7 @@ document.getElementById("badge-svg-btn").addEventListener("click",function(){
  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">'
   +'<rect width="420" height="64" rx="32" fill="#0b1220" stroke="#a3e635" stroke-width="3"/>'
   +'<circle cx="34" cy="32" r="17" fill="#a3e635"/><text x="34" y="40" font-family="Arial" font-size="20" font-weight="bold" fill="#16260a" text-anchor="middle">P</text>'
-  +'<text x="62" y="40" font-family="Arial" font-size="19" font-weight="bold" fill="#ffffff">'+name+' — listed on Playpost</text></svg>';
+  +'<text x="62" y="40" font-family="Arial" font-size="19" font-weight="bold" fill="#ffffff">'+name+' — listed on Playpost Daily</text></svg>';
  var a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));
  a.download="listed-on-playpost-badge.svg";document.body.appendChild(a);a.click();a.remove();});
@@ -163,8 +163,8 @@ render();})();
 """).replace("__PICKER__", _kit(_PICKER)) + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Listed badge", "/badge/")])]
 write("badge/index.html", page(
-    "Listed on Playpost Badge for Game Makers | Playpost",
-    "Get a free personalised Listed on Playpost badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.",
+    "Listed on Playpost Daily Badge for Game Makers | Playpost Daily",
+    "Get a free personalised Listed on Playpost Daily badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.",
     "/badge/", b, ld,
     keywords="listed on playpost badge, daily game badge, game maker badge, badge generator"))
 new_urls.append("/badge/")
@@ -238,7 +238,7 @@ function render(el,data){
    +'<div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;margin-top:6px">'
    +'<a href="'+BASE+'/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
    +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
-   +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost — '
+   +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost Daily — '
    +data.count+' free daily games</a></div>';
  }
  el.innerHTML=html;}
@@ -370,9 +370,9 @@ function text(){
  var angle=document.getElementById("share-angle").value;
  var url=link(g,"maker_share");
  var lines={
-  listed:"🎮 My daily game "+g.name+" is now listed on Playpost, alongside __COUNT__ free daily games. One puzzle a day, ~"+g.minutes+" minutes, no sign-up. Play today's: "+url,
+  listed:"🎮 My daily game "+g.name+" is now listed on Playpost Daily, alongside __COUNT__ free daily games. One puzzle a day, ~"+g.minutes+" minutes, no sign-up. Play today's: "+url,
   morning:"☕ Morning ritual update: "+g.name+" (my daily "+g.category.toLowerCase()+" game) is on Playpost now. Finish it, then find your next puzzle in the same place: "+url,
-  challenge:"🏆 Today's "+g.name+" puzzle is live — I made it, so no spoilers from me. Beat it, then keep the streak going with more daily games on Playpost: "+url,
+  challenge:"🏆 Today's "+g.name+" puzzle is live — I made it, so no spoilers from me. Beat it, then keep the streak going with more daily games on Playpost Daily: "+url,
   collection:"🧩 "+g.name+" is part of my daily set on Playpost — free "+g.category.toLowerCase()+" puzzle every morning, plus __COUNT__ more daily games when you want one more: "+url};
  return lines[angle];}
 function render(){
@@ -428,7 +428,7 @@ render();})();
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Share kit", "/share-kit/")])]
 write("share-kit/index.html", page(
     "Share Kit for Daily Game Makers | Playpost",
-    "Ready-made social posts and a share card image for makers listed on Playpost: X, Threads, Bluesky and WhatsApp templates with honest disclosure.",
+    "Ready-made social posts and a share card image for makers listed on Playpost Daily: X, Threads, Bluesky and WhatsApp templates with honest disclosure.",
     "/share-kit/", b, ld,
     keywords="share my game, social post templates, game promotion kit, share card"))
 new_urls.append("/share-kit/")
@@ -500,7 +500,7 @@ b = _kit("""
 <h2>Logos & images</h2>
 <p><a class="btn ghost" href="__BASE__/assets/logo-emblem.webp" download>Logo emblem (WebP)</a>
 <a class="btn ghost" href="__BASE__/icon-512.png" download>App icon 512 (PNG)</a>
-<a class="btn ghost" href="__BASE__/og-image.png" download>Share image 1200×630 (PNG)</a></p>
+<a class="btn ghost" href="__BASE__/og-image-daily.png" download>Share image 1200×630 (PNG)</a></p>
 <p class="fine">Use the logo to link to Playpost Daily or to show your game is listed. Do not redraw it or imply Playpost owns or endorses your game.</p>
 <h2>Outreach templates (for makers)</h2>
 <p>Write to people who already cover daily games or already follow you. One personal line beats a blast — and always say the game is yours.</p>

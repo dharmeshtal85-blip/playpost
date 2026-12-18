@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Listed on Playpost Badge for Game Makers | Playpost</title>
-<meta name="description" content="Get a free personalised Listed on Playpost badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
+<title>Listed on Playpost Daily Badge for Game Makers | Playpost Daily</title>
+<meta name="description" content="Get a free personalised Listed on Playpost Daily badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
 <meta name="keywords" content="listed on playpost badge, daily game badge, game maker badge, badge generator">
 <link rel="canonical" href="https://dharmeshtal85-blip.github.io/playpost/badge/">
 <link rel="alternate" hreflang="en" href="https://dharmeshtal85-blip.github.io/playpost/badge/"><link rel="alternate" hreflang="x-default" href="https://dharmeshtal85-blip.github.io/playpost/badge/">
@@ -16,17 +16,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost Daily">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Listed on Playpost Badge for Game Makers | Playpost">
-<meta property="og:description" content="Get a free personalised Listed on Playpost badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
+<meta property="og:title" content="Listed on Playpost Daily Badge for Game Makers | Playpost Daily">
+<meta property="og:description" content="Get a free personalised Listed on Playpost Daily badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
 <meta property="og:url" content="https://dharmeshtal85-blip.github.io/playpost/badge/">
-<meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
+<meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image-daily.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Playpost Daily — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Listed on Playpost Badge for Game Makers | Playpost">
-<meta name="twitter:description" content="Get a free personalised Listed on Playpost badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
-<meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image.png">
+<meta name="twitter:title" content="Listed on Playpost Daily Badge for Game Makers | Playpost Daily">
+<meta name="twitter:description" content="Get a free personalised Listed on Playpost Daily badge for your daily game: pick your game, choose a style, copy the HTML, Markdown or SVG.">
+<meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image-daily.png">
 <link rel="apple-touch-icon" href="https://dharmeshtal85-blip.github.io/playpost/apple-touch-icon.png">
 <link rel="manifest" href="https://dharmeshtal85-blip.github.io/playpost/manifest.json">
 <link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="https://dharmeshtal85-blip.github.io/playpost/feed.xml">
@@ -53,7 +53,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <main class="wrap" id="main">
 
 <div class="crumbs"><a href="https://dharmeshtal85-blip.github.io/playpost/">Front page</a> / <a href="https://dharmeshtal85-blip.github.io/playpost/makers/">Makers</a> / Badge</div>
-<section class="hero"><h1>The "Listed on Playpost" badge</h1>
+<section class="hero"><h1>The "Listed on Playpost Daily" badge</h1>
 <p>Put it where players finish your puzzle. It links to your Playpost page, carries your referral tag, and sends finishers to their next daily game.</p></section>
 <div class="prose">
 
@@ -110,19 +110,19 @@ function badgeHtml(){
  var url=BASE+(g?"/games/"+slug+"/":"/")+"?utm_source=maker_badge&utm_medium=badge&utm_campaign=maker_promotion&utm_content="+slug+"&ref="+slug;
  var logo=BASE+"/assets/logo-emblem.webp";
  if(theme==="card"){
-  var thumb=g?BASE+"/assets/thumbs/"+slug+".webp":BASE+"/og-image.png";
+  var thumb=g?BASE+"/assets/thumbs/"+slug+".webp":BASE+"/og-image-daily.png";
   return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-block;width:280px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;border:2px solid #a3e635;border-radius:16px;overflow:hidden">'
-   +'<img src="'+thumb+'" alt="'+name+' on Playpost" width="280" height="175" style="display:block;width:100%;height:auto">'
+   +'<img src="'+thumb+'" alt="'+name+' on Playpost Daily" width="280" height="175" style="display:block;width:100%;height:auto">'
    +'<span style="display:flex;align-items:center;gap:8px;padding:12px 14px;font-weight:700">'
    +'<img src="'+logo+'" alt="Playpost" width="24" height="24" style="border-radius:50%">'
-   +name+' — listed on Playpost</span></a>';}
+   +name+' — listed on Playpost Daily</span></a>';}
  var styles={dark:"background:#0b1220;color:#fff;border:2px solid #a3e635",
   light:"background:#ffffff;color:#0b1220;border:2px solid #0b1220",
   lime:"background:#a3e635;color:#16260a;border:2px solid #a3e635"};
  return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;'+styles[theme]
   +';text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:10px 16px;border-radius:999px">'
   +'<img src="'+logo+'" alt="Playpost" width="28" height="28" style="border-radius:50%">'
-  +(g?name+" — listed on Playpost":"Listed on Playpost — daily games")+'</a>';}
+  +(g?name+" — listed on Playpost Daily":"Listed on Playpost Daily — daily games")+'</a>';}
 function render(){
  var h=badgeHtml();
  document.getElementById("badge-preview").innerHTML=h;
@@ -131,7 +131,7 @@ document.addEventListener("pp-kit-game",render);
 document.getElementById("badge-theme").addEventListener("change",render);
 document.getElementById("badge-md-btn").addEventListener("click",function(){
  var g=ppKitGame(),slug=g?g.slug:"your-game";
- var md="[![Listed on Playpost]("+BASE+"/assets/logo-emblem.webp)]("+BASE+(g?"/games/"+slug+"/":"/")
+ var md="[![Listed on Playpost Daily]("+BASE+"/assets/logo-emblem.webp)]("+BASE+(g?"/games/"+slug+"/":"/")
   +"?utm_source=maker_badge&utm_medium=readme&utm_campaign=maker_promotion&ref="+slug+")";
  if(navigator.clipboard)navigator.clipboard.writeText(md);
  this.textContent="Copied ✓";var b=this;setTimeout(function(){b.textContent="Copy Markdown (README)";},1800);});
@@ -140,7 +140,7 @@ document.getElementById("badge-svg-btn").addEventListener("click",function(){
  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64">'
   +'<rect width="420" height="64" rx="32" fill="#0b1220" stroke="#a3e635" stroke-width="3"/>'
   +'<circle cx="34" cy="32" r="17" fill="#a3e635"/><text x="34" y="40" font-family="Arial" font-size="20" font-weight="bold" fill="#16260a" text-anchor="middle">P</text>'
-  +'<text x="62" y="40" font-family="Arial" font-size="19" font-weight="bold" fill="#ffffff">'+name+' — listed on Playpost</text></svg>';
+  +'<text x="62" y="40" font-family="Arial" font-size="19" font-weight="bold" fill="#ffffff">'+name+' — listed on Playpost Daily</text></svg>';
  var a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));
  a.download="listed-on-playpost-badge.svg";document.body.appendChild(a);a.click();a.remove();});
