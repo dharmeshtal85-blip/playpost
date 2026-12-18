@@ -28,7 +28,7 @@ function link(g,ref){
 function card(g,ref,light){
  var bg=light?"#ffffff":"#0b1220",fg=light?"#0b1220":"#ffffff",
      mut=light?"#475569":"#9fb0c7",line=light?"#e2e8f0":"#1f2d4a";
- return '<a href="'+link(g,ref)+'" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center;'
+ return '<a href="'+link(g,ref)+'" target="_blank" rel="noopener noreferrer" style="display:flex;gap:12px;align-items:center;'
   +'background:'+bg+';color:'+fg+';text-decoration:none;font-family:Arial,Helvetica,sans-serif;'
   +'border:1px solid '+line+';border-radius:14px;padding:10px;max-width:420px">'
   +'<img src="'+BASE+'/assets/thumbs/'+g.slug+'.webp" alt="" width="96" height="60" loading="lazy" '
@@ -50,7 +50,7 @@ function render(el,data){
    +'Today&#8217;s 5 daily games</div>'
    +games.map(function(g){return '<div style="margin-bottom:8px">'+card(g,ref,light)+'</div>';}).join("")
    +'<a href="'+BASE+'/today/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
-   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
+   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener noreferrer" '
    +'style="font-size:13px;font-weight:700;color:'+(light?"#3f6212":"#a3e635")+'">More on Playpost &#8594;</a></div>';
  }else{
   var slug=el.getAttribute("data-game"),g=null;
@@ -59,7 +59,7 @@ function render(el,data){
   html=card(g,ref,light)
    +'<div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;margin-top:6px">'
    +'<a href="'+BASE+'/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
-   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
+   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener noreferrer" '
    +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost Daily — '
    +data.count+' free daily games</a></div>';
  }
@@ -70,7 +70,7 @@ function init(){
  fetch(BASE+"/assets/widget-data.json").then(function(r){return r.json();})
   .then(function(data){els.forEach(function(el){render(el,data);});})
   .catch(function(){els.forEach(function(el){
-   el.innerHTML='<a href="'+BASE+'/" target="_blank" rel="noopener">Playpost — free daily games</a>';});});}
+   el.innerHTML='<a href="'+BASE+'/" target="_blank" rel="noopener noreferrer">Playpost — free daily games</a>';});});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
 else init();
 })();

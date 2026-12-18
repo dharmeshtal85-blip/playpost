@@ -10,7 +10,7 @@ _kit_games = json.dumps([{"slug": g["slug"], "name": g["name"],
                           "category": g["category"],
                           "description": g["description"],
                           "minutes": g["minutes"],
-                          "maker": g.get("maker", "")} for g in GAMES])
+                          "maker": g.get("maker", "")} for g in GAMES]).replace("</", "<\\/")
 
 def _kit(body):
     return (body.replace("__BASE__", BASE)
@@ -35,7 +35,7 @@ window.ppKitGame=function(){
  return null;};
 window.ppKitSlug=function(){var g=ppKitGame();return g?g.slug:"";};
 function note(){var g=ppKitGame(),n=document.getElementById("kit-game-note");
- n.innerHTML=g?("✓ <b>"+g.name+"</b> — "+g.category+" · ~"+g.minutes+" min · "+
+ n.innerHTML=g?("✓ <b>"+ppEsc(g.name)+"</b> — "+ppEsc(g.category)+" · ~"+g.minutes+" min · "+
   '<a href="__BASE__/games/'+g.slug+'/" style="color:var(--lime)">your Playpost page</a>')
   :"Pick your listed game above — everything below fills in for it. Not listed yet? "+
    '<a href="__BASE__/submit/" style="color:var(--lime)">Submit it free first</a>.';
@@ -113,7 +113,7 @@ __PICKER__
 <p><button class="btn" type="button" data-label="Copy badge HTML" onclick="ppCopy('badge-code',this)">Copy badge HTML</button>
 <button class="btn ghost" type="button" id="badge-md-btn">Copy Markdown (README)</button>
 <button class="btn ghost" type="button" id="badge-svg-btn">Download SVG</button></p>
-<p class="fine">The link includes <code>ref=your-game</code> so visits from your badge are counted on your <a href="__BASE__/refer/">referral page</a>. Not listed yet? <a href="__BASE__/submit/">Submit your game — free</a>, then come back. Claiming or correcting a listing: open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">GitHub page</a>.</p>
+<p class="fine">The link includes <code>ref=your-game</code> so visits from your badge are counted on your <a href="__BASE__/refer/">referral page</a>. Not listed yet? <a href="__BASE__/submit/">Submit your game — free</a>, then come back. Claiming or correcting a listing: open an issue on our <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener noreferrer">GitHub page</a>.</p>
 </div>
 <script>
 (function(){
@@ -125,7 +125,7 @@ function badgeHtml(){
  var logo=BASE+"/assets/logo-emblem.webp";
  if(theme==="card"){
   var thumb=g?BASE+"/assets/thumbs/"+slug+".webp":BASE+"/og-image-daily.png";
-  return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-block;width:280px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;border:2px solid #a3e635;border-radius:16px;overflow:hidden">'
+  return '<a href="'+url+'" target="_blank" rel="noopener noreferrer" style="display:inline-block;width:280px;background:#0b1220;color:#fff;text-decoration:none;font-family:Arial,sans-serif;border:2px solid #a3e635;border-radius:16px;overflow:hidden">'
    +'<img src="'+thumb+'" alt="'+name+' on Playpost Daily" width="280" height="175" style="display:block;width:100%;height:auto">'
    +'<span style="display:flex;align-items:center;gap:8px;padding:12px 14px;font-weight:700">'
    +'<img src="'+logo+'" alt="Playpost" width="24" height="24" style="border-radius:50%">'
@@ -133,7 +133,7 @@ function badgeHtml(){
  var styles={dark:"background:#0b1220;color:#fff;border:2px solid #a3e635",
   light:"background:#ffffff;color:#0b1220;border:2px solid #0b1220",
   lime:"background:#a3e635;color:#16260a;border:2px solid #a3e635"};
- return '<a href="'+url+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;'+styles[theme]
+ return '<a href="'+url+'" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;'+styles[theme]
   +';text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:10px 16px;border-radius:999px">'
   +'<img src="'+logo+'" alt="Playpost" width="28" height="28" style="border-radius:50%">'
   +(g?name+" — listed on Playpost Daily":"Listed on Playpost Daily — daily games")+'</a>';}
@@ -206,7 +206,7 @@ function link(g,ref){
 function card(g,ref,light){
  var bg=light?"#ffffff":"#0b1220",fg=light?"#0b1220":"#ffffff",
      mut=light?"#475569":"#9fb0c7",line=light?"#e2e8f0":"#1f2d4a";
- return '<a href="'+link(g,ref)+'" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center;'
+ return '<a href="'+link(g,ref)+'" target="_blank" rel="noopener noreferrer" style="display:flex;gap:12px;align-items:center;'
   +'background:'+bg+';color:'+fg+';text-decoration:none;font-family:Arial,Helvetica,sans-serif;'
   +'border:1px solid '+line+';border-radius:14px;padding:10px;max-width:420px">'
   +'<img src="'+BASE+'/assets/thumbs/'+g.slug+'.webp" alt="" width="96" height="60" loading="lazy" '
@@ -228,7 +228,7 @@ function render(el,data){
    +'Today&#8217;s 5 daily games</div>'
    +games.map(function(g){return '<div style="margin-bottom:8px">'+card(g,ref,light)+'</div>';}).join("")
    +'<a href="'+BASE+'/today/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
-   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
+   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener noreferrer" '
    +'style="font-size:13px;font-weight:700;color:'+(light?"#3f6212":"#a3e635")+'">More on Playpost &#8594;</a></div>';
  }else{
   var slug=el.getAttribute("data-game"),g=null;
@@ -237,7 +237,7 @@ function render(el,data){
   html=card(g,ref,light)
    +'<div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;margin-top:6px">'
    +'<a href="'+BASE+'/?utm_source=maker_widget&utm_medium=embed&utm_campaign=maker_promotion'
-   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener" '
+   +(ref?"&ref="+encodeURIComponent(ref):"")+'" target="_blank" rel="noopener noreferrer" '
    +'style="color:'+(light?"#3f6212":"#a3e635")+';font-weight:700">Listed on Playpost Daily — '
    +data.count+' free daily games</a></div>';
  }
@@ -248,7 +248,7 @@ function init(){
  fetch(BASE+"/assets/widget-data.json").then(function(r){return r.json();})
   .then(function(data){els.forEach(function(el){render(el,data);});})
   .catch(function(){els.forEach(function(el){
-   el.innerHTML='<a href="'+BASE+'/" target="_blank" rel="noopener">Playpost — free daily games</a>';});});}
+   el.innerHTML='<a href="'+BASE+'/" target="_blank" rel="noopener noreferrer">Playpost — free daily games</a>';});});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
 else init();
 })();
@@ -316,6 +316,8 @@ _embed = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <title>Playpost widget</title>
 <style>body{margin:8px;background:transparent;font-family:Arial,Helvetica,sans-serif}</style>
 </head><body>
@@ -351,10 +353,10 @@ __PICKER__
 <h2>Your post</h2>
 <p><textarea id="share-text" readonly rows="5" style="width:100%;padding:12px;border-radius:12px"></textarea></p>
 <p><button class="btn" type="button" data-label="Copy post" onclick="ppCopy('share-text',this)">Copy post</button>
-<a class="btn ghost" id="share-x" target="_blank" rel="noopener">Post on X</a>
-<a class="btn ghost" id="share-threads" target="_blank" rel="noopener">Threads</a>
-<a class="btn ghost" id="share-bluesky" target="_blank" rel="noopener">Bluesky</a>
-<a class="btn ghost" id="share-wa" target="_blank" rel="noopener">WhatsApp</a></p>
+<a class="btn ghost" id="share-x" target="_blank" rel="noopener noreferrer">Post on X</a>
+<a class="btn ghost" id="share-threads" target="_blank" rel="noopener noreferrer">Threads</a>
+<a class="btn ghost" id="share-bluesky" target="_blank" rel="noopener noreferrer">Bluesky</a>
+<a class="btn ghost" id="share-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
 <h2>Share card image</h2>
 <p>A 1200×630 card with your game's own artwork — attach it to the post.</p>
 <p><button class="btn" type="button" id="share-card-btn">Download share card (PNG)</button></p>
@@ -492,7 +494,7 @@ b = _kit("""
 <li><b>Drops:</b> new listings twice a day, 6 AM &amp; 6 PM Pacific. Listing is free for makers until the catalogue reaches 1,000 games; payments open at 1,000.</li>
 <li><b>Languages:</b> English, Deutsch, Español, हिन्दी, Português, Français, Italiano, Nederlands, 日本語.</li>
 <li><b>Honest numbers:</b> play counts, upvotes and ratings are real counters from zero — never seeded or faked. Sponsored spots are always labelled.</li>
-<li><b>Contact:</b> GitHub issues on <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener">github.com/dharmeshtal85-blip/playpost</a>, X <a href="https://x.com/DharmeshTay87" rel="noopener">@DharmeshTay87</a>, Threads <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">@sherplay.gamer.free</a>.</li>
+<li><b>Contact:</b> GitHub issues on <a href="https://github.com/dharmeshtal85-blip/playpost/issues" rel="noopener noreferrer">github.com/dharmeshtal85-blip/playpost</a>, X <a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">@DharmeshTay87</a>, Threads <a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">@sherplay.gamer.free</a>.</li>
 </ul>
 <h2>Boilerplate (copy freely)</h2>
 <p><textarea id="press-boiler" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">Playpost Daily is a free directory of __COUNT__ daily games — word puzzles, geography, trivia, logic and more — organised like a morning paper. Every game plays free in the browser on its maker's own site, with new listings dropping twice a day. Every daily game. One stop.</textarea></p>

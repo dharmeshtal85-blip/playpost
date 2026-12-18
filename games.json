@@ -15775,7 +15775,7 @@
  {
   "name": "KINO",
   "slug": "kino",
-  "url": "http://www.dailykino.com",
+  "url": "https://www.dailykino.com",
   "category": "Movies and music",
   "description": "A screen-title guessing game using clues and a poster that slowly comes into focus.",
   "how": "Five clues point to one film or TV show while the blurred poster sharpens. A new title is set daily.",
@@ -16122,7 +16122,7 @@
  {
   "name": "Weather Darts",
   "slug": "weather-darts",
-  "url": "http://www.weatherdarts.com",
+  "url": "https://www.weatherdarts.com",
   "category": "Geography",
   "description": "Pick cities whose current temperatures add up to the target without going over.",
   "how": "Choose places around the world and total their live temperatures, aiming to land exactly on the daily target since overshooting busts your score. The target changes each day.",
