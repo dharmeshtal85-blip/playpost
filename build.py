@@ -560,9 +560,9 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p style="margin-top:8px">Every daily game. One stop.<br>Free to play in your browser.<br>Playpost is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener">Threads @sherplay.gamer.free</a></div></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
-<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a></div>
-<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
+<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
 <p>Analytics cookies count visitors. <a href="{BASE}/privacy/" style="color:var(--lime)">Privacy</a></p>
@@ -2534,6 +2534,42 @@ write("trending/index.html", page("Trending Daily Games — Most Played in 48 Ho
       "Trending daily games on Playpost, ranked by real plays in the last 48 hours. Free browser puzzles, one a day, no download.",
       "/trending/", b, ld, keywords="trending daily games, most played daily games, popular daily games today"))
 new_urls.append("/trending/")
+
+# ---- HTML sitemap (/sitemap/) — one crawlable hub linking every page ----
+# Legal indexing aid (2026-12-18): Google discovers pages via internal links
+# even while the XML sitemap fetch is stuck in Search Console. Grouped A-Z so
+# it is genuinely useful to readers, not a link dump.
+_sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games today"),
+    ("/games/", f"All {len(GAMES)} daily games"), ("/trending/", "Trending daily games"),
+    ("/best-daily-games/", "Best daily games"), ("/no-sign-up-daily-games/", "No sign-up daily games"),
+    ("/collections/two-minute-games/", "2-minute daily games"),
+    ("/games-like-wordle/", "Games like Wordle"), ("/games-like-connections/", "Games like Connections"),
+    ("/games-like-worldle/", "Games like Worldle"), ("/games-like-krillion/", "Games like Krillion"),
+    ("/linkedin-games-alternatives/", "LinkedIn Games alternatives"),
+    ("/phone-daily-games/", "Phone daily games"), ("/chromebook-daily-games/", "Chromebook daily games"),
+    ("/ai-made-daily-games/", "AI-made daily games"), ("/diary/", "Drop Diary"),
+    ("/tags/", "Browse by tag"), ("/creators/", "Game makers"), ("/faq/", "Daily games FAQ")]),
+  ("Categories", [(f"/categories/{slugify(c)}/", c + " daily games") for c in CATS]),
+  ("Tags", [(f"/tags/{t}/", tag_label(t) + " daily games") for t in sorted(TAGS)]),
+  ("For makers", [("/submit/", "Submit your game"), ("/submit-your-daily-game/", "Submit your daily game"),
+    ("/makers/", "Maker promotion kit"), ("/badge/", "Listed on Playpost badge"),
+    ("/widget/", "Embed widget"), ("/share-kit/", "Share kit"), ("/refer/", "Referral link"),
+    ("/press-kit/", "Press kit"), ("/advertise/", "Advertise / Boost"),
+    ("/about/", "About Playpost"), ("/privacy/", "Privacy policy"), ("/terms/", "Terms of use")])]
+_sm_body = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Sitemap</div>
+<section class="hero"><h1>Sitemap — every page on Playpost</h1>
+<p>All {len(GAMES)} daily games A–Z, plus every category, tag and guide. Looking for a game by name? Find it here, or use <a href="{BASE}/games/">search on the all-games page</a>.</p></section>
+"""
+for _h, _links in _sm_sections:
+    _sm_body += f'<h2 class="section">{esc(_h)}</h2><div class="tagcloud">' + "".join(
+        f'<a href="{BASE}{u}">{esc(t)}</a>' for u, t in _links) + "</div>"
+_sm_body += '<h2 class="section">Every daily game, A–Z</h2><div class="tagcloud">' + "".join(
+    f'<a href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>' for g in sorted(GAMES, key=lambda g: g["name"].lower())) + "</div>"
+write("sitemap/index.html", page("Sitemap — Every Daily Game A–Z | Playpost",
+      f"Every page on Playpost: all {len(GAMES)} free daily games A-Z, categories, tags and guides.",
+      "/sitemap/", _sm_body, [breadcrumbs([("Front page", "/"), ("Sitemap", "/sitemap/")])]))
+new_urls.append("/sitemap/")
 
 # ---- sitemap, robots, css ----
 urls = ["/", "/games/", "/faq/", "/submit/", "/about/", "/privacy/", "/terms/", "/best-daily-games/", "/games-like-krillion/",
