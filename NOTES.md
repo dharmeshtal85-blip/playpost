@@ -1,5 +1,13 @@
 # Playpost — internal notes (2026-12-11)
 
+## PAYMENT THRESHOLD — CURRENT RULE (Dharmesh, 2026-12-18)
+"1000 game per ham paise se chalu kar denge" — supersedes the 2026-12-17
+1,200-game rule. When the catalogue reaches exactly 1,000 games,
+payment/sponsor goes live and NO free new uploads after that — everything
+paid. A drop crossing 1,000 adds only enough games to reach exactly 1,000,
+then reports for payment activation. Do not activate early. Catalogue was
+674 on 2026-12-18 morning (326 to go).
+
 - Live: https://dharmeshtal85-blip.github.io/playpost/ (GitHub Pages, repo dharmeshtal85-blip/playpost)
 - Catalogue: 61 games, 8 categories (Word 14, Geography 9, Fandom 8, Logic 7,
   Movies and music 7, Trivia and guessing 7, Rare answers 6, Sports 3).
@@ -143,7 +151,7 @@ Backlog done: 1 ratings, 3 bundles, 4 share card. Next: giscus comments
 - /submit/ upgraded: 2-min form (name, URL, category, description, minutes,
   phone, maker name/email optional, honeypot) -> prefilled GitHub issue;
   mailto fallback auto-filled. Rules on page: free daily game, own game,
-  original thumbnail fetched by us, next 6 AM Pacific drop, free forever,
+  original thumbnail fetched by us, next 6 AM Pacific drop, free until 1,000 games,
   Boost later labelled Sponsored.
 - Homepage big "Submit your game — free" CTA + footer Makers links +
   creators page CTA.

@@ -62,3 +62,9 @@ Per-game-page translation (61 games x 8 languages) is a later phase.
 `/share-kit/` ready posts + share card, `/refer/` referral links with honest
 Abacus `ref-<slug>` counts, `/press-kit/`. Code: `maker_kit.py` (exec'd by
 build.py). Outreach templates: `maker-outreach.md` — permission-based only.
+
+## 1,000-game payment threshold (Dharmesh, 2026-12-18)
+Free listings/drops continue until the catalogue reaches exactly 1,000
+games. At 1,000, payment/sponsor goes live and no free new uploads after
+that — everything paid. A crossing drop adds only enough to hit exactly
+1,000, then reports for activation. (Supersedes the earlier 1,200 rule.)
