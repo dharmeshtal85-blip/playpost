@@ -1208,18 +1208,21 @@ for _g in picks + newest:
         _featured.append(_g)
     if len(_featured) >= 24:
         break
+# Google site name is taken from the subdomain ROOT homepage, not this
+# /playpost/ subdirectory (Google: no subdirectory site names). The root
+# https://dharmeshtal85-blip.github.io/ is the real Playpost homepage with
+# the same WebSite name; keep name/url/alternateName identical there and here.
 ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-       "alternateName": ["Playpost Daily Games", "Playpost Game", "Playpost Games",
-                         "Play Post", "playpostgame",
-                         "Playpost — Every Daily Game. One Stop."],
-       "url": BASE + "/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
+       "alternateName": ["Playpost Daily", "Playpost Daily Games", "Playpost Game",
+                         "Playpost Games", "Play Post", "playpostgame"],
+       "url": "https://dharmeshtal85-blip.github.io/", "description": f"{len(GAMES)} free daily games in one place. Every daily game. One stop.",
        "inLanguage": "en",
        "potentialAction": {"@type": "SearchAction",
                            "target": {"@type": "EntryPoint",
                                       "urlTemplate": BASE + "/games/?q={search_term_string}"},
                            "query-input": "required name=search_term_string"},
        "publisher": {"@type": "Organization", "name": "Playpost",
-                     "alternateName": ["Playpost Game", "Play Post"], "url": BASE + "/",
+                     "alternateName": ["Playpost Daily", "Playpost Game", "Play Post"], "url": BASE + "/",
                      "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                               "width": 512, "height": 512},
                      "sameAs": ["https://www.instagram.com/dharmesh.yt/",

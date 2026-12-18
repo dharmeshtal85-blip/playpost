@@ -556,8 +556,10 @@ def lang_home(lang):
     b += (LANG_JS.replace("__GAMES_JSON__", games_js)
           .replace("__T_JSON__", json.dumps(t_js, ensure_ascii=False))
           .replace("__BASE__", BASE))
+    # Same WebSite name/url as the subdomain root homepage (Google site name).
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost",
-           "url": f"{BASE}/{lang}/", "inLanguage": lang,
+           "alternateName": ["Playpost Daily", "Playpost Game"],
+           "url": "https://dharmeshtal85-blip.github.io/", "inLanguage": lang,
            "description": t["desc"].format(n=n),
            "publisher": {"@type": "Organization", "name": "Playpost",
                          "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
