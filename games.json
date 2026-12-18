@@ -12622,5 +12622,385 @@
    "phone-friendly",
    "five-minute"
   ]
+ },
+ {
+  "name": "Heptile",
+  "slug": "heptile",
+  "url": "https://heptile.gg/",
+  "category": "Word",
+  "description": "Seven letter tiles, two fresh puzzles a day — squeeze as many of your tiles into every word as you can.",
+  "how": "Everyone starts with the same seven tiles. Type words that use as many of your tiles as possible; used tiles are replaced. Score Attack gives you five turns, Time Attack ninety seconds.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "keyboard",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Rhyme & Reason",
+  "slug": "rhyme-and-reason",
+  "url": "https://www.merriam-webster.com/games/rhyme-and-reason",
+  "category": "Word",
+  "description": "Merriam-Webster’s daily rhyming pyramid: seven clues whose answers unlock each other.",
+  "how": "Each clue wants a two-word phrase plus a third word rhyming with its second word. Words you enter become tiles for later clues, so the seven clues open up in a 4-2-1 pyramid.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "keyboard",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Tulip Fields",
+  "slug": "tulip-fields",
+  "url": "https://nixcapegames.com/game/tulip-fields",
+  "category": "Logic",
+  "description": "Star Battle in a bulb field: plant one tulip in every row, column and coloured bed.",
+  "how": "Plant exactly one tulip in each row, column and coloured bed, with no two tulips touching even corner-to-corner. Tap for a dot, double-tap to plant; a new field grows every day, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Stitch Daily",
+  "slug": "stitch-daily",
+  "url": "https://daona.itch.io/stitch-daily",
+  "category": "Logic",
+  "description": "A cosy daily thread puzzle — connect the matching dots and the board becomes a tiny embroidery.",
+  "how": "Drag thread between matching coloured dots to fill every cell without threads crossing. The finished daily board turns into a small cross-stitch picture; past days stay replayable.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Rivulet",
+  "slug": "rivulet",
+  "url": "https://danielthegoat05032007-oss.itch.io/rivulet",
+  "category": "Logic",
+  "description": "Route the spring water to every sprout without splashing the sleeping hedgehogs. One new pond a day.",
+  "how": "Water falls from a spring and spills sideways when blocked. Place your few logs to redirect the stream onto every sprout and away from the hedgehogs. No timer — pour as often as you like and earn a title from Waterfall to Puddle.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Logic Loom",
+  "slug": "logic-loom",
+  "url": "https://nixcapegames.com/game/logic-loom",
+  "category": "Logic",
+  "description": "A nonogram dressed as weaving: thread the rows and columns correctly and the hidden picture appears.",
+  "how": "Row and column numbers tell you which cells get thread. Weave every line right and the daily tapestry reveals its picture, the same one for everyone each day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "IKADOKU",
+  "slug": "ikadoku",
+  "url": "https://ikalabgames.com/en/games/ikadoku/",
+  "category": "Logic",
+  "description": "Queens-style daily logic with squids: one per region, row and column, and no two touching.",
+  "how": "Place exactly one squid in every coloured region, row and column, with no two squids touching even diagonally. Tap to mark an X, double-tap to place a squid; a new puzzle lands daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "added": "2026-12-17",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Equate",
+  "slug": "equate",
+  "url": "https://epiccade.com/play/equate/",
+  "category": "Logic",
+  "description": "Guess the hidden eight-character equation in six tries — every guess must be true maths.",
+  "how": "Crack the day’s true equation in six guesses with green, amber and grey clues. The calculation can sit on either side of the equals sign, and there is an optional hard mode.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "maths",
+   "wordle-like",
+   "keyboard",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Countrydle",
+  "slug": "countrydle",
+  "url": "https://www.countrydle.online/",
+  "category": "Geography",
+  "description": "Deduce the hidden country by asking yes/no questions and marking up the map.",
+  "how": "Ask up to ten yes/no questions — continent, coastline, borders, population — and shade the interactive map as you narrow it down, then take three final guesses at the country of the day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "WorldleCity",
+  "slug": "worldlecity",
+  "url": "https://worldlecity.com/",
+  "category": "Geography",
+  "description": "One photo, six guesses: name the mystery city of the day.",
+  "how": "Identify today’s city from a single photo in six guesses. Misses report distance, direction and continent, and a daily compass puzzle rides along.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Tastedle",
+  "slug": "tastedle",
+  "url": "https://www.tastedle.com/",
+  "category": "Trivia and guessing",
+  "description": "A mystery dish a day — guess which country it comes from before your points run out.",
+  "how": "Name the dish’s country of origin in six guesses. Optional clues about ingredients, method and flavour cost points from your 5,000 pot, and landing in the right region still scores.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "food",
+   "guessing",
+   "geography-map",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Mise",
+  "slug": "mise",
+  "url": "https://gettingwarmergames.com/mise/",
+  "category": "Trivia and guessing",
+  "description": "Six ingredients, hardest first: name the dish in as few clues as you can.",
+  "how": "The ingredients of one dish are revealed hardest-first. Guess the dish early for a better score; every miss or skip reveals the next ingredient. A new dish arrives at midnight.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "food",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Tipoff",
+  "slug": "tipoff",
+  "url": "https://playtipoff.com/",
+  "category": "Sports",
+  "description": "Three famous sports-history photos a day: pin the stadium, slide to the year, name the star.",
+  "how": "For each of the day’s three photos, drop a pin on the stadium, pick the year on a slider and name the player, coach or team — up to 1,000 points per photo.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "history",
+   "guessing",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "NFLdle",
+  "slug": "nfldle",
+  "url": "https://nfldle.com/",
+  "category": "Sports",
+  "description": "Name the mystery NFL player in eight guesses, one new player every day.",
+  "how": "Each guess colour-codes team, conference, division, position, age, height and draft details, narrowing the roster down to today’s one player.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "ERETHEN",
+  "slug": "erethen",
+  "url": "https://overstreetgames.com/erethen/",
+  "category": "Trivia and guessing",
+  "description": "Two famous events, one question: which came first — and how many years apart were they?",
+  "how": "Tap the event that happened first (one shot), then guess the gap in years within six tries, with too-high and too-low hints. Real dates and sources are shown at the end.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Pricele",
+  "slug": "pricele",
+  "url": "https://www.pricele.online/",
+  "category": "Trivia and guessing",
+  "description": "What does a Big Mac cost in today’s country? Guess the real price within five percent.",
+  "how": "An everyday item and a country change at midnight. Guess the price in US dollars within five tries, using higher/lower hints, and land within 5% of the sourced real price to win.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "guessing",
+   "trivia",
+   "food",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Zeldadle",
+  "slug": "zeldadle",
+  "url": "https://www.zeldadle.net/",
+  "category": "Fandom",
+  "description": "Seven daily Zelda guessing modes: boss, character, item, sword, enemy, song and game.",
+  "how": "Identify today’s Zelda boss, character, item, sword and enemy from images, the song from a clip, and the game from clues — a fresh set across all seven modes every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Stardewdle",
+  "slug": "stardewdle",
+  "url": "https://stardewdle.net",
+  "category": "Fandom",
+  "description": "The daily Stardew Valley guessing game: villager, crop, fish, dish and a Connections board.",
+  "how": "Guess the day’s villager, crop, fish and dish from attribute tiles that narrow each answer down, then sort the 16-item Connections board into its four groups.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Muzify Daily",
+  "slug": "muzify-daily",
+  "url": "https://muzify.com/daily",
+  "category": "Movies and music",
+  "description": "Name the mystery track from a one-second clip that grows with every miss.",
+  "how": "One mystery song a day, starting as a single second of audio. Each wrong guess lengthens the clip up to sixteen seconds across six tries, with the artist revealed on the fourth.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ]
+ },
+ {
+  "name": "Bandiz",
+  "slug": "bandiz",
+  "url": "https://bandiz.app",
+  "category": "Movies and music",
+  "description": "A song builds up instrument by instrument — name it before the whole band is in.",
+  "how": "Each day’s track is revealed one instrument layer at a time. Guess the song early for more points, and add its release year, album and country to boost your score.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-17",
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ]
  }
 ]
