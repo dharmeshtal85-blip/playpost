@@ -663,7 +663,9 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="preconnect" href="https://www.googletagmanager.com">
 {extra_head}
 <link rel="stylesheet" href="{BASE}/style.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
+<script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
+["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
+if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:2000}});else addEventListener("load",function(){{setTimeout(load,800);}});}})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
 gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'granted'}});
 gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}});
@@ -1178,7 +1180,7 @@ games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["cat
 # runs before DOMContentLoaded, so search/drop code below works unchanged.
 write("assets/games-data.js", "var PP_GAMES=" + games_js + ";\n")
 body += """
-<script defer src="__BASE__/assets/games-data.js"></script>
+<script defer fetchpriority="low" src="__BASE__/assets/games-data.js"></script>
 <script>
 window.ppFavs=window.ppFavs||function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
 document.addEventListener("DOMContentLoaded",function(){
