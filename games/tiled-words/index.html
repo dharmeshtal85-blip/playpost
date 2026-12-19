@@ -62,7 +62,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div class="chips"><span class="chip lime">Word</span><span class="chip">~5 min</span><span class="chip">Phone + keyboard</span><span class="chip">Free</span></div>
 
 <div class="chips"><a class="chip tagchip" href="https://dharmeshtal85-blip.github.io/playpost/tags/crossword/">#Crossword</a><a class="chip tagchip" href="https://dharmeshtal85-blip.github.io/playpost/tags/grid/">#Grid puzzles</a><a class="chip tagchip" href="https://dharmeshtal85-blip.github.io/playpost/tags/logic-puzzle/">#Logic puzzles</a><a class="chip tagchip" href="https://dharmeshtal85-blip.github.io/playpost/tags/five-minute/">#Five minutes or less</a><a class="chip tagchip" href="https://dharmeshtal85-blip.github.io/playpost/tags/phone-friendly/">#Phone-friendly</a></div>
-<a class="btn big" href="https://tiledwords.com" rel="noopener noreferrer" data-play="tiled-words">▶ Play on tiledwords.com</a>
+<a class="btn big" href="https://tiledwords.com" rel="noopener noreferrer" data-play="tiled-words" data-play-name="Tiled Words">▶ Play on tiledwords.com</a>
 <button type="button" class="upvote" data-upvote="tiled-words" style="margin-left:10px;vertical-align:2px" aria-label="Upvote Tiled Words">▲ <span data-upcount="tiled-words">·</span></button>
 <div class="meta" id="playcount"></div>
 <div class="ratebox"><b>Rate Tiled Words</b>
@@ -128,6 +128,11 @@ localStorage.setItem("pp_recent",JSON.stringify(recent));
 var played=ppPlayed();var dk=ppDayKey();played[dk]=played[dk]||[];
 if(played[dk].indexOf(a.getAttribute("data-play"))===-1)played[dk].push(a.getAttribute("data-play"));
 localStorage.setItem("pp_played",JSON.stringify(played));}catch(err){}
+try{localStorage.setItem("pp_last_out",JSON.stringify({slug:a.getAttribute("data-play"),
+name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),ts:Date.now()}));}catch(err){}
+try{if(window.gtag)gtag("event","play_click",{game_slug:a.getAttribute("data-play"),
+game_name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),
+link_url:a.href,transport_type:"beacon"});}catch(_e){}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 var u2=u+"-d"+ppDayKey().replace(/-/g,"");
 [u,u2].forEach(function(x){try{if(navigator.sendBeacon){navigator.sendBeacon(x);}else{fetch(x,{keepalive:true,mode:"no-cors"});}}catch(_){

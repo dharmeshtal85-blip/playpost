@@ -498,6 +498,32 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .prose a,.section-note a,footer p a{text-decoration:underline;text-underline-offset:3px}
 footer .cols a{display:inline-block;padding:5px 0}
 .section-head a,.crumbs a,.statstrip a{padding:6px 2px;display:inline-block}
+/* Engagement: today's-drop progress strip + back-for-more banner (2026-12-19) */
+.dropstrip{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,#101f38,#0d2a1a);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-top:14px}
+.ringwrap{position:relative;flex:0 0 52px;width:52px;height:52px}
+.ringwrap svg{width:52px;height:52px;transform:rotate(-90deg)}
+.ringwrap circle{fill:none;stroke-width:5}
+.ring-bg{stroke:var(--surface)}
+.ring-fg{stroke:var(--lime);stroke-linecap:round;stroke-dasharray:113.1;stroke-dashoffset:113.1;transition:stroke-dashoffset .5s}
+.ringwrap b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px}
+.dropstrip-main{flex:1;min-width:0}
+.dropstrip-main>b{display:block;color:#fff;font-size:16.5px}
+.dropstrip-main>span{display:block;color:var(--muted);font-size:13.5px;margin:1px 0 7px}
+.dropchips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.dropchips::-webkit-scrollbar{display:none}
+.dropchip{flex:0 0 auto;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:650;color:var(--muted);text-decoration:none;white-space:nowrap}
+.dropchip:hover{color:#fff;border-color:var(--lime)}
+.dropchip.done{border-color:var(--lime);color:var(--lime)}
+.dropnext{flex:0 0 auto;background:var(--lime);color:var(--on-lime);font-weight:800;text-decoration:none;border-radius:999px;padding:11px 16px;font-size:14px;white-space:nowrap}
+.returnbanner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:linear-gradient(120deg,#2a1a4a,#0d2a1a);border:1.5px solid var(--lime);border-radius:16px;padding:12px 16px;margin-top:14px}
+.rb-text{flex:1;min-width:220px;color:var(--muted);font-size:15px}
+.rb-text b{color:#fff}
+.rb-meta{color:var(--faint);font-size:13px}
+.rb-btns{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rb-play{background:var(--lime);color:var(--on-lime);font-weight:800;text-decoration:none;border-radius:999px;padding:10px 16px;font-size:14px}
+.rb-details{border:1.5px solid var(--line);color:var(--muted);font-weight:700;text-decoration:none;border-radius:999px;padding:9px 14px;font-size:14px}
+.rb-close{background:none;border:none;color:var(--faint);font-size:16px;cursor:pointer;padding:6px}
+@media(max-width:640px){.dropstrip{gap:10px;padding:10px 12px;margin-top:10px}.ringwrap{flex-basis:46px;width:46px;height:46px}.ringwrap svg{width:46px;height:46px}.dropstrip-main>b{font-size:15px}.dropnext{display:none}.returnbanner{padding:11px 13px}.rb-text{font-size:14px}}
 """
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
@@ -608,6 +634,11 @@ localStorage.setItem("pp_recent",JSON.stringify(recent));
 var played=ppPlayed();var dk=ppDayKey();played[dk]=played[dk]||[];
 if(played[dk].indexOf(a.getAttribute("data-play"))===-1)played[dk].push(a.getAttribute("data-play"));
 localStorage.setItem("pp_played",JSON.stringify(played));}}catch(err){{}}
+try{{localStorage.setItem("pp_last_out",JSON.stringify({{slug:a.getAttribute("data-play"),
+name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),ts:Date.now()}}));}}catch(err){{}}
+try{{if(window.gtag)gtag("event","play_click",{{game_slug:a.getAttribute("data-play"),
+game_name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),
+link_url:a.href,transport_type:"beacon"}});}}catch(_e){{}}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 var u2=u+"-d"+ppDayKey().replace(/-/g,"");
 [u,u2].forEach(function(x){{try{{if(navigator.sendBeacon){{navigator.sendBeacon(x);}}else{{fetch(x,{{keepalive:true,mode:"no-cors"}});}}}}catch(_){{
@@ -875,6 +906,13 @@ body = f"""
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
 <nav class="quickbar" aria-label="Quick search and categories"><input id="pp-quick-search" type="search" maxlength="80" placeholder="🔎 Search games" aria-label="Quick search daily games" autocomplete="off"><a class="hot" href="#trending">🔥 Trending</a><a href="#browse">Categories</a>{''.join(f'<a href="#cat-{slugify(c)}">{esc(c)}</a>' for c in CATS)}<a href="{BASE}/games/">All {len(GAMES)} games →</a></nav>
+<div id="return-banner" class="returnbanner" hidden></div>
+<section class="dropstrip" id="drop-strip" aria-label="Today's drop progress" hidden>
+<div class="ringwrap" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="ring-bg" cx="22" cy="22" r="18"></circle><circle class="ring-fg" id="drop-ring" cx="22" cy="22" r="18"></circle></svg><b id="drop-ring-num">0/5</b></div>
+<div class="dropstrip-main"><b id="drop-strip-title">Today's drop</b><span id="drop-strip-sub">Five fresh picks for today — play them all.</span>
+<div class="dropchips" id="drop-chips"></div></div>
+<a class="dropnext" id="drop-next" href="{BASE}/today/">Next game →</a>
+</section>
 <div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
 <p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
 <div class="filterrow" id="trend-sort">
@@ -892,8 +930,8 @@ body = f"""
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
 <div class="spongrid">
 <div class="sponbig">
-<a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True)}</a><span class="sponlabel big">Sponsored</span>
-<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
+<a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True)}</a><span class="sponlabel big">Sponsored</span>
+<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
 <div class="sponside">
 <a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here</h3><p>The big slot every visitor sees first.</p><span class="price">Launch $39 · 250 plays →</span></a>
 <a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
@@ -1083,7 +1121,73 @@ for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];poo
 var drop=pool.slice(0,5);window.PP_DROP=drop;
 document.getElementById("drop-grid").innerHTML=drop.map(function(g){
 return cardHtml(g);}).join("");
-(function(){var played=(ppPlayed()[ppDayKey()]||[]);
+// Today's-drop progress strip + "back for more?" next-game banner.
+// Directory visitors leave to play on the maker's site; when they come
+// back (back button / tab return) these show what is ticked off and
+// suggest the next unplayed game, so one visit becomes a round of games.
+function nextSuggestion(excludeSlug){
+var played=(ppPlayed()[ppDayKey()]||[]);
+function fresh(g){return g&&g.slug!==excludeSlug&&played.indexOf(g.slug)===-1;}
+var cand=drop.filter(fresh);if(cand.length)return cand[0];
+try{var pl=JSON.parse(localStorage.getItem("pp_playlist")||"null");
+if(pl&&pl.day===ppDayKey()){cand=pl.slugs.map(bySlug).filter(fresh);if(cand.length)return cand[0];}}catch(e){}
+var last=bySlug(excludeSlug);
+if(last){cand=PP_GAMES.filter(function(g){return g.category===last.category&&fresh(g);});
+if(cand.length)return cand[0];}
+cand=PP_GAMES.filter(function(g){return g.minutes<=5&&fresh(g);});
+return cand.length?cand[Math.floor(Math.random()*cand.length)]:null;}
+function renderDropStrip(){
+var strip=document.getElementById("drop-strip");if(!strip)return;
+var played=(ppPlayed()[ppDayKey()]||[]);
+var done=drop.filter(function(g){return played.indexOf(g.slug)>-1;}).length;
+strip.hidden=false;
+document.getElementById("drop-ring-num").textContent=done+"/"+drop.length;
+var ring=document.getElementById("drop-ring");
+if(ring)ring.style.strokeDashoffset=String(113.1*(1-done/drop.length));
+var nxt=drop.filter(function(g){return played.indexOf(g.slug)===-1;})[0];
+document.getElementById("drop-strip-title").textContent=
+done===drop.length?"Today's drop complete 🎉":
+done?"Today's drop — "+done+" of "+drop.length+" played":"Today's drop — 5 fresh picks";
+document.getElementById("drop-strip-sub").textContent=
+done===drop.length?"All five ticked off. New drop at 6 AM & 6 PM Pacific.":
+nxt?"Next up: "+nxt.name+" · ~"+nxt.minutes+" min":"";
+document.getElementById("drop-chips").innerHTML=drop.map(function(g){
+var ok=played.indexOf(g.slug)>-1;
+return '<a class="dropchip'+(ok?" done":"")+'" href="__BASE__/games/'+g.slug+'/">'+
+(ok?"✓ ":"○ ")+ppEsc(g.name)+"</a>";}).join("");
+var btn=document.getElementById("drop-next");
+if(nxt){btn.href="__BASE__/games/"+nxt.slug+"/";btn.textContent="▶ "+nxt.name;}
+else{btn.href="#trending";btn.textContent="Trending →";}}
+function renderReturnBanner(){
+var box=document.getElementById("return-banner");if(!box)return;
+var last=null;try{last=JSON.parse(localStorage.getItem("pp_last_out")||"null");}catch(e){}
+var dismissed=null;try{dismissed=localStorage.getItem("pp_return_dismissed");}catch(e){}
+if(!last||!last.ts||Date.now()-last.ts>18*36e5||String(last.ts)===dismissed){box.hidden=true;return;}
+var nxt=nextSuggestion(last.slug);
+if(!nxt){box.hidden=true;return;}
+var played=(ppPlayed()[ppDayKey()]||[]);
+var dropDone=drop.every(function(g){return played.indexOf(g.slug)>-1;});
+box.hidden=false;
+box.innerHTML='<span class="rb-text">👋 <b>Back for more?</b> You played <b>'+ppEsc(last.name||last.slug)+'</b>.'+
+(dropDone?" Today's drop is complete 🎉":"")+
+' Next up: <b>'+ppEsc(nxt.name)+'</b> <span class="rb-meta">'+ppEsc(nxt.category)+' · ~'+nxt.minutes+' min</span></span>'+
+'<span class="rb-btns"><a class="rb-play" href="'+ppEsc(nxt.url)+'" rel="noopener noreferrer" data-play="'+nxt.slug+
+'" data-play-name="'+ppEsc(nxt.name)+'" data-next-game="'+nxt.slug+'">▶ Play '+ppEsc(nxt.name)+'</a>'+
+'<a class="rb-details" href="__BASE__/games/'+nxt.slug+'/">Details</a>'+
+'<button type="button" class="rb-close" aria-label="Dismiss next-game suggestion">✕</button></span>';
+var close=box.querySelector(".rb-close");
+if(close)close.addEventListener("click",function(){
+try{localStorage.setItem("pp_return_dismissed",String(last.ts));}catch(e){}
+box.hidden=true;});
+try{if(window.gtag&&sessionStorage.getItem("pp_return_shown")!==String(last.ts)){
+sessionStorage.setItem("pp_return_shown",String(last.ts));
+gtag("event","return_next_shown",{from_game:last.slug,next_game:nxt.slug});}}catch(e){}}
+document.addEventListener("click",function(e){
+var nx=e.target.closest?e.target.closest("[data-next-game]"):null;
+if(nx&&window.gtag){try{gtag("event","next_game_click",
+{game_slug:nx.getAttribute("data-next-game"),transport_type:"beacon"});}catch(_e){}}});
+renderDropStrip();renderReturnBanner();
+function renderShelf(){var played=(ppPlayed()[ppDayKey()]||[]);
 var done=drop.filter(function(g){return played.indexOf(g.slug)>-1;}).length;
 document.getElementById("shelf-streak").textContent=ppStreak()+" 🔥";
 document.getElementById("shelf-today").textContent=played.length;
@@ -1123,7 +1227,15 @@ document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noope
 '<a href="'+sh3.x+'" rel="noopener noreferrer">Share on X</a>'+
 '<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy today\\'s 5</button>'+
 '<button type="button" onclick="ppDropCard()">🖼️ Share card image</button>';
-})();
+}
+renderShelf();
+// Coming back from a game (back button / tab switch) re-ticks everything
+// and surfaces the next-game suggestion without a reload.
+function ppRefreshHome(){renderDropStrip();renderReturnBanner();renderShelf();
+if(window.__ppRenderPlaylist)window.__ppRenderPlaylist();}
+window.addEventListener("pageshow",function(e){if(e.persisted)ppRefreshHome();});
+document.addEventListener("visibilitychange",function(){
+if(document.visibilityState==="visible")ppRefreshHome();});
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
@@ -1172,6 +1284,7 @@ var cur=saved();
 if(!cur){cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}}
 render(cur);
+window.__ppRenderPlaylist=function(){render(cur);};
 document.getElementById("playlist-btn").addEventListener("click",function(){
 cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}
@@ -1298,7 +1411,7 @@ for gi, g in enumerate(GAMES):
 <div class="chips"><span class="chip lime">{esc(g['category'])}</span><span class="chip">~{g['minutes']} min</span><span class="chip">{input_tag(g)}</span><span class="chip">{esc(g['free'])}</span></div>
 {('<p class="meta">By <a href="' + BASE + '/creators/' + slugify(g['maker']) + '/" style="color:var(--lime);font-weight:700">' + esc(g['maker']) + '</a></p>') if g.get('maker') else ''}
 <div class="chips">{tag_chips(g)}</div>
-<a class="btn big" href="{g['url']}" rel="noopener noreferrer" data-play="{g['slug']}">▶ Play on {esc(g['url'].split('/')[2])}</a>
+<a class="btn big" href="{g['url']}" rel="noopener noreferrer" data-play="{g['slug']}" data-play-name="{esc(g['name'])}">▶ Play on {esc(g['url'].split('/')[2])}</a>
 <button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Upvote {esc(g['name'])}">▲ <span data-upcount="{g['slug']}">·</span></button>
 <div class="meta" id="playcount"></div>
 <div class="ratebox"><b>Rate {esc(g['name'])}</b>
@@ -1682,7 +1795,7 @@ b = f"""
 <h2>Analytics and cookie consent</h2>
 <p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Using Google Consent Mode, analytics cookies are <b>off by default in the European Economic Area, the UK and Switzerland</b> until you tap "Accept analytics" on the cookie banner; <b>elsewhere in the world they are on by default</b> unless you tap "Decline". Your choice is remembered on your device and overrides the regional default either way. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. Advertising storage is always denied — Playpost shows no ads. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
 <h2>Things stored in your browser</h2>
-<p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
+<p>Your favourites, recently played games, the last game you opened (so the homepage can suggest your next one), My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
 <h2>Play, upvote and rating counters</h2>
 <p>When you tap Play, upvote a game or give it a star rating, we increment a public counter for that game using the Abacus counter service. The counter records only totals — all-time plays, plays per day (used for the honest Trending 48h chart), upvotes and ratings. No name, no account, nothing that identifies you.</p>
 <h2>Maker referral links</h2>

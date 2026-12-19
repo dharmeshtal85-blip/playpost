@@ -261,3 +261,17 @@ vs Playpost 106 daily games. No copied games/content; legal feature parity:
 - Outreach copy for Dharmesh: maker-outreach.md (permission-based only:
   submitted/claimed/public-contact makers; thank-you, claim, spotlight).
 - Sitemap 752 pages. Kit code in maker_kit.py (exec'd by build.py).
+
+## Engagement fix (2026-12-19, Dharmesh: GA avg engagement 8s, -52.71%)
+Directory reality: visitors click out to play on makers' sites, so GA
+engagement time is naturally low; no fake timers/delays added. Real fixes:
+- Homepage today's-drop progress strip above Trending (ring n/5, tick chips,
+  next unplayed game) surfacing the My Shelf checklist that was far below.
+- "Back for more?" banner: pp_last_out (slug/name/ts in localStorage, set on
+  every data-play click) -> on return (back button pageshow / tab
+  visibilitychange, no reload) suggests next unplayed drop game (else Play-3,
+  else same category, else quick game) with direct Play + Details + dismiss.
+  Shelf/Play-3/strip all re-tick on return.
+- GA events: play_click (game_slug/game_name/link_url, beacon) on every
+  outbound Play, return_next_shown, next_game_click — engagement now
+  measurable per game. Privacy page updated for pp_last_out.

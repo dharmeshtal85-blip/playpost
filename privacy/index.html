@@ -63,7 +63,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <h2>Analytics and cookie consent</h2>
 <p>We use Google Analytics to count visitors and see which pages people read, so we know whether the site is growing. Using Google Consent Mode, analytics cookies are <b>off by default in the European Economic Area, the UK and Switzerland</b> until you tap "Accept analytics" on the cookie banner; <b>elsewhere in the world they are on by default</b> unless you tap "Decline". Your choice is remembered on your device and overrides the regional default either way. If you decline, we still get a rough, cookieless count and nothing is stored on your device for analytics. Advertising storage is always denied — Playpost shows no ads. You can change your mind any time via "Cookie settings" in the footer. Google's own privacy policy covers how Google processes this data.</p>
 <h2>Things stored in your browser</h2>
-<p>Your favourites, recently played games, My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
+<p>Your favourites, recently played games, the last game you opened (so the homepage can suggest your next one), My Shelf streak and played-today ticks, upvotes, star ratings, your 3-game playlist and cookie choice are kept in your browser's local storage on your own device. They are never sent to us, and clearing your browser data removes them.</p>
 <h2>Play, upvote and rating counters</h2>
 <p>When you tap Play, upvote a game or give it a star rating, we increment a public counter for that game using the Abacus counter service. The counter records only totals — all-time plays, plays per day (used for the honest Trending 48h chart), upvotes and ratings. No name, no account, nothing that identifies you.</p>
 <h2>Maker referral links</h2>
@@ -116,6 +116,11 @@ localStorage.setItem("pp_recent",JSON.stringify(recent));
 var played=ppPlayed();var dk=ppDayKey();played[dk]=played[dk]||[];
 if(played[dk].indexOf(a.getAttribute("data-play"))===-1)played[dk].push(a.getAttribute("data-play"));
 localStorage.setItem("pp_played",JSON.stringify(played));}catch(err){}
+try{localStorage.setItem("pp_last_out",JSON.stringify({slug:a.getAttribute("data-play"),
+name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),ts:Date.now()}));}catch(err){}
+try{if(window.gtag)gtag("event","play_click",{game_slug:a.getAttribute("data-play"),
+game_name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),
+link_url:a.href,transport_type:"beacon"});}catch(_e){}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 var u2=u+"-d"+ppDayKey().replace(/-/g,"");
 [u,u2].forEach(function(x){try{if(navigator.sendBeacon){navigator.sendBeacon(x);}else{fetch(x,{keepalive:true,mode:"no-cors"});}}catch(_){

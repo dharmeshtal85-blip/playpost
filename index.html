@@ -68,6 +68,13 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
 <nav class="quickbar" aria-label="Quick search and categories"><input id="pp-quick-search" type="search" maxlength="80" placeholder="🔎 Search games" aria-label="Quick search daily games" autocomplete="off"><a class="hot" href="#trending">🔥 Trending</a><a href="#browse">Categories</a><a href="#cat-rare-answers">Rare answers</a><a href="#cat-word">Word</a><a href="#cat-logic">Logic</a><a href="#cat-geography">Geography</a><a href="#cat-movies-and-music">Movies and music</a><a href="#cat-sports">Sports</a><a href="#cat-trivia-and-guessing">Trivia and guessing</a><a href="#cat-fandom">Fandom</a><a href="#cat-arcade">Arcade</a><a href="https://dharmeshtal85-blip.github.io/playpost/games/">All 1113 games →</a></nav>
+<div id="return-banner" class="returnbanner" hidden></div>
+<section class="dropstrip" id="drop-strip" aria-label="Today's drop progress" hidden>
+<div class="ringwrap" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="ring-bg" cx="22" cy="22" r="18"></circle><circle class="ring-fg" id="drop-ring" cx="22" cy="22" r="18"></circle></svg><b id="drop-ring-num">0/5</b></div>
+<div class="dropstrip-main"><b id="drop-strip-title">Today's drop</b><span id="drop-strip-sub">Five fresh picks for today — play them all.</span>
+<div class="dropchips" id="drop-chips"></div></div>
+<a class="dropnext" id="drop-next" href="https://dharmeshtal85-blip.github.io/playpost/today/">Next game →</a>
+</section>
 <div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="https://dharmeshtal85-blip.github.io/playpost/trending/">Full chart →</a></div>
 <p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="https://dharmeshtal85-blip.github.io/playpost/trending/" style="color:var(--lime)">Trending chart →</a></p>
 <div class="filterrow" id="trend-sort">
@@ -85,8 +92,8 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="https://dharmeshtal85-blip.github.io/playpost/advertise/">Put your game here →</a></div>
 <div class="spongrid">
 <div class="sponbig">
-<a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer" data-play="milepost" aria-label="Play Milepost"><img class="" src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp" srcset="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs-320/milepost.webp 320w, https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp 640w" sizes="(max-width:640px) 50vw, 320px" width="640" height="400" fetchpriority="high" decoding="async" alt="Milepost — rare answers daily game thumbnail"></a><span class="sponlabel big">Sponsored</span>
-<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>Milepost</h3><p>Seven prompts, 25 seconds each — the rarer your answer, the further you drive across America.</p><span class="sponbtns"><a class="playbig" href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer" data-play="milepost">▶ Play</a><a class="detailsbtn" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/">Details</a></span></span></div>
+<a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost"><img class="" src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp" srcset="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs-320/milepost.webp 320w, https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp 640w" sizes="(max-width:640px) 50vw, 320px" width="640" height="400" fetchpriority="high" decoding="async" alt="Milepost — rare answers daily game thumbnail"></a><span class="sponlabel big">Sponsored</span>
+<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>Milepost</h3><p>Seven prompts, 25 seconds each — the rarer your answer, the further you drive across America.</p><span class="sponbtns"><a class="playbig" href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/">Details</a></span></span></div>
 <div class="sponside">
 <a class="sponbuy" href="https://dharmeshtal85-blip.github.io/playpost/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here</h3><p>The big slot every visitor sees first.</p><span class="price">Launch $39 · 250 plays →</span></a>
 <a class="sponbuy alt" href="https://dharmeshtal85-blip.github.io/playpost/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
@@ -258,7 +265,73 @@ for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];poo
 var drop=pool.slice(0,5);window.PP_DROP=drop;
 document.getElementById("drop-grid").innerHTML=drop.map(function(g){
 return cardHtml(g);}).join("");
-(function(){var played=(ppPlayed()[ppDayKey()]||[]);
+// Today's-drop progress strip + "back for more?" next-game banner.
+// Directory visitors leave to play on the maker's site; when they come
+// back (back button / tab return) these show what is ticked off and
+// suggest the next unplayed game, so one visit becomes a round of games.
+function nextSuggestion(excludeSlug){
+var played=(ppPlayed()[ppDayKey()]||[]);
+function fresh(g){return g&&g.slug!==excludeSlug&&played.indexOf(g.slug)===-1;}
+var cand=drop.filter(fresh);if(cand.length)return cand[0];
+try{var pl=JSON.parse(localStorage.getItem("pp_playlist")||"null");
+if(pl&&pl.day===ppDayKey()){cand=pl.slugs.map(bySlug).filter(fresh);if(cand.length)return cand[0];}}catch(e){}
+var last=bySlug(excludeSlug);
+if(last){cand=PP_GAMES.filter(function(g){return g.category===last.category&&fresh(g);});
+if(cand.length)return cand[0];}
+cand=PP_GAMES.filter(function(g){return g.minutes<=5&&fresh(g);});
+return cand.length?cand[Math.floor(Math.random()*cand.length)]:null;}
+function renderDropStrip(){
+var strip=document.getElementById("drop-strip");if(!strip)return;
+var played=(ppPlayed()[ppDayKey()]||[]);
+var done=drop.filter(function(g){return played.indexOf(g.slug)>-1;}).length;
+strip.hidden=false;
+document.getElementById("drop-ring-num").textContent=done+"/"+drop.length;
+var ring=document.getElementById("drop-ring");
+if(ring)ring.style.strokeDashoffset=String(113.1*(1-done/drop.length));
+var nxt=drop.filter(function(g){return played.indexOf(g.slug)===-1;})[0];
+document.getElementById("drop-strip-title").textContent=
+done===drop.length?"Today's drop complete 🎉":
+done?"Today's drop — "+done+" of "+drop.length+" played":"Today's drop — 5 fresh picks";
+document.getElementById("drop-strip-sub").textContent=
+done===drop.length?"All five ticked off. New drop at 6 AM & 6 PM Pacific.":
+nxt?"Next up: "+nxt.name+" · ~"+nxt.minutes+" min":"";
+document.getElementById("drop-chips").innerHTML=drop.map(function(g){
+var ok=played.indexOf(g.slug)>-1;
+return '<a class="dropchip'+(ok?" done":"")+'" href="https://dharmeshtal85-blip.github.io/playpost/games/'+g.slug+'/">'+
+(ok?"✓ ":"○ ")+ppEsc(g.name)+"</a>";}).join("");
+var btn=document.getElementById("drop-next");
+if(nxt){btn.href="https://dharmeshtal85-blip.github.io/playpost/games/"+nxt.slug+"/";btn.textContent="▶ "+nxt.name;}
+else{btn.href="#trending";btn.textContent="Trending →";}}
+function renderReturnBanner(){
+var box=document.getElementById("return-banner");if(!box)return;
+var last=null;try{last=JSON.parse(localStorage.getItem("pp_last_out")||"null");}catch(e){}
+var dismissed=null;try{dismissed=localStorage.getItem("pp_return_dismissed");}catch(e){}
+if(!last||!last.ts||Date.now()-last.ts>18*36e5||String(last.ts)===dismissed){box.hidden=true;return;}
+var nxt=nextSuggestion(last.slug);
+if(!nxt){box.hidden=true;return;}
+var played=(ppPlayed()[ppDayKey()]||[]);
+var dropDone=drop.every(function(g){return played.indexOf(g.slug)>-1;});
+box.hidden=false;
+box.innerHTML='<span class="rb-text">👋 <b>Back for more?</b> You played <b>'+ppEsc(last.name||last.slug)+'</b>.'+
+(dropDone?" Today's drop is complete 🎉":"")+
+' Next up: <b>'+ppEsc(nxt.name)+'</b> <span class="rb-meta">'+ppEsc(nxt.category)+' · ~'+nxt.minutes+' min</span></span>'+
+'<span class="rb-btns"><a class="rb-play" href="'+ppEsc(nxt.url)+'" rel="noopener noreferrer" data-play="'+nxt.slug+
+'" data-play-name="'+ppEsc(nxt.name)+'" data-next-game="'+nxt.slug+'">▶ Play '+ppEsc(nxt.name)+'</a>'+
+'<a class="rb-details" href="https://dharmeshtal85-blip.github.io/playpost/games/'+nxt.slug+'/">Details</a>'+
+'<button type="button" class="rb-close" aria-label="Dismiss next-game suggestion">✕</button></span>';
+var close=box.querySelector(".rb-close");
+if(close)close.addEventListener("click",function(){
+try{localStorage.setItem("pp_return_dismissed",String(last.ts));}catch(e){}
+box.hidden=true;});
+try{if(window.gtag&&sessionStorage.getItem("pp_return_shown")!==String(last.ts)){
+sessionStorage.setItem("pp_return_shown",String(last.ts));
+gtag("event","return_next_shown",{from_game:last.slug,next_game:nxt.slug});}}catch(e){}}
+document.addEventListener("click",function(e){
+var nx=e.target.closest?e.target.closest("[data-next-game]"):null;
+if(nx&&window.gtag){try{gtag("event","next_game_click",
+{game_slug:nx.getAttribute("data-next-game"),transport_type:"beacon"});}catch(_e){}}});
+renderDropStrip();renderReturnBanner();
+function renderShelf(){var played=(ppPlayed()[ppDayKey()]||[]);
 var done=drop.filter(function(g){return played.indexOf(g.slug)>-1;}).length;
 document.getElementById("shelf-streak").textContent=ppStreak()+" 🔥";
 document.getElementById("shelf-today").textContent=played.length;
@@ -298,7 +371,15 @@ document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noope
 '<a href="'+sh3.x+'" rel="noopener noreferrer">Share on X</a>'+
 '<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' https://dharmeshtal85-blip.github.io/playpost/today/" onclick="copyShare(this)">Copy today\'s 5</button>'+
 '<button type="button" onclick="ppDropCard()">🖼️ Share card image</button>';
-})();
+}
+renderShelf();
+// Coming back from a game (back button / tab switch) re-ticks everything
+// and surfaces the next-game suggestion without a reload.
+function ppRefreshHome(){renderDropStrip();renderReturnBanner();renderShelf();
+if(window.__ppRenderPlaylist)window.__ppRenderPlaylist();}
+window.addEventListener("pageshow",function(e){if(e.persisted)ppRefreshHome();});
+document.addEventListener("visibilitychange",function(){
+if(document.visibilityState==="visible")ppRefreshHome();});
 function tick(){var now=new Date();var p=pacificParts(now);
 var ptNow=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
 var offset=ptNow-now.getTime();
@@ -347,6 +428,7 @@ var cur=saved();
 if(!cur){cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}}
 render(cur);
+window.__ppRenderPlaylist=function(){render(cur);};
 document.getElementById("playlist-btn").addEventListener("click",function(){
 cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}
@@ -448,6 +530,11 @@ localStorage.setItem("pp_recent",JSON.stringify(recent));
 var played=ppPlayed();var dk=ppDayKey();played[dk]=played[dk]||[];
 if(played[dk].indexOf(a.getAttribute("data-play"))===-1)played[dk].push(a.getAttribute("data-play"));
 localStorage.setItem("pp_played",JSON.stringify(played));}catch(err){}
+try{localStorage.setItem("pp_last_out",JSON.stringify({slug:a.getAttribute("data-play"),
+name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),ts:Date.now()}));}catch(err){}
+try{if(window.gtag)gtag("event","play_click",{game_slug:a.getAttribute("data-play"),
+game_name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),
+link_url:a.href,transport_type:"beacon"});}catch(_e){}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 var u2=u+"-d"+ppDayKey().replace(/-/g,"");
 [u,u2].forEach(function(x){try{if(navigator.sendBeacon){navigator.sendBeacon(x);}else{fetch(x,{keepalive:true,mode:"no-cors"});}}catch(_){
