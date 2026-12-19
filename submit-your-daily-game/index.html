@@ -292,51 +292,54 @@ setTimeout(function(){btn.textContent=orig;btn.classList.remove("pp-copied");},2
 if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(function(){});}}
 </script>
 <script>
-/* Playpost Daily Christmas snow — asli snowflake aakriti, 26 Dec 2026 tak, fir khud band.
-   pointer-events:none, isliye click/tap kabhi nahi rukta. */
+/* Playpost Daily Christmas snow — 26 Dec 2026 tak, fir khud band.
+   Halka version: snowflake aakriti ek baar bana kar sprite se chipkate hain,
+   mobile par kam flakes, 30fps — scroll atakna nahi chahiye. */
 (function(){
 try{
 var now=new Date();
-if(now>new Date(2026,11,26,23,59,59))return; /* 27 Dec 2026 se band */
+if(now>new Date(2026,11,26,23,59,59))return;
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function sprite(blue){
+var s=document.createElement("canvas");s.width=s.height=36;
+var g=s.getContext("2d");g.translate(18,18);
+g.strokeStyle=blue?"rgba(186,225,255,.95)":"rgba(255,255,255,.95)";
+g.lineWidth=2.2;g.lineCap="round";
+for(var a=0;a<6;a++){g.rotate(1.0472);
+g.beginPath();g.moveTo(0,0);g.lineTo(0,-15);
+g.moveTo(0,-9.5);g.lineTo(-5,-14.5);g.moveTo(0,-9.5);g.lineTo(5,-14.5);
+g.moveTo(0,-5);g.lineTo(-3,-8);g.moveTo(0,-5);g.lineTo(3,-8);g.stroke();}
+return s;}
+var SPR=[sprite(false),sprite(true)];
 var c=document.createElement("canvas");
 c.setAttribute("aria-hidden","true");
 c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";
-document.body.appendChild(c);
 var x=c.getContext("2d"),W=0,H=0,flakes=[],raf=0,last=0;
 function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;
-var n=Math.min(60,Math.max(28,Math.round(W/22)));
+var n=W<700?20:34;
 flakes=[];
 for(var i=0;i<n;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,
-r:4+Math.random()*7,s:16+Math.random()*30,ph:Math.random()*6.28,
-sw:8+Math.random()*16,o:.45+Math.random()*.5,rot:Math.random()*6.28,
-vr:(Math.random()-.5)*.7,blue:Math.random()<.3});}
-function flake(f){
-x.save();x.translate(f.x,f.y);x.rotate(f.rot);
-x.strokeStyle=f.blue?"rgba(186,225,255,"+f.o+")":"rgba(255,255,255,"+f.o+")";
-x.lineWidth=Math.max(1,f.r/6);x.lineCap="round";
-for(var a=0;a<6;a++){x.rotate(1.0472);
-x.beginPath();x.moveTo(0,0);x.lineTo(0,-f.r);
-var b1=f.r*.62,b2=f.r*.34;
-x.moveTo(0,-b1);x.lineTo(-b2,-b1-b2);x.moveTo(0,-b1);x.lineTo(b2,-b1-b2);
-var c1=f.r*.34,c2=f.r*.2;
-x.moveTo(0,-c1);x.lineTo(-c2,-c1-c2);x.moveTo(0,-c1);x.lineTo(c2,-c1-c2);
-x.stroke();}
-x.restore();}
+r:7+Math.random()*10,s:15+Math.random()*26,ph:Math.random()*6.28,
+sw:7+Math.random()*13,o:.4+Math.random()*.5,rot:Math.random()*6.28,
+vr:(Math.random()-.5)*.6,blue:Math.random()<.3});}
 function tick(t){
-var dt=Math.min(50,t-last||16)/1000;last=t;
+raf=requestAnimationFrame(tick);
+if(t-last<33)return; /* 30fps */
+var dt=Math.min(66,t-last||33)/1000;last=t;
 x.clearRect(0,0,W,H);
 for(var i=0;i<flakes.length;i++){var f=flakes[i];
 f.y+=f.s*dt;f.ph+=dt*.9;f.x+=Math.sin(f.ph)*f.sw*dt;f.rot+=f.vr*dt;
-if(f.y>H+14){f.y=-14;f.x=Math.random()*W;}
-if(f.x>W+14)f.x=-14;else if(f.x<-14)f.x=W+14;
-flake(f);}
-raf=requestAnimationFrame(tick);}
+if(f.y>H+16){f.y=-16;f.x=Math.random()*W;}
+if(f.x>W+16)f.x=-16;else if(f.x<-16)f.x=W+16;
+x.save();x.translate(f.x,f.y);x.rotate(f.rot);x.globalAlpha=f.o;
+x.drawImage(SPR[f.blue?1:0],-f.r,-f.r,f.r*2,f.r*2);x.restore();}}
 function start(){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
 function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
-size();start();
-var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,200);});
-document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});
+function init(){document.body.appendChild(c);size();start();
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
+document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
+if(document.readyState==="complete")setTimeout(init,600);
+else window.addEventListener("load",function(){setTimeout(init,600);});
 }catch(e){}
 })();
 </script>

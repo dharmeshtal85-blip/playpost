@@ -526,9 +526,9 @@ footer .cols a{display:inline-block;padding:5px 0}
 @media(max-width:640px){.dropstrip{gap:10px;padding:10px 12px;margin-top:10px}.ringwrap{flex-basis:46px;width:46px;height:46px}.ringwrap svg{width:46px;height:46px}.dropstrip-main>b{font-size:15px}.dropnext{display:none}.returnbanner{padding:11px 13px}.rb-text{font-size:14px}}
 /* Micro-interactions (Dharmesh, 2026-12-19): click par turant feedback —
    premium feel chhoti cheezon se aata hai. Halka rakha hai, koi delay nahi. */
-.btn,.fpill,.playbig,.dropnext,.rb-play,.sharebar a,.sharebar button,.upvote,.chip,button{transition:transform .12s ease,background-color .15s,border-color .15s,color .15s}
+.btn,.fpill,.playbig,.dropnext,.rb-play,.sharebar a,.sharebar button,.upvote,.chip{transition:transform .12s ease,background-color .15s,border-color .15s,color .15s}
 .btn:active,.fpill:active,.playbig:active,.dropnext:active,.rb-play:active,.sharebar a:active,.sharebar button:active,.upvote:active,.search-icon:active{transform:scale(.96)}
-.card:active{transform:scale(.985)}
+.card:active{transform:scale(.995)}
 @keyframes pp-pop{0%{transform:scale(1)}40%{transform:scale(1.45)}70%{transform:scale(.9)}100%{transform:scale(1)}}
 .pp-pop{animation:pp-pop .38s ease}
 @keyframes pp-spin{to{transform:rotate(360deg)}}
@@ -538,7 +538,7 @@ footer .cols a{display:inline-block;padding:5px 0}
 .pp-fade>*{animation:pp-fadeup .32s ease both}
 .pp-fade>*:nth-child(2){animation-delay:.03s}.pp-fade>*:nth-child(3){animation-delay:.06s}
 .pp-fade>*:nth-child(4){animation-delay:.09s}.pp-fade>*:nth-child(5){animation-delay:.12s}
-.pp-fade>*:nth-child(6){animation-delay:.15s}.pp-fade>*:nth-child(n+7){animation-delay:.18s}
+.pp-fade>*:nth-child(6){animation-delay:.15s}
 .card.pp-removing{transition:opacity .28s ease,transform .28s ease;opacity:0;transform:translateX(46px) scale(.96)}
 .pp-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);z-index:80;display:flex;gap:14px;align-items:center;background:#16233c;color:#fff;border:1px solid var(--lime);border-radius:999px;padding:11px 12px 11px 18px;font-size:14px;font-weight:650;box-shadow:0 14px 38px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;max-width:calc(100vw - 28px)}
 .pp-toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
@@ -558,51 +558,54 @@ footer .cols a{display:inline-block;padding:5px 0}
 # Date check code me hi hai — 27 Dec se effect khud band ho jayega.
 # Uske baad ye SNOW_JS block aur page() me iska istemal saaf kar dena.
 SNOW_JS = """<script>
-/* Playpost Daily Christmas snow — asli snowflake aakriti, 26 Dec 2026 tak, fir khud band.
-   pointer-events:none, isliye click/tap kabhi nahi rukta. */
+/* Playpost Daily Christmas snow — 26 Dec 2026 tak, fir khud band.
+   Halka version: snowflake aakriti ek baar bana kar sprite se chipkate hain,
+   mobile par kam flakes, 30fps — scroll atakna nahi chahiye. */
 (function(){
 try{
 var now=new Date();
-if(now>new Date(2026,11,26,23,59,59))return; /* 27 Dec 2026 se band */
+if(now>new Date(2026,11,26,23,59,59))return;
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function sprite(blue){
+var s=document.createElement("canvas");s.width=s.height=36;
+var g=s.getContext("2d");g.translate(18,18);
+g.strokeStyle=blue?"rgba(186,225,255,.95)":"rgba(255,255,255,.95)";
+g.lineWidth=2.2;g.lineCap="round";
+for(var a=0;a<6;a++){g.rotate(1.0472);
+g.beginPath();g.moveTo(0,0);g.lineTo(0,-15);
+g.moveTo(0,-9.5);g.lineTo(-5,-14.5);g.moveTo(0,-9.5);g.lineTo(5,-14.5);
+g.moveTo(0,-5);g.lineTo(-3,-8);g.moveTo(0,-5);g.lineTo(3,-8);g.stroke();}
+return s;}
+var SPR=[sprite(false),sprite(true)];
 var c=document.createElement("canvas");
 c.setAttribute("aria-hidden","true");
 c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";
-document.body.appendChild(c);
 var x=c.getContext("2d"),W=0,H=0,flakes=[],raf=0,last=0;
 function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;
-var n=Math.min(60,Math.max(28,Math.round(W/22)));
+var n=W<700?20:34;
 flakes=[];
 for(var i=0;i<n;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,
-r:4+Math.random()*7,s:16+Math.random()*30,ph:Math.random()*6.28,
-sw:8+Math.random()*16,o:.45+Math.random()*.5,rot:Math.random()*6.28,
-vr:(Math.random()-.5)*.7,blue:Math.random()<.3});}
-function flake(f){
-x.save();x.translate(f.x,f.y);x.rotate(f.rot);
-x.strokeStyle=f.blue?"rgba(186,225,255,"+f.o+")":"rgba(255,255,255,"+f.o+")";
-x.lineWidth=Math.max(1,f.r/6);x.lineCap="round";
-for(var a=0;a<6;a++){x.rotate(1.0472);
-x.beginPath();x.moveTo(0,0);x.lineTo(0,-f.r);
-var b1=f.r*.62,b2=f.r*.34;
-x.moveTo(0,-b1);x.lineTo(-b2,-b1-b2);x.moveTo(0,-b1);x.lineTo(b2,-b1-b2);
-var c1=f.r*.34,c2=f.r*.2;
-x.moveTo(0,-c1);x.lineTo(-c2,-c1-c2);x.moveTo(0,-c1);x.lineTo(c2,-c1-c2);
-x.stroke();}
-x.restore();}
+r:7+Math.random()*10,s:15+Math.random()*26,ph:Math.random()*6.28,
+sw:7+Math.random()*13,o:.4+Math.random()*.5,rot:Math.random()*6.28,
+vr:(Math.random()-.5)*.6,blue:Math.random()<.3});}
 function tick(t){
-var dt=Math.min(50,t-last||16)/1000;last=t;
+raf=requestAnimationFrame(tick);
+if(t-last<33)return; /* 30fps */
+var dt=Math.min(66,t-last||33)/1000;last=t;
 x.clearRect(0,0,W,H);
 for(var i=0;i<flakes.length;i++){var f=flakes[i];
 f.y+=f.s*dt;f.ph+=dt*.9;f.x+=Math.sin(f.ph)*f.sw*dt;f.rot+=f.vr*dt;
-if(f.y>H+14){f.y=-14;f.x=Math.random()*W;}
-if(f.x>W+14)f.x=-14;else if(f.x<-14)f.x=W+14;
-flake(f);}
-raf=requestAnimationFrame(tick);}
+if(f.y>H+16){f.y=-16;f.x=Math.random()*W;}
+if(f.x>W+16)f.x=-16;else if(f.x<-16)f.x=W+16;
+x.save();x.translate(f.x,f.y);x.rotate(f.rot);x.globalAlpha=f.o;
+x.drawImage(SPR[f.blue?1:0],-f.r,-f.r,f.r*2,f.r*2);x.restore();}}
 function start(){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
 function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
-size();start();
-var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,200);});
-document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});
+function init(){document.body.appendChild(c);size();start();
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
+document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
+if(document.readyState==="complete")setTimeout(init,600);
+else window.addEventListener("load",function(){setTimeout(init,600);});
 }catch(e){}
 })();
 </script>"""
