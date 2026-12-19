@@ -610,7 +610,7 @@ else window.addEventListener("load",function(){setTimeout(init,600);});
 })();
 </script>"""
 
-def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None):
+def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None, extra_head=""):
     url = BASE + path
     ld = ""
     if jsonld:
@@ -661,6 +661,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
+{extra_head}
 <link rel="stylesheet" href="{BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
@@ -907,13 +908,13 @@ def stamp(g):
 def thumb_url(g):
     return f'{BASE}/assets/thumbs/{g["slug"]}.webp'
 
-def thumb_img(g, cls="thumb", eager=False):
+def thumb_img(g, cls="thumb", eager=False, sizes="(max-width:640px) 50vw, 320px"):
     # srcset: phones/small cards get the 320w copy of the game's own original
     # thumbnail (assets/thumbs-320/, auto-made below), big/retina the 640w.
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (f'<img class="{cls}" src="{thumb_url(g)}" '
             f'srcset="{BASE}/assets/thumbs-320/{g["slug"]}.webp 320w, {thumb_url(g)} 640w" '
-            f'sizes="(max-width:640px) 50vw, 320px" width="640" height="400" {load} decoding="async" '
+            f'sizes="{sizes}" width="640" height="400" {load} decoding="async" '
             f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">')
 
 # Make any missing 320w thumbnail copies (new drops) from the originals.
@@ -1014,7 +1015,7 @@ body = f"""
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/games/" style="margin-top:0">Browse all games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install</button></div>
 </div>
-<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "")}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
+<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "", sizes="(max-width:640px) 1px, 320px")}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
 </div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
@@ -1171,10 +1172,14 @@ games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["cat
                         "description": g["description"], "minutes": g["minutes"],
                         "input": input_tag(g), "inputKey": g.get("input", "both"), "phone": g.get("input") != "keyboard",
                         "added": g.get("added", ""), "tags": g.get("tags", []), "pick": bool(g.get("pick")),
-                        "ours": bool(g.get("ours")), "url": g["url"], "maker": g.get("maker","")} for g in GAMES]).replace("</", "<\\/")
+                        "ours": bool(g.get("ours")), "url": g["url"], "maker": g.get("maker","")} for g in GAMES], separators=(",", ":")).replace("</", "<\\/")
+# Homepage catalogue data as a deferred external file: inline it was ~483KB of
+# the 660KB homepage and delayed mobile LCP. Deferred = downloads in parallel,
+# runs before DOMContentLoaded, so search/drop code below works unchanged.
+write("assets/games-data.js", "var PP_GAMES=" + games_js + ";\n")
 body += """
+<script defer src="__BASE__/assets/games-data.js"></script>
 <script>
-var PP_GAMES=__GAMES_JSON__;
 window.ppFavs=window.ppFavs||function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
 document.addEventListener("DOMContentLoaded",function(){
 var quickSearch=document.getElementById("pp-quick-search"),mainSearch=document.getElementById("pp-search");
@@ -1184,7 +1189,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}
+function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="(max-width:640px) 50vw, 320px" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -1510,7 +1515,8 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost D
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
 write("index.html", page(f"Playpost Daily — {len(GAMES)} Free Daily Games to Play Today",
       f"Play {len(GAMES)} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop twice a day, 6 AM & 6 PM Pacific.",
-      "/", body, ld))
+      "/", body, ld,
+      extra_head=f'<link rel="preload" as="image" fetchpriority="high" imagesrcset="{BASE}/assets/thumbs-320/milepost.webp 320w, {BASE}/assets/thumbs/milepost.webp 640w" imagesizes="(max-width:640px) 50vw, 320px">'))
 
 # ---- game pages ----
 for gi, g in enumerate(GAMES):
