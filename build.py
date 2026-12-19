@@ -524,6 +524,34 @@ footer .cols a{display:inline-block;padding:5px 0}
 .rb-details{border:1.5px solid var(--line);color:var(--muted);font-weight:700;text-decoration:none;border-radius:999px;padding:9px 14px;font-size:14px}
 .rb-close{background:none;border:none;color:var(--faint);font-size:16px;cursor:pointer;padding:6px}
 @media(max-width:640px){.dropstrip{gap:10px;padding:10px 12px;margin-top:10px}.ringwrap{flex-basis:46px;width:46px;height:46px}.ringwrap svg{width:46px;height:46px}.dropstrip-main>b{font-size:15px}.dropnext{display:none}.returnbanner{padding:11px 13px}.rb-text{font-size:14px}}
+/* Micro-interactions (Dharmesh, 2026-12-19): click par turant feedback —
+   premium feel chhoti cheezon se aata hai. Halka rakha hai, koi delay nahi. */
+.btn,.fpill,.playbig,.dropnext,.rb-play,.sharebar a,.sharebar button,.upvote,.chip,button{transition:transform .12s ease,background-color .15s,border-color .15s,color .15s}
+.btn:active,.fpill:active,.playbig:active,.dropnext:active,.rb-play:active,.sharebar a:active,.sharebar button:active,.upvote:active,.search-icon:active{transform:scale(.96)}
+.card:active{transform:scale(.985)}
+@keyframes pp-pop{0%{transform:scale(1)}40%{transform:scale(1.45)}70%{transform:scale(.9)}100%{transform:scale(1)}}
+.pp-pop{animation:pp-pop .38s ease}
+@keyframes pp-spin{to{transform:rotate(360deg)}}
+.pp-spinner{display:inline-block;width:13px;height:13px;margin-right:7px;vertical-align:-2px;border:2px solid rgba(22,38,10,.35);border-top-color:var(--on-lime);border-radius:50%;animation:pp-spin .6s linear infinite}
+.pp-opening{opacity:.85;pointer-events:none}
+@keyframes pp-fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pp-fade>*{animation:pp-fadeup .32s ease both}
+.pp-fade>*:nth-child(2){animation-delay:.03s}.pp-fade>*:nth-child(3){animation-delay:.06s}
+.pp-fade>*:nth-child(4){animation-delay:.09s}.pp-fade>*:nth-child(5){animation-delay:.12s}
+.pp-fade>*:nth-child(6){animation-delay:.15s}.pp-fade>*:nth-child(n+7){animation-delay:.18s}
+.card.pp-removing{transition:opacity .28s ease,transform .28s ease;opacity:0;transform:translateX(46px) scale(.96)}
+.pp-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);z-index:80;display:flex;gap:14px;align-items:center;background:#16233c;color:#fff;border:1px solid var(--lime);border-radius:999px;padding:11px 12px 11px 18px;font-size:14px;font-weight:650;box-shadow:0 14px 38px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;max-width:calc(100vw - 28px)}
+.pp-toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.pp-toast button{background:var(--lime);color:var(--on-lime);border:0;border-radius:999px;padding:7px 15px;font:800 13.5px inherit;cursor:pointer}
+.pp-toast button:active{transform:scale(.95)}
+.pp-toast span{white-space:nowrap}
+@media(max-width:640px){.pp-toast{font-size:13.5px;padding:10px 10px 10px 15px;gap:10px}}
+.sharebar button.pp-copied{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
+.stars button{transition:transform .15s ease,color .15s}
+.stars button:hover{transform:scale(1.18)}
+@media(prefers-reduced-motion:reduce){.pp-pop,.pp-fade>*,.pp-spinner{animation:none!important}
+.btn,.fpill,.playbig,.dropnext,.rb-play,.sharebar a,.sharebar button,.upvote,.card,.pp-toast{transition:none!important}
+.card.pp-removing{transition:none!important}}
 """
 
 # Christmas snow (Dharmesh, 2026-12-19): halki barf, 26 Dec 2026 tak.
@@ -669,6 +697,15 @@ var months=["January","February","March","April","May","June","July","August","S
 document.getElementById("dateline").textContent=days[d.getDay()]+", "+months[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear();
 var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
 document.getElementById("edition").textContent="Edition No. "+ed;}})();
+window.ppPop=function(el){{if(!el)return;el.classList.remove("pp-pop");void el.offsetWidth;el.classList.add("pp-pop");
+setTimeout(function(){{el.classList.remove("pp-pop");}},420);}};
+window.ppToast=function(msg,undoFn){{var old=document.querySelector(".pp-toast");if(old)old.remove();
+var t=document.createElement("div");t.className="pp-toast";t.setAttribute("role","status");
+var s=document.createElement("span");s.textContent=msg;t.appendChild(s);
+var timer=setTimeout(function(){{t.classList.remove("show");setTimeout(function(){{t.remove();}},300);}},4200);
+if(undoFn){{var b=document.createElement("button");b.type="button";b.textContent="Undo";
+b.addEventListener("click",function(){{clearTimeout(timer);t.remove();undoFn();}});t.appendChild(b);}}
+document.body.appendChild(t);requestAnimationFrame(function(){{t.classList.add("show");}});}};
 window.loadUpvotes=function(slugs){{var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(e){{}}
 slugs.forEach(function(slug){{fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
 .then(function(r){{return r.json()}}).then(function(d){{var n=(d&&d.value>0)?d.value:0;
@@ -679,8 +716,12 @@ if(up){{var slug=up.getAttribute("data-upvote");var voted=[];try{{voted=JSON.par
 if(voted.indexOf(slug)===-1){{voted.push(slug);try{{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}}catch(err){{}}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){{return r.json()}})
 .then(function(d){{if(d&&d.value>0)document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=d.value;}});}}).catch(function(){{}});}}
-document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});return;}}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});
+ppPop(up);return;}}
 var a=e.target.closest("[data-play]");if(!a)return;
+try{{if(!a.classList.contains("pp-opening")&&!a.querySelector("img")){{var orig=a.innerHTML;
+a.classList.add("pp-opening");a.innerHTML='<span class="pp-spinner" aria-hidden="true"></span>Opening…';
+setTimeout(function(){{a.classList.remove("pp-opening");a.innerHTML=orig;}},2600);}}}}catch(_e){{}}
 try{{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
 recent=[a.getAttribute("data-play")].concat(recent.filter(function(x){{return x!==a.getAttribute("data-play");}})).slice(0,8);
 localStorage.setItem("pp_recent",JSON.stringify(recent));
@@ -749,9 +790,18 @@ b.classList.toggle("faved",f.indexOf(b.getAttribute("data-fav"))>-1);
 b.textContent=f.indexOf(b.getAttribute("data-fav"))>-1?"♥":"♡";}});}};
 document.addEventListener("click",function(e){{var b=e.target.closest("[data-fav]");if(!b)return;
 e.preventDefault();e.stopPropagation();var slug=b.getAttribute("data-fav");var f=ppFavs();
-f=f.indexOf(slug)>-1?f.filter(function(x){{return x!==slug;}}):[slug].concat(f);
+var removing=f.indexOf(slug)>-1;
+f=removing?f.filter(function(x){{return x!==slug;}}):[slug].concat(f);
 try{{localStorage.setItem("pp_favs",JSON.stringify(f));}}catch(err){{}}
-ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));}});
+ppMarkFavs();ppPop(b);
+var card=b.closest("#favourites-grid .card");
+if(removing&&card){{card.classList.add("pp-removing");
+setTimeout(function(){{document.dispatchEvent(new CustomEvent("pp-favs"));}},290);
+ppToast("Removed from favourites",function(){{var f2=ppFavs();
+if(f2.indexOf(slug)===-1){{f2=[slug].concat(f2);
+try{{localStorage.setItem("pp_favs",JSON.stringify(f2));}}catch(err){{}}}}
+ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));}});}}
+else document.dispatchEvent(new CustomEvent("pp-favs"));}});
 document.addEventListener("DOMContentLoaded",ppMarkFavs);
 window.ppRatings=function(){{try{{return JSON.parse(localStorage.getItem("pp_ratings")||"{{}}");}}catch(e){{return{{}};}}}};
 window.ppPaintStars=function(slug,n){{document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){{
@@ -773,7 +823,8 @@ document.addEventListener("click",function(e){{var b=e.target.closest("[data-sta
 var slug=b.getAttribute("data-star-slug"),v=+b.getAttribute("data-star");var r=ppRatings();
 if(r[slug])return;r[slug]=v;try{{localStorage.setItem("pp_ratings",JSON.stringify(r));}}catch(err){{}}
 ppPaintStars(slug,v);
-document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x){{x.disabled=true;}});
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x,i){{
+if(+x.getAttribute("data-star")<=v)setTimeout(function(){{ppPop(x);}},i*55);x.disabled=true;}});
 var note=document.getElementById("rate-note-"+slug);if(note)note.textContent="You gave "+v+"★ — thanks for rating!";
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-r"+v).catch(function(){{}});}});
 window.ppDropCard=function(){{var drop=window.PP_DROP||[];if(!drop.length)return;
@@ -837,8 +888,10 @@ window.ppInstallPrompt.userChoice.finally(function(){{window.ppInstallPrompt=nul
 var b=document.getElementById("install-btn");if(b)b.hidden=true;}});}};
 if("serviceWorker" in navigator&&location.protocol==="https:"){{
 window.addEventListener("load",function(){{navigator.serviceWorker.register("{BASE}/sw.js").catch(function(){{}});}});}}
-function copyShare(btn){{var t=btn.getAttribute("data-copy");
-if(navigator.clipboard){{navigator.clipboard.writeText(t).then(function(){{btn.textContent="Copied!";}});}}}}
+function copyShare(btn){{var t=btn.getAttribute("data-copy");var orig=btn.textContent;
+function done(){{btn.textContent="Copied ✓";btn.classList.add("pp-copied");ppPop(btn);
+setTimeout(function(){{btn.textContent=orig;btn.classList.remove("pp-copied");}},2200);}}
+if(navigator.clipboard){{navigator.clipboard.writeText(t).then(done).catch(function(){{}});}}}}
 </script>
 {SNOW_JS}
 </body>
@@ -1160,8 +1213,16 @@ var q=searchInput.value.trim().toLowerCase();var box=document.getElementById("se
 if(!q){box.hidden=true;return;}
 var hits=PP_GAMES.filter(function(g){return (g.name+" "+g.category+" "+g.description+" "+(g.tags||[]).join(" ")).toLowerCase().indexOf(q)>-1;});
 box.hidden=false;
-document.getElementById("search-note").textContent=hits.length?hits.length+" game"+(hits.length>1?"s":"")+" found":"No games match — try a category like word, geography or movies.";
-document.getElementById("search-grid").innerHTML=hits.slice(0,12).map(cardHtml).join("");});
+var note=document.getElementById("search-note");
+if(hits.length){var from=parseInt(note.getAttribute("data-n")||"0",10),to=hits.length,t0=null;
+note.setAttribute("data-n",to);
+(function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/320);
+note.textContent=Math.round(from+(to-from)*p)+" game"+(to>1?"s":"")+" found";
+if(p<1)requestAnimationFrame(step);})(performance.now());}
+else{note.setAttribute("data-n","0");note.textContent="No games match — try a category like word, geography or movies.";}
+var sg=document.getElementById("search-grid");
+sg.innerHTML=hits.slice(0,12).map(cardHtml).join("");
+sg.classList.remove("pp-fade");void sg.offsetWidth;sg.classList.add("pp-fade");ppMarkFavs();});
 searchInput.addEventListener("keydown",function(e){if(e.key==="Enter"){var first=document.querySelector("#search-grid .card");if(first)location.href=first.href;}});}
 try{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
 var recentGames=recent.map(bySlug).filter(Boolean);
@@ -1357,7 +1418,7 @@ return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbt
 '<a class="mname" href="__BASE__/games/'+g.slug+'/">'+ppEsc(g.name)+'</a>'+
 '<div class="mmeta"><span>'+(tState.sort==="recent"?(((tState.recentcounts&&tState.recentcounts[g.slug])||0)+' plays in 48h'):(((tState.counts&&tState.counts[g.slug])||0)+' plays'))+'</span><span>'+ppEsc(g.input)+'</span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Upvote '+g.name+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div></div>';}
-function renderTrend(){
+function renderTrend(animate){
 var ours=PP_GAMES.filter(function(g){return g.ours;})[0];
 var pool=CAND.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});
 var counts=tState.counts||{},ups=tState.upcounts||{},recent=tState.recentcounts||{};
@@ -1368,8 +1429,10 @@ if(tState.sort==="upvotes")return (ups[b.slug]||0)-(ups[a.slug]||0)||(counts[b.s
 if(tState.sort==="newest")return (b.added||"").localeCompare(a.added||"")||(b.pick-a.pick);
 return (counts[b.slug]||0)-(counts[a.slug]||0)||(b.pick-a.pick);});
 var top=pool.slice(0,9);
-document.getElementById("trending-list").innerHTML=
+var tl2=document.getElementById("trending-list");
+tl2.innerHTML=
 (ours?mcardHtml(ours,null,true,true):"")+top.map(function(g,i){return mcardHtml(g,i+1,false,false);}).join("");
+if(animate){tl2.classList.remove("pp-fade");void tl2.offsetWidth;tl2.classList.add("pp-fade");}
 loadUpvotes(top.concat(ours?[ours]:[]).map(function(g){return g.slug;}));ppMarkFavs();}
 function fetchRecent(cb){
 var today=ppDayKey();var y=new Date(today+"T12:00:00Z");y.setUTCDate(y.getUTCDate()-1);
@@ -1386,13 +1449,13 @@ CAND.forEach(function(g){fetch("https://abacus.jasoncameron.dev/info/playpost-dh
 .catch(function(){out[g.slug]=0;}).finally(function(){if(++done===CAND.length)cb(out);});});}
 document.querySelectorAll("[data-tfilter]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-tfilter]").forEach(function(x){x.classList.remove("active");});
-b.classList.add("active");tState.filter=b.getAttribute("data-tfilter");renderTrend();});});
+b.classList.add("active");tState.filter=b.getAttribute("data-tfilter");renderTrend(true);});});
 document.querySelectorAll("[data-tsort]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-tsort]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.sort=b.getAttribute("data-tsort");
-if(tState.sort==="upvotes"&&!tState.upcounts){fetchCounts("-up",function(u){tState.upcounts=u;renderTrend();});}
-else if(tState.sort==="recent"&&!tState.recentcounts){fetchRecent(function(r){tState.recentcounts=r;renderTrend();});}
-else renderTrend();});});
+if(tState.sort==="upvotes"&&!tState.upcounts){fetchCounts("-up",function(u){tState.upcounts=u;renderTrend(true);});}
+else if(tState.sort==="recent"&&!tState.recentcounts){fetchRecent(function(r){tState.recentcounts=r;renderTrend(true);});}
+else renderTrend(true);});});
 function loadCounts(){var cache=null;try{cache=JSON.parse(sessionStorage.getItem("pp_counts")||"null");}catch(e){}
 if(cache&&Date.now()-cache.t<18e5&&cache.upcounts){tState.counts=cache.counts;tState.upcounts=cache.upcounts;renderTrend();return;}
 fetchCounts("",function(counts){tState.counts=counts;

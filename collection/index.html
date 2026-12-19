@@ -138,6 +138,15 @@ var months=["January","February","March","April","May","June","July","August","S
 document.getElementById("dateline").textContent=days[d.getDay()]+", "+months[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear();
 var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
 document.getElementById("edition").textContent="Edition No. "+ed;})();
+window.ppPop=function(el){if(!el)return;el.classList.remove("pp-pop");void el.offsetWidth;el.classList.add("pp-pop");
+setTimeout(function(){el.classList.remove("pp-pop");},420);};
+window.ppToast=function(msg,undoFn){var old=document.querySelector(".pp-toast");if(old)old.remove();
+var t=document.createElement("div");t.className="pp-toast";t.setAttribute("role","status");
+var s=document.createElement("span");s.textContent=msg;t.appendChild(s);
+var timer=setTimeout(function(){t.classList.remove("show");setTimeout(function(){t.remove();},300);},4200);
+if(undoFn){var b=document.createElement("button");b.type="button";b.textContent="Undo";
+b.addEventListener("click",function(){clearTimeout(timer);t.remove();undoFn();});t.appendChild(b);}
+document.body.appendChild(t);requestAnimationFrame(function(){t.classList.add("show");});};
 window.loadUpvotes=function(slugs){var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(e){}
 slugs.forEach(function(slug){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
 .then(function(r){return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;
@@ -148,8 +157,12 @@ if(up){var slug=up.getAttribute("data-upvote");var voted=[];try{voted=JSON.parse
 if(voted.indexOf(slug)===-1){voted.push(slug);try{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}catch(err){}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){return r.json()})
 .then(function(d){if(d&&d.value>0)document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=d.value;});}).catch(function(){});}
-document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");});return;}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");});
+ppPop(up);return;}
 var a=e.target.closest("[data-play]");if(!a)return;
+try{if(!a.classList.contains("pp-opening")&&!a.querySelector("img")){var orig=a.innerHTML;
+a.classList.add("pp-opening");a.innerHTML='<span class="pp-spinner" aria-hidden="true"></span>Opening…';
+setTimeout(function(){a.classList.remove("pp-opening");a.innerHTML=orig;},2600);}}catch(_e){}
 try{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
 recent=[a.getAttribute("data-play")].concat(recent.filter(function(x){return x!==a.getAttribute("data-play");})).slice(0,8);
 localStorage.setItem("pp_recent",JSON.stringify(recent));
@@ -218,9 +231,18 @@ b.classList.toggle("faved",f.indexOf(b.getAttribute("data-fav"))>-1);
 b.textContent=f.indexOf(b.getAttribute("data-fav"))>-1?"♥":"♡";});};
 document.addEventListener("click",function(e){var b=e.target.closest("[data-fav]");if(!b)return;
 e.preventDefault();e.stopPropagation();var slug=b.getAttribute("data-fav");var f=ppFavs();
-f=f.indexOf(slug)>-1?f.filter(function(x){return x!==slug;}):[slug].concat(f);
+var removing=f.indexOf(slug)>-1;
+f=removing?f.filter(function(x){return x!==slug;}):[slug].concat(f);
 try{localStorage.setItem("pp_favs",JSON.stringify(f));}catch(err){}
-ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));});
+ppMarkFavs();ppPop(b);
+var card=b.closest("#favourites-grid .card");
+if(removing&&card){card.classList.add("pp-removing");
+setTimeout(function(){document.dispatchEvent(new CustomEvent("pp-favs"));},290);
+ppToast("Removed from favourites",function(){var f2=ppFavs();
+if(f2.indexOf(slug)===-1){f2=[slug].concat(f2);
+try{localStorage.setItem("pp_favs",JSON.stringify(f2));}catch(err){}}
+ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));});}
+else document.dispatchEvent(new CustomEvent("pp-favs"));});
 document.addEventListener("DOMContentLoaded",ppMarkFavs);
 window.ppRatings=function(){try{return JSON.parse(localStorage.getItem("pp_ratings")||"{}");}catch(e){return{};}};
 window.ppPaintStars=function(slug,n){document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){
@@ -242,7 +264,8 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-star
 var slug=b.getAttribute("data-star-slug"),v=+b.getAttribute("data-star");var r=ppRatings();
 if(r[slug])return;r[slug]=v;try{localStorage.setItem("pp_ratings",JSON.stringify(r));}catch(err){}
 ppPaintStars(slug,v);
-document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x){x.disabled=true;});
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x,i){
+if(+x.getAttribute("data-star")<=v)setTimeout(function(){ppPop(x);},i*55);x.disabled=true;});
 var note=document.getElementById("rate-note-"+slug);if(note)note.textContent="You gave "+v+"★ — thanks for rating!";
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-r"+v).catch(function(){});});
 window.ppDropCard=function(){var drop=window.PP_DROP||[];if(!drop.length)return;
@@ -306,8 +329,10 @@ window.ppInstallPrompt.userChoice.finally(function(){window.ppInstallPrompt=null
 var b=document.getElementById("install-btn");if(b)b.hidden=true;});};
 if("serviceWorker" in navigator&&location.protocol==="https:"){
 window.addEventListener("load",function(){navigator.serviceWorker.register("https://dharmeshtal85-blip.github.io/playpost/sw.js").catch(function(){});});}
-function copyShare(btn){var t=btn.getAttribute("data-copy");
-if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){btn.textContent="Copied!";});}}
+function copyShare(btn){var t=btn.getAttribute("data-copy");var orig=btn.textContent;
+function done(){btn.textContent="Copied ✓";btn.classList.add("pp-copied");ppPop(btn);
+setTimeout(function(){btn.textContent=orig;btn.classList.remove("pp-copied");},2200);}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(function(){});}}
 </script>
 <script>
 /* Playpost Daily Christmas snow — asli snowflake aakriti, 26 Dec 2026 tak, fir khud band.
