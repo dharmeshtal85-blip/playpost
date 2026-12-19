@@ -13163,5 +13163,205 @@
   "orig_h": 630,
   "bytes": 100691,
   "white_frac": 0.0
+ },
+ {
+  "slug": "termo",
+  "name": "Termo",
+  "page": "https://term.ooo/",
+  "source": "https://term.ooo/icon.png",
+  "status": "original",
+  "orig_w": 128,
+  "orig_h": 128,
+  "bytes": 1080
+ },
+ {
+  "slug": "daily-sudoku",
+  "name": "Daily Sudoku",
+  "page": "https://www.dailysudoku.com/sudoku/",
+  "source": "https://www.dailysudoku.com/sudoku/img/favicon.ico",
+  "status": "original",
+  "orig_w": 32,
+  "orig_h": 32,
+  "bytes": 3164
+ },
+ {
+  "slug": "apexdle",
+  "name": "Apexdle",
+  "page": "https://apexdle.com/",
+  "source": "https://apexdle.com/og-image.png",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 28718
+ },
+ {
+  "slug": "letreco",
+  "name": "Letreco",
+  "page": "https://www.gabtoschi.com/letreco/",
+  "source": "https://www.gabtoschi.com/letreco/splash.png",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 10308
+ },
+ {
+  "slug": "animaldle",
+  "name": "Animaldle",
+  "page": "https://animaldle.com/",
+  "source": "https://animaldle.com/static/apple-touch-icon.png?v=mwvrpg8s",
+  "status": "original",
+  "orig_w": 180,
+  "orig_h": 180,
+  "bytes": 5382
+ },
+ {
+  "slug": "chess-com-daily-puzzle",
+  "name": "Chess.com Daily Puzzle",
+  "page": "https://www.chess.com/daily",
+  "source": "https://www.chess.com/bundles/web/favicons/apple-touch-icon.png",
+  "status": "original",
+  "orig_w": 180,
+  "orig_h": 180,
+  "bytes": 2392
+ },
+ {
+  "slug": "puzzle-nonograms",
+  "name": "Puzzle Nonograms",
+  "page": "https://www.puzzle-nonograms.com/",
+  "source": "https://www.puzzle-nonograms.com/art/og/puzzle-nonograms.png",
+  "status": "og",
+  "orig_w": 300,
+  "orig_h": 300,
+  "bytes": 11160
+ },
+ {
+  "slug": "puzzle-kakuro",
+  "name": "Puzzle Kakuro",
+  "page": "https://www.puzzle-kakuro.com/",
+  "source": "https://www.puzzle-kakuro.com/art/og/puzzle-kakuro.png",
+  "status": "og",
+  "orig_w": 300,
+  "orig_h": 300,
+  "bytes": 8088
+ },
+ {
+  "slug": "mtgdle",
+  "name": "MTGdle",
+  "page": "https://mtgdle.com/",
+  "source": "https://mtgdle.com/apple-icon.png",
+  "status": "original",
+  "orig_w": 180,
+  "orig_h": 180,
+  "bytes": 3606
+ },
+ {
+  "slug": "digimondle",
+  "name": "Digimondle",
+  "page": "https://www.digimondle.com/",
+  "source": "https://www.digimondle.com/favicon.ico",
+  "status": "original",
+  "orig_w": 32,
+  "orig_h": 32,
+  "bytes": 4290
+ },
+ {
+  "slug": "wrestledle",
+  "name": "Wrestledle",
+  "page": "https://wrestledle.com/",
+  "source": "https://wrestledle.com/assets/brand/wrestledle-share.png",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 31648
+ },
+ {
+  "slug": "daily-crossword-uk",
+  "name": "Daily Crossword (UK)",
+  "page": "https://dailycrossword.co.uk/",
+  "source": "https://dailycrossword.co.uk/share.png",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 8076
+ },
+ {
+  "slug": "word-search-daily",
+  "name": "Word Search Daily",
+  "page": "https://wordsearchdaily.com/",
+  "source": "https://wordsearchdaily.com/icon-180.png",
+  "status": "original",
+  "orig_w": 180,
+  "orig_h": 180,
+  "bytes": 2694
+ },
+ {
+  "slug": "solitaire-daily",
+  "name": "Solitaire Daily",
+  "page": "https://solitaired.com/daily-solitaire",
+  "source": "https://solitaired.com/images/favicons/card-tableau.png",
+  "status": "og",
+  "orig_w": 2000,
+  "orig_h": 1238,
+  "bytes": 40658
+ },
+ {
+  "slug": "drawdle",
+  "name": "Drawdle",
+  "page": "https://drawdle.com/",
+  "source": "https://drawdle.com/brand/social/drawdle-social-preview.png",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 10502
+ },
+ {
+  "slug": "orderdle",
+  "name": "Orderdle",
+  "page": "https://orderdle.com/",
+  "source": "https://orderdle.com/logo192.png",
+  "status": "original",
+  "orig_w": 192,
+  "orig_h": 192,
+  "bytes": 918
+ },
+ {
+  "slug": "citydle",
+  "name": "Citydle",
+  "page": "https://citydle.com/",
+  "source": "https://citydle.com/city.png",
+  "status": "original",
+  "orig_w": 57,
+  "orig_h": 57,
+  "bytes": 2352
+ },
+ {
+  "slug": "riverdle",
+  "name": "Riverdle",
+  "page": "https://riverdle.com/",
+  "source": "https://riverdle.com/og-image.png",
+  "status": "og",
+  "orig_w": 1536,
+  "orig_h": 1024,
+  "bytes": 9290
+ },
+ {
+  "slug": "plantdle",
+  "name": "Plantdle",
+  "page": "https://plantdle.com/",
+  "source": "https://plantdle.com/plantdle-fb.jpg",
+  "status": "og",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 12438
+ },
+ {
+  "slug": "poetle",
+  "name": "Poetle",
+  "page": "https://poetle.com/",
+  "source": "https://poetle.com/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
+  "status": "original",
+  "orig_w": 256,
+  "orig_h": 256,
+  "bytes": 1480
  }
 ]

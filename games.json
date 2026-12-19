@@ -21026,5 +21026,387 @@
   ],
   "maker": "3Pick2",
   "maker_url": "https://3pick2.com"
+ },
+ {
+  "name": "Termo",
+  "slug": "termo",
+  "url": "https://term.ooo/",
+  "category": "Word",
+  "description": "Brazil's beloved daily five-letter word game, in Portuguese.",
+  "how": "Guess the hidden five-letter Portuguese word in six tries. Green means the letter is in the right place, yellow means it belongs elsewhere, and a fresh word arrives every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Daily Sudoku",
+  "slug": "daily-sudoku",
+  "url": "https://www.dailysudoku.com/sudoku/",
+  "category": "Logic",
+  "description": "A fresh Sudoku grid every day, from gentle warm-ups to hard brain-benders.",
+  "how": "Fill the 9x9 grid so every row, column and 3x3 box holds 1 to 9 exactly once. Pick your difficulty and solve today's puzzle against the clock.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Apexdle",
+  "slug": "apexdle",
+  "url": "https://apexdle.com/",
+  "category": "Fandom",
+  "description": "Guess today's Apex Legend from class, home world and release-season clues.",
+  "how": "Name the hidden Legend and use the colour-coded feedback on class, home world, season and age to narrow it down. A new Legend is set every day at midnight UTC.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Letreco",
+  "slug": "letreco",
+  "url": "https://www.gabtoschi.com/letreco/",
+  "category": "Word",
+  "description": "A daily Portuguese word-guessing game with a clean, friendly board.",
+  "how": "Work out the secret Portuguese word letter by letter, using the coloured tiles after each guess. One new word every day for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Animaldle",
+  "slug": "animaldle",
+  "url": "https://animaldle.com/",
+  "category": "Trivia and guessing",
+  "description": "Wordle for animals: name the mystery creature in eight tries.",
+  "how": "Guess an animal and read the clues on its class, diet, habitat and weight to close in on today's species. A new animal every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Chess.com Daily Puzzle",
+  "slug": "chess-com-daily-puzzle",
+  "url": "https://www.chess.com/daily",
+  "category": "Logic",
+  "description": "Chess.com's daily tactic: find the winning move sequence on today's board.",
+  "how": "Study the position and play the best moves for your side; wrong tries are rejected so you can keep hunting for the tactic. Puzzles get harder through the week.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Puzzle Nonograms",
+  "slug": "puzzle-nonograms",
+  "url": "https://www.puzzle-nonograms.com/",
+  "category": "Logic",
+  "description": "Paint-by-numbers logic grids, with a special daily Nonogram and a daily picture puzzle.",
+  "how": "Use the number clues on each row and column to decide which cells to fill and which to leave blank, revealing the hidden picture. Start with today's daily grid.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Puzzle Kakuro",
+  "slug": "puzzle-kakuro",
+  "url": "https://www.puzzle-kakuro.com/",
+  "category": "Logic",
+  "description": "Cross-sums logic: fill the grid so each run adds up to its clue.",
+  "how": "Place digits 1 to 9 so every horizontal and vertical run sums to the clue beside it, with no digit repeated inside a run. A daily Kakuro is waiting each morning.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "MTGdle",
+  "slug": "mtgdle",
+  "url": "https://mtgdle.com/",
+  "category": "Fandom",
+  "description": "Daily Magic: The Gathering challenges — Planeswalker, legendary creature and artwork.",
+  "how": "Guess today's Planeswalker, legendary creature and card art from the clues, with feedback after every try. New Magic challenges every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Digimondle",
+  "slug": "digimondle",
+  "url": "https://www.digimondle.com/",
+  "category": "Fandom",
+  "description": "Guess the Digimon of the day in classic, silhouette and card modes.",
+  "how": "Name the hidden Digimon and use attribute feedback to narrow it down, then try recognising it from its silhouette. A new Digimon every day, in French.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Wrestledle",
+  "slug": "wrestledle",
+  "url": "https://wrestledle.com/",
+  "category": "Sports",
+  "description": "A daily wrestling culture test for catch fans, in French.",
+  "how": "Answer today's wrestling challenge and guess the hidden wrestler from the clues. A fresh test lands every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Daily Crossword (UK)",
+  "slug": "daily-crossword-uk",
+  "url": "https://dailycrossword.co.uk/",
+  "category": "Word",
+  "description": "A free British-style crossword, fresh every day.",
+  "how": "Solve today's clue-and-answer grid in your browser, checking letters as you go. A new British crossword is published daily.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "crossword",
+   "grid",
+   "keyboard",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Word Search Daily",
+  "slug": "word-search-daily",
+  "url": "https://wordsearchdaily.com/",
+  "category": "Word",
+  "description": "A daily word-search grid: hunt the hidden words in the letter soup.",
+  "how": "Drag across the grid to find each listed word hiding forwards, backwards or diagonally. One fresh search every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Solitaire Daily",
+  "slug": "solitaire-daily",
+  "url": "https://solitaired.com/daily-solitaire",
+  "category": "Arcade",
+  "description": "Daily Solitaire challenges that track your time, moves and score.",
+  "how": "Play today's dealt Solitaire games and build the foundations from ace to king, aiming for a fast time and few moves. New daily deals every day.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Drawdle",
+  "slug": "drawdle",
+  "url": "https://drawdle.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily riddle game where your answer is a doodle, not a word.",
+  "how": "Read today's riddle and sketch your answer; the game judges your drawing. A new riddle to doodle every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Orderdle",
+  "slug": "orderdle",
+  "url": "https://orderdle.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily ordering game: put today's things in the right sequence.",
+  "how": "Arrange the day's items in the correct order using the feedback after each attempt. One new ordering puzzle every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Citydle",
+  "slug": "citydle",
+  "url": "https://citydle.com/",
+  "category": "Geography",
+  "description": "Guess the city of the day, with a new place on the map every morning.",
+  "how": "Name a city and use the distance and direction clues to home in on today's hidden city. A new city every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Riverdle",
+  "slug": "riverdle",
+  "url": "https://riverdle.com/",
+  "category": "Geography",
+  "description": "Name the mystery river in six tries, from 251 rivers worldwide.",
+  "how": "Guess a river and read the clues on its length, continent and outflow to find today's river, with etymology and history for each answer.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Plantdle",
+  "slug": "plantdle",
+  "url": "https://plantdle.com/",
+  "category": "Trivia and guessing",
+  "description": "The daily houseplant identification game — Wordle for plant parents.",
+  "how": "Identify today's houseplant from the photo and clues, narrowing it down guess by guess. A new plant every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "name": "Poetle",
+  "slug": "poetle",
+  "url": "https://poetle.com/",
+  "category": "Word",
+  "description": "A poem, every day: guess the poet behind today's lines.",
+  "how": "Read the day's poem and work out who wrote it, using the clues that unlock as you guess. One new poem daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-18"
  }
 ]
