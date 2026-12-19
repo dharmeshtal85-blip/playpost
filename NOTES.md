@@ -275,3 +275,9 @@ engagement time is naturally low; no fake timers/delays added. Real fixes:
 - GA events: play_click (game_slug/game_name/link_url, beacon) on every
   outbound Play, return_next_shown, next_game_click — engagement now
   measurable per game. Privacy page updated for pp_last_out.
+
+## Christmas snow effect (2026-12-19, Dharmesh)
+Halki barf (canvas, pointer-events none, reduced-motion par band) sab pages
+par, build.py ke SNOW_JS me. Date check code me hai: 26 Dec 2026 tak chalega,
+27 Dec se khud band. 27 Dec ke baad SNOW_JS block aur page() me {SNOW_JS}
+saaf kar dena.
