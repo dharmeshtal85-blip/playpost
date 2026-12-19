@@ -21408,5 +21408,379 @@
    "phone-friendly"
   ],
   "added": "2026-12-18"
+ },
+ {
+  "name": "Treasure Guessr",
+  "slug": "treasure-guessr",
+  "url": "https://play.treasureguessr.com/",
+  "category": "Geography",
+  "description": "A daily treasure hunt: work out where the close-up street map belongs, then dig.",
+  "how": "Study the zoomed-in map clue, pan the world map to the matching streets and landmarks, and dig to test your spot. One treasure a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Sudoku Shift",
+  "slug": "sudoku-shift",
+  "url": "https://coffeefirst.games/sudoku-shift/",
+  "category": "Logic",
+  "description": "Three Sudokus in a row that grow from 4x4 to 6x6 to 9x9, each morphing into the next.",
+  "how": "Solve the small grid first, then carry its numbers into the bigger boards as the puzzle shapeshifts. A fresh sequence every day.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "xdle",
+  "slug": "xdle",
+  "url": "https://zaratustra.itch.io/xdle",
+  "category": "Logic",
+  "description": "Guess the day's number between 1 and 999 in six tries, with maths clues after each guess.",
+  "how": "Type a number and read the mathematical hints about how it relates to the hidden one, narrowing the range guess by guess. One number daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "maths",
+   "guessing",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "R6dle",
+  "slug": "r6dle",
+  "url": "https://r6dle.net/",
+  "category": "Fandom",
+  "description": "Daily Rainbow Six Siege guessing games for operators, maps and more.",
+  "how": "Name the hidden Siege operator or item from the clues, with each guess showing which details match. New puzzles every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Pocket Puzzles",
+  "slug": "pocket-puzzles",
+  "url": "https://playpocketpuzzles.com/",
+  "category": "Word",
+  "description": "A pocket-sized collection of original daily word games, from Fix The Mix to Letterheads.",
+  "how": "Open the day's set and play through several small word puzzles — mixing, passcodes and letter grids — each refreshed daily.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Umadle",
+  "slug": "umadle",
+  "url": "https://umadle.net/",
+  "category": "Fandom",
+  "description": "Daily Umamusume guessing games for fans of the horse-girl racers.",
+  "how": "Identify the hidden Umamusume character from attribute clues that update with every guess. A new set every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Gram Jam",
+  "slug": "gram-jam",
+  "url": "https://gramjam.app/",
+  "category": "Word",
+  "description": "Swap letter tiles so full rows and columns spell words and clear, in under 20 swaps.",
+  "how": "Trade two letters at a time; when a whole row or column makes a word it vanishes. Clear the daily 6x6 board before your swaps run out.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Wordistance",
+  "slug": "wordistance",
+  "url": "https://wordistance.com/",
+  "category": "Word",
+  "description": "Guess the mystery word, with each try revealing how far away it sits.",
+  "how": "Every guess tells you the distance between your word and the hidden one, so you can home in step by step. One mystery word a day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Hello Wordl",
+  "slug": "hello-wordl",
+  "url": "https://hellowordl.net/?today",
+  "category": "Word",
+  "description": "Wordle-style guessing with word lengths from 4 to 11 letters, plus a daily puzzle.",
+  "how": "Pick a length and guess the hidden word with the usual green and yellow letter feedback; today's puzzle is the same for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "LetterLoop",
+  "slug": "letterloop",
+  "url": "https://theletterloop.com/",
+  "category": "Word",
+  "description": "Arrange eight letters in a circle to make two five-letter words sharing their ends.",
+  "how": "Place the day's letters around the loop so both arcs read as real words, sharing the first and last letters. One loop a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Linxicon",
+  "slug": "linxicon",
+  "url": "https://linxicon.com/",
+  "category": "Word",
+  "description": "Link two words with a chain where each step bridges the meaning a little further.",
+  "how": "Build a path of related words from the start word to the target, each new word connecting in meaning to the last. A fresh pair daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Omiword",
+  "slug": "omiword",
+  "url": "https://www.omiword.com/",
+  "category": "Word",
+  "description": "Form four common words from letter tiles locked into different regions of the board.",
+  "how": "Slide and place the day's tiles within their zones until four everyday words appear. One board every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Smush",
+  "slug": "smush",
+  "url": "https://www.hankgreen.com/smush/",
+  "category": "Word",
+  "description": "Hank Green's daily nine-letter game: every word uses the gold centre letter, and letters wear out.",
+  "how": "Build words from the nine letters, always including the gold one; each other letter survives only five uses, so plan your order. One board a day.",
+  "minutes": 7,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "SpaceWord",
+  "slug": "spaceword",
+  "url": "https://spaceword.org/",
+  "category": "Word",
+  "description": "Fit the day's 21 letter tiles into interlocking words using as little space as possible.",
+  "how": "Arrange all the tiles into a crossword-style layout; the tighter you pack it, the better your daily score.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "crossword",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Spindle",
+  "slug": "spindle",
+  "url": "https://playspindle.com/",
+  "category": "Word",
+  "description": "Flip real words inside a 5x5 letter grid until the day's target word reads across or down.",
+  "how": "Pick a run of letters that spells a word either way and it flips end to end; spin the grid into the target in as few flips as you can.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Swapple",
+  "slug": "swapple",
+  "url": "https://swapple.gg/",
+  "category": "Word",
+  "description": "Swap letters until every row and column of the grid is a valid word.",
+  "how": "Exchange letter tiles to fix rows and columns at the same time, finishing the daily grid in as few swaps as possible.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Symble",
+  "slug": "symble",
+  "url": "https://www.symble.app/",
+  "category": "Word",
+  "description": "A Wordle variant where each game adds three mystery symbols with hidden meanings.",
+  "how": "Guess the word as usual, but work out what each symbol clue is telling you along the way. A new puzzle every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Underline",
+  "slug": "underline",
+  "url": "https://www.fromthethink.com/underline",
+  "category": "Word",
+  "description": "Complete the daily phrase chain, where each answer leads into the next.",
+  "how": "Solve the linked phrases in order, using the end of one clue to start the next, as fast as you can. One chain a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Word Box",
+  "slug": "word-box",
+  "url": "https://wordbox.game/",
+  "category": "Word",
+  "description": "Swap letters in the day's box until every row and column forms a valid word.",
+  "how": "Trade any two letters; the goal is a grid where all rows and columns are real words, in as few swaps as possible. A main puzzle plus extras daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Word Chase",
+  "slug": "word-chase",
+  "url": "https://wordchase.semantle.com/",
+  "category": "Word",
+  "description": "Five guesses to find the secret word, with a fresh hint word before each guess.",
+  "how": "Use each hint's meaning to steer your next guess closer to the hidden word before your five tries run out. One chase a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-19"
  }
 ]
