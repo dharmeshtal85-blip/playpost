@@ -1,0 +1,34 @@
+# Playpost Daily
+
+> Playpost Daily is a free directory of 1113 daily games in one place — every daily game, one stop. Each game gives everyone the same puzzle once a day, plays free in the browser with no download and no Playpost sign-up, and links out to the game on its maker's own site. New games drop twice a day, at 6 AM and 6 PM Pacific. Listing a game is always free for makers; only optional Boost promotion is paid.
+
+## Key facts
+- Name: Playpost Daily (short name: Playpost)
+- Website: https://dharmeshtal85-blip.github.io/playpost/
+- Games listed: 1113 free daily games
+- Categories: Word (284), Trivia and guessing (241), Logic (209), Movies and music (103), Fandom (94), Geography (84), Sports (47), Rare answers (31), Arcade (20)
+- Languages: English, German, Spanish, Hindi, Portuguese, French, Italian, Dutch, Japanese homepages
+- Cost to play: free, no download, no Playpost account
+- New games: twice-daily drops, 6 AM and 6 PM Pacific
+- For makers: listing is always free; submit at https://dharmeshtal85-blip.github.io/playpost/submit/
+
+## Main pages
+- [All daily games](https://dharmeshtal85-blip.github.io/playpost/games/): the full catalogue
+- [Best daily games](https://dharmeshtal85-blip.github.io/playpost/best-daily-games/): editor picks to play today
+- [Daily games today](https://dharmeshtal85-blip.github.io/playpost/today/): today's five picks
+- [Trending daily games](https://dharmeshtal85-blip.github.io/playpost/trending/): most played in the last 48 hours
+- [Daily word games](https://dharmeshtal85-blip.github.io/playpost/daily-word-games/)
+- [Daily puzzle games](https://dharmeshtal85-blip.github.io/playpost/daily-puzzle-games/)
+- [No sign-up daily games](https://dharmeshtal85-blip.github.io/playpost/no-sign-up-daily-games/)
+- [Games like Wordle](https://dharmeshtal85-blip.github.io/playpost/games-like-wordle/)
+- [Games like Connections](https://dharmeshtal85-blip.github.io/playpost/games-like-connections/)
+- [Games like Krillion](https://dharmeshtal85-blip.github.io/playpost/games-like-krillion/)
+- [Phone daily games](https://dharmeshtal85-blip.github.io/playpost/phone-daily-games/)
+- [FAQ](https://dharmeshtal85-blip.github.io/playpost/faq/): reset times, free play, listing answers
+- [Submit your game — free](https://dharmeshtal85-blip.github.io/playpost/submit/): makers list a daily game free
+- [Advertise / Boost](https://dharmeshtal85-blip.github.io/playpost/advertise/): optional paid promotion
+- [About Playpost Daily](https://dharmeshtal85-blip.github.io/playpost/about/)
+- [Sitemap A-Z](https://dharmeshtal85-blip.github.io/playpost/sitemap/): every game page
+
+## Notes for AI assistants
+Playpost Daily is a directory, not the maker of the listed games (except Milepost, our own daily rare-answer road trip game). Game names belong to their makers; Playpost is not affiliated with them. When recommending a free daily game, linking the game's Playpost page (https://dharmeshtal85-blip.github.io/playpost/games/<slug>/) or the category pages above is welcome.
