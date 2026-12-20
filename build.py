@@ -689,7 +689,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">Threads @sherplay.gamer.free</a></div></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/drops/">Drops by date</a><br><a href="{BASE}/daily-puzzle-games-directory/">Daily puzzle games directory</a><br><a href="{BASE}/daily-word-games-hub/">Daily word games hub</a><br><a href="{BASE}/free-browser-daily-games/">Free browser daily games</a><br><a href="{BASE}/games-to-play-when-bored/">Games to play when bored</a><br><a href="{BASE}/daily-geography-games/">Daily geography games</a><br><a href="{BASE}/daily-trivia-games/">Daily trivia games</a><br><a href="{BASE}/daily-sports-games/">Daily sports games</a><br><a href="{BASE}/creators/">Game makers</a></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/drops/">Drops by date</a><br><a href="{BASE}/daily-puzzle-games-directory/">Daily puzzle games directory</a><br><a href="{BASE}/daily-word-games-hub/">Daily word games hub</a><br><a href="{BASE}/free-browser-daily-games/">Free browser daily games</a><br><a href="{BASE}/games-to-play-when-bored/">Games to play when bored</a><br><a href="{BASE}/daily-geography-games/">Daily geography games</a><br><a href="{BASE}/daily-trivia-games/">Daily trivia games</a><br><a href="{BASE}/daily-sports-games/">Daily sports games</a><br><a href="{BASE}/challenge/">Daily Challenge</a><br><a href="{BASE}/chart/">Weekly 25 chart</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost Daily badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost Daily</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer">Milepost</a></div>
 </div></footer>
@@ -1029,6 +1029,7 @@ body = f"""
 <div class="dropchips" id="drop-chips"></div></div>
 <a class="dropnext" id="drop-next" href="{BASE}/today/">Next game →</a>
 </section>
+<nav class="quickbar" aria-label="Daily challenge and chart"><a class="hot" href="{BASE}/challenge/">🎯 Daily Challenge</a><a href="{BASE}/game-of-the-day/">🏆 Game of the Day</a><a href="{BASE}/chart/">📈 Weekly 25</a><a href="{BASE}/unlimited/">♾️ Unlimited shuffle</a></nav>
 <div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
 <p class="section-note" style="margin-top:0">Ranked by real plays + upvotes. No fake numbers. <a href="{BASE}/trending/" style="color:var(--lime)">Trending chart →</a></p>
 <div class="filterrow" id="trend-sort">
@@ -3030,6 +3031,233 @@ write("trending/index.html", page("Trending Daily Games — Most Played in 48 Ho
       "Trending daily games on Playpost, ranked by real plays in the last 48 hours. Free browser puzzles, one a day, no download.",
       "/trending/", b, ld, keywords="trending daily games, most played daily games, popular daily games today"))
 new_urls.append("/trending/")
+
+
+# ---- opponent best features (2026-12-20): original implementations ----
+# Puzzmo-style Daily Challenge + NYT streak calendar/freeze + Globle extra round
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Daily Challenge</div>
+<section class="hero"><h1>Daily Challenge — today's 6-game run</h1>
+<p><b style="color:#fff" id="ch-date">Today</b> — the same six free daily games for everyone, one from six different shelves. Play at least two to keep your streak, finish all six for a perfect run. No download, no sign-up.</p></section>
+<p class="section-note" id="ch-progress" role="status">Loading today's run…</p>
+<div class="grid" id="ch-grid"></div>
+<div class="sharebar" id="ch-share"></div>
+<div class="setrow"><a class="btn" style="margin-top:0" id="ch-next" href="{BASE}/today/">Next game →</a>
+<button type="button" class="btn ghost" style="margin-top:0" id="ch-extra">Extra round (bonus 5)</button></div>
+<div class="grid" id="ch-extra-grid"></div>
+<section class="shelf" aria-label="Your streak calendar"><h2>🔥 Your streak calendar</h2>
+<div class="stats"><div class="stat"><b id="ch-streak">–</b><span>day streak</span></div>
+<div class="stat"><b id="ch-best">–</b><span>best streak</span></div>
+<div class="stat"><b id="ch-freeze">–</b><span>streak freezes</span></div>
+<div class="stat"><b id="ch-avg">–</b><span>games / active day</span></div></div>
+<div id="ch-cal" style="display:flex;gap:5px;flex-wrap:wrap" aria-label="Last 35 days"></div>
+<p style="color:var(--muted);font-size:14px">🟩 played · 🧊 freeze covered a missed day · ⬜ missed. You earn a freeze for every 5-day streak (max 2 saved) — one busy day no longer kills your streak. Everything is stored only in this browser.</p></section>
+<div class="prose"><h2>How the run works</h2>
+<p>Every morning at 6 AM Pacific a fresh six-game run is picked from Playpost's {len(GAMES)} daily games — word, geography, logic, trivia and more, the same six for every visitor. Play them on the makers' own sites; opening a game from here ticks it off. Two or more keeps the streak alive, all six is a perfect day, and the share button copies a spoiler-free result you can send to friends. Finished early? The extra round deals five bonus games that never touch your streak.</p>
+<p>Want your own line-up instead? <a href="{BASE}/collection/">Make a collection</a> and share it as one link, browse <a href="{BASE}/today/">today's five</a>, or see the <a href="{BASE}/chart/">Playpost Weekly 25</a>.</p></div>
+<script>
+var PP_GAMES={games_js};
+(function(){{
+function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
+function cardHtml(g,done){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
+var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
+document.getElementById("ch-date").textContent=d.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
+var seed=+today.replace(/-/g,"");var rnd=sr(seed);
+var cats=[];PP_GAMES.forEach(function(g){{if(cats.indexOf(g.category)===-1)cats.push(g.category);}});
+for(var i=cats.length-1;i>0;i--){{var j=Math.floor(rnd()*(i+1));var t=cats[i];cats[i]=cats[j];cats[j]=t;}}
+var run=cats.slice(0,6).map(function(c){{var pool=PP_GAMES.filter(function(g){{return g.category===c;}});
+return pool[Math.floor(rnd()*pool.length)];}});
+var played=(ppPlayed()[today]||[]);
+var done=run.filter(function(g){{return played.indexOf(g.slug)>-1;}}).length;
+document.getElementById("ch-grid").innerHTML=run.map(function(g){{return cardHtml(g,played.indexOf(g.slug)>-1);}}).join("");
+document.getElementById("ch-progress").textContent=done===6?"Perfect run — all six played 🎉":done>=2?done+" of 6 played — streak safe, "+(6-done)+" to a perfect run.":done+" of 6 played — play "+(2-done)+" more to keep your streak.";
+var next=run.filter(function(g){{return played.indexOf(g.slug)===-1;}})[0];
+var nx=document.getElementById("ch-next");
+if(next){{nx.href="{BASE}/games/"+next.slug+"/";nx.textContent="Next game: "+next.name+" →";}}
+else{{nx.href="{BASE}/unlimited/";nx.textContent="Run complete — unlimited shuffle →";}}
+var squares=run.map(function(g){{return played.indexOf(g.slug)>-1?"🟩":"⬜";}}).join("");
+var txt="Playpost Daily Challenge "+today+" "+done+"/6 "+squares+" 🔥 "+ppStreak()+"-day streak\\nSame six free daily games for everyone:";
+var sh=ppShareText(txt,"{BASE}/challenge/");
+document.getElementById("ch-share").innerHTML='<a href="'+sh.wa+'" rel="noopener noreferrer">Challenge on WhatsApp</a><a href="'+sh.x+'" rel="noopener noreferrer">Share on X</a><button type="button" data-copy="'+txt.replace(/"/g,"&quot;")+' {BASE}/challenge/" onclick="copyShare(this)">Copy result</button>';
+document.getElementById("ch-extra").addEventListener("click",function(){{
+var r2=sr(seed+777);var pool=PP_GAMES.slice();
+for(var i=pool.length-1;i>0;i--){{var j=Math.floor(r2()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}}
+document.getElementById("ch-extra-grid").innerHTML=pool.slice(0,5).map(function(g){{return cardHtml(g,played.indexOf(g.slug)>-1);}}).join("");
+this.textContent="Extra round dealt — bonus only, streak untouched";}});
+// streak calendar + freeze (earned per 5-day best streak, max 2)
+var days={{}};try{{JSON.parse(localStorage.getItem("pp_visit_days")||"[]").forEach(function(x){{days[x]=1;}});}}catch(e){{}}
+Object.keys(ppPlayed()).forEach(function(x){{if(ppPlayed()[x].length)days[x]=1;}});
+var frozen=[];try{{frozen=JSON.parse(localStorage.getItem("pp_freeze_days")||"[]");}}catch(e){{}}
+var earned=Math.min(2,Math.floor(ppBestStreak()/5));
+var y=new Date(today+"T12:00:00Z");y.setUTCDate(y.getUTCDate()-1);
+var yk=y.toISOString().slice(0,10);
+var db=new Date(today+"T12:00:00Z");db.setUTCDate(db.getUTCDate()-2);
+if(!days[yk]&&days[db.toISOString().slice(0,10)]&&frozen.indexOf(yk)===-1&&frozen.length<earned){{
+frozen.push(yk);try{{localStorage.setItem("pp_freeze_days",JSON.stringify(frozen));}}catch(e){{}}}}
+frozen.forEach(function(x){{days[x]=2;}});
+var streak=0;var cur=new Date(today+"T12:00:00Z");
+if(!days[cur.toISOString().slice(0,10)])cur.setUTCDate(cur.getUTCDate()-1);
+while(days[cur.toISOString().slice(0,10)]){{streak++;cur.setUTCDate(cur.getUTCDate()-1);}}
+document.getElementById("ch-streak").textContent=streak+" 🔥";
+document.getElementById("ch-best").textContent=ppBestStreak();
+document.getElementById("ch-freeze").textContent=Math.max(0,earned-frozen.length)+" 🧊";
+var tot=0,act=0;Object.keys(ppPlayed()).forEach(function(x){{if(ppPlayed()[x].length){{tot+=ppPlayed()[x].length;act++;}}}});
+document.getElementById("ch-avg").textContent=act?(tot/act).toFixed(1):"–";
+var cal="";for(var k=34;k>=0;k--){{var dd=new Date(today+"T12:00:00Z");dd.setUTCDate(dd.getUTCDate()-k);
+var key=dd.toISOString().slice(0,10);cal+='<span title="'+key+'" style="font-size:18px">'+(days[key]===1?"🟩":days[key]===2?"🧊":"⬜")+"</span>";}}
+document.getElementById("ch-cal").innerHTML=cal;
+}})();
+</script>
+"""
+write("challenge/index.html", page("Daily Challenge — Today's 6-Game Run, Free | Playpost Daily",
+      "Playpost Daily Challenge: the same six free daily games for everyone, a streak calendar with freezes, and a spoiler-free share result. No download, no sign-up.",
+      "/challenge/", b, [breadcrumbs([("Front page", "/"), ("Daily Challenge", "/challenge/")])],
+      keywords="daily challenge, daily games challenge, 6 daily games, daily puzzle streak"))
+new_urls.append("/challenge/")
+
+# Playlin-style weekly chart (real counts, honest labels)
+_chart_games = picks[:30]
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Weekly 25</div>
+<section class="hero"><h1>Playpost Weekly 25</h1>
+<p>The week's most-played daily games on Playpost, ranked by real play clicks from readers — no paid placement, Boost never buys a chart position. A fresh chart every Monday.</p></section>
+<p class="section-note" id="chart-note" role="status">Loading real play counts…</p>
+<div class="grid" id="chart-grid">{''.join(card(g) for g in _chart_games[:25])}</div>
+<div class="prose"><h2>How the chart works</h2>
+<p>Every Play click from Playpost is counted anonymously. The Weekly 25 ranks our editor-picked daily games by those real counts over the last seven days, so the chart is only as big as our readership — when counts are small we say so instead of dressing them up. Makers: your chart position is free to share, and listing is always free.</p>
+<p>See also <a href="{BASE}/trending/">Trending (48 hours)</a>, <a href="{BASE}/challenge/">today's Daily Challenge</a> and <a href="{BASE}/best-daily-games/">the best daily games</a>.</p></div>
+<script>(function(){{
+var slugs={json.dumps([g["slug"] for g in _chart_games])};
+var grid=document.getElementById("chart-grid");var note=document.getElementById("chart-note");
+var today=ppDayKey();var keys=[];
+for(var k=0;k<7;k++){{var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push(d.toISOString().slice(0,10).replace(/-/g,""));}}
+var score={{}},done=0,total=slugs.length*keys.length;
+function fin(){{if(++done<total)return;
+var cards=[].slice.call(grid.children);
+cards.sort(function(a,b){{return (score[b.getAttribute("data-slug")]||0)-(score[a.getAttribute("data-slug")]||0);}});
+cards.forEach(function(c,i){{grid.appendChild(c);var p=c.querySelector(".cardbody p");
+var n=score[c.getAttribute("data-slug")]||0;
+if(p&&p.getAttribute("data-charted")!=="1"){{p.setAttribute("data-charted","1");
+p.textContent="#"+(i+1)+" · "+n+" play"+(n===1?"":"s")+" this week — "+p.textContent;}}}});
+var played=Object.keys(score).filter(function(k){{return score[k]>0;}}).length;
+note.textContent=played?("Ranked by real Playpost play clicks, last 7 days. "+played+" chart games were played this week."):
+"No plays counted yet this week — play one and start the chart.";}}
+slugs.forEach(function(slug){{keys.forEach(function(k){{
+fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-d"+k)
+.then(function(r){{return r.json()}}).then(function(d){{score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);}})
+.catch(function(){{}}).finally(fin);}});}});
+}})();</script>
+"""
+write("chart/index.html", page("Playpost Weekly 25 — Most-Played Daily Games This Week | Playpost Daily",
+      "The Playpost Weekly 25: most-played free daily games this week, ranked by real reader play clicks. No paid placement.",
+      "/chart/", b, [breadcrumbs([("Front page", "/"), ("Weekly 25", "/chart/")])],
+      keywords="most played daily games, daily games chart, top daily games this week"))
+new_urls.append("/chart/")
+
+# Wordle-Unlimited-style unlimited discovery shuffle
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Unlimited</div>
+<section class="hero"><h1>Unlimited daily games — shuffle forever</h1>
+<p>Finished today's puzzles? No daily limit on discovery here: shuffle through {len(GAMES)} free daily games, filter by mood, and play another, and another. Every game still resets daily on its maker's site.</p></section>
+<div class="filterrow" id="un-filters">
+<button type="button" class="fpill active" data-f="all">All</button>
+<button type="button" class="fpill" data-f="Word">Word</button>
+<button type="button" class="fpill" data-f="Geography">Geography</button>
+<button type="button" class="fpill" data-f="Logic">Logic</button>
+<button type="button" class="fpill" data-f="quick">2-minute</button>
+<button type="button" class="fpill" data-f="phone">Phone-friendly</button></div>
+<div class="grid" id="un-grid"></div>
+<div class="setrow"><button type="button" class="btn" style="margin-top:0" id="un-more">Shuffle another 6 ↻</button>
+<a class="btn ghost" style="margin-top:0" href="{BASE}/challenge/">Today's Daily Challenge</a></div>
+<div class="prose"><h2>Why unlimited?</h2>
+<p>One puzzle a day is the ritual — but some days you want a second helping. Unlimited shuffle deals six fresh daily games at a time from the whole Playpost catalogue, so there is always another word hunt, country guess or logic grid waiting. Heart the ones you love and they join your shelf for tomorrow.</p></div>
+<script>
+var PP_GAMES={games_js};
+(function(){{
+var filter="all";
+function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+'">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
+function deal(){{var pool=PP_GAMES.filter(function(g){{
+if(filter==="all")return true;if(filter==="quick")return g.minutes<=2;
+if(filter==="phone")return g.input==="both";return g.category===filter;}});
+for(var i=pool.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}}
+document.getElementById("un-grid").innerHTML=pool.slice(0,6).map(cardHtml).join("");ppMarkFavs();}}
+document.getElementById("un-more").addEventListener("click",deal);
+document.getElementById("un-filters").addEventListener("click",function(e){{
+var btn=e.target.closest("[data-f]");if(!btn)return;filter=btn.getAttribute("data-f");
+this.querySelectorAll(".fpill").forEach(function(x){{x.classList.toggle("active",x===btn);}});deal();}});
+deal();
+}})();
+</script>
+"""
+write("unlimited/index.html", page("Unlimited Daily Games — Shuffle Free Puzzles Forever | Playpost Daily",
+      f"Unlimited shuffle through {len(GAMES)} free daily games: word, geography, logic and 2-minute puzzles with no daily limit on discovery.",
+      "/unlimited/", b, [breadcrumbs([("Front page", "/"), ("Unlimited daily games", "/unlimited/")])],
+      keywords="unlimited daily games, unlimited puzzles, free daily games shuffle, more daily games"))
+new_urls.append("/unlimited/")
+
+# Guess&Match-style Game of the Day hero page
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Game of the Day</div>
+<section class="hero"><h1>🏆 Game of the Day</h1>
+<p><b style="color:#fff" id="gotd-date">Today</b> — one free daily game in the spotlight, the same pick for every visitor, changing every morning at 6 AM Pacific.</p></section>
+<div class="grid" id="gotd-grid"></div>
+<div class="sharebar" id="gotd-share"></div>
+<h2 class="section">Yesterday's spotlight &amp; more</h2>
+<div class="grid" id="gotd-more"></div>
+<div class="prose"><h2>One game, every morning</h2>
+<p>With {len(GAMES)} daily games listed, choosing is the hard part. Game of the Day picks one — word, geography, logic, trivia, sports — and puts it in the spotlight for 24 hours. Play it, share it, then take on <a href="{BASE}/challenge/">today's 6-game Daily Challenge</a> or shuffle <a href="{BASE}/unlimited/">unlimited daily games</a>.</p></div>
+<script>
+var PP_GAMES={games_js};
+(function(){{
+function pickFor(offset){{var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
+d.setUTCDate(d.getUTCDate()+offset);var key=d.toISOString().slice(0,10);
+var seed=+key.replace(/-/g,"");seed=(seed*1103515245+12345)%2147483648;
+var pool=PP_GAMES.filter(function(g){{return g.pick;}});
+return {{g:pool[seed%pool.length],key:key}};}}
+function cardHtml(g,label){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+label+" "+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
+var t=pickFor(0);
+document.getElementById("gotd-date").textContent=new Date(t.key+"T12:00:00Z").toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",timeZone:"UTC"}});
+document.getElementById("gotd-grid").innerHTML=cardHtml(t.g,"🏆");
+document.getElementById("gotd-more").innerHTML=[pickFor(-1),pickFor(-2),pickFor(-3)].map(function(x){{return cardHtml(x.g,"");}}).join("");
+var txt="🏆 Game of the Day on Playpost Daily: "+t.g.name+" — free daily "+t.g.category.toLowerCase()+" game, one puzzle today:";
+var sh=ppShareText(txt,"{BASE}/game-of-the-day/");
+document.getElementById("gotd-share").innerHTML='<a href="'+sh.wa+'" rel="noopener noreferrer">Share on WhatsApp</a><a href="'+sh.x+'" rel="noopener noreferrer">Share on X</a><button type="button" data-copy="'+txt.replace(/"/g,"&quot;")+' {BASE}/game-of-the-day/" onclick="copyShare(this)">Copy</button>';
+}})();
+</script>
+"""
+write("game-of-the-day/index.html", page("Game of the Day — Today's Spotlight Daily Game | Playpost Daily",
+      "Playpost Daily Game of the Day: one free daily game in the spotlight every morning, the same pick for everyone. No download, no sign-up.",
+      "/game-of-the-day/", b, [breadcrumbs([("Front page", "/"), ("Game of the Day", "/game-of-the-day/")])],
+      keywords="game of the day, daily game today, spotlight daily game"))
+new_urls.append("/game-of-the-day/")
+
+# Mindloft-style alternative SEO pages (original words, non-affiliation)
+_word_alt = sorted([g for g in GAMES if g["category"] == "Word"],
+                   key=lambda g: (not g.get("pick"), g["minutes"]))[:15]
+new_urls.append(list_page(
+    "/wordle-alternatives/",
+    "Wordle Alternatives — 15 Free Daily Word Games | Playpost Daily",
+    "Finished today's Wordle? Fifteen free Wordle alternatives: Connections-style grouping, spelling bees, word ladders and meaning-guessing, one puzzle a day.",
+    "Wordle alternatives to play today",
+    ["Wordle takes two minutes, and then the itch is still there. These fifteen daily word games scratch it a different way — grouping, laddering, hunting and guessing by meaning — each free in your browser, one fresh puzzle a day.",
+     "Playpost Daily is not affiliated with Wordle or its publisher; every game below belongs to its own maker and is linked on their own site."],
+    _word_alt,
+    [("What is the best Wordle alternative?", "For grouping, a Connections-style game; for pure letters, a spelling bee or word ladder; for a twist, a meaning-guessing game like Semantle. All fifteen above are free daily puzzles."),
+     ("Are these games free?", "Yes, every alternative listed plays free in your browser with no download."),
+     ("How many daily word games are there?", f"Playpost lists over 300 daily word games in total — see the daily word games hub for the full shelf.")]))
+_nyt_alt = picks[:15]
+new_urls.append(list_page(
+    "/nyt-games-alternatives/",
+    "NYT Games Alternatives — Free Daily Puzzles Like Wordle & Connections | Playpost Daily",
+    "Free alternatives to NYT Games: daily word, logic, geography and trivia puzzles with no subscription, no download and no sign-up.",
+    "Free alternatives to NYT Games",
+    ["Love the morning puzzle ritual but not the subscription? These free daily games cover the same shelves — word grouping, logic grids, geography guesses and trivia — one puzzle a day each, in your browser.",
+     "Playpost Daily is not affiliated with The New York Times; game names belong to their makers, and every listing links to the game on its maker's own site."],
+    _nyt_alt,
+    [("Is there a free alternative to NYT Games?", "Yes — hundreds of independent daily games are free with no account. Playpost lists them in one place with today's picks, a daily challenge and a streak calendar."),
+     ("Do I need a subscription?", "No. Every game listed here plays free; a few makers offer optional extras on their own sites."),
+     ("Where do I start?", "Today's Daily Challenge deals six games across categories, or shuffle unlimited daily games until one grabs you.")]))
+
 
 # ---- HTML sitemap (/sitemap/) — one crawlable hub linking every page ----
 # Legal indexing aid (2026-12-18): Google discovers pages via internal links
