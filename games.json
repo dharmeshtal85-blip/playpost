@@ -22561,5 +22561,27 @@
   ],
   "maker": "Guy Malachi",
   "maker_url": "https://hencegame.com"
+ },
+ {
+  "name": "SA Chinese Chess",
+  "slug": "sa-chinese-chess",
+  "url": "https://sachess.com/daily/",
+  "category": "Logic",
+  "description": "One shared Xiangqi endgame a day — play Red and find the winning line against the Pikafish engine.",
+  "how": "Everyone gets the same red-to-win Chinese chess position each UTC day, verified as winnable in 4 to 40 Red moves. Press Start, race the clock, and build a daily streak; the wider site also has full games against AI or friends, analysis and study tools, all free with no ads.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "added": "2026-12-20",
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "maker": "Kyle",
+  "maker_url": "https://sachess.com/"
  }
 ]
