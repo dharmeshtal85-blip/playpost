@@ -14670,7 +14670,9 @@
    "guessing",
    "five-minute",
    "phone-friendly"
-  ]
+  ],
+  "maker": "Tenpai.gg Team",
+  "maker_url": "https://tenpai.gg/"
  },
  {
   "name": "Chronogram",
@@ -22158,5 +22160,384 @@
    "five-minute"
   ],
   "added": "2026-12-19"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Trivia and guessing",
+  "description": "Name the mystery animal from a tightly zoomed photo that pulls back with every miss.",
+  "free": "Free, no sign-up",
+  "how": "Guess the species in five tries; each wrong answer widens the photo and adds a clue about the animal. A new animal every day, no sign-up.",
+  "input": "both",
+  "minutes": 3,
+  "name": "ZoomZoo",
+  "phone": true,
+  "slug": "zoomzoo",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://zoomzoo.org/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Sports",
+  "description": "Stand behind the plate and call five borderline pitches, ball or strike.",
+  "free": "Free",
+  "how": "Watch each pitch come in and make the umpire's call before it passes; five pitches a day, scored on how close your eye is. Same five for everyone.",
+  "input": "both",
+  "minutes": 2,
+  "name": "Ump's Count",
+  "phone": true,
+  "slug": "umps-count",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://umpscount.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Arcade",
+  "description": "Draw today's shape in one unbroken stroke and get graded on precision.",
+  "free": "Free, no sign-up",
+  "how": "You get three scored tries at the day's shape — a loop, line, heart or star in rotation — then an ideal-fit overlay shows where your stroke wandered. No account needed.",
+  "input": "both",
+  "minutes": 2,
+  "name": "Draw It Once",
+  "phone": true,
+  "slug": "draw-it-once",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://pencilvsfeedback.com/once"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Word",
+  "description": "A detective word case: spot the clue that doesn't belong, then spell the three mystery words.",
+  "free": "Free",
+  "how": "Sort three sets of clues, work out each hidden word, and return every stray clue to its proper file before your hearts run out. New case at midnight UTC.",
+  "input": "both",
+  "minutes": 4,
+  "name": "The Daily Alibi",
+  "phone": true,
+  "slug": "the-daily-alibi",
+  "tags": [
+   "word-hunt",
+   "mystery",
+   "guessing",
+   "five-minute"
+  ],
+  "url": "https://wordleclue.online/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Trivia and guessing",
+  "description": "Track down a mystery prehistoric mammal through its family tree.",
+  "free": "Free",
+  "how": "Name genera to follow the branches they share with the hidden animal, spending optional clues for extra help, and solve it within 15 guesses. One mammal a day.",
+  "input": "both",
+  "minutes": 4,
+  "name": "Ceno",
+  "phone": true,
+  "slug": "ceno",
+  "tags": [
+   "guessing",
+   "trivia",
+   "history",
+   "five-minute"
+  ],
+  "url": "https://playceno.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Trivia and guessing",
+  "description": "Identify the day's hidden dinosaur by climbing its family tree.",
+  "free": "Free",
+  "how": "Each genus you enter shows how closely it branches with the mystery dinosaur; narrow it down within 15 guesses. A fresh dinosaur daily.",
+  "input": "both",
+  "minutes": 4,
+  "name": "Meso",
+  "phone": true,
+  "slug": "meso",
+  "tags": [
+   "guessing",
+   "trivia",
+   "history",
+   "five-minute"
+  ],
+  "url": "https://playmeso.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Movies and music",
+  "description": "A daily rhythm game played on a spinning record with three coloured keys.",
+  "free": "Free",
+  "how": "Hit the keys as notes cross the beam — Space for the white beam — on the same song for everyone each day, with a ranked run per difficulty.",
+  "input": "both",
+  "minutes": 3,
+  "name": "By Ear",
+  "phone": true,
+  "slug": "by-ear",
+  "tags": [
+   "music",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://byear.app/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Word",
+  "description": "Fill a vertical chain where every word links to the one above it.",
+  "free": "Free, no sign-up",
+  "how": "The top word is given and each blank shows only its first letter; find the compound or associated word that connects down the chain. New chain daily, no account.",
+  "input": "both",
+  "minutes": 3,
+  "name": "ChainIt",
+  "phone": true,
+  "slug": "chainit",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://www.puzzlitapp.com/game/ChainIt"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Logic",
+  "description": "Swap numbers and signs so two calculations feed into a third.",
+  "free": "Free",
+  "how": "Rearrange the tiles until both upper sums are true and their results combine into the final answer. A new pyramid of arithmetic every day.",
+  "input": "both",
+  "minutes": 4,
+  "name": "Pyrithmetic",
+  "phone": true,
+  "slug": "pyrithmetic",
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "url": "https://www.pyralinks.com/puzzle/pyrithmetic/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Movies and music",
+  "description": "A daily mystery built around one hidden Tamil film.",
+  "free": "Free",
+  "how": "Use the clues revealed after each guess to name today's Tamil movie within five chances.",
+  "input": "both",
+  "minutes": 3,
+  "name": "Kodle",
+  "phone": true,
+  "slug": "kodle",
+  "tags": [
+   "movies",
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ],
+  "url": "https://www.kodle.in/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Movies and music",
+  "description": "One film a day hides behind pieces of its poster, a trivia clue and a short synopsis.",
+  "free": "Free",
+  "how": "Reveal the poster pieces and clues one by one and guess the movie before they give it away.",
+  "input": "both",
+  "minutes": 3,
+  "name": "Movidle",
+  "phone": true,
+  "slug": "movidle",
+  "tags": [
+   "movies",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "url": "https://movidle.fun/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Fandom",
+  "description": "A daily character-name puzzle spanning films, TV, anime and video games.",
+  "free": "Free",
+  "how": "Type a fictional character's name and use the letter colours to work toward the hidden character.",
+  "input": "both",
+  "minutes": 4,
+  "name": "CharDle",
+  "phone": true,
+  "slug": "chardle",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "wordle-like",
+   "phone-friendly"
+  ],
+  "url": "https://chardle.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Trivia and guessing",
+  "description": "Six historical events arrive shuffled every day for you to put back on the timeline.",
+  "free": "Free",
+  "how": "Drag the six events into chronological order and get the full sequence right within three checks.",
+  "input": "both",
+  "minutes": 3,
+  "name": "Hisorty",
+  "phone": true,
+  "slug": "hisorty",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "url": "https://hisorty.app/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Trivia and guessing",
+  "description": "A daily survey board where the hidden answers come from what real players said yesterday.",
+  "free": "Free",
+  "how": "Guess the most popular responses to today's question, but three answers that miss the board end the game.",
+  "input": "both",
+  "minutes": 3,
+  "name": "Feudle",
+  "phone": true,
+  "slug": "feudle",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://feudlegame.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Rare answers",
+  "description": "A daily 3x3 trivia grid where obscure answers beat famous ones.",
+  "free": "Free",
+  "how": "Fill each cell with anything that fits both its row and column categories, aiming for the lowest total score.",
+  "input": "both",
+  "minutes": 5,
+  "name": "Anything Grid",
+  "phone": true,
+  "slug": "anything-grid",
+  "tags": [
+   "rare-answer",
+   "grid",
+   "trivia",
+   "guessing"
+  ],
+  "url": "https://anythinggrid.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Movies and music",
+  "description": "Connect two actors who never appeared in a movie together.",
+  "free": "Free",
+  "how": "Link the pair through co-stars and shared films to build a chain between them. A new pair every day.",
+  "input": "both",
+  "minutes": 4,
+  "name": "Cast Chain",
+  "phone": true,
+  "slug": "cast-chain",
+  "tags": [
+   "movies",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "url": "https://castchain.app/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Movies and music",
+  "description": "Hear the original record behind a famous sample and name the hit built on it.",
+  "free": "Free",
+  "how": "Listen to the sampled snippet and guess the song within five attempts, using clues unlocked by misses. One sample a day.",
+  "input": "both",
+  "minutes": 3,
+  "name": "Sampledle",
+  "phone": true,
+  "slug": "sampledle",
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "url": "https://www.sampledle.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Word",
+  "description": "A sliding-tile word game where every move shifts all the letters at once.",
+  "free": "Free, no sign-up",
+  "how": "Slide letters around the walls to line up all six target words from today's seven letters before the clock runs out. One puzzle a day, no sign-up.",
+  "input": "both",
+  "minutes": 5,
+  "name": "Alline",
+  "phone": true,
+  "slug": "alline",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "url": "https://allinegame.com/"
+ },
+ {
+  "added": "2026-12-20",
+  "category": "Word",
+  "description": "A five-letter guessing game that swaps colour-only clues for clear check, arrow and dash symbols.",
+  "free": "Free, no sign-up",
+  "how": "Guess the shared daily word in six tries: checks for exact spots, arrows for misplaced letters, dashes for misses. Resets at midnight UTC.",
+  "input": "both",
+  "minutes": 2,
+  "name": "Puzzico",
+  "phone": true,
+  "slug": "puzzico",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "url": "https://puzzico.com/"
+ },
+ {
+  "name": "Crossnum",
+  "slug": "crossnum",
+  "url": "https://crossnum.com/crossnum",
+  "category": "Logic",
+  "description": "A crossword built from equations instead of words, with exactly one solution.",
+  "how": "Fill the empty cells so every row and column equation works out, easiest on Monday and hardest on Sunday. One grid a day, solved by deduction.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "maths",
+   "crossword"
+  ],
+  "added": "2026-12-20"
  }
 ]
