@@ -689,7 +689,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">Threads @sherplay.gamer.free</a></div></div>
-<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/creators/">Game makers</a></div>
+<div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All daily games</a><br><a href="{BASE}/trending/">Trending daily games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/drops/">Drops by date</a><br><a href="{BASE}/daily-puzzle-games-directory/">Daily puzzle games directory</a><br><a href="{BASE}/daily-word-games-hub/">Daily word games hub</a><br><a href="{BASE}/free-browser-daily-games/">Free browser daily games</a><br><a href="{BASE}/games-to-play-when-bored/">Games to play when bored</a><br><a href="{BASE}/daily-geography-games/">Daily geography games</a><br><a href="{BASE}/daily-trivia-games/">Daily trivia games</a><br><a href="{BASE}/daily-sports-games/">Daily sports games</a><br><a href="{BASE}/creators/">Game makers</a></div>
 <div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost Daily badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost Daily</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the team behind <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer">Milepost</a></div>
 </div></footer>
@@ -1351,8 +1351,12 @@ document.getElementById("shelf-share").innerHTML='<a href="'+sh2.wa+'" rel="noop
 '<button type="button" data-copy="'+streakText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy streak</button>';
 var dropText="Today's 5 free daily games on Playpost:\\n"+drop.map(function(g){return "▶ "+g.name;}).join("\\n")+"\\nNew drops twice a day, 6 AM & 6 PM Pacific:";
 var sh3=ppShareText(dropText,"__BASE__/today/");
+// Share squares (2026-12-20): spoiler-free result — squares, streak, link.
+var squares=drop.map(function(g){return played.indexOf(g.slug)>-1?"🟩":"⬜";}).join("");
+var resultText="Playpost Daily "+done+"/"+drop.length+" "+squares+" 🔥 "+ppStreak()+"-day streak\\n"+grid+"\\nPlay today's free daily games:";
 document.getElementById("drop-share").innerHTML='<a href="'+sh3.wa+'" rel="noopener noreferrer">Share today\\'s 5 on WhatsApp</a>'+
 '<a href="'+sh3.x+'" rel="noopener noreferrer">Share on X</a>'+
+'<button type="button" data-copy="'+resultText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy result</button>'+
 '<button type="button" data-copy="'+dropText.replace(/"/g,"&quot;")+' __BASE__/today/" onclick="copyShare(this)">Copy today\\'s 5</button>'+
 '<button type="button" onclick="ppDropCard()">🖼️ Share card image</button>';
 }
@@ -2191,6 +2195,123 @@ new_urls.append(list_page(
      ("Are daily puzzle games free?", "Yes — every game here is free to start in your browser with no download. Queens, Tango, Zip, Pinpoint, Mini Sudoku and Patches are played with a LinkedIn account."),
      ("How long does a daily puzzle take?", "Most picks here take two to five minutes. Pinpoint is one of the fastest; Daily Akari and NonoDaily are the ones to savour.")]))
 
+# Search-term landing pages (2026-12-20, Dharmesh approved opponent tactics):
+# exact phrases people search, original wording, dated FAQ, internal links.
+def _cat(cat, n=16):
+    return sorted([g for g in GAMES if g["category"] == cat],
+                  key=lambda g: (not g.get("pick"), g["minutes"], g["name"]))[:n]
+def _dated_faq(qs):
+    from datetime import date as _d
+    stamp = _d.today().strftime("%B %-d, %Y")
+    return [(q, (f"As of {stamp}, " + a[0].lower() + a[1:]) if i == 0 else a)
+            for i, (q, a) in enumerate(qs)]
+
+new_urls.append(list_page(
+    "/daily-puzzle-games-directory/",
+    "Daily Puzzle Games Directory — 1,153 Free Games | Playpost Daily",
+    "A daily puzzle games directory with 1,153 free daily games: word, geography, trivia, logic and sports puzzles, one fresh puzzle a day, no download.",
+    "Daily puzzle games directory",
+    ["Playpost Daily is a directory of 1,153 free daily puzzle games — word games, geography guessing, trivia, logic grids, sports and rare-answer puzzles — each with one fresh puzzle a day, free in your browser with no download.",
+     "Use this page as the front door: start with the picks below, then browse by category, tag or today's five. New games are added in drops twice a day, at 6 AM and 6 PM Pacific, and every listing links straight to the maker's own site."],
+    _slugs("milepost", "wordle", "connections", "queens", "globle", "nerdle",
+           "strands", "krillion", "tango", "zip", "pinpoint", "framed",
+           "spelling-bee", "worldle", "immaculate-grid", "clues-by-sam"),
+    _dated_faq([("What is a daily puzzle games directory?",
+      "Playpost Daily lists 1,153 free daily games in one place, grouped by category and tag, so you can find a fresh word, geography, trivia or logic puzzle in seconds instead of hunting across dozens of sites."),
+     ("Are the games in this directory free?",
+      "Yes — every game is free to start in your browser with no download. A few offer optional extras on their own sites, and each listing says what is free."),
+     ("How often are new games added?",
+      "New listings drop twice a day, at 6 AM and 6 PM Pacific. The Drop Diary and the drops archive log every addition by date."),
+     ("Do I need an account?",
+      "No. Playpost has no accounts; favourites and streaks stay in your own browser. Many listed games also start with no sign-up.")])))
+new_urls.append(list_page(
+    "/daily-word-games-hub/",
+    "Daily Word Games Hub — 312 Free Word Puzzles | Playpost Daily",
+    "A daily word games hub: 312 free daily word games from Wordle and Connections to Spelling Bee, Strands and Squaredle. One fresh puzzle a day.",
+    "Daily word games hub",
+    ["This hub gathers Playpost Daily's 312 daily word games in one place — five-letter guessing, grouping, letter hunts, crosswords, cryptic clues and word ladders — so your morning word ritual never runs dry.",
+     "Start with the proven favourites below, then wander the full Word category. Every game is free in your browser and resets with a fresh puzzle each day."],
+    _cat("Word"),
+    _dated_faq([("How many daily word games are here?",
+      "Playpost Daily lists 312 word games. This hub shows the quickest proven picks first; the Word category page has the complete list."),
+     ("What word game should I play after Wordle?",
+      "Connections and Strands for hidden links, Spelling Bee or Squaredle for a longer letter hunt, and Minute Cryptic when one clever clue is enough."),
+     ("Are these word games free?",
+      "Yes, free to start in your browser with no download. A few, like Crossclimb and Wend, are played with a LinkedIn account.")])))
+new_urls.append(list_page(
+    "/free-browser-daily-games/",
+    "Free Browser Daily Games — No Download | Playpost Daily",
+    "Free browser daily games with no download and no install: 1,153 word, geography, trivia and logic puzzles that play right in your browser.",
+    "Free browser daily games",
+    ["Every game on Playpost Daily plays free in your browser — no download, no install, no app store. Open a game, play today's puzzle, close the tab. That is the whole deal, on phone, Chromebook or desktop.",
+     "Below are fast, friendly starting points across word, geography, trivia and logic. Most take two to five minutes and work happily on a phone."],
+    sorted([g for g in GAMES if g.get("input") == "both"],
+           key=lambda g: (not g.get("pick"), g["minutes"], g["name"]))[:16],
+    _dated_faq([("Do browser daily games need a download?",
+      "No. All 1,153 games listed here run in the browser. Nothing to install on phone, Chromebook or computer."),
+     ("Are browser daily games really free?",
+      "The daily puzzle is free in every game listed. Some makers offer optional paid extras on their own sites; each listing says what is free."),
+     ("Which browser game is quickest?",
+      "Two-minute picks like Pinpoint and Framed One Frame are the fastest starts; Queens, Globle and Wordle are the classic three-minute trio.")])))
+new_urls.append(list_page(
+    "/games-to-play-when-bored/",
+    "Games to Play When Bored — Free Daily Puzzles | Playpost Daily",
+    "Bored? Play a free daily game in two minutes: word, geography, trivia and logic puzzles that reset every day. No download, no sign-up needed to start.",
+    "Games to play when bored",
+    ["Boredom needs a small win, fast. These daily games take two to five minutes, need no download, and give you one fresh puzzle that everyone else is playing today — perfect for a queue, a commute or a coffee break.",
+     "Pick by mood: a word game to wake your brain up, a geography guess to test your map memory, or a rare-answer game where the obvious answer is the worst one. Finished one? There are 1,153 more."],
+    _slugs("milepost", "queens", "globle", "wordle", "connections",
+           "pinpoint", "framed", "krillion", "tango", "zip", "nerdle",
+           "strands", "clues-by-sam", "worldle", "immaculate-grid", "boreen"),
+    _dated_faq([("What is the best game to play when bored?",
+      "Queens for a quick logic win, Globle for geography, Milepost if you want the rare-answer twist, and Connections when you want to argue with friends about categories."),
+     ("How long do these games take?",
+      "Most take two to five minutes. The two-minute collection is the fastest shelf on the site."),
+     ("Are they free and download-free?",
+      "Yes — free in your browser, nothing to install, and many start with no sign-up.")])))
+new_urls.append(list_page(
+    "/daily-geography-games/",
+    "Daily Geography Games — 85 Free Map Puzzles | Playpost Daily",
+    "85 free daily geography games: guess the country, flag, capital, border or skyline. Globle, Worldle, Flagle, Travle and more, one puzzle a day.",
+    "Daily geography games",
+    ["Daily geography games turn the world map into a morning ritual: guess today's country from distance clues, an outline, a flag, a capital, a border or a satellite photo. Playpost Daily lists 85 of them, all free in your browser.",
+     "Start with Globle and Worldle, then change the clue type — Travle for routes, Flagle for flags, Daily Skyline for cities. Most take three to five minutes and love a phone."],
+    _cat("Geography"),
+    _dated_faq([("What are the best daily geography games?",
+      "Globle and Worldle are the classics. Flagle, Travle and Globle Capitals change the clue; Daily Skyline tests city skylines."),
+     ("How many geography daily games are listed?",
+      "85 geography games, from country guessing to subway maps. The Geography category page has them all."),
+     ("Are geography daily games free?",
+      "Yes, the daily puzzle is free in every game here, with no download.")])))
+new_urls.append(list_page(
+    "/daily-trivia-games/",
+    "Daily Trivia Games — 243 Free Quizzes a Day | Playpost Daily",
+    "243 free daily trivia games: movies, music, sports, history and general knowledge quizzes with one fresh set of questions every day.",
+    "Daily trivia games",
+    ["Daily trivia games give everyone the same questions once a day — movies, music, sports, history, science and gloriously specific fandom knowledge. Playpost Daily lists 243 trivia and guessing games, free in your browser.",
+     "Below are quick starting points. Most take two to five minutes, scores compare fairly because the questions are shared, and tomorrow brings a brand-new set."],
+    _cat("Trivia and guessing"),
+    _dated_faq([("What daily trivia game should I start with?",
+      "Pinpoint for category clues, Framed for movies, and the rare-answer games like Milepost and Krillion when you want trivia with a twist."),
+     ("How many trivia daily games are listed?",
+      "243 trivia and guessing games, plus dedicated Movies and music, Sports and Fandom sections."),
+     ("Are daily trivia games free?",
+      "Yes — free to play in your browser, one fresh set of questions a day.")])))
+new_urls.append(list_page(
+    "/daily-sports-games/",
+    "Daily Sports Games — 49 Free Sports Puzzles | Playpost Daily",
+    "49 free daily sports games: Immaculate Grid, player guessing, football, basketball and baseball puzzles with a fresh board every day.",
+    "Daily sports games",
+    ["Daily sports games are the locker-room ritual: one fresh grid, player or scoreline to guess each day, then compare with everyone who played the same board. Playpost Daily lists 49 sports games, free in your browser.",
+     "Immaculate Grid leads the shelf, with football, basketball, baseball and multi-sport guessing behind it. Most boards take three to five minutes — longer if you argue with yourself."],
+    _cat("Sports"),
+    _dated_faq([("What is the best daily sports game?",
+      "Immaculate Grid is the classic daily sports board. Football and basketball guessing games suit fans who follow one league closely."),
+     ("How many sports daily games are listed?",
+      "49 sports games across football, basketball, baseball and more. The Sports category page has the full list."),
+     ("Are daily sports games free?",
+      "Yes, free in your browser with a fresh board every day and no download.")])))
+
 # advertise
 reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "?title=Reserve+a+Boost%3A+GAME+NAME"
@@ -2382,6 +2503,70 @@ write("diary/index.html", page("Drop Diary — New Daily Games by Date | Playpos
       "The Playpost Drop Diary: every daily drop of new free daily games, logged by date, newest first. New games land twice a day, 6 AM & 6 PM Pacific.",
       "/diary/", b, ld))
 new_urls.append("/diary/")
+
+# ---- Drop archive (/drops/, /drops/<date>/) — dated SEO pages (2026-12-20) ----
+# One page per 'added' date in games.json; future drops auto-create pages.
+_by_added = {}
+for _g in GAMES:
+    if _g.get("added"):
+        _by_added.setdefault(_g["added"], []).append(_g)
+_drop_dates = sorted(_by_added, reverse=True)
+_drop_links = "".join(
+    f'<a href="{BASE}/drops/{d}/">{esc(diary_date_label(d))} <small>{len(_by_added[d])} games</small></a>'
+    for d in _drop_dates)
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Drops</div>
+<section class="hero"><h1>Daily game drops, by date</h1>
+<p>Every Playpost Daily drop has its own page: the new free daily games added that day, newest first. Drops land twice a day, 6 AM &amp; 6 PM Pacific. The <a href="{BASE}/diary/" style="color:var(--lime)">Drop Diary</a> tells the story; this archive is the shelf.</p></section>
+<div class="tagcloud">{_drop_links}</div>
+<div class="prose">
+<h2>How drops work</h2>
+<p>Twice a day, approved new daily games join the catalogue — word, geography, trivia, logic, sports and rare-answer puzzles, each free in your browser with one fresh puzzle a day. Every date above opens the exact set added that day, so you can catch up on a missed morning or share a favourite drop as one link.</p>
+<p>New here? Start with <a href="{BASE}/today/">today's daily games</a> or <a href="{BASE}/best-daily-games/">the best daily games</a>. Made a daily game? <a href="{BASE}/submit/">Submit it free</a> and it lands in the next drop.</p>
+</div>
+"""
+ld = [{"@context": "https://schema.org", "@type": "ItemList",
+       "name": "Playpost Daily drops by date", "numberOfItems": len(_drop_dates),
+       "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                            "name": f"New daily games — {diary_date_label(d)}",
+                            "url": f"{BASE}/drops/{d}/"}
+                           for i, d in enumerate(_drop_dates)]},
+      breadcrumbs([("Front page", "/"), ("Drops", "/drops/")])]
+write("drops/index.html", page("Daily Game Drops by Date | Playpost Daily",
+      "Every Playpost Daily drop by date: the new free daily games added each day, newest first. Drops land twice a day, 6 AM & 6 PM Pacific.",
+      "/drops/", b, ld))
+new_urls.append("/drops/")
+for _i, _d in enumerate(_drop_dates):
+    _games = _by_added[_d]
+    _label = diary_date_label(_d)
+    _names = ", ".join(g["name"] for g in _games[:8])
+    _prev = (f'<a href="{BASE}/drops/{_drop_dates[_i+1]}/">← {esc(diary_date_label(_drop_dates[_i+1]))}</a>'
+             if _i + 1 < len(_drop_dates) else "")
+    _next = (f'<a href="{BASE}/drops/{_drop_dates[_i-1]}/">{esc(diary_date_label(_drop_dates[_i-1]))} →</a>'
+             if _i > 0 else "")
+    b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/drops/">Drops</a> / {esc(_label)}</div>
+<section class="hero"><h1>New daily games — {esc(_label)}</h1>
+<p>{len(_games)} free daily game{'s' if len(_games) != 1 else ''} joined Playpost Daily on {esc(_label)}: {esc(_names)}{'…' if len(_games) > 8 else ''}. Each plays free in your browser with one fresh puzzle a day, no download.</p></section>
+<div class="grid">{''.join(card(g) for g in _games)}</div>
+<div class="catlinks">{_prev}<a href="{BASE}/drops/">All drops</a><a href="{BASE}/today/">Today's daily games</a>{_next}</div>
+<div class="prose">
+<h2>About this drop</h2>
+<p>Playpost Daily adds new games in drops twice a day, at 6 AM and 6 PM Pacific, and logs each day here and in the <a href="{BASE}/diary/">Drop Diary</a>. Every listing links straight to the maker's own site and uses the game's own original image. Missed a day? Browse <a href="{BASE}/drops/">all drops by date</a>, or start from <a href="{BASE}/best-daily-games/">the best daily games</a>.</p>
+</div>
+"""
+    ld = [{"@context": "https://schema.org", "@type": "ItemList",
+           "name": f"New daily games — {_label}", "numberOfItems": len(_games),
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
+                                "url": f"{BASE}/games/{g['slug']}/"}
+                               for i, g in enumerate(_games)]},
+          breadcrumbs([("Front page", "/"), ("Drops", "/drops/"), (_label, f"/drops/{_d}/")])]
+    write(f"drops/{_d}/index.html",
+          page(f"New Daily Games — {_label} | Playpost Daily",
+               f"{len(_games)} new free daily games added on {_label}: {_names}. One fresh puzzle a day, free in your browser.",
+               f"/drops/{_d}/", b, ld,
+               og_image=thumb_url(_games[0]) if _games else None))
+    new_urls.append(f"/drops/{_d}/")
 
 # RSS feed (The Friday Post)
 from email.utils import format_datetime
@@ -2859,7 +3044,14 @@ _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games to
     ("/games-like-worldle/", "Games like Worldle"), ("/games-like-krillion/", "Games like Krillion"),
     ("/linkedin-games-alternatives/", "LinkedIn Games alternatives"),
     ("/phone-daily-games/", "Phone daily games"), ("/chromebook-daily-games/", "Chromebook daily games"),
-    ("/ai-made-daily-games/", "AI-made daily games"), ("/diary/", "Drop Diary"),
+    ("/ai-made-daily-games/", "AI-made daily games"), ("/diary/", "Drop Diary"), ("/drops/", "Drops by date"),
+    ("/daily-puzzle-games-directory/", "Daily puzzle games directory"),
+    ("/daily-word-games-hub/", "Daily word games hub"),
+    ("/free-browser-daily-games/", "Free browser daily games"),
+    ("/games-to-play-when-bored/", "Games to play when bored"),
+    ("/daily-geography-games/", "Daily geography games"),
+    ("/daily-trivia-games/", "Daily trivia games"),
+    ("/daily-sports-games/", "Daily sports games"),
     ("/tags/", "Browse by tag"), ("/creators/", "Game makers"), ("/faq/", "Daily games FAQ")]),
   ("Categories", [(f"/categories/{slugify(c)}/", c + " daily games") for c in CATS]),
   ("Tags", [(f"/tags/{t}/", tag_label(t) + " daily games") for t in sorted(TAGS)]),
