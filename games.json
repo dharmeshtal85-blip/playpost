@@ -21782,5 +21782,381 @@
    "keyboard"
   ],
   "added": "2026-12-19"
+ },
+ {
+  "name": "Easle",
+  "slug": "easle",
+  "url": "https://easle.net/",
+  "category": "Trivia and guessing",
+  "description": "A painting appears one colour at a time; name the artist behind it.",
+  "how": "Reveal colours one by one to see more of the artwork, then guess the artist within three attempts. One painting a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Sportsdle",
+  "slug": "sportsdle",
+  "url": "https://www.sportsdle.com/",
+  "category": "Sports",
+  "description": "Daily mystery-athlete games across hockey, football, basketball, soccer, F1 and more.",
+  "how": "Pick a sport, guess athletes, and use team, position and number clues to find the hidden player. New puzzles daily at midnight ET.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Sudoku Sutra",
+  "slug": "sudoku-sutra",
+  "url": "https://classic-games.snkrscart.com/sudoku/",
+  "category": "Logic",
+  "description": "A calm daily Sudoku, graded from easy early in the week to expert on Sunday.",
+  "how": "Fill the 9x9 grid so every row, column and box holds 1 to 9 once. One shared puzzle a day, with a streak kept on your device.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Puzzle Almanac",
+  "slug": "puzzle-almanac",
+  "url": "https://puzzlealmanac.com/",
+  "category": "Logic",
+  "description": "Draw one line through every cell of the daily number-path grid.",
+  "how": "Drag from 1 through each numbered checkpoint in order, filling every square exactly once without crossing walls. One grid a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "LetterGrid",
+  "slug": "lettergrid",
+  "url": "https://papogames.com/en/games/word-guess",
+  "category": "Word",
+  "description": "The classic five-letter daily word hunt, in six languages.",
+  "how": "Guess the hidden five-letter word in six tries; green, yellow and grey tiles show how close each letter is. One daily word, plus practice.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Word Wheel",
+  "slug": "word-wheel",
+  "url": "https://cardandpuzzle.com/word-wheel/",
+  "category": "Word",
+  "description": "Swipe letters on a wheel to fill a small daily crossword.",
+  "how": "Trace words from the wheel letters to complete every crossword slot. One shared Daily Word Wheel a day, harder at weekends.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly",
+   "crossword"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Guess Football Dle",
+  "slug": "guess-football-dle",
+  "url": "https://guessfootballdle.com/",
+  "category": "Sports",
+  "description": "Name the day's mystery footballer from league, club and age clues.",
+  "how": "Guess active players from Europe's big leagues; coloured tiles compare country, league, team, position and age. One player a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Guess the Clash Royale Card",
+  "slug": "clash-royale-dle",
+  "url": "https://www.brickbreaker.net/game/clash-royale-dle/",
+  "category": "Fandom",
+  "description": "Identify today's hidden Clash Royale card from its stats and art.",
+  "how": "Guess cards and compare elixir, rarity, type, arena, speed, range and target, or try the pixel, emoji and description modes. A new card daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Dartwords",
+  "slug": "dartwords",
+  "url": "https://www.dartwords.com/",
+  "category": "Word",
+  "description": "Ten tries to land on the secret word, with a dart hinting at meaning.",
+  "how": "Each guess shows how close its meaning is to the hidden word; steer nearer until you hit it. One word a day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Cubewords",
+  "slug": "cubewords",
+  "url": "https://cubewords.xyz/",
+  "category": "Word",
+  "description": "A daily crossword wrapped around a rotating 3D cube.",
+  "how": "Drag to spin the cube, tap a square for its clue, and type answers that can bend over edges onto other faces. A fresh cube daily.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Layers",
+  "slug": "layers",
+  "url": "https://www.hiddenlayerlabs.com/",
+  "category": "Word",
+  "description": "Unlock sixteen words through mini-games, then sort them into four groups.",
+  "how": "Solve four mini-games to reveal the Final Board words, then find four connected groups before three mistakes. One board a day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Firsts",
+  "slug": "firsts",
+  "url": "https://firsts.online/",
+  "category": "Word",
+  "description": "A daily mini crossword on a grid of hexagonal letter tiles.",
+  "how": "Answer ten clues by tapping paths through the hex tiles. A new mini puzzle every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "The Daily Leak",
+  "slug": "the-daily-leak",
+  "url": "https://thedailyleak.today/",
+  "category": "Word",
+  "description": "Reveal ten blacked-out words in a daily top-secret news story.",
+  "how": "Scan letters to see where they appear in the hidden words, use the UV lamp for single letters, and guess each word without losing rank. One story a day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "mystery",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "GridzyPals Daily",
+  "slug": "gridzypals-daily",
+  "url": "https://gridzy.app/",
+  "category": "Word",
+  "description": "Swipe neighbouring letters to find words on three fresh daily grids.",
+  "how": "Make as many words as you can before time runs out; longer words score more. Everyone plays the same 4x4, 5x5 and 6x6 boards each day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Shuffix",
+  "slug": "shuffix",
+  "url": "https://shuffix.com/",
+  "category": "Word",
+  "description": "Three minutes to remake the daily five-letter word as many ways as you can.",
+  "how": "Replace one, two or three letters of the starting word, keeping the rest in place, to make new words against the clock. One word a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Stretch",
+  "slug": "stretch",
+  "url": "https://dailyplaybreak.com/stretch/",
+  "category": "Word",
+  "description": "Four growing word guesses, from four letters up to seven.",
+  "how": "Solve the four-letter word, then reuse all its letters plus one new letter for five, six and seven letters. One chain a day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Plainsight",
+  "slug": "plainsight",
+  "url": "https://hints.studio/games/plainsight",
+  "category": "Word",
+  "description": "Slide clue words until one letter from each spells the hidden answer.",
+  "how": "Read the phrase as a clue, slide each word so a letter lands in the dark column, and lock in the green letters. One clue a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "mystery",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Pyralinks",
+  "slug": "pyralinks",
+  "url": "https://www.pyralinks.com/",
+  "category": "Word",
+  "description": "Arrange words in a pyramid so every link forms a familiar phrase.",
+  "how": "Drag words to swap them until each connected pair reads as a two-word phrase, within a limited number of guesses. A new pyramid daily.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Shiftogram",
+  "slug": "shiftogram",
+  "url": "https://shiftogram.com/",
+  "category": "Word",
+  "description": "Slide letter tiles around a 4x4 mini crossword until every clue fits.",
+  "how": "Drag tiles onto the board, pushing fixed letters sideways, and work out where each unlabelled clue belongs. One grid a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "phone",
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "name": "Wordey",
+  "slug": "wordey",
+  "url": "https://wordey.io/",
+  "category": "Trivia and guessing",
+  "description": "Three daily questions: how many answers can you name in 60 seconds?",
+  "how": "Type as many correct answers as you can for each prompt before the minute runs out. Three fresh questions a day, no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-19"
  }
 ]
