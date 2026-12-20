@@ -22539,5 +22539,27 @@
    "crossword"
   ],
   "added": "2026-12-20"
+ },
+ {
+  "name": "Hence",
+  "slug": "hence",
+  "url": "https://hencegame.com",
+  "category": "Logic",
+  "description": "A daily picture-clue logic grid where every board can be cracked by deduction alone — no guessing, ever.",
+  "how": "Two boards a day, a quick 4x4 and a bigger 6x6, the same for everyone. Use the picture clues to work out which column each tile belongs in; puzzles get harder through the week. Free in your browser, no account needed.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-20",
+  "sponsored": false,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "maker": "Guy Malachi",
+  "maker_url": "https://hencegame.com"
  }
 ]
