@@ -311,6 +311,8 @@ footer a{color:var(--lime);text-decoration:none}
 padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px;min-width:64px}
 .upvote:hover{border-color:var(--lime);color:var(--lime)}
 .upvote.voted{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
+.card>.upvote{margin:0 12px 12px;padding:6px 12px;font-size:13px;min-width:58px}
+@media(max-width:640px){.card>.upvote{margin:0 8px 8px;padding:5px 9px;font-size:12px;min-width:50px}}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .sharebar a,.sharebar button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;
 padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color:#fff}
@@ -606,7 +608,7 @@ body.menu-open{overflow:hidden}
 .trend .plays b{display:block;color:#fff;font-size:14px}
 .trend .plays span{font-size:11px;color:var(--faint)}
 .trend .spon-mini{display:inline-block;background:rgba(163,230,53,.14);color:var(--lime);border:1px solid #3a5216;border-radius:999px;padding:1px 7px;font-size:10.5px;font-weight:800;margin-left:6px;vertical-align:2px}
-@media(max-width:640px){.trend .plays{display:block;min-width:52px}.trend .plays b{font-size:12.5px}.trend .upvote{display:none}.trend .t-name{font-size:14px}}
+@media(max-width:640px){.trend .plays{display:block;min-width:46px}.trend .plays b{font-size:12px}.trend .upvote{display:block;min-width:52px;padding:7px 6px;font-size:12.5px}.trend .t-name{font-size:14px}}
 /* Speed/CLS (2026-12-21): reserve space so JS updates never push the page */
 .dateline{min-height:20px}
 .dropchips{min-height:34px}
@@ -756,7 +758,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261221d">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261221e">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
@@ -814,18 +816,29 @@ var timer=setTimeout(function(){{t.classList.remove("show");setTimeout(function(
 if(undoFn){{var b=document.createElement("button");b.type="button";b.textContent="Undo";
 b.addEventListener("click",function(){{clearTimeout(timer);t.remove();undoFn();}});t.appendChild(b);}}
 document.body.appendChild(t);requestAnimationFrame(function(){{t.classList.add("show");}});}};
-window.loadUpvotes=function(slugs){{var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(e){{}}
-slugs.forEach(function(slug){{fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
-.then(function(r){{return r.json()}}).then(function(d){{var n=(d&&d.value>0)?d.value:0;
-document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}}).catch(function(){{}});
-if(voted.indexOf(slug)>-1)document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});}});}};
+var ppVoteCache={{}},ppVoteSeen={{}};
+function ppMarkVoted(){{var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(e){{}}
+voted.forEach(function(slug){{document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");b.setAttribute("aria-pressed","true");}});}});}}
+function ppFetchVotes(slug){{if(ppVoteCache[slug]!==undefined){{document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=ppVoteCache[slug];}});return;}}
+if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
+fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
+.then(function(r){{return r.json()}}).then(function(d){{var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}}).catch(function(){{delete ppVoteSeen[slug];}});}}
+window.loadUpvotes=function(slugs){{ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);}};
+/* Vote counts load only when a card nears the screen: real counts, no speed load. */
+(function(){{function scan(){{ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");
+if(!("IntersectionObserver" in window)){{btns.forEach(function(b){{b.setAttribute("data-vseen","1");ppFetchVotes(b.getAttribute("data-upvote"));}});return;}}
+var io=window.__ppVoteIO||(window.__ppVoteIO=new IntersectionObserver(function(es){{es.forEach(function(en){{if(en.isIntersecting){{io.unobserve(en.target);ppFetchVotes(en.target.getAttribute("data-upvote"));}}}});}},{{rootMargin:"300px"}}));
+btns.forEach(function(b){{b.setAttribute("data-vseen","1");io.observe(b);}});}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",scan);else scan();
+var t=null;new MutationObserver(function(){{clearTimeout(t);t=setTimeout(scan,250);}}).observe(document.documentElement,{{childList:true,subtree:true}});}})();
 document.addEventListener("click",function(e){{var up=e.target.closest("[data-upvote]");
 if(up){{var slug=up.getAttribute("data-upvote");var voted=[];try{{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}}catch(err){{}}
-if(voted.indexOf(slug)===-1){{voted.push(slug);try{{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}}catch(err){{}}
+if(voted.indexOf(slug)===-1){{up.dataset.justVoted="1";voted.push(slug);try{{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}}catch(err){{}}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){{return r.json()}})
-.then(function(d){{if(d&&d.value>0)document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=d.value;}});}}).catch(function(){{}});}}
-document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");}});
-ppPop(up);return;}}
+.then(function(d){{if(d&&d.value>0){{ppVoteCache[slug]=d.value;document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=d.value;}});}}}}).catch(function(){{}});}}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");b.setAttribute("aria-pressed","true");}});
+ppPop(up);if(window.ppToast)ppToast(up.dataset.justVoted==="1"?"Vote counted ✓":"Already voted — one vote per browser");delete up.dataset.justVoted;return;}}
 var a=e.target.closest("[data-play]");if(!a)return;
 try{{if(!a.classList.contains("pp-opening")&&!a.querySelector("img")){{var orig=a.innerHTML;
 a.classList.add("pp-opening");a.innerHTML='<span class="pp-spinner" aria-hidden="true"></span>Opening…';
@@ -1066,7 +1079,7 @@ def card(g, t=None):
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
             f'<div class="chips"><span class="chip lime">{esc(cat_label)}</span>'
             f'<span class="chip">~{g["minutes"]} {esc(min_label)}</span><span class="chip">{esc(phone)}</span></div>'
-            f'</div></a></div>')
+            f'</div></a><button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div>')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -1107,7 +1120,7 @@ def mcard(g, rank=None, big=False, sponsored=False, t=None):
             f'<a class="mname" href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>'
             f'<div class="mmeta"><span data-plays="{g["slug"]}"></span>'
             f'<span>{esc(t["input"].get(g.get("input", "both"), input_tag(g)) if t else input_tag(g))}</span>'
-            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div></div>')
+            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote for {esc(g["name"])}">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div></div>')
 def trend_row(g, rank, sponsored=False):
     maker = f' · by {esc(g["maker"])}' if g.get("maker") else ""
     platform = f' · {esc(g["platform"])}' if g.get("platform") else f' · {esc(input_tag(g))}'
@@ -1119,7 +1132,7 @@ def trend_row(g, rank, sponsored=False):
             f'<span class="t-desc">{esc(g["description"])}</span>'
             f'<span class="t-meta">{esc(g["category"])}{maker}{platform}</span></span></a>'
             f'<span class="plays"><b data-trend-plays="{g["slug"]}">0 plays yet</b><span>in 48 hours</span></span>'
-            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div>')
+            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div>')
 _trend_seed = picks[:]
 trend_fallback = "".join(trend_row(g, i + 1, sponsored=bool(g.get("ours"))) for i, g in enumerate(_trend_seed[:5]))
 
@@ -1199,7 +1212,7 @@ body = f"""
 <div class="spongrid">
 <div class="sponbig">
 <a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True, sizes="(max-width:860px) calc(100vw - 36px), 820px")}</a><span class="sponlabel big">Sponsored</span>
-<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
+<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a><button type="button" class="upvote" data-upvote="{ours["slug"]}" aria-label="Vote for {esc(ours["name"])}">▲ Vote <span data-upcount="{ours["slug"]}">·</span></button></span></span></div>
 <div class="sponside">
 <a class="sponbuy v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Your game<br>here</span></span><span class="sponbuy-body"><h3>Launch — the top slot</h3><p>We put your game at the top of the homepage — the first thing every visitor sees.</p><span class="price">Launch $39 →</span></span></a>
 <a class="sponbuy alt v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
@@ -1352,7 +1365,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g,sz){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}
+function cardHtml(g,sz){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -1593,7 +1606,7 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Upvote '+ppEsc(g.name)+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div>';}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}
 function renderTrend(animate){
 var counts=tState.cache[tState.window]||{};
 var pool=CAND.slice().sort(function(a,b){return ((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
@@ -1601,7 +1614,7 @@ var top=pool.slice(0,5),tl2=document.getElementById("trending-list");
 tl2.innerHTML=top.map(function(g,i){return trendRowHtml(g,i+1,counts[g.slug]||0);}).join("");
 var played=top.filter(function(g){return (counts[g.slug]||0)>0;}).length;
 var note=document.getElementById("trend-note");
-if(note)note.textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+". "+played+" of these games were played in this window."):
+if(note)note.textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+" — ▲ Vote shows real reader votes. "+played+" of these games were played in this window."):
 ("No plays counted yet "+TLABELS[tState.window]+" — be the first to play one and start the chart. No fake numbers.");
 if(animate){tl2.classList.remove("pp-fade");void tl2.offsetWidth;tl2.classList.add("pp-fade");}
 loadUpvotes(top.map(function(g){return g.slug;}));}
@@ -1727,7 +1740,7 @@ for gi, g in enumerate(GAMES):
 {('<p class="meta">By <a href="' + BASE + '/creators/' + slugify(g['maker']) + '/" style="color:var(--lime);font-weight:700">' + esc(g['maker']) + '</a></p>') if g.get('maker') else ''}
 <div class="chips">{tag_chips(g)}</div>
 <a class="btn big" href="{g['url']}" rel="noopener noreferrer" data-play="{g['slug']}" data-play-name="{esc(g['name'])}">▶ Play on {esc(g['url'].split('/')[2])}</a>
-<button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Upvote {esc(g['name'])}">▲ <span data-upcount="{g['slug']}">·</span></button>
+<button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Vote for {esc(g['name'])}">▲ Vote <span data-upcount="{g['slug']}">·</span></button>
 <div class="meta" id="playcount"></div>
 <div class="ratebox"><b>Rate {esc(g['name'])}</b>
 <span class="stars" role="group" aria-label="Rate {esc(g['name'])} from 1 to 5 stars">{''.join(f'<button type="button" data-star-slug="{g["slug"]}" data-star="{v}" aria-label="{v} star{"s" if v > 1 else ""}">☆</button>' for v in range(1, 6))}</span>
@@ -2821,7 +2834,7 @@ b = f"""
 <script>
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
 var q=new URLSearchParams(location.search);
 var list=(q.get("list")||"").split(",").map(function(s){{return s.trim();}}).filter(Boolean);
 var seen={{}};var games=[];
@@ -2915,7 +2928,7 @@ var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});return 
 function dropDate(){{var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}}
 function seedRand(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
 var dd=dropDate();
 document.getElementById("today-date").textContent=
 dd.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
@@ -3202,7 +3215,7 @@ _trend_json = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Trending</div>
 <section class="hero"><h1>Trending games</h1>
-<p>Playpost games ranked by real play clicks from readers. No fake numbers — daily counting started 17 December 2026 and 12-hour counting starts today, so the chart fills up as readers play.</p></section>
+<p>Playpost games ranked by real play clicks from readers, with real ▲ reader votes on every row — vote for the games you love and see which ones go viral. No fake numbers — daily counting started 17 December 2026 and 12-hour counting starts today, so the chart fills up as readers play.</p></section>
 <p class="section-note" id="trend-note" role="status">Ranked by real Playpost play clicks in the last 48 hours.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
@@ -3223,14 +3236,14 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="{BASE}/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="{BASE}/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Upvote '+ppEsc(g.name)+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
 function render(animate){{
 var counts=tState.cache[tState.window]||{{}};
 var pool=CAND.slice().sort(function(a,b){{return ((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");}});
 var list=document.getElementById("trend-list");
 list.innerHTML=pool.map(function(g,i){{return rowHtml(g,i+1,counts[g.slug]||0);}}).join("");
 var played=pool.filter(function(g){{return (counts[g.slug]||0)>0;}}).length;
-document.getElementById("trend-note").textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+". "+played+" of these games were played in this window."):
+document.getElementById("trend-note").textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+" — ▲ Vote shows real reader votes. "+played+" of these games were played in this window."):
 ("No plays counted yet "+TLABELS[tState.window]+" — be the first to play one and start the chart. No fake numbers.");
 if(animate){{list.classList.remove("pp-fade");void list.offsetWidth;list.classList.add("pp-fade");}}
 loadUpvotes(pool.map(function(g){{return g.slug;}}));}}
@@ -3287,7 +3300,7 @@ b = f"""
 <script>
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g,done){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
+function cardHtml(g,done){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
 var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
 document.getElementById("ch-date").textContent=d.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
 var seed=+today.replace(/-/g,"");var rnd=sr(seed);
@@ -3405,7 +3418,7 @@ b = f"""
 <script>
 (function(){{
 var filter="all";
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+'">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+'">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
 function deal(){{var pool=PP_GAMES.filter(function(g){{if(g.daily===false)return false;
 if(filter==="all")return true;if(filter==="quick")return g.minutes<=2;
 if(filter==="phone")return g.input==="both";return g.category===filter;}});
@@ -3634,7 +3647,7 @@ write("manifest.json", json.dumps({
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
 write("sw.js", """const CACHE="playpost-v4";
-const CORE=["/playpost/","/playpost/style.css?v=20261221d","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+const CORE=["/playpost/","/playpost/style.css?v=20261221e","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{

@@ -36,7 +36,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="https://dharmeshtal85-blip.github.io/playpost/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="https://dharmeshtal85-blip.github.io/playpost/icon-192.png">
 
-<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261221d">
+<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261221e">
 <script>(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-YPFSQHQY8Q";document.head.appendChild(s);}
 ["pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
 if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:4000});else addEventListener("load",function(){setTimeout(load,2500);});})();</script>
@@ -83,7 +83,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div class="crumbs"><a href="https://dharmeshtal85-blip.github.io/playpost/">Front page</a> / <a href="https://dharmeshtal85-blip.github.io/playpost/creators/">Game makers</a> / Dharmesh Talpada</div>
 <section class="hero"><h1>Daily games by Dharmesh Talpada</h1>
 <p>1 free daily game by Dharmesh Talpada on Playpost — Milepost. One puzzle a day, each, in your browser.</p></section>
-<div class="grid liked-grid"><div class="card" data-slug="milepost" data-name="milepost" data-category="Rare answers" data-minutes="3" data-input="both" data-added="2026-12-11" data-search="milepost rare answers seven prompts, 25 seconds each — the rarer your answer, the further you drive across america. rare-answer guessing trivia five-minute phone-friendly"><button type="button" class="favbtn" data-fav="milepost" aria-label="Save Milepost to favourites">♡</button><a class="thumbwrap" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/"><img class="thumb" src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp" srcset="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs-320/milepost.webp 320w, https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp 640w" sizes="(max-width:640px) 46vw, 320px" width="640" height="400" loading="lazy" decoding="async" alt="Milepost — rare answers daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/"><div class="cardbody"><h3>Milepost<span class="ours-label">Our game</span></h3><p>Seven prompts, 25 seconds each — the rarer your answer, the further you drive across America.</p><div class="chips"><span class="chip lime">Rare answers</span><span class="chip">~3 min</span><span class="chip">Phone + keyboard</span></div></div></a></div></div>
+<div class="grid liked-grid"><div class="card" data-slug="milepost" data-name="milepost" data-category="Rare answers" data-minutes="3" data-input="both" data-added="2026-12-11" data-search="milepost rare answers seven prompts, 25 seconds each — the rarer your answer, the further you drive across america. rare-answer guessing trivia five-minute phone-friendly"><button type="button" class="favbtn" data-fav="milepost" aria-label="Save Milepost to favourites">♡</button><a class="thumbwrap" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/"><img class="thumb" src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp" srcset="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs-320/milepost.webp 320w, https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/milepost.webp 640w" sizes="(max-width:640px) 46vw, 320px" width="640" height="400" loading="lazy" decoding="async" alt="Milepost — rare answers daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="https://dharmeshtal85-blip.github.io/playpost/games/milepost/"><div class="cardbody"><h3>Milepost<span class="ours-label">Our game</span></h3><p>Seven prompts, 25 seconds each — the rarer your answer, the further you drive across America.</p><div class="chips"><span class="chip lime">Rare answers</span><span class="chip">~3 min</span><span class="chip">Phone + keyboard</span></div></div></a><button type="button" class="upvote" data-upvote="milepost" aria-label="Vote">▲ Vote <span data-upcount="milepost">·</span></button></div></div>
 <script>(function(){var slugs=["milepost"];var grid=document.querySelector('.liked-grid');if(!grid)return;var score={},done=0,total=slugs.length*2;function fin(){if(++done<total)return;var cards=[].slice.call(grid.children);if(!cards.some(function(c){return (score[c.getAttribute('data-slug')]||0)>0;}))return;cards.sort(function(a,b){return (score[b.getAttribute('data-slug')]||0)-(score[a.getAttribute('data-slug')]||0);});cards.forEach(function(c){grid.appendChild(c);});}slugs.forEach(function(slug){['','-up'].forEach(function(suf){fetch('https://abacus.jasoncameron.dev/info/playpost-dharmesh/'+slug+suf).then(function(r){return r.json()}).then(function(d){score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);}).catch(function(){}).finally(fin);});});})();</script>
 <div class="prose">
 <h2>About these games</h2>
@@ -126,18 +126,29 @@ var timer=setTimeout(function(){t.classList.remove("show");setTimeout(function()
 if(undoFn){var b=document.createElement("button");b.type="button";b.textContent="Undo";
 b.addEventListener("click",function(){clearTimeout(timer);t.remove();undoFn();});t.appendChild(b);}
 document.body.appendChild(t);requestAnimationFrame(function(){t.classList.add("show");});};
-window.loadUpvotes=function(slugs){var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(e){}
-slugs.forEach(function(slug){fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
-.then(function(r){return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;
-document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){});
-if(voted.indexOf(slug)>-1)document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");});});};
+var ppVoteCache={},ppVoteSeen={};
+function ppMarkVoted(){var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(e){}
+voted.forEach(function(slug){document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");b.setAttribute("aria-pressed","true");});});}
+function ppFetchVotes(slug){if(ppVoteCache[slug]!==undefined){document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=ppVoteCache[slug];});return;}
+if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
+fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
+.then(function(r){return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){delete ppVoteSeen[slug];});}
+window.loadUpvotes=function(slugs){ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);};
+/* Vote counts load only when a card nears the screen: real counts, no speed load. */
+(function(){function scan(){ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");
+if(!("IntersectionObserver" in window)){btns.forEach(function(b){b.setAttribute("data-vseen","1");ppFetchVotes(b.getAttribute("data-upvote"));});return;}
+var io=window.__ppVoteIO||(window.__ppVoteIO=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){io.unobserve(en.target);ppFetchVotes(en.target.getAttribute("data-upvote"));}});},{rootMargin:"300px"}));
+btns.forEach(function(b){b.setAttribute("data-vseen","1");io.observe(b);});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",scan);else scan();
+var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(scan,250);}).observe(document.documentElement,{childList:true,subtree:true});})();
 document.addEventListener("click",function(e){var up=e.target.closest("[data-upvote]");
 if(up){var slug=up.getAttribute("data-upvote");var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(err){}
-if(voted.indexOf(slug)===-1){voted.push(slug);try{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}catch(err){}
+if(voted.indexOf(slug)===-1){up.dataset.justVoted="1";voted.push(slug);try{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}catch(err){}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){return r.json()})
-.then(function(d){if(d&&d.value>0)document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=d.value;});}).catch(function(){});}
-document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");});
-ppPop(up);return;}
+.then(function(d){if(d&&d.value>0){ppVoteCache[slug]=d.value;document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=d.value;});}}).catch(function(){});}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");b.setAttribute("aria-pressed","true");});
+ppPop(up);if(window.ppToast)ppToast(up.dataset.justVoted==="1"?"Vote counted ✓":"Already voted — one vote per browser");delete up.dataset.justVoted;return;}
 var a=e.target.closest("[data-play]");if(!a)return;
 try{if(!a.classList.contains("pp-opening")&&!a.querySelector("img")){var orig=a.innerHTML;
 a.classList.add("pp-opening");a.innerHTML='<span class="pp-spinner" aria-hidden="true"></span>Opening…';
