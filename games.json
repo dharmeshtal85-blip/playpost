@@ -22583,5 +22583,383 @@
   ],
   "maker": "Kyle",
   "maker_url": "https://sachess.com/"
+ },
+ {
+  "name": "GuessNest",
+  "slug": "guessnest",
+  "url": "https://guessnest.com/",
+  "category": "Trivia and guessing",
+  "description": "Five tiny guessing rounds in one nest: colour, year, flag, angle and a flash of dots.",
+  "how": "Each day brings the same five rounds for everyone — rebuild a colour from memory, place a moment in history, name a flag, estimate an angle and count dots after a two-second glimpse. Every round scores up to 100 for closeness, so a perfect nest is 500.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Puffer Party",
+  "slug": "puffer-party",
+  "url": "https://pufferparty.io/",
+  "category": "Arcade",
+  "description": "A match-three reef board where one brutally hard official level opens every day.",
+  "how": "Tap uncovered sea-creature tiles into a seven-slot tray; three of a kind pop away. Fill the tray and the run ends. Everyone gets the same daily board at 00:00 UTC, with one undo, one pop-out and one shuffle per try.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "arcade",
+   "grid",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Huedle Daily",
+  "slug": "huedle-daily",
+  "url": "https://huedledaily.com/",
+  "category": "Logic",
+  "description": "Seven shuffled colour bars cut from one smooth gradient — swap them back into order.",
+  "how": "One daily board, the same seven bars for everyone. Swap any two bars until the row flows from the first hue to the last with no visible jump, in as few moves as you can. No words, no guessing, just your eye for colour.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Rally Sleuth",
+  "slug": "rally-sleuth",
+  "url": "https://rallysleuth.com/",
+  "category": "Logic",
+  "description": "Work out who overtook whom, lap by lap, in a ten-car race told only through stewards' clues.",
+  "how": "Every pass swaps two neighbouring racers. From the starting grid and the stewards' notes, deduce the full sequence of overtakes to the chequered flag. A new race is published every day, free in your browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "sports",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Sudoku Zen",
+  "slug": "sudoku-zen",
+  "url": "https://ivanso-games.itch.io/sudoku-zen",
+  "category": "Logic",
+  "description": "A calm daily sudoku — the same puzzle for everyone on the same date, with a streak to keep.",
+  "how": "Tap a cell, place a number from the pad, and fill the grid so every row, column and box holds 1 to 9. Pencil marks, hints and four difficulties sit alongside the daily puzzle, all free with nothing to download.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "maths",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "For Scale",
+  "slug": "for-scale",
+  "url": "https://sakoforge.itch.io/for-scale",
+  "category": "Logic",
+  "description": "Balance scales compare five or six everyday things — line them up from lightest to heaviest.",
+  "how": "Each day a themed set of toys, tools, fruit or instruments is weighed against each other on a few scales. Use only those comparisons to put everything in weight order. One puzzle a day by UTC date, easier early in the week and harder at the weekend.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Who Has What",
+  "slug": "who-has-what",
+  "url": "https://lesshandslab.itch.io/who-has-what-daily-logic-grid",
+  "category": "Logic",
+  "description": "A small daily logic grid: read the clues and work out who has which thing.",
+  "how": "Tap a cell to tick it, tap again to cross it out. Every puzzle has exactly one answer and every clue is needed, so pure deduction gets you there. A new puzzle comes out each day, with past puzzles kept in the archive.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Daily Five",
+  "slug": "daily-five",
+  "url": "https://gal-prager.itch.io/daily-five",
+  "category": "Trivia and guessing",
+  "description": "Five 20-second brain rounds a day — memory, attention, logic, speed and number patterns.",
+  "how": "Everyone gets the same five short rounds each day, about 20 seconds apiece, so scores compare fairly with friends. No sign-up, and it works on phone and desktop in the browser.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Inkgrid",
+  "slug": "inkgrid",
+  "url": "https://chispagame.itch.io/inkgrid",
+  "category": "Logic",
+  "description": "A daily 10x10 nonogram: number clues on every row and column reveal a pixel picture.",
+  "how": "The numbers tell you how many filled squares each line holds; work out what to paint by logic alone, with no guessing. The daily puzzle is the same for everyone, with a streak counter, and progress saves in your browser.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Crossora",
+  "slug": "crossora",
+  "url": "https://zaiyootech.itch.io/crossora-match-puzzle-game-math-challenge",
+  "category": "Logic",
+  "description": "Intersecting maths grids where a fresh daily puzzle joins hundreds of number challenges.",
+  "how": "Fill the empty boxes in crossing 2x2 and 3x3 layouts so the sums work out. Take on the daily puzzle for a fresh test every day, or dip into the level and time-attack modes, free in your browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "maths",
+   "grid",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "SumMeld",
+  "slug": "summeld",
+  "url": "https://relan2049.itch.io/summeld",
+  "category": "Logic",
+  "description": "Merge matching neighbours to add them together in a fresh daily number board.",
+  "how": "Drag, swipe or tap two adjacent identical numbers to meld them into their sum — 4 and 4 make 8. Clear today's daily challenge to keep your streak, then explore unlimited boards in three difficulties with no sign-up.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "maths",
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Angle Guess",
+  "slug": "angle-guess",
+  "url": "https://dailyguessing.org/angle-guess",
+  "category": "Trivia and guessing",
+  "description": "One hidden angle a day, anywhere from 1 to 359 degrees — read the arms and call it.",
+  "how": "Estimate the shaded arc and enter your degree. Higher-or-lower and warm-or-cold feedback narrow it down, and you have five tries to land the exact angle. A new puzzle arrives every day.",
+  "minutes": 1,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Dot Count",
+  "slug": "dot-count",
+  "url": "https://dailyguessing.org/dot-count",
+  "category": "Trivia and guessing",
+  "description": "A cloud of dots flashes for 3.5 seconds — how many were there, exactly?",
+  "how": "Watch the flash, then estimate the count across three escalating rounds. Everyone sees the same dot patterns each day, and the closer your estimate, the more of the 1,000 points you keep.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Year Guess",
+  "slug": "year-guess",
+  "url": "https://dailyguessing.org/year-guess",
+  "category": "Trivia and guessing",
+  "description": "Pin the exact year of a historical moment as clues shrink a golden timeline bracket.",
+  "how": "Read the opening clue, place your year, and use higher-or-lower feedback plus progressive clues to close in within five tries. One shared mystery event a day, free with no account.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "history",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Rare Answer Dive",
+  "slug": "rare-answer-dive",
+  "url": "https://dailyguessing.org/games-like-krillion",
+  "category": "Rare answers",
+  "description": "Five daily prompts where the obvious answer barely sinks and obscure picks dive to the abyss.",
+  "how": "Name a valid answer for each category prompt. Common picks add 300 metres, uncommon ones 620 and rare deep cuts 950, so skip your first instincts and think sideways. A new set of five prompts every day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Guess the Answer",
+  "slug": "guess-the-answer",
+  "url": "https://guesstheanswer.com/",
+  "category": "Trivia and guessing",
+  "description": "One hidden answer and six clues that start vague and end nearly giving it away.",
+  "how": "The daily answer rotates through NFL legends, countries, animals, NBA stars and landmarks. Each wrong guess opens the next clue and costs a point, so solve it on clue one for six points. No timer, no account, a new puzzle at midnight.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Word Pocket",
+  "slug": "word-pocket",
+  "url": "https://playwordpocket.com/",
+  "category": "Word",
+  "description": "Find the hidden word that sits between two words in dictionary order, helped by a picture clue.",
+  "how": "The two edge words narrow after every try, and you have ten guesses per chapter with up to two hints. It is a daily word hunt where alphabetical position, not coloured tiles, tells you how close you are.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "wordle-like",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Skombo",
+  "slug": "skombo",
+  "url": "https://skombo.com/",
+  "category": "Trivia and guessing",
+  "description": "Guess the real price of five products a day, shown with photos, brand and year.",
+  "how": "Study each item and its starting price range, then lock in your dollar guess. You score on how close you land; a hint narrows the range but halves that item's maximum score. The same five products for everyone each day, free with no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "food",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "Paperclip",
+  "slug": "paperclip",
+  "url": "https://playpaperclip.app/",
+  "category": "Trivia and guessing",
+  "description": "Start with a red paperclip and trade your way up to the day's prize in as few swaps as you can.",
+  "how": "A market of traders offers swaps each day; chain the right trades to climb from paperclip to prize. The daily puzzle is free with no ads and no sign-up, and a new market opens at midnight in your time zone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
+ },
+ {
+  "name": "PaneSlide",
+  "slug": "paneslide",
+  "url": "https://paneslide.com/",
+  "category": "Logic",
+  "description": "A calm daily puzzle of coloured glass panes sliding on a board.",
+  "how": "One new puzzle every day, the same for everyone — gentlest on Monday, hardest at the weekend. Slide the panes into place, then share a spoiler-free result made of coloured squares. Free, with no sign-up and nothing to install.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-20"
  }
 ]
