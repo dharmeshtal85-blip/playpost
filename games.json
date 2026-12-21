@@ -23693,5 +23693,28 @@
    "guessing"
   ],
   "added": "2026-12-21"
+ },
+ {
+  "name": "Mineillion",
+  "slug": "mineillion",
+  "url": "https://mineillion.app",
+  "category": "Rare answers",
+  "description": "Daily Minecraft reverse trivia — seven prompts where obscure blocks, mobs and items dig you deeper toward Bedrock than the obvious picks.",
+  "how": "Everyone gets the same seven Minecraft prompts each UTC day, with 25 seconds per prompt. Any valid answer counts, but rare ones dig far deeper — chain enough deep picks across the run to tunnel 128 blocks down to Bedrock. Free in your browser on phone or desktop, no account needed.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-21",
+  "sponsored": false,
+  "tags": [
+   "rare-answer",
+   "video-games",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "maker": "lynsea Ye",
+  "maker_url": "https://mineillion.app"
  }
 ]
