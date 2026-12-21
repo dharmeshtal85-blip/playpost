@@ -1014,7 +1014,7 @@ body = f"""
 <section class="hero">
 <div class="hero-grid"><div>
 <div class="statstrip" aria-label="Playpost Daily catalogue facts"><span class="dot"></span><span><b>{len(GAMES)}</b> free games</span><span class="hide-m">·</span><span class="hide-m">{phone_count} phone-friendly</span><span class="hide-m">·</span><a href="{BASE}/today/">Drops 6 AM & 6 PM Pacific →</a></div>
-<h1>Free daily games.<br>Find one. <span class="lime">Play it.</span></h1>
+<h1>Playpost Daily.<br>Free <span class="lime">daily games.</span></h1>
 <p>One puzzle a day, each. Play in your browser — no download, no sign-up.</p>
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/games/" style="margin-top:0">Browse all games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install</button></div>
