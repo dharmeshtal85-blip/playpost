@@ -366,8 +366,8 @@ POP_PATHS = ["/best-daily-games/", "/games-like-wordle/", "/games-like-krillion/
              "/collections/five-minute-games/"]
 
 LANG_JS = """
+<script src="__BASE__/assets/games-data.js"></script>
 <script>
-var PP_GAMES=__GAMES_JSON__;
 var PP_T=__T_JSON__;
 (function(){
 function pacificParts(d){var f=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
@@ -553,7 +553,7 @@ def lang_home(lang):
             "found": t["found"], "none": t["none"], "because": t["because"],
             "sponsored": t["sponsored_ours"].split(" — ")[0],
             "input": t["input"], "cats": t["cats"]}
-    b += (LANG_JS.replace("__GAMES_JSON__", games_js)
+    b += (LANG_JS
           .replace("__T_JSON__", json.dumps(t_js, ensure_ascii=False))
           .replace("__BASE__", BASE))
     # Same WebSite name/url as the subdomain root homepage (Google site name).

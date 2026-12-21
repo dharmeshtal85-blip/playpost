@@ -15,7 +15,7 @@ _kit_games = json.dumps([{"slug": g["slug"], "name": g["name"],
 def _kit(body):
     return (body.replace("__BASE__", BASE)
                 .replace("__COUNT__", str(len(GAMES)))
-                .replace("__GAMES_JSON__", _kit_games))
+)
 
 _PICKER = """
 <label style="display:block;margin:14px 0 6px"><b style="color:#fff">Your game</b><br>
@@ -23,8 +23,9 @@ _PICKER = """
  placeholder="Start typing your game's name…" style="width:100%;max-width:520px;padding:13px 16px;border-radius:12px;margin-top:6px">
 <datalist id="kit-games"></datalist></label>
 <p class="fine" id="kit-game-note" role="status"></p>
+<script src="__BASE__/assets/games-data.js"></script>
 <script>
-var PP_KIT_GAMES=__GAMES_JSON__;
+var PP_KIT_GAMES=PP_GAMES;
 (function(){
 var dl=document.getElementById("kit-games"),inp=document.getElementById("kit-game");
 PP_KIT_GAMES.forEach(function(g){var o=document.createElement("option");o.value=g.name;dl.appendChild(o);});
@@ -306,7 +307,7 @@ render();})();
 """).replace("__PICKER__", _kit(_PICKER)) + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Embed widget", "/widget/")])]
 write("widget/index.html", page(
-    "Embed Widget for Daily Game Makers | Playpost",
+    "Embed Widget for Daily Game Makers | Playpost Daily",
     "Free embed widget for listed makers: your game card or today's five daily games on your own site, one line of code, no cookies.",
     "/widget/", b, ld,
     keywords="daily game widget, embed game card, maker widget, playpost widget"))
@@ -429,7 +430,7 @@ render();})();
 """).replace("__PICKER__", _kit(_PICKER)) + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Share kit", "/share-kit/")])]
 write("share-kit/index.html", page(
-    "Share Kit for Daily Game Makers | Playpost",
+    "Share Kit for Daily Game Makers | Playpost Daily",
     "Ready-made social posts and a share card image for makers listed on Playpost Daily: X, Threads, Bluesky and WhatsApp templates with honest disclosure.",
     "/share-kit/", b, ld,
     keywords="share my game, social post templates, game promotion kit, share card"))
@@ -476,7 +477,7 @@ render();})();
 """).replace("__PICKER__", _kit(_PICKER)) + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Referral link", "/refer/")])]
 write("refer/index.html", page(
-    "Maker Referral Link — Invite Players & Makers | Playpost",
+    "Maker Referral Link — Invite Players & Makers | Playpost Daily",
     "Get your Playpost referral link: invite players to your listing and fellow makers to submit free, with honest once-per-session visit counts.",
     "/refer/", b, ld,
     keywords="maker referral link, invite players, refer a game maker"))
@@ -509,7 +510,7 @@ b = _kit("""
 <h3>To a newsletter / blog</h3>
 <p><textarea id="press-mail" readonly rows="7" style="width:100%;padding:12px;border-radius:12px">Subject: A daily game your readers might like — [Your Game]
 
-Hi [Name], I make [Your Game], a free daily [category] puzzle (~[X] minutes, one puzzle a day, no sign-up). It is listed on Playpost alongside __COUNT__ other daily games: [your Playpost link]
+Hi [Name], I make [Your Game], a free daily [category] puzzle (~[X] minutes, one puzzle a day, no sign-up). It is listed on Playpost Daily alongside __COUNT__ daily games: [your Playpost link]
 
 No ask beyond a look — if it fits a future roundup, I would be grateful. Happy to share how it is made or what players do with it.
 
@@ -517,7 +518,7 @@ Thanks for covering daily games either way,
 [Your name]</textarea></p>
 <p><button class="btn" type="button" data-label="Copy email template" onclick="ppCopy('press-mail',this)">Copy email template</button></p>
 <h3>To a fellow maker</h3>
-<p><textarea id="press-dm" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">Hi [Name] — my daily game just got listed free on Playpost (a directory of __COUNT__ daily games, drops twice a day). Yours would fit right in: __BASE__/submit/ — two minutes, no fee. The badge/widget kit is handy too: __BASE__/makers/</textarea></p>
+<p><textarea id="press-dm" readonly rows="4" style="width:100%;padding:12px;border-radius:12px">Hi [Name] — my daily game just got listed free on Playpost Daily (a directory of __COUNT__ daily games, drops twice a day). Yours would fit right in: __BASE__/submit/ — two minutes, no fee. The badge/widget kit is handy too: __BASE__/makers/</textarea></p>
 <p><button class="btn" type="button" data-label="Copy DM template" onclick="ppCopy('press-dm',this)">Copy DM template</button></p>
 </div>
 <script>

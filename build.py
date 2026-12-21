@@ -1602,7 +1602,7 @@ for gi, g in enumerate(GAMES):
           breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
                        (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
-          page(f"{g['name']} — Play the Daily Game Free | Playpost",
+          page(f"{g['name']} — Play the Daily Game Free | Playpost Daily",
                f"{g['description']} Play {g['name']} free in your browser, one puzzle a day.",
                f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g),
                keywords=f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily"))
@@ -1669,7 +1669,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "All daily
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"],
                             "url": f'{BASE}/games/{g["slug"]}/'} for i, g in enumerate(GAMES)]},
       breadcrumbs([("Front page", "/"), ("All games", "/games/")])]
-write("games/index.html", page(f"All {len(GAMES)} Free Daily Games to Play Today | Playpost",
+write("games/index.html", page(f"All {len(GAMES)} Free Daily Games to Play Today | Playpost Daily",
       f"Play all {len(GAMES)} free daily games today — word, geography, trivia, logic and sports. No download, no sign-up, new puzzle every day.",
       "/games/", b, ld))
 
@@ -1700,7 +1700,7 @@ for c in CATS:
 <div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games/">All daily games</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 """
     write(f"categories/{slugify(c)}/index.html",
-          page(f"{c} Daily Games — Free to Play | Playpost",
+          page(f"{c} Daily Games — Free to Play | Playpost Daily",
                f"{len(games)} free {c.lower()} daily games. {CAT_BLURB[c]}",
                f"/categories/{slugify(c)}/", b,
                breadcrumbs([("Front page", "/"), (c, f"/categories/{slugify(c)}/")])))
@@ -1710,7 +1710,7 @@ BY_SLUG = {g["slug"]: g for g in GAMES}
 LISTICLES = [
     {
         "slug": "best-daily-games",
-        "title": "Best Daily Games Today — Free, One Puzzle a Day | Playpost",
+        "title": "Best Daily Games Today — Free, One Puzzle a Day | Playpost Daily",
         "desc": "The best daily games to play today: Wordle, Krillion, Connections, Queens, Globle and more. Free in your browser, one puzzle a day, a few minutes each.",
         "h1": "The best daily games to play today",
         "intro": [
@@ -1738,7 +1738,7 @@ LISTICLES = [
     },
     {
         "slug": "games-like-krillion",
-        "title": "Games Like Krillion — Rare-Answer Daily Games | Playpost",
+        "title": "Games Like Krillion — Rare-Answer Daily Games | Playpost Daily",
         "desc": "Love Krillion? Play more rare-answer daily games: Milepost, Boreen, Icillion, Carillion and Noillirk. Free in your browser, one set of prompts a day.",
         "h1": "Games like Krillion: rare-answer daily games",
         "intro": [
@@ -1760,7 +1760,7 @@ LISTICLES = [
     },
     {
         "slug": "games-like-wordle",
-        "title": "Games Like Wordle — Daily Word Games to Play Free | Playpost",
+        "title": "Games Like Wordle — Daily Word Games to Play Free | Playpost Daily",
         "desc": "Finished today's Wordle? Play more daily word games: Connections, Strands, Squaredle, Waffle, Octordle, Semantle and Contexto. Free, one puzzle a day.",
         "h1": "Games like Wordle: daily word games",
         "intro": [
@@ -1839,7 +1839,7 @@ ld = [{"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
       breadcrumbs([("Front page", "/"), ("Daily games FAQ", "/faq/")])]
-write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Playpost",
+write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Playpost Daily",
       "Answers to real daily-game questions: what time puzzles reset, whether daily games are free, the best word games, and phone and Chromebook picks.",
       "/faq/", b, ld))
 
@@ -1908,7 +1908,7 @@ window.open(issue,"_blank","noopener,noreferrer");
 </ul>
 </div>
 """
-write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playpost",
+write("submit/index.html", page("Submit Your Daily Game — Free Listing | Playpost Daily",
       "Submit your daily game to Playpost free: fill the 2-minute form, join the next drop (6 AM or 6 PM Pacific), get your own page, maker page and badge. Listing is always free; you only pay for optional Boost promotion.",
       "/submit/", b, keywords="submit your daily game, list my game free, submit game directory, daily game submission"))
 
@@ -1968,7 +1968,7 @@ b = f"""
 <p>If this policy changes, the new version will appear on this page with a new date. See also our <a href="{BASE}/terms/">terms of use</a>.</p>
 </div>
 """
-write("privacy/index.html", page("Privacy Policy | Playpost",
+write("privacy/index.html", page("Privacy Policy | Playpost Daily",
       "How Playpost handles data: no accounts, analytics cookies off by default in Europe, favourites stay in your browser, counters record totals only.",
       "/privacy/", b, breadcrumbs([("Front page", "/"), ("Privacy policy", "/privacy/")])))
 b = f"""
@@ -1991,7 +1991,7 @@ b = f"""
 <p>These terms may be updated; the current version always lives on this page with its date.</p>
 </div>
 """
-write("terms/index.html", page("Terms of Use | Playpost",
+write("terms/index.html", page("Terms of Use | Playpost Daily",
       "Playpost terms: a free directory linking to daily games on makers' own sites, maker claim and removal via GitHub, sponsored spots always labelled.",
       "/terms/", b, breadcrumbs([("Front page", "/"), ("Terms of use", "/terms/")])))
 b = f"""
@@ -2002,7 +2002,7 @@ b = f"""
 <p>Or try <a href="{BASE}/games/">all daily games</a>, <a href="{BASE}/tags/">browse by tag</a>, or <a href="{BASE}/best-daily-games/">the best daily games</a>.</p>
 </div>
 """
-write("404.html", page("Page Not Found | Playpost",
+write("404.html", page("Page Not Found | Playpost Daily",
       "That Playpost page could not be found. Head back to the front page for today's daily games.",
       "/404.html", b, robots="noindex,follow"))
 
@@ -2040,7 +2040,7 @@ five = sorted([g for g in GAMES if g["minutes"] <= 5],
               key=lambda g: (not g.get("pick"), g["minutes"]))[:15]
 new_urls.append(list_page(
     "/collections/five-minute-games/",
-    "Five-Minute Daily Games — Quick Puzzles, Free | Playpost",
+    "Five-Minute Daily Games — Quick Puzzles, Free | Playpost Daily",
     "Daily games you can finish in five minutes or less: Wordle, Queens, Globle, Framed and more. Free in your browser, one puzzle a day.",
     "Five-minute daily games",
     ["Some mornings you have two minutes, not twenty. These daily games respect that: one puzzle, five minutes or less, done until tomorrow.",
@@ -2054,7 +2054,7 @@ winter_slugs = ["advent-of-puzzles", "boreen", "strands", "waffle", "tango",
                 "queens", "milepost", "framed", "metazooa", "spelling-bee", "globle"]
 new_urls.append(list_page(
     "/collections/christmas-daily-games/",
-    "Christmas & Winter Daily Games — December Picks | Playpost",
+    "Christmas & Winter Daily Games — December Picks | Playpost Daily",
     "Advent of Puzzles plus cozy daily games for December mornings: Christmas & winter picks from Playpost's catalogue, free in your browser, one puzzle a day.",
     "Christmas & winter daily games",
     ["One real Christmas daily game headlines this page: Advent of Puzzles, a December advent calendar with a new logic puzzle behind every door until Christmas Day. The rest are our December picks — the coziest daily games for dark mornings, hot drinks and a few quiet minutes.",
@@ -2068,7 +2068,7 @@ phone_games = sorted([g for g in GAMES if g.get("input") == "both"],
                      key=lambda g: (not g.get("pick"), g["minutes"]))[:15]
 new_urls.append(list_page(
     "/phone-daily-games/",
-    "Best Daily Games for Phone — Free, No Download | Playpost",
+    "Best Daily Games for Phone — Free, No Download | Playpost Daily",
     "The best daily games to play on your phone: tap-friendly puzzles that run in the browser, no app, no download, one puzzle a day.",
     "Daily games for your phone",
     ["No app store, no download, no account — these daily games run right in your phone's browser and were made for thumbs: tapping, dragging and swiping instead of typing.",
@@ -2083,7 +2083,7 @@ chrome_slugs = ["wordle", "connections", "strands", "the-mini", "spelling-bee",
                 "mathler", "globle", "worldle", "flagle", "squaredle", "pinpoint"]
 new_urls.append(list_page(
     "/chromebook-daily-games/",
-    "Daily Games for Chromebook — School-Safe Puzzles | Playpost",
+    "Daily Games for Chromebook — School-Safe Puzzles | Playpost Daily",
     "Keyboard-friendly daily games that run on a Chromebook: Wordle, Queens, Globle, Nerdle and more. Free in the browser, nothing to install.",
     "Daily games for Chromebook",
     ["Chromebooks and daily games are a natural pair: everything here runs in the browser, loves a real keyboard, and installs nothing. These are the picks we would hand to a classroom or an office lunch break — clean, quick and genuinely good puzzles.",
@@ -2096,7 +2096,7 @@ new_urls.append(list_page(
 ai_games = [g for g in GAMES if g.get("ai")]
 new_urls.append(list_page(
     "/ai-made-daily-games/",
-    "AI-Made Daily Games — Makers Who Disclose It | Playpost",
+    "AI-Made Daily Games — Makers Who Disclose It | Playpost Daily",
     "Daily games whose makers openly disclose AI assistance, starting with Milepost and Krillion. Free to play, one puzzle a day.",
     "AI-made daily games",
     ["Plenty of new daily games are built with AI help — the honest ones say so. This list only includes games whose makers disclose it, and we say exactly what the AI does in each case. If we are not sure, the game stays off this page.",
@@ -2114,7 +2114,7 @@ def _slugs(*slugs):
 
 new_urls.append(list_page(
     "/no-sign-up-daily-games/",
-    "No Sign-Up Daily Games — Free in Your Browser | Playpost",
+    "No Sign-Up Daily Games — Free in Your Browser | Playpost Daily",
     "Daily games you can start free in your browser with no sign-up and no download: Milepost, Clues by Sam, geography, word and logic puzzles.",
     "No sign-up daily games",
     ["Some daily games ask for an account before the fun starts. These picks are recorded in the Playpost catalogue as free with no sign-up, so you can open the game and play today's puzzle straight away.",
@@ -2129,7 +2129,7 @@ new_urls.append(list_page(
 
 new_urls.append(list_page(
     "/games-like-connections/",
-    "Games Like Connections — Free Daily Grouping Puzzles | Playpost",
+    "Games Like Connections — Free Daily Grouping Puzzles | Playpost Daily",
     "Finished Connections? Play free daily grouping and find-the-link games like Conexo, Geonections, Pinpoint, Strands and themed Connections variants.",
     "Games like Connections",
     ["Connections turns sixteen words into four hidden groups. When today's board is done, these daily games scratch the same itch: grouping, linking and spotting the category everyone else missed.",
@@ -2144,7 +2144,7 @@ new_urls.append(list_page(
 
 new_urls.append(list_page(
     "/games-like-worldle/",
-    "Games Like Worldle — Daily Country & Map Games | Playpost",
+    "Games Like Worldle — Daily Country & Map Games | Playpost Daily",
     "Games like Worldle and Globle: daily country outlines, flags, capitals, borders, satellite views and map guessing, free in your browser.",
     "Games like Worldle",
     ["Worldle gives you a country outline and a handful of guesses. These daily geography games change the clue: warmer-or-colder distance, flags, capitals, borders, routes, satellite photos and city skylines.",
@@ -2159,7 +2159,7 @@ new_urls.append(list_page(
 
 new_urls.append(list_page(
     "/linkedin-games-alternatives/",
-    "LinkedIn Games Alternatives — Queens, Tango, Zip & More | Playpost",
+    "LinkedIn Games Alternatives — Queens, Tango, Zip & More | Playpost Daily",
     "Play Queens, Tango, Zip, Pinpoint, Crossclimb and other LinkedIn-style daily puzzles, plus no-sign-up logic and word alternatives.",
     "LinkedIn Games alternatives",
     ["LinkedIn turned the coffee break into a daily puzzle league: Queens, Tango, Zip, Pinpoint, Crossclimb, Mini Sudoku, Patches and Wend. The first games below are those official LinkedIn titles as listed on Playpost.",
@@ -2176,7 +2176,7 @@ _two_min = sorted([g for g in GAMES if g["minutes"] <= 2],
                   key=lambda g: (g["minutes"], g["name"]))
 new_urls.append(list_page(
     "/collections/two-minute-games/",
-    "2-Minute Daily Games — Quick Puzzles, Free | Playpost",
+    "2-Minute Daily Games — Quick Puzzles, Free | Playpost Daily",
     "Daily games that take about two minutes or less: Statele, Framed One Frame, Pinpoint, Minute Cryptic and more. Free, one puzzle a day.",
     "2-minute daily games",
     ["Two minutes is enough for a daily ritual. These are the shortest games in the Playpost catalogue — one small puzzle, a quick win or a near miss, and you are done until tomorrow.",
@@ -2188,7 +2188,7 @@ new_urls.append(list_page(
 
 new_urls.append(list_page(
     "/daily-word-games/",
-    "Daily Word Games — Best Free Word Puzzles Today | Playpost",
+    "Daily Word Games — Best Free Word Puzzles Today | Playpost Daily",
     "The best daily word games to play free today: Wordle, Connections, Strands, Spelling Bee, Squaredle and more. One fresh word puzzle a day, in your browser.",
     "Daily word games",
     ["Daily word games are the original morning ritual: one fresh puzzle, the same for everyone, finished with your coffee and argued about all day. This page is our curated best-of — sixteen picks that cover guessing, grouping, letter hunts, crosswords and cryptic clues, so there is always a board that fits your mood.",
@@ -2202,7 +2202,7 @@ new_urls.append(list_page(
 
 new_urls.append(list_page(
     "/daily-puzzle-games/",
-    "Daily Puzzle Games — Best Free Puzzles Today | Playpost",
+    "Daily Puzzle Games — Best Free Puzzles Today | Playpost Daily",
     "The best daily puzzle games to play free today: Queens, Wordle, Connections, Globle, Nerdle, Milepost and more. Logic, word and geography puzzles, one a day.",
     "Daily puzzle games",
     ["Daily puzzle games turn five spare minutes into a small daily win: one fresh board, the same for everyone, and a score worth comparing. This curated list mixes the three flavours players come back for — logic grids like Queens, Tango and Zip, word classics like Wordle and Connections, and geography guessing with Globle and Worldle.",
@@ -2336,19 +2336,19 @@ reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "?title=Reserve+a+Boost%3A+GAME+NAME"
            "&body=Game+name%3A%0APlay+link%3A%0APlan+(Boost%2FBoost+Plus%2FLaunch)%3A%0A")
 b = f"""
-<section class="hero"><h1>Advertise on Playpost</h1>
+<section class="hero"><h1>Advertise on Playpost Daily</h1>
 <p>Listing is always free. Boost puts your game at the top of Playpost Daily, in a sponsored spot every visitor sees first. We count every Play click honestly and report it — no fake counts, ever. Milepost, our own game, sits in the big Sponsored banner on the homepage — that is the Full Sponsor spot.</p></section>
 <div class="plans">
 <div class="plan"><h3>Boost</h3><div class="price">$5</div><p>Your game in the sponsored spot at the <b>top of the homepage</b>, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
 <div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p>Sponsored spots at the <b>top of the homepage</b> and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
 <div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p>The <b>big homepage top slot</b> (the first thing every visitor sees) plus a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
-<div class="plan" style="border:2px solid #c084fc"><h3>Full Sponsor — Pura Game Sponsor</h3><div class="price">$299</div><p>Your game stays the <b>full sponsor at the top of the homepage</b> — the big Sponsored banner every visitor sees first, like Milepost above. We put your game at the top and count plays honestly; clicks are in the readers' hands, so no one can honestly guarantee them.</p><p><a class="btn" href="{reserve}" rel="noopener noreferrer">Full Sponsor — $299, reserve</a></p></div>
+<div class="plan" style="border:2px solid #c084fc"><h3>Full Sponsor — the full homepage spot</h3><div class="price">$299</div><p>Your game stays the <b>full sponsor at the top of the homepage</b> — the big Sponsored banner every visitor sees first, like Milepost above. We put your game at the top and count plays honestly; clicks are in the readers' hands, so no one can honestly guarantee them.</p><p><a class="btn" href="{reserve}" rel="noopener noreferrer">Full Sponsor — $299, reserve</a></p></div>
 </div>
 <div class="prose">
 <h2>How it works</h2>
 <ul>
 <li>Your game is listed free first — <a href="{BASE}/submit/">submit it here</a>.</li>
-<li>A Boost puts it at the top in sponsored spots, always labelled <b>Sponsored</b>. A play is a reader clicking Play from Playpost, counted once per reader per day, and we show you the count.</li>
+<li>A Boost puts it at the top in sponsored spots, always labelled <b>Sponsored</b>. A play is a reader clicking Play from Playpost, and we show you the count.</li>
 <li>We promise the top placement — clicks are in the readers' hands, so no one can honestly guarantee them. No fake counts, ever — our trending chart runs on the same honest counter.</li>
 </ul>
 <h2>Pay for your Boost</h2>
@@ -2357,7 +2357,7 @@ b = f"""
 <p><a href="{reserve}" rel="noopener noreferrer">Paid already? Tell us your game name →</a></p>
 </div>
 """
-write("advertise/index.html", page("Advertise on Playpost — Boost Your Daily Game",
+write("advertise/index.html", page("Advertise on Playpost Daily — Boost Your Daily Game",
       "Boost plans for daily game makers: your game at the top of Playpost Daily, in sponsored spots. Listing stays free.",
       "/advertise/", b, breadcrumbs([("Front page", "/"), ("Advertise", "/advertise/")])))
 new_urls.append("/advertise/")
@@ -2384,7 +2384,7 @@ b = f"""
 <p>Want more reach on top? <a href="{BASE}/advertise/">Boost plans</a> put your game at the top of the homepage in sponsored spots.</p>
 </div>
 """
-write("spotlight/index.html", page("Creator Spotlight — Daily Game Makers | Playpost",
+write("spotlight/index.html", page("Creator Spotlight — Daily Game Makers | Playpost Daily",
       "Meet the makers behind the daily games on Playpost, starting with Dharmesh Talpada of Milepost. Get featured free.",
       "/spotlight/", b, breadcrumbs([("Front page", "/"), ("Creator spotlight", "/spotlight/")])))
 new_urls.append("/spotlight/")
@@ -2415,7 +2415,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Daily gam
                             "url": f"{BASE}/tags/{t}/"}
                            for i, t in enumerate(sorted(TAGS, key=lambda t: -len(tag_games(t))))]},
       breadcrumbs([("Front page", "/"), ("Tags", "/tags/")])]
-write("tags/index.html", page("Daily Games by Tag — Browse Free Puzzles | Playpost",
+write("tags/index.html", page("Daily Games by Tag — Browse Free Puzzles | Playpost Daily",
       f"Browse {len(GAMES)} free daily games by tag: Wordle-like, grid puzzles, geography, Pokémon, five-minute and phone-friendly picks.",
       "/tags/", b, ld))
 new_urls.append("/tags/")
@@ -2449,9 +2449,9 @@ for t in TAGS:
                                 "url": f"{BASE}/games/{g['slug']}/"}
                                for i, g in enumerate(games)]},
           breadcrumbs([("Front page", "/"), ("Tags", "/tags/"), (label, f"/tags/{t}/")])]
-    title = f"{label} Daily Games by Tag — Free | Playpost"
+    title = f"{label} Daily Games by Tag — Free | Playpost Daily"
     if len(title) > 60:
-        title = f"{label} Daily Games | Playpost"
+        title = f"{label} Daily Games | Playpost Daily"
     write(f"tags/{t}/index.html",
           page(title, f"{len(games)} free {label.lower()} daily games. {blurb}",
                f"/tags/{t}/", b, ld, og_image=thumb_url(games[0])))
@@ -2520,7 +2520,7 @@ ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "The Drop Diar
                      "datePublished": d, "url": f"{BASE}/diary/#{anchor}"}
                     for d, anchor, heading, note, games in DIARY]},
       breadcrumbs([("Front page", "/"), ("Drop Diary", "/diary/")])]
-write("diary/index.html", page("Drop Diary — New Daily Games by Date | Playpost",
+write("diary/index.html", page("Drop Diary — New Daily Games by Date | Playpost Daily",
       "The Playpost Drop Diary: every daily drop of new free daily games, logged by date, newest first. New games land twice a day, 6 AM & 6 PM Pacific.",
       "/diary/", b, ld))
 new_urls.append("/diary/")
@@ -2646,8 +2646,8 @@ b = f"""
 <p>Daily games are a ritual, and rituals are better shared. A collection link is your whole morning line-up in one tap: the word game with coffee, the geography guess on the train, the rare-answer game you argue about. Whoever opens it sees exactly your games — no sign-up, nothing stored on a server.</p>
 <p>Your favourites on the <a href="{BASE}/">front page</a> can be shared the same way with one tap. New to daily games? Start with <a href="{BASE}/today/">today's daily games</a> or <a href="{BASE}/best-daily-games/">the best daily games</a>, heart the ones you love, and your set builds itself.</p>
 </div>
+<script src="{BASE}/assets/games-data.js"></script>
 <script>
-var PP_GAMES={games_js};
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
 function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}}
@@ -2658,7 +2658,7 @@ list.forEach(function(s){{var g=bySlug(s);if(g&&!seen[s]){{seen[s]=1;games.push(
 var name=(q.get("name")||"").slice(0,60);
 if(games.length){{
 document.getElementById("collection-title").textContent=name||"A daily games collection";
-document.title=(name?name+" — ":"")+"Daily Games Collection | Playpost";
+document.title=(name?name+" — ":"")+"Daily Games Collection | Playpost Daily";
 document.getElementById("collection-note").textContent=games.length+" free daily game"+(games.length>1?"s":"")+" in this set — one puzzle a day, each. Play through them, heart your favourites, then make your own set below.";
 document.getElementById("collection-grid").innerHTML=games.map(cardHtml).join("");
 var sh=ppShareSet(games.map(function(g){{return g.slug;}}),name);
@@ -2694,7 +2694,7 @@ renderSet();
 </script>
 """
 ld = [breadcrumbs([("Front page", "/"), ("Collection", "/collection/")])]
-write("collection/index.html", page("Daily Games Collection — Make & Share Your Set | Playpost",
+write("collection/index.html", page("Daily Games Collection — Make & Share Your Set | Playpost Daily",
       "Make a shareable collection of free daily games and send it as one link — WhatsApp, X or copy. No account; your set travels inside the link.",
       "/collection/", b, ld))
 new_urls.append("/collection/")
@@ -2736,8 +2736,8 @@ b = f"""
 </div>
 <h2 class="section">Questions, answered</h2>
 <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in today_faq)}</div>
+<script src="{BASE}/assets/games-data.js"></script>
 <script>
-var PP_GAMES={games_js};
 (function(){{
 function pacificParts(d){{var f=new Intl.DateTimeFormat("en-US",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}});
 var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});return o;}}
@@ -2788,7 +2788,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList",
                        "acceptedAnswer": {"@type": "Answer", "text": a}}
                       for q, a in today_faq]},
       breadcrumbs([("Front page", "/"), ("Daily games today", "/today/")])]
-write("today/index.html", page("Daily Games Today — Free Daily Puzzles | Playpost",
+write("today/index.html", page("Daily Games Today — Free Daily Puzzles | Playpost Daily",
       "Daily games today: five free daily puzzles picked for today, refreshed at 6 AM Pacific with a second drop at 6 PM Pacific, plus the most loved daily games right now. No download, no sign-up.",
       "/today/", b, ld,
       keywords="daily games today, free daily games, daily puzzle games, wordle today, daily games"))
@@ -2825,7 +2825,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList",
                             "url": f"{BASE}/creators/{slugify(m)}/"}
                            for i, m in enumerate(sorted(CREATORS, key=lambda m: -len(CREATORS[m])))]},
       breadcrumbs([("Front page", "/"), ("Game makers", "/creators/")])]
-write("creators/index.html", page("Daily Game Makers & Creators | Playpost",
+write("creators/index.html", page("Daily Game Makers & Creators | Playpost Daily",
       "Meet the makers and publishers behind the free daily games on Playpost, from The New York Times and LinkedIn to indie creators.",
       "/creators/", b, ld))
 new_urls.append("/creators/")
@@ -2850,9 +2850,9 @@ for maker, games in CREATORS.items():
                                for i, g in enumerate(games)]},
           breadcrumbs([("Front page", "/"), ("Game makers", "/creators/"),
                        (maker, f"/creators/{slugify(maker)}/")])]
-    title = f"Daily Games by {maker} — Free | Playpost"
+    title = f"Daily Games by {maker} — Free | Playpost Daily"
     if len(title) > 60:
-        title = f"Games by {maker} | Playpost"
+        title = f"Games by {maker} | Playpost Daily"
     write(f"creators/{slugify(maker)}/index.html",
           page(title, f"{len(games)} free daily games by {maker}: {', '.join(g['name'] for g in games)}. One puzzle a day, each, in your browser.",
                f"/creators/{slugify(maker)}/", b, ld, og_image=thumb_url(games[0])))
@@ -2862,7 +2862,7 @@ for maker, games in CREATORS.items():
 # ---- growth batch 4: themed bundles (/bundles/) ----
 BUNDLES = [
     ("weekend-word", "Weekend Word Bundle",
-     "Weekend word games bundle — 6 daily word puzzles | Playpost",
+     "Weekend word games bundle — 6 daily word puzzles | Playpost Daily",
      "A slow-weekend bundle of six daily word games: Wordle, Connections, Strands, Spelling Bee, Waffle and Squaredle. Free in your browser, one puzzle a day each.",
      "☕ Weekend Word Bundle",
      ["Saturday rules: no alarms, a big mug of something warm, and word games that reward lingering. This bundle starts with the two-minute classic, then stretches into hunts and grids you can savour.",
@@ -2872,7 +2872,7 @@ BUNDLES = [
       ("Are the bundle games free?", "Yes. Every game in the bundle plays free in your browser with no download; a few offer optional paid extras on their own sites."),
       ("Can I share this bundle?", "Yes — use the share buttons on this page to send the bundle link on WhatsApp or X, or copy it.")]),
     ("geography-tour", "Geography Tour Bundle",
-     "Geography games bundle — daily map puzzles | Playpost",
+     "Geography games bundle — daily map puzzles | Playpost Daily",
      "A world-tour bundle of six daily geography games: Globle, Worldle, Flagle, Tradle, Travle and GeoGrid. Free in your browser, one puzzle a day each.",
      "🌍 Geography Tour Bundle",
      ["Six stops, one planet. Start by hunting a mystery country from distance clues, recognise silhouettes and flags, then guess what a country trades, hop between neighbours, and finish on the grid where geography meets trivia.",
@@ -2882,7 +2882,7 @@ BUNDLES = [
       ("Are the geography bundle games free?", "Yes, every game here plays free in your browser, one puzzle a day."),
       ("Do I need to know flags?", "Only for Flagle — and it teaches you as you play. The rest of the bundle is countries, trade and routes.")]),
     ("2-minute-coffee", "2-Minute Coffee Bundle",
-     "2-minute daily games — coffee-break puzzles | Playpost",
+     "2-minute daily games — coffee-break puzzles | Playpost Daily",
      "Five daily games that take about two minutes each: Framed One Frame, Pinpoint, The Mini, Statele and Costcodle. Free in your browser, perfect with coffee.",
      "⚡ 2-Minute Coffee Bundle",
      ["The kettle is on, the coffee is brewing, and you have two minutes — five times over. Each game in this bundle is a single quick puzzle: one film frame, one hidden category, one tiny crossword, one US state, one warehouse price.",
@@ -2968,7 +2968,7 @@ ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Daily gam
                             "url": f"{BASE}/bundles/{slug}/"}
                            for i, (slug, name, *_rest) in enumerate(BUNDLES)]},
       breadcrumbs([("Front page", "/"), ("Bundles", "/bundles/")])]
-write("bundles/index.html", page("Daily Game Bundles — Curated Puzzle Sets | Playpost",
+write("bundles/index.html", page("Daily Game Bundles — Curated Puzzle Sets | Playpost Daily",
       "Curated bundles of free daily games: a weekend word set, a geography tour and a 2-minute coffee bundle. Play in order, tick them off, share.",
       "/bundles/", b, ld))
 new_urls.append("/bundles/")
@@ -3010,7 +3010,7 @@ ld = [{"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_dev]},
       breadcrumbs([("Front page", "/"), ("Submit your daily game", "/submit-your-daily-game/")])]
-write("submit-your-daily-game/index.html", page("Submit Your Daily Game — Free Listing for Developers | Playpost",
+write("submit-your-daily-game/index.html", page("Submit Your Daily Game — Free Listing for Developers | Playpost Daily",
       "Developers: submit your daily game to Playpost free and reach morning puzzle players. Next drop (6 AM or 6 PM Pacific), own page, maker page and badge.",
       "/submit-your-daily-game/", b, ld,
       keywords="submit your daily game, submit game free, list my daily game, game directory submission, get players for my game"))
@@ -3022,7 +3022,7 @@ b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Trending</div>
 <section class="hero"><h1>Trending daily games</h1>
 <p>The newest daily games on Playpost, ranked by real plays in the last 48 hours. No fake numbers — counting started 17 December 2026, so the chart fills up as readers play.</p></section>
-<p class="section-note" id="trend-note" role="status">Loading real 48-hour play counts…</p>
+<p class="section-note" id="trend-note" role="status">Ranked by real plays in the last 48 hours — counts update as readers play.</p>
 <div class="grid" id="trend-grid">{''.join(card(g) for g in _trend_games)}</div>
 <div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games/">All {len(GAMES)} daily games</a><a href="{BASE}/diary/">Drop Diary</a><a href="{BASE}/today/">Daily games today</a><a href="{BASE}/submit/">Submit your game — free</a></div>
 <script>(function(){{
@@ -3030,8 +3030,8 @@ var slugs={json.dumps([g["slug"] for g in _trend_games])};
 var grid=document.getElementById("trend-grid");var note=document.getElementById("trend-note");
 var today=ppDayKey();var y=new Date(today+"T12:00:00Z");y.setUTCDate(y.getUTCDate()-1);
 var keys=[today.replace(/-/g,""),y.toISOString().slice(0,10).replace(/-/g,"")];
-var score={{}},done=0,total=slugs.length*keys.length;
-function fin(){{if(++done<total)return;
+var score={{}},done=0,total=slugs.length*keys.length,finished=false;
+function fin(){{if(finished)return;if(++done<total&&done<999999)return;finished=true;
 var cards=[].slice.call(grid.children);
 cards.sort(function(a,b){{return (score[b.getAttribute("data-slug")]||0)-(score[a.getAttribute("data-slug")]||0);}});
 cards.forEach(function(c,i){{grid.appendChild(c);
@@ -3040,6 +3040,7 @@ if(p)p.textContent="#"+(i+1)+" · "+n+" play"+(n===1?"":"s")+" in 48h — "+p.te
 var played=Object.keys(score).filter(function(k){{return score[k]>0;}}).length;
 note.textContent=played?("Ranked by real plays today + yesterday (Pacific). "+played+" of these games have been played in the last 48 hours."):
 "No 48-hour plays recorded yet — be the first to play one and start the chart.";}}
+setTimeout(function(){{done=999999;fin();}},7000);
 slugs.forEach(function(slug){{keys.forEach(function(k){{
 fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-d"+k)
 .then(function(r){{return r.json()}}).then(function(d){{score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);}})
@@ -3047,7 +3048,7 @@ fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-d"+k)
 }})();</script>
 """
 ld = [breadcrumbs([("Front page", "/"), ("Trending daily games", "/trending/")])]
-write("trending/index.html", page("Trending Daily Games — Most Played in 48 Hours | Playpost",
+write("trending/index.html", page("Trending Daily Games — Most Played in 48 Hours | Playpost Daily",
       "Trending daily games on Playpost, ranked by real plays in the last 48 hours. Free browser puzzles, one a day, no download.",
       "/trending/", b, ld, keywords="trending daily games, most played daily games, popular daily games today"))
 new_urls.append("/trending/")
@@ -3059,7 +3060,7 @@ b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Daily Challenge</div>
 <section class="hero"><h1>Daily Challenge — today's 6-game run</h1>
 <p><b style="color:#fff" id="ch-date">Today</b> — the same six free daily games for everyone, one from six different shelves. Play at least two to keep your streak, finish all six for a perfect run. No download, no sign-up.</p></section>
-<p class="section-note" id="ch-progress" role="status">Loading today's run…</p>
+<p class="section-note" id="ch-progress" role="status">Today's six games — play at least two to keep your streak.</p>
 <div class="grid" id="ch-grid"></div>
 <div class="sharebar" id="ch-share"></div>
 <div class="setrow"><a class="btn" style="margin-top:0" id="ch-next" href="{BASE}/today/">Next game →</a>
@@ -3075,8 +3076,8 @@ b = f"""
 <div class="prose"><h2>How the run works</h2>
 <p>Every morning at 6 AM Pacific a fresh six-game run is picked from Playpost's {len(GAMES)} daily games — word, geography, logic, trivia and more, the same six for every visitor. Play them on the makers' own sites; opening a game from here ticks it off. Two or more keeps the streak alive, all six is a perfect day, and the share button copies a spoiler-free result you can send to friends. Finished early? The extra round deals five bonus games that never touch your streak.</p>
 <p>Want your own line-up instead? <a href="{BASE}/collection/">Make a collection</a> and share it as one link, browse <a href="{BASE}/today/">today's five</a>, or see the <a href="{BASE}/chart/">Playpost Weekly 25</a>.</p></div>
+<script src="{BASE}/assets/games-data.js"></script>
 <script>
-var PP_GAMES={games_js};
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
 function cardHtml(g,done){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
@@ -3136,12 +3137,13 @@ write("challenge/index.html", page("Daily Challenge — Today's 6-Game Run, Free
 new_urls.append("/challenge/")
 
 # Playlin-style weekly chart (real counts, honest labels)
-_chart_games = picks[:30]
+_chart_games = picks + [g for g in sorted(GAMES, key=lambda g: g.get("added",""), reverse=True) if g not in picks and not g.get("ours")]
+_chart_games = _chart_games[:25]
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Weekly 25</div>
 <section class="hero"><h1>Playpost Weekly 25</h1>
 <p>The week's most-played daily games on Playpost, ranked by real play clicks from readers — no paid placement, Boost never buys a chart position. A fresh chart every Monday.</p></section>
-<p class="section-note" id="chart-note" role="status">Loading real play counts…</p>
+<p class="section-note" id="chart-note" role="status">Ranked by real play clicks from readers, last 7 days.</p>
 <div class="grid" id="chart-grid">{''.join(card(g) for g in _chart_games[:25])}</div>
 <div class="prose"><h2>How the chart works</h2>
 <p>Every Play click from Playpost is counted anonymously. The Weekly 25 ranks our editor-picked daily games by those real counts over the last seven days, so the chart is only as big as our readership — when counts are small we say so instead of dressing them up. Makers: your chart position is free to share, and listing is always free.</p>
@@ -3151,8 +3153,8 @@ var slugs={json.dumps([g["slug"] for g in _chart_games])};
 var grid=document.getElementById("chart-grid");var note=document.getElementById("chart-note");
 var today=ppDayKey();var keys=[];
 for(var k=0;k<7;k++){{var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push(d.toISOString().slice(0,10).replace(/-/g,""));}}
-var score={{}},done=0,total=slugs.length*keys.length;
-function fin(){{if(++done<total)return;
+var score={{}},done=0,total=slugs.length*keys.length,finished=false;
+function fin(){{if(finished)return;if(++done<total&&done<999999)return;finished=true;
 var cards=[].slice.call(grid.children);
 cards.sort(function(a,b){{return (score[b.getAttribute("data-slug")]||0)-(score[a.getAttribute("data-slug")]||0);}});
 cards.forEach(function(c,i){{grid.appendChild(c);var p=c.querySelector(".cardbody p");
@@ -3162,6 +3164,7 @@ p.textContent="#"+(i+1)+" · "+n+" play"+(n===1?"":"s")+" this week — "+p.text
 var played=Object.keys(score).filter(function(k){{return score[k]>0;}}).length;
 note.textContent=played?("Ranked by real Playpost play clicks, last 7 days. "+played+" chart games were played this week."):
 "No plays counted yet this week — play one and start the chart.";}}
+setTimeout(function(){{done=999999;fin();}},7000);
 slugs.forEach(function(slug){{keys.forEach(function(k){{
 fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-d"+k)
 .then(function(r){{return r.json()}}).then(function(d){{score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);}})
@@ -3191,8 +3194,8 @@ b = f"""
 <a class="btn ghost" style="margin-top:0" href="{BASE}/challenge/">Today's Daily Challenge</a></div>
 <div class="prose"><h2>Why unlimited?</h2>
 <p>One puzzle a day is the ritual — but some days you want a second helping. Unlimited shuffle deals six fresh daily games at a time from the whole Playpost catalogue, so there is always another word hunt, country guess or logic grid waiting. Heart the ones you love and they join your shelf for tomorrow.</p></div>
+<script src="{BASE}/assets/games-data.js"></script>
 <script>
-var PP_GAMES={games_js};
 (function(){{
 var filter="all";
 function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+'">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
@@ -3232,7 +3235,13 @@ def _gotd(offset):
     seed = (seed * 1103515245 + 12345) % 2147483648
     return _pool[seed % len(_pool)], d
 _gotd_g, _gotd_d = _gotd(0)
-_gotd_more = "".join(card(_gotd(-i)[0]) for i in (1, 2, 3))
+_seen={_gotd_g["slug"]};_more=[]
+for _i in range(1,30):
+    _g=_gotd(-_i)[0]
+    if _g["slug"] not in _seen:
+        _seen.add(_g["slug"]);_more.append(_g)
+    if len(_more)>=3:break
+_gotd_more = "".join(card(g) for g in _more)
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Game of the Day</div>
 <section class="hero"><h1>🏆 Game of the Day</h1>
@@ -3264,7 +3273,7 @@ new_urls.append(list_page(
     [("What is the best Wordle alternative?", "For grouping, a Connections-style game; for pure letters, a spelling bee or word ladder; for a twist, a meaning-guessing game like Semantle. All fifteen above are free daily puzzles."),
      ("Are these games free?", "Yes, every alternative listed plays free in your browser with no download."),
      ("How many daily word games are there?", f"Playpost lists over 300 daily word games in total — see the daily word games hub for the full shelf.")]))
-_nyt_alt = picks[:15]
+_nyt_alt = (picks + [g for g in sorted(GAMES, key=lambda g: g.get("added",""), reverse=True) if g not in picks and not g.get("ours")])[:15]
 new_urls.append(list_page(
     "/nyt-games-alternatives/",
     "NYT Games Alternatives — Free Daily Puzzles Like Wordle & Connections | Playpost Daily",
