@@ -6,7 +6,7 @@
 - Name: Playpost Daily (short name: Playpost)
 - Website: https://dharmeshtal85-blip.github.io/playpost/
 - Games listed: 1195 free daily games
-- Categories: Word (317), Trivia and guessing (256), Logic (226), Movies and music (108), Fandom (98), Geography (85), Sports (50), Rare answers (33), Arcade (22)
+- Categories: Word (317), Trivia and guessing (256), Logic (226), Movies and music (108), Fandom (98), Geography (85), Sports (50), Rare answers (33), Arcade (22), Action (1)
 - Languages: English, German, Spanish, Hindi, Portuguese, French, Italian, Dutch, Japanese homepages
 - Cost to play: free, no download, no Playpost account
 - New games: twice-daily drops, 6 AM and 6 PM Pacific

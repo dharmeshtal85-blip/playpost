@@ -405,7 +405,7 @@ if(similar.length){document.getElementById("because").hidden=false;
 document.getElementById("because-title").textContent=PP_T.because+" "+last.name;
 document.getElementById("because-grid").innerHTML=similar.map(cardHtml).join("");}}}catch(e){}
 var dd=dropDate();var seed=dd.getUTCFullYear()*10000+(dd.getUTCMonth()+1)*100+dd.getUTCDate();
-var rnd=seedRand(seed);var pool=PP_GAMES.slice();
+var rnd=seedRand(seed);var pool=PP_GAMES.filter(function(g){return g.daily!==false;});
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
 document.getElementById("drop-grid").innerHTML=pool.slice(0,5).map(cardHtml).join("");
 function tick(){var now=new Date();var p=pacificParts(now);
@@ -467,7 +467,7 @@ ppMarkFavs();
 
 def lang_home(lang):
     t = LANGS[lang]
-    n = len(GAMES)
+    n = DAILY_COUNT
     def cat_label(c):
         return t["cats"].get(c, c)
     def cat_count(c):
@@ -475,7 +475,7 @@ def lang_home(lang):
     cattiles = "".join(
         f'<a class="cattile" href="{BASE}/categories/{slugify(c)}/">'
         f'{thumb_img(next((g for g in GAMES if g["category"] == c and g.get("pick")), next(g for g in GAMES if g["category"] == c)))}'
-        f'<span class="catlabel">{esc(cat_label(c))}<small>{cat_count(c)} {esc(t["daily_games"])}</small></span></a>'
+        f'<span class="catlabel">{esc(cat_label(c))}<small>{cat_count(c)} {esc(t["daily_games"]) if c != "Action" else "browser games"}</small></span></a>'
         for c in CATS)
     catlinks = "".join(
         f'<a href="{BASE}/categories/{slugify(c)}/">{esc(cat_label(c))} ({cat_count(c)})</a>'
@@ -566,7 +566,7 @@ def lang_home(lang):
                          "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png",
                                   "width": 512, "height": 512}}},
           {"@context": "https://schema.org", "@type": "ItemList",
-           "name": t["title"], "numberOfItems": n, "inLanguage": lang,
+           "name": t["title"], "numberOfItems": len(GAMES), "inLanguage": lang,
            "itemListElement": [{"@type": "ListItem", "position": i + 1,
                                 "name": g["name"], "url": f'{BASE}/games/{g["slug"]}/'}
                                for i, g in enumerate(GAMES)]},

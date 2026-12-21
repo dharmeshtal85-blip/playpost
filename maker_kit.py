@@ -14,7 +14,7 @@ _kit_games = json.dumps([{"slug": g["slug"], "name": g["name"],
 
 def _kit(body):
     return (body.replace("__BASE__", BASE)
-                .replace("__COUNT__", str(len(GAMES)))
+                .replace("__COUNT__", str(DAILY_COUNT))
 )
 
 _PICKER = """
@@ -172,7 +172,7 @@ new_urls.append("/badge/")
 
 # ---- widget data + script + /widget/ + /embed/ ----
 write("assets/widget-data.json", json.dumps({
-    "base": BASE, "count": len(GAMES),
+    "base": BASE, "count": DAILY_COUNT,
     "games": [{"slug": g["slug"], "name": g["name"], "category": g["category"],
                "description": g["description"], "minutes": g["minutes"]}
               for g in GAMES]}, separators=(",", ":")))

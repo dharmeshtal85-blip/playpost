@@ -22961,5 +22961,27 @@
    "phone-friendly"
   ],
   "added": "2026-12-20"
+ },
+ {
+  "name": "Gangster Crimes Online 6: Mafia City",
+  "slug": "gangster-crimes-online-6-mafia-city",
+  "url": "https://www.crazygames.com/game/gangster-crimes-online-6-mafia-city",
+  "category": "Action",
+  "description": "Open-world city crime action with cars and missions — by TapNation. PC browser only.",
+  "how": "Explore the city on foot or by car, follow the green mission markers, and build your crew. Move with WASD or the arrow keys, press F to enter a car or bike, and use the mouse to look around. This is a PC browser game, so a keyboard and mouse work best.",
+  "minutes": 10,
+  "phone": false,
+  "free": "Free on CrazyGames",
+  "pick": true,
+  "input": "keyboard",
+  "added": "2026-12-21",
+  "daily": false,
+  "platform": "PC browser",
+  "tags": [
+   "action",
+   "keyboard"
+  ],
+  "maker": "TapNation",
+  "maker_url": "https://www.crazygames.com/game/gangster-crimes-online-6-mafia-city"
  }
 ]
