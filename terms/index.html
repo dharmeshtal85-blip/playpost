@@ -37,7 +37,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="https://dharmeshtal85-blip.github.io/playpost/icon-192.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
 
-<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css">
+<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261221c">
 <script>(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-YPFSQHQY8Q";document.head.appendChild(s);}
 ["pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
 if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:2000});else addEventListener("load",function(){setTimeout(load,800);});})();</script>
@@ -58,7 +58,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 </div></header>
 
 <div class="side-scrim" id="side-scrim" hidden></div>
-<aside class="side-menu" id="side-menu" aria-label="Game categories" aria-hidden="true">
+<aside class="side-menu" id="side-menu" aria-label="Game categories" aria-hidden="true" style="visibility:hidden">
 <div class="side-head"><b>Game categories</b><button type="button" class="side-close" id="side-close" aria-label="Close menu">✕</button></div>
 <div class="side-sec">New shelves</div>
 <a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/action/"><span class="side-ico" aria-hidden="true">💥</span><span><b>Action</b><small>Browser action · PC games</small></span><span class="side-new">NEW</span></a>
@@ -122,7 +122,7 @@ var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
 document.getElementById("edition").textContent="Edition No. "+ed;})();
 window.ppHourKey=function(){try{var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});return o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0");}catch(e){var d=new Date();return d.toISOString().slice(0,10).replace(/-/g,"")+String(d.getUTCHours()).padStart(2,"0");}};
 (function(){var btn=document.getElementById("menu-btn"),menu=document.getElementById("side-menu"),scrim=document.getElementById("side-scrim"),close=document.getElementById("side-close");if(!btn||!menu||!scrim)return;
-function set(open){menu.classList.toggle("open",open);scrim.classList.toggle("open",open);scrim.hidden=!open;menu.setAttribute("aria-hidden",open?"false":"true");btn.setAttribute("aria-expanded",open?"true":"false");document.body.classList.toggle("menu-open",open);if(open&&close)close.focus();}
+function set(open){if(open)menu.style.visibility="visible";menu.classList.toggle("open",open);if(!open)setTimeout(function(){if(!menu.classList.contains("open"))menu.style.visibility="hidden";},260);scrim.classList.toggle("open",open);scrim.hidden=!open;menu.setAttribute("aria-hidden",open?"false":"true");btn.setAttribute("aria-expanded",open?"true":"false");document.body.classList.toggle("menu-open",open);if(open&&close)close.focus();}
 btn.addEventListener("click",function(){set(true);});if(close)close.addEventListener("click",function(){set(false);btn.focus();});
 scrim.addEventListener("click",function(){set(false);});menu.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.classList.contains("open")){set(false);btn.focus();}});})();

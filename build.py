@@ -579,8 +579,8 @@ footer .cols a{display:inline-block;padding:5px 0}
 .menu-btn:hover{border-color:var(--lime);color:var(--lime)}
 .side-scrim{position:fixed;inset:0;background:rgba(2,6,14,.62);z-index:70;opacity:0;pointer-events:none;transition:opacity .22s}
 .side-scrim.open{opacity:1;pointer-events:auto}
-.side-menu{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);z-index:71;background:#0b1426;border-right:1px solid var(--line);box-shadow:24px 0 60px rgba(0,0,0,.5);transform:translateX(-105%);transition:transform .24s ease;overflow-y:auto;padding:16px 16px 22px}
-.side-menu.open{transform:none}
+.side-menu{position:fixed;top:0;left:0;bottom:0;width:min(340px,88vw);z-index:71;background:#0b1426;border-right:1px solid var(--line);box-shadow:24px 0 60px rgba(0,0,0,.5);transform:translateX(-105%);visibility:hidden;transition:transform .24s ease,visibility 0s .24s;overflow-y:auto;padding:16px 16px 22px}
+.side-menu.open{transform:none;visibility:visible;transition:transform .24s ease}
 .side-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
 .side-head b{color:#fff;font-size:17px}
 .side-close{background:var(--surface);border:1px solid var(--line);color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:17px}
@@ -674,7 +674,7 @@ def side_menu_html():
         return f'<span class="side-count">{cat_count(c)}</span>'
     return f"""
 <div class="side-scrim" id="side-scrim" hidden></div>
-<aside class="side-menu" id="side-menu" aria-label="Game categories" aria-hidden="true">
+<aside class="side-menu" id="side-menu" aria-label="Game categories" aria-hidden="true" style="visibility:hidden">
 <div class="side-head"><b>Game categories</b><button type="button" class="side-close" id="side-close" aria-label="Close menu">✕</button></div>
 <div class="side-sec">New shelves</div>
 {link(BASE + '/categories/action/', '💥', 'Action', 'Browser action · PC games', new)}
@@ -749,7 +749,7 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261221c">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:2000}});else addEventListener("load",function(){{setTimeout(load,800);}});}})();</script>
@@ -794,7 +794,7 @@ var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
 document.getElementById("edition").textContent="Edition No. "+ed;}})();
 window.ppHourKey=function(){{try{{var f=new Intl.DateTimeFormat("en-CA",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}});var o={{}};f.formatToParts(new Date()).forEach(function(x){{o[x.type]=x.value;}});return o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0");}}catch(e){{var d=new Date();return d.toISOString().slice(0,10).replace(/-/g,"")+String(d.getUTCHours()).padStart(2,"0");}}}};
 (function(){{var btn=document.getElementById("menu-btn"),menu=document.getElementById("side-menu"),scrim=document.getElementById("side-scrim"),close=document.getElementById("side-close");if(!btn||!menu||!scrim)return;
-function set(open){{menu.classList.toggle("open",open);scrim.classList.toggle("open",open);scrim.hidden=!open;menu.setAttribute("aria-hidden",open?"false":"true");btn.setAttribute("aria-expanded",open?"true":"false");document.body.classList.toggle("menu-open",open);if(open&&close)close.focus();}}
+function set(open){{if(open)menu.style.visibility="visible";menu.classList.toggle("open",open);if(!open)setTimeout(function(){{if(!menu.classList.contains("open"))menu.style.visibility="hidden";}},260);scrim.classList.toggle("open",open);scrim.hidden=!open;menu.setAttribute("aria-hidden",open?"false":"true");btn.setAttribute("aria-expanded",open?"true":"false");document.body.classList.toggle("menu-open",open);if(open&&close)close.focus();}}
 btn.addEventListener("click",function(){{set(true);}});if(close)close.addEventListener("click",function(){{set(false);btn.focus();}});
 scrim.addEventListener("click",function(){{set(false);}});menu.addEventListener("click",function(e){{if(e.target.closest("a"))set(false);}});
 document.addEventListener("keydown",function(e){{if(e.key==="Escape"&&menu.classList.contains("open")){{set(false);btn.focus();}}}});}})();
@@ -1113,7 +1113,7 @@ def trend_row(g, rank, sponsored=False):
             f'<span class="plays"><b data-trend-plays="{g["slug"]}">0 plays yet</b><span>in 48 hours</span></span>'
             f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div>')
 _trend_seed = picks[:]
-trend_fallback = "".join(trend_row(g, i + 1, sponsored=bool(g.get("ours"))) for i, g in enumerate(_trend_seed[:10]))
+trend_fallback = "".join(trend_row(g, i + 1, sponsored=bool(g.get("ours"))) for i, g in enumerate(_trend_seed[:5]))
 phone_count = sum(1 for g in GAMES if g.get("input") != "keyboard")
 quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
@@ -1138,16 +1138,6 @@ body = f"""
 <a class="dropnext" id="drop-next" href="{BASE}/today/">Next game →</a>
 </section>
 <nav class="quickbar" aria-label="Daily challenge and chart"><a class="hot" href="{BASE}/challenge/">🎯 Daily Challenge</a><a href="{BASE}/game-of-the-day/">🏆 Game of the Day</a><a href="{BASE}/chart/">📈 Weekly 25</a><a href="{BASE}/unlimited/">♾️ Unlimited shuffle</a></nav>
-<div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
-<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real Playpost play clicks. No fake numbers — 12-hour counting starts today.</p>
-<div class="filterrow" id="trend-sort" aria-label="Trending time filter">
-<button type="button" class="fpill" data-twindow="12h">12 hours</button>
-<button type="button" class="fpill" data-twindow="24h">24 hours</button>
-<button type="button" class="fpill active" data-twindow="48h">48 hours</button>
-<button type="button" class="fpill" data-twindow="7d">7 days</button>
-<button type="button" class="fpill" data-twindow="30d">30 days</button>
-<button type="button" class="fpill" data-twindow="all">All time</button></div>
-<div class="trend" id="trending-list">{trend_fallback}</div>
 <div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
 <p class="section-note" id="new-week-note" style="margin-top:0"></p>
 <div class="newstrip" id="new-week-strip"></div></div>
@@ -1162,6 +1152,16 @@ body = f"""
 <a class="sponbuy v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Your game<br>here</span></span><span class="sponbuy-body"><h3>Launch — the top slot</h3><p>We put your game at the top of the homepage — the first thing every visitor sees.</p><span class="price">Launch $39 →</span></span></a>
 <a class="sponbuy alt v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
 </div></div></section>
+<div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
+<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real Playpost play clicks. No fake numbers — 12-hour counting starts today.</p>
+<div class="filterrow" id="trend-sort" aria-label="Trending time filter">
+<button type="button" class="fpill" data-twindow="12h">12 hours</button>
+<button type="button" class="fpill" data-twindow="24h">24 hours</button>
+<button type="button" class="fpill active" data-twindow="48h">48 hours</button>
+<button type="button" class="fpill" data-twindow="7d">7 days</button>
+<button type="button" class="fpill" data-twindow="30d">30 days</button>
+<button type="button" class="fpill" data-twindow="all">All time</button></div>
+<div class="trend" id="trending-list">{trend_fallback}</div>
 <section class="promote" aria-label="Promote your daily game">
 <div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is always free — you only pay for Boost. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
 <div class="pricegrid">
@@ -1546,7 +1546,7 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 function renderTrend(animate){
 var counts=tState.cache[tState.window]||{};
 var pool=CAND.slice().sort(function(a,b){return ((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
-var top=pool.slice(0,10),tl2=document.getElementById("trending-list");
+var top=pool.slice(0,5),tl2=document.getElementById("trending-list");
 tl2.innerHTML=top.map(function(g,i){return trendRowHtml(g,i+1,counts[g.slug]||0);}).join("");
 var played=top.filter(function(g){return (counts[g.slug]||0)>0;}).length;
 var note=document.getElementById("trend-note");
@@ -3560,8 +3560,8 @@ write("manifest.json", json.dumps({
               {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
-write("sw.js", """const CACHE="playpost-v2";
-const CORE=["/playpost/","/playpost/style.css","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+write("sw.js", """const CACHE="playpost-v3";
+const CORE=["/playpost/","/playpost/style.css?v=20261221c","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
