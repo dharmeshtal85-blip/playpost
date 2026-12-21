@@ -612,6 +612,8 @@ else window.addEventListener("load",function(){setTimeout(init,600);});
 
 def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keywords=None, robots=None, extra_head=""):
     url = BASE + path
+    if not keywords:
+        keywords = "daily games, free daily games, daily puzzle games, daily games today, Playpost Daily"
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">' + json.dumps(jsonld).replace("</", "<\\/") + "</script>"
@@ -1587,7 +1589,8 @@ for gi, g in enumerate(GAMES):
     write(f"games/{g['slug']}/index.html",
           page(f"{g['name']} — Play the Daily Game Free | Playpost",
                f"{g['description']} Play {g['name']} free in your browser, one puzzle a day.",
-               f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g)))
+               f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g),
+               keywords=f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily"))
 
 # ---- all-games index (/games/) ----
 b = f"""
