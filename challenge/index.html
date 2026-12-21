@@ -35,12 +35,11 @@
 <link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="https://dharmeshtal85-blip.github.io/playpost/feed.xml">
 <link rel="icon" type="image/png" sizes="32x32" href="https://dharmeshtal85-blip.github.io/playpost/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="https://dharmeshtal85-blip.github.io/playpost/icon-192.png">
-<link rel="preconnect" href="https://www.googletagmanager.com">
 
-<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261221c">
+<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261221d">
 <script>(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-YPFSQHQY8Q";document.head.appendChild(s);}
 ["pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
-if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:2000});else addEventListener("load",function(){setTimeout(load,800);});})();</script>
+if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:4000});else addEventListener("load",function(){setTimeout(load,2500);});})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'granted'});
 gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
@@ -100,7 +99,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <div class="prose"><h2>How the run works</h2>
 <p>Every morning at 6 AM Pacific a fresh six-game run is picked from Playpost's 1195 daily games — word, geography, logic, trivia and more, the same six for every visitor. Play them on the makers' own sites; opening a game from here ticks it off. Two or more keeps the streak alive, all six is a perfect day, and the share button copies a spoiler-free result you can send to friends. Finished early? The extra round deals five bonus games that never touch your streak.</p>
 <p>Want your own line-up instead? <a href="https://dharmeshtal85-blip.github.io/playpost/collection/">Make a collection</a> and share it as one link, browse <a href="https://dharmeshtal85-blip.github.io/playpost/today/">today's five</a>, or see the <a href="https://dharmeshtal85-blip.github.io/playpost/chart/">Playpost Weekly 25</a>.</p></div>
-<script src="https://dharmeshtal85-blip.github.io/playpost/assets/games-data.js"></script>
+<script src="https://dharmeshtal85-blip.github.io/playpost/assets/games-data.js?v=1196"></script>
 <script>
 (function(){
 function sr(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
@@ -424,8 +423,8 @@ function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
 function init(){document.body.appendChild(c);size();start();
 var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
 document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
-if(document.readyState==="complete")setTimeout(init,600);
-else window.addEventListener("load",function(){setTimeout(init,600);});
+if(document.readyState==="complete")setTimeout(init,2500);
+else window.addEventListener("load",function(){setTimeout(init,2500);});
 }catch(e){}
 })();
 </script>

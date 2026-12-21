@@ -607,6 +607,14 @@ body.menu-open{overflow:hidden}
 .trend .plays span{font-size:11px;color:var(--faint)}
 .trend .spon-mini{display:inline-block;background:rgba(163,230,53,.14);color:var(--lime);border:1px solid #3a5216;border-radius:999px;padding:1px 7px;font-size:10.5px;font-weight:800;margin-left:6px;vertical-align:2px}
 @media(max-width:640px){.trend .plays{display:block;min-width:52px}.trend .plays b{font-size:12.5px}.trend .upvote{display:none}.trend .t-name{font-size:14px}}
+/* Speed/CLS (2026-12-21): reserve space so JS updates never push the page */
+.dateline{min-height:20px}
+.dropchips{min-height:34px}
+.dropstrip-main>span{min-height:20px}
+.newstrip{min-height:338px}
+.trend-row{min-height:82px}
+.trend .upvote{min-width:58px}
+@media(max-width:640px){.newstrip{min-height:330px}.trend-row{min-height:66px}}
 """
 
 # Christmas snow (Dharmesh, 2026-12-19): halki barf, 26 Dec 2026 tak.
@@ -659,8 +667,8 @@ function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
 function init(){document.body.appendChild(c);size();start();
 var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
 document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
-if(document.readyState==="complete")setTimeout(init,600);
-else window.addEventListener("load",function(){setTimeout(init,600);});
+if(document.readyState==="complete")setTimeout(init,2500);
+else window.addEventListener("load",function(){setTimeout(init,2500);});
 }catch(e){}
 })();
 </script>"""
@@ -747,12 +755,11 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="{BASE}/feed.xml">
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
-<link rel="preconnect" href="https://www.googletagmanager.com">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261221c">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261221d">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
-if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:2000}});else addEventListener("load",function(){{setTimeout(load,800);}});}})();</script>
+if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}
 gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'granted'}});
 gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']}});
@@ -1006,7 +1013,7 @@ def stamp(g):
 def thumb_url(g):
     return f'{BASE}/assets/thumbs/{g["slug"]}.webp'
 
-def thumb_img(g, cls="thumb", eager=False, sizes="(max-width:640px) 50vw, 320px"):
+def thumb_img(g, cls="thumb", eager=False, sizes="(max-width:640px) 46vw, 320px"):
     # srcset: phones/small cards get the 320w copy of the game's own original
     # thumbnail (assets/thumbs-320/, auto-made below), big/retina the 640w.
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
@@ -1019,12 +1026,13 @@ def thumb_img(g, cls="thumb", eager=False, sizes="(max-width:640px) 50vw, 320px"
 try:
     from PIL import Image as _Img
     import os as _os
-    _os.makedirs("assets/thumbs-320", exist_ok=True)
-    for _g in GAMES:
-        _dst = f'assets/thumbs-320/{_g["slug"]}.webp'
-        if not _os.path.exists(_dst):
-            with _Img.open(f'assets/thumbs/{_g["slug"]}.webp') as _t:
-                _t.convert("RGB").resize((320, 200), _Img.LANCZOS).save(_dst, quality=78, method=4)
+    for _w in (320, 192):
+        _os.makedirs(f"assets/thumbs-{_w}", exist_ok=True)
+        for _g in GAMES:
+            _dst = f'assets/thumbs-{_w}/{_g["slug"]}.webp'
+            if not _os.path.exists(_dst):
+                with _Img.open(f'assets/thumbs/{_g["slug"]}.webp') as _t:
+                    _t.convert("RGB").resize((_w, _w * 5 // 8), _Img.LANCZOS).save(_dst, quality=78, method=4)
 except Exception as _e:
     print("thumb-320 generation skipped:", _e)
 
@@ -1106,7 +1114,7 @@ def trend_row(g, rank, sponsored=False):
     spon = '<span class="spon-mini">Sponsored</span>' if sponsored else ""
     return (f'<div class="trend-row" data-slug="{g["slug"]}"><span class="rank-num">{rank}</span>'
             f'<a class="main-link" href="{BASE}/games/{g["slug"]}/"><span class="t-thumbwrap">'
-            f'<img class="t-thumb" src="{BASE}/assets/thumbs-320/{g["slug"]}.webp" width="320" height="200" loading="lazy" alt="{esc(g["name"])} thumbnail">'
+            f'<img class="t-thumb" src="{BASE}/assets/thumbs-192/{g["slug"]}.webp" width="192" height="120" loading="lazy" alt="{esc(g["name"])} thumbnail">'
             f'<span class="playpill">Play ↗</span></span><span class="t-main"><span class="t-name">{esc(g["name"])}{spon}</span>'
             f'<span class="t-desc">{esc(g["description"])}</span>'
             f'<span class="t-meta">{esc(g["category"])}{maker}{platform}</span></span></a>'
@@ -1114,6 +1122,50 @@ def trend_row(g, rank, sponsored=False):
             f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Upvote {esc(g["name"])}">▲ <span data-upcount="{g["slug"]}">·</span></button></div>')
 _trend_seed = picks[:]
 trend_fallback = "".join(trend_row(g, i + 1, sponsored=bool(g.get("ours"))) for i, g in enumerate(_trend_seed[:5]))
+
+# Speed/CLS (2026-12-21): pre-render Today's-drop strip + New-this-week in
+# HTML so JS filling them later never pushes the page down (was CLS 0.385).
+# Drop picks replicate the JS seeded shuffle (float LCG, same as browser).
+from zoneinfo import ZoneInfo as _ZI
+from datetime import datetime as _dt, timedelta as _td
+_pac = _dt.now(_ZI("America/Los_Angeles"))
+_drop_day = _pac.date() - _td(days=1) if _pac.hour < 6 else _pac.date()
+_seed = float(_drop_day.year * 10000 + _drop_day.month * 100 + _drop_day.day)
+def _rnd():
+    global _seed
+    _seed = (_seed * 1103515245 + 12345) % 2147483648
+    return _seed / 2147483648
+_pool = [g for g in GAMES if g.get("daily", True) is not False]
+for _i in range(len(_pool) - 1, 0, -1):
+    _j = int(_rnd() * (_i + 1))
+    _pool[_i], _pool[_j] = _pool[_j], _pool[_i]
+_drop5 = _pool[:5]
+drop_chips_html = "".join(
+    f'<a class="dropchip" href="{BASE}/games/{g["slug"]}/">○ {esc(g["name"])}</a>' for g in _drop5)
+drop_sub_html = f'Next up: {esc(_drop5[0]["name"])} · ~{_drop5[0]["minutes"]} min'
+drop_next_html = (f'<a class="dropnext" id="drop-next" href="{BASE}/games/{_drop5[0]["slug"]}/">'
+                  f'▶ {esc(_drop5[0]["name"])}</a>')
+def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
+    return (f'<div class="card"><button type="button" class="favbtn" data-fav="{g["slug"]}" '
+            f'aria-label="Save {esc(g["name"])} to favourites">♡</button>'
+            f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">'
+            f'<img class="thumb" src="{BASE}/assets/thumbs-320/{g["slug"]}.webp" '
+            f'srcset="{BASE}/assets/thumbs-320/{g["slug"]}.webp 320w, {BASE}/assets/thumbs/{g["slug"]}.webp 640w" '
+            f'sizes="{sizes}" width="640" height="400" loading="lazy" '
+            f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">'
+            f'<span class="playpill">Play ↗</span></a>'
+            f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
+            f'<h3>{esc(g["name"])}</h3><p>{esc(g["description"])}</p>'
+            f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
+            f'<span class="chip">~{g["minutes"]} min</span>'
+            f'<span class="chip">{esc(input_tag(g))}</span></div></div></a></div>')
+_today_key = _drop_day.isoformat()
+_cut_key = (_drop_day - _td(days=6)).isoformat()
+_fresh = [g for g in GAMES if g.get("added") and _cut_key <= g["added"] <= _today_key][::-1]
+new_week_hidden = "" if _fresh else " hidden"
+new_week_note = f"{len(_fresh)} new games this week." if _fresh else ""
+new_week_cards = "".join(_lean_card(g, "(max-width:640px) 78vw, 300px") for g in _fresh[:6])
+
 phone_count = sum(1 for g in GAMES if g.get("input") != "keyboard")
 quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
@@ -1125,28 +1177,28 @@ body = f"""
 <div class="searchbar"><input id="pp-search" type="search" maxlength="80" placeholder="Search games… Wordle, geography" aria-label="Search daily games" autocomplete="off"></div>
 <div class="hero-btns"><button type="button" class="btn" id="surprise-btn" style="margin-top:0">🎲 Surprise me</button><a class="btn ghost" href="{BASE}/games/" style="margin-top:0">Browse all games</a><button type="button" class="btn ghost" id="install-btn" style="margin-top:0" onclick="ppInstall()" hidden>📲 Install</button></div>
 </div>
-<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}">{thumb_img(g, "", sizes="(max-width:640px) 1px, 320px")}</a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
+<div class="hero-collage" aria-label="Featured daily games">{''.join(f'<a href="{BASE}/games/{g["slug"]}/" aria-label="Play {esc(g["name"])}"><picture><source media="(max-width:640px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw=">{thumb_img(g, "", sizes="320px")}</picture></a>' for g in [next(x for x in GAMES if x['slug']==s) for s in ('globle','framed','queens')])}</div>
 </div>
 <div id="search-results" hidden><h2 class="section" style="text-align:left">Search results</h2><p class="section-note" id="search-note" style="text-align:left"></p><div class="grid" id="search-grid" style="text-align:left"></div></div>
 </section>
 <nav class="quickbar" aria-label="Quick search and categories"><input id="pp-quick-search" type="search" maxlength="80" placeholder="🔎 Search games" aria-label="Quick search daily games" autocomplete="off"><a class="hot" href="#trending">🔥 Trending</a><a href="#browse">Categories</a>{''.join(f'<a href="#cat-{slugify(c)}">{esc(c)}</a>' for c in CATS)}<a href="{BASE}/games/">All {len(GAMES)} games →</a></nav>
 <div id="return-banner" class="returnbanner" hidden></div>
-<section class="dropstrip" id="drop-strip" aria-label="Today's drop progress" hidden>
+<section class="dropstrip" id="drop-strip" aria-label="Today's drop progress">
 <div class="ringwrap" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="ring-bg" cx="22" cy="22" r="18"></circle><circle class="ring-fg" id="drop-ring" cx="22" cy="22" r="18"></circle></svg><b id="drop-ring-num">0/5</b></div>
-<div class="dropstrip-main"><b id="drop-strip-title">Today's drop</b><span id="drop-strip-sub">Five fresh picks for today — play them all.</span>
-<div class="dropchips" id="drop-chips"></div></div>
-<a class="dropnext" id="drop-next" href="{BASE}/today/">Next game →</a>
+<div class="dropstrip-main"><b id="drop-strip-title">Today's drop — 5 fresh picks</b><span id="drop-strip-sub">{drop_sub_html}</span>
+<div class="dropchips" id="drop-chips">{drop_chips_html}</div></div>
+{drop_next_html}
 </section>
 <nav class="quickbar" aria-label="Daily challenge and chart"><a class="hot" href="{BASE}/challenge/">🎯 Daily Challenge</a><a href="{BASE}/game-of-the-day/">🏆 Game of the Day</a><a href="{BASE}/chart/">📈 Weekly 25</a><a href="{BASE}/unlimited/">♾️ Unlimited shuffle</a></nav>
-<div id="new-week" hidden><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
-<p class="section-note" id="new-week-note" style="margin-top:0"></p>
-<div class="newstrip" id="new-week-strip"></div></div>
+<div id="new-week"{new_week_hidden}><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
+<p class="section-note" id="new-week-note" style="margin-top:0">{new_week_note}</p>
+<div class="newstrip" id="new-week-strip">{new_week_cards}</div></div>
 
 <section class="sponshow" aria-label="Sponsored games">
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost Daily — your game at the top of the homepage, always labelled Sponsored.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
 <div class="spongrid">
 <div class="sponbig">
-<a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True)}</a><span class="sponlabel big">Sponsored</span>
+<a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True, sizes="(max-width:860px) calc(100vw - 36px), 820px")}</a><span class="sponlabel big">Sponsored</span>
 <span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
 <div class="sponside">
 <a class="sponbuy v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Your game<br>here</span></span><span class="sponbuy-body"><h3>Launch — the top slot</h3><p>We put your game at the top of the homepage — the first thing every visitor sees.</p><span class="price">Launch $39 →</span></span></a>
@@ -1290,10 +1342,9 @@ games_js = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["cat
 # runs before DOMContentLoaded, so search/drop code below works unchanged.
 write("assets/games-data.js", "var PP_GAMES=" + games_js + ";\n")
 body += """
-<script defer fetchpriority="low" src="__BASE__/assets/games-data.js"></script>
 <script>
 window.ppFavs=window.ppFavs||function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
-document.addEventListener("DOMContentLoaded",function(){
+function ppHomeInit(){
 var quickSearch=document.getElementById("pp-quick-search"),mainSearch=document.getElementById("pp-search");
 if(quickSearch&&mainSearch){quickSearch.addEventListener("input",function(){mainSearch.value=quickSearch.value;mainSearch.dispatchEvent(new Event("input",{bubbles:true}));var r=document.getElementById("search-results");if(r&&quickSearch.value.trim())r.scrollIntoView({behavior:"smooth",block:"start"});});}
 function pacificParts(d){var f=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
@@ -1301,7 +1352,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="(max-width:640px) 50vw, 320px" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}
+function cardHtml(g,sz){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -1501,7 +1552,7 @@ if(!fresh.length)return;
 document.getElementById("new-week").hidden=false;
 document.getElementById("new-week-note").textContent=
 fresh.length+" new games this week.";
-document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(cardHtml).join("");
+document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(function(g){return cardHtml(g,"(max-width:640px) 78vw, 300px");}).join("");
 ppMarkFavs();})();
 // Play 3 quick games playlist: 3 five-minute games, saved for today.
 (function(){var box=document.getElementById("playlist-checks");if(!box)return;
@@ -1539,7 +1590,7 @@ var TLABELS={"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"i
 function trendRowHtml(g,rank,n){
 var meta=ppEsc(g.category)+(g.maker?" · by "+ppEsc(g.maker):"")+" · "+ppEsc(g.platform||g.input);
 return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+rank+'</span>'+
-'<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
+'<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Upvote '+ppEsc(g.name)+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div>';}
@@ -1575,9 +1626,28 @@ function loadTrend(){fetchWindow("all",function(){fetchWindow(tState.window,func
 var tl=document.getElementById("trending-list");
 if(tl&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();loadTrend();}});},{rootMargin:"300px"});io.observe(tl);}
 else loadTrend();
-});
+}
+/* Speed (2026-12-21): the 493KB catalogue data no longer blocks first paint.
+   It loads on first touch/key/search, or 2.5s after load — drop strip and
+   New-this-week are already in the HTML, so nothing jumps when it arrives. */
+var ppDataReady=false,ppDataLoading=false;
+function ppLoadData(){if(ppDataReady||ppDataLoading)return;ppDataLoading=true;
+var s=document.createElement("script");s.src="__BASE__/assets/games-data.js?v=__DATAV__";
+s.onload=function(){ppDataReady=true;ppHomeInit();
+var q=document.getElementById("pp-search");
+if(q&&q.value)q.dispatchEvent(new Event("input",{bubbles:true}));};
+document.head.appendChild(s);}
+["pointerdown","keydown","focusin","touchstart"].forEach(function(e){
+addEventListener(e,ppLoadData,{once:true,passive:true});});
+addEventListener("load",function(){setTimeout(ppLoadData,2500);});
+document.addEventListener("click",function(e){
+if(ppDataReady||!e.target.closest)return;
+var b=e.target.closest("#surprise-btn,#surprise-btn-2,#playlist-btn,[data-twindow]");
+if(!b)return;e.preventDefault();e.stopPropagation();ppLoadData();
+var iv=setInterval(function(){if(ppDataReady){clearInterval(iv);b.click();}},100);},true);
 </script>
-""".replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE)
+""".replace("__GAMES_JSON__", games_js).replace("__BASE__", BASE).replace(
+    "__DATAV__", f"{len(GAMES)}-{_drop_day:%Y%m%d}")
 _featured = []
 for _g in picks + newest:
     if _g["slug"] not in {x["slug"] for x in _featured}:
@@ -1618,7 +1688,7 @@ ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Playpost D
 write("index.html", page(f"Playpost Daily — {DAILY_COUNT} Free Daily Games to Play Today",
       f"Play {DAILY_COUNT} free daily games today: word puzzles, geography, trivia and logic. No download or sign-up — new games drop twice a day, 6 AM & 6 PM Pacific.",
       "/", body, ld,
-      extra_head=f'<link rel="preload" as="image" fetchpriority="high" imagesrcset="{BASE}/assets/thumbs-320/milepost.webp 320w, {BASE}/assets/thumbs/milepost.webp 640w" imagesizes="(max-width:640px) 50vw, 320px">'))
+      extra_head=f'<link rel="preload" as="image" fetchpriority="high" imagesrcset="{BASE}/assets/thumbs-320/milepost.webp 320w, {BASE}/assets/thumbs/milepost.webp 640w" imagesizes="(max-width:860px) calc(100vw - 36px), 820px">'))
 
 # ---- game pages ----
 for gi, g in enumerate(GAMES):
@@ -2744,7 +2814,7 @@ b = f"""
 <p>Daily games are a ritual, and rituals are better shared. A collection link is your whole morning line-up in one tap: the word game with coffee, the geography guess on the train, the rare-answer game you argue about. Whoever opens it sees exactly your games — no sign-up, nothing stored on a server.</p>
 <p>Your favourites on the <a href="{BASE}/">front page</a> can be shared the same way with one tap. New to daily games? Start with <a href="{BASE}/today/">today's daily games</a> or <a href="{BASE}/best-daily-games/">the best daily games</a>, heart the ones you love, and your set builds itself.</p>
 </div>
-<script src="{BASE}/assets/games-data.js"></script>
+<script src="{BASE}/assets/games-data.js?v={len(GAMES)}"></script>
 <script>
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
@@ -2834,7 +2904,7 @@ b = f"""
 </div>
 <h2 class="section">Questions, answered</h2>
 <div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in today_faq)}</div>
-<script src="{BASE}/assets/games-data.js"></script>
+<script src="{BASE}/assets/games-data.js?v={len(GAMES)}"></script>
 <script>
 (function(){{
 function pacificParts(d){{var f=new Intl.DateTimeFormat("en-US",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}});
@@ -3210,7 +3280,7 @@ b = f"""
 <div class="prose"><h2>How the run works</h2>
 <p>Every morning at 6 AM Pacific a fresh six-game run is picked from Playpost's {DAILY_COUNT} daily games — word, geography, logic, trivia and more, the same six for every visitor. Play them on the makers' own sites; opening a game from here ticks it off. Two or more keeps the streak alive, all six is a perfect day, and the share button copies a spoiler-free result you can send to friends. Finished early? The extra round deals five bonus games that never touch your streak.</p>
 <p>Want your own line-up instead? <a href="{BASE}/collection/">Make a collection</a> and share it as one link, browse <a href="{BASE}/today/">today's five</a>, or see the <a href="{BASE}/chart/">Playpost Weekly 25</a>.</p></div>
-<script src="{BASE}/assets/games-data.js"></script>
+<script src="{BASE}/assets/games-data.js?v={len(GAMES)}"></script>
 <script>
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
@@ -3328,7 +3398,7 @@ b = f"""
 <a class="btn ghost" style="margin-top:0" href="{BASE}/challenge/">Today's Daily Challenge</a></div>
 <div class="prose"><h2>Why unlimited?</h2>
 <p>One puzzle a day is the ritual — but some days you want a second helping. Unlimited shuffle deals six fresh daily games at a time from the whole Playpost catalogue, so there is always another word hunt, country guess or logic grid waiting. Heart the ones you love and they join your shelf for tomorrow.</p></div>
-<script src="{BASE}/assets/games-data.js"></script>
+<script src="{BASE}/assets/games-data.js?v={len(GAMES)}"></script>
 <script>
 (function(){{
 var filter="all";
@@ -3560,8 +3630,8 @@ write("manifest.json", json.dumps({
               {"src": "/playpost/apple-touch-icon.png", "sizes": "180x180",
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
-write("sw.js", """const CACHE="playpost-v3";
-const CORE=["/playpost/","/playpost/style.css?v=20261221c","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+write("sw.js", """const CACHE="playpost-v4";
+const CORE=["/playpost/","/playpost/style.css?v=20261221d","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
@@ -3572,6 +3642,8 @@ self.addEventListener("fetch",e=>{
 """)
 import re as _re
 _css = _re.sub(r"/\*.*?\*/", "", CSS, flags=_re.S)
-_css = "\n".join(_l.strip() for _l in _css.splitlines() if _l.strip())
+_css = " ".join(_css.split())
+_css = _re.sub(r" ?([{}:;,>]) ?", r"\1", _css)
+_css = _css.replace(";}", "}")
 write("style.css", _css + "\n")
 print(f"Built {len(urls)} pages, {len(GAMES)} games, {len(CATS)} categories")
