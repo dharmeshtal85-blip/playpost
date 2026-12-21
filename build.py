@@ -3215,35 +3215,34 @@ write("unlimited/index.html", page("Unlimited Daily Games — Shuffle Free Puzzl
       keywords="unlimited daily games, unlimited puzzles, free daily games shuffle, more daily games"))
 new_urls.append("/unlimited/")
 
-# Guess&Match-style Game of the Day hero page
+# Guess&Match-style Game of the Day hero page (server-rendered so it shows even before JS)
+import datetime as _dt
+try:
+    from zoneinfo import ZoneInfo as _ZI
+    _pac = _dt.datetime.now(_ZI("America/Los_Angeles"))
+    if _pac.hour < 6:
+        _pac -= _dt.timedelta(days=1)
+    _today = _pac.date()
+except Exception:
+    _today = _dt.date.today()
+_pool = [g for g in GAMES if g.get("pick")]
+def _gotd(offset):
+    d = _today + _dt.timedelta(days=offset)
+    seed = int(d.strftime("%Y%m%d"))
+    seed = (seed * 1103515245 + 12345) % 2147483648
+    return _pool[seed % len(_pool)], d
+_gotd_g, _gotd_d = _gotd(0)
+_gotd_more = "".join(card(_gotd(-i)[0]) for i in (1, 2, 3))
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Game of the Day</div>
 <section class="hero"><h1>🏆 Game of the Day</h1>
-<p><b style="color:#fff" id="gotd-date">Today</b> — one free daily game in the spotlight, the same pick for every visitor, changing every morning at 6 AM Pacific.</p></section>
-<div class="grid" id="gotd-grid"></div>
+<p><b style="color:#fff">{_gotd_d.strftime('%A, %B %-d')}</b> — one free daily game in the spotlight, the same pick for every visitor, changing every morning at 6 AM Pacific.</p></section>
+<div class="grid" id="gotd-grid">{card(_gotd_g)}</div>
 <div class="sharebar" id="gotd-share"></div>
 <h2 class="section">Yesterday's spotlight &amp; more</h2>
-<div class="grid" id="gotd-more"></div>
+<div class="grid" id="gotd-more">{_gotd_more}</div>
 <div class="prose"><h2>One game, every morning</h2>
 <p>With {len(GAMES)} daily games listed, choosing is the hard part. Game of the Day picks one — word, geography, logic, trivia, sports — and puts it in the spotlight for 24 hours. Play it, share it, then take on <a href="{BASE}/challenge/">today's 6-game Daily Challenge</a> or shuffle <a href="{BASE}/unlimited/">unlimited daily games</a>.</p></div>
-<script>
-var PP_GAMES={games_js};
-(function(){{
-function pickFor(offset){{var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
-d.setUTCDate(d.getUTCDate()+offset);var key=d.toISOString().slice(0,10);
-var seed=+key.replace(/-/g,"");seed=(seed*1103515245+12345)%2147483648;
-var pool=PP_GAMES.filter(function(g){{return g.pick;}});
-return {{g:pool[seed%pool.length],key:key}};}}
-function cardHtml(g,label){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+label+" "+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a></div>';}}
-var t=pickFor(0);
-document.getElementById("gotd-date").textContent=new Date(t.key+"T12:00:00Z").toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",timeZone:"UTC"}});
-document.getElementById("gotd-grid").innerHTML=cardHtml(t.g,"🏆");
-document.getElementById("gotd-more").innerHTML=[pickFor(-1),pickFor(-2),pickFor(-3)].map(function(x){{return cardHtml(x.g,"");}}).join("");
-var txt="🏆 Game of the Day on Playpost Daily: "+t.g.name+" — free daily "+t.g.category.toLowerCase()+" game, one puzzle today:";
-var sh=ppShareText(txt,"{BASE}/game-of-the-day/");
-document.getElementById("gotd-share").innerHTML='<a href="'+sh.wa+'" rel="noopener noreferrer">Share on WhatsApp</a><a href="'+sh.x+'" rel="noopener noreferrer">Share on X</a><button type="button" data-copy="'+txt.replace(/"/g,"&quot;")+' {BASE}/game-of-the-day/" onclick="copyShare(this)">Copy</button>';
-}})();
-</script>
 """
 write("game-of-the-day/index.html", page("Game of the Day — Today's Spotlight Daily Game | Playpost Daily",
       "Playpost Daily Game of the Day: one free daily game in the spotlight every morning, the same pick for everyone. No download, no sign-up.",
