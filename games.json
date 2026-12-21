@@ -23313,5 +23313,385 @@
   ],
   "maker": "Blayze Games",
   "maker_url": "https://www.crazygames.com/game/bullet-force-multiplayer"
+ },
+ {
+  "name": "ContraBee",
+  "slug": "contrabee",
+  "url": "https://contrabee.com/",
+  "category": "Word",
+  "description": "A spelling hive with a twist: the centre letter is banned, so every word must dodge it.",
+  "how": "Build words of four letters or more from the hive letters, but never use the centre letter. A fresh hive arrives daily, free with no ads.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Cruxle",
+  "slug": "cruxle",
+  "url": "https://cruxle.io/",
+  "category": "Word",
+  "description": "Crack three word leads, cross out their letters, and find the one crux that links them all.",
+  "how": "Solve the three daily leads, mark off the letters they use, then name the hidden link word they point to. One new puzzle every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Doorstep",
+  "slug": "doorstep",
+  "url": "https://playdoorstep.com/",
+  "category": "Word",
+  "description": "A daily word ladder that always ends at HOME — change one letter at a time to get there.",
+  "how": "Start from the day's word and swap a single letter per step, making a real word each time, until you reach HOME. A new ladder every day, no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Cruxword",
+  "slug": "cruxword",
+  "url": "https://cruxword.com/",
+  "category": "Word",
+  "description": "Everyone gets the same 21 letters — build one connected crossword and rank against the world.",
+  "how": "Arrange the day's 21 letters into a single connected crossword grid, using as many as you can. A free daily puzzle, same letters for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "crossword",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Letterpeak",
+  "slug": "letterpeak",
+  "url": "https://letterpeak.com/",
+  "category": "Word",
+  "description": "Ten clue words a day, climbing from four letters to ten, with a hammer waiting at the top.",
+  "how": "Read each clue and name the word; buy a letter if you are stuck. Every point swings the hammer higher toward ringing the bell.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Almanac",
+  "slug": "almanac",
+  "url": "https://www.almanacgame.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily history chapter: put five events in order and guess the year they happened.",
+  "how": "Arrange the day's events chronologically, then pin down the year. What you get right goes into your own almanac. About two minutes, no sign-up.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Chronos",
+  "slug": "chronos",
+  "url": "https://dailychronos.com/",
+  "category": "Trivia and guessing",
+  "description": "Name the historical event from seven hints that start cryptic and end almost obvious.",
+  "how": "Read the hints one at a time and guess the famous event, invention or discovery. Fewer hints used means a better score; a new one daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "history",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Decoydle",
+  "slug": "decoydle",
+  "url": "https://decoydle.com/",
+  "category": "Trivia and guessing",
+  "description": "Match seven facts to their numbers while three decoy answers try to trap you.",
+  "how": "Link each daily fact to its correct number, watching out for the three decoys hidden in the list. A new trivia puzzle every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Family Viewed",
+  "slug": "family-viewed",
+  "url": "https://familyviewed.wiki/",
+  "category": "Trivia and guessing",
+  "description": "A daily Wikipedia popularity game: name what belongs on today's most-viewed list.",
+  "how": "Guess entries from a real Wikipedia list and score for the ones people actually looked up. One shared list every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Infoboxing",
+  "slug": "infoboxing",
+  "url": "https://www.infoboxing.net/",
+  "category": "Trivia and guessing",
+  "description": "Five Wikipedia articles a day, shown only as their infoboxes — name each one.",
+  "how": "Study the facts in each hidden article's infobox and take your one guess per article. Five new articles every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Backstory",
+  "slug": "backstory",
+  "url": "https://playbackstory.app/",
+  "category": "Logic",
+  "description": "A strange story, yes-or-no questions, and one hidden explanation to uncover.",
+  "how": "Read the odd daily scenario, ask yes-or-no questions to narrow it down, then work out what really happened. A new story every day, free.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Pipes",
+  "slug": "daily-pipes",
+  "url": "https://daily-pipes.com/",
+  "category": "Logic",
+  "description": "Rotate the pipe tiles until every pipe on the board connects into one network.",
+  "how": "Tap tiles to turn them so water could flow through the whole grid with no dead ends. A new pipes puzzle arrives every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Logic Grid",
+  "slug": "daily-logic-grid",
+  "url": "https://daily-logic-grid.pages.dev/",
+  "category": "Logic",
+  "description": "A clue-based matching grid a day: work out who has what, then share your time.",
+  "how": "Use the clues to fill the grid and match every person with their item. One logic puzzle each day, running to 31 March 2027.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Solvedle",
+  "slug": "solvedle",
+  "url": "https://solvedle.com/",
+  "category": "Logic",
+  "description": "Three logic puzzles a day: a sun-and-moon warm-up plus two Star Battle grids.",
+  "how": "Place suns and moons without breaking the rules, then put one star in every row, column and region. Free, no sign-up, about five minutes.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Cast Six",
+  "slug": "cast-six",
+  "url": "https://www.castsix.com/",
+  "category": "Movies and music",
+  "description": "Fit six films into six categories, with only three checks to see if you are right.",
+  "how": "Place each of the day's six movies under the clue it matches, then use your three checks wisely. A free daily movie puzzle in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "trivia",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "PokéKrill",
+  "slug": "pokekrill",
+  "url": "https://pokekrill.com/",
+  "category": "Fandom",
+  "description": "Seven daily Pokémon prompts where the rarer correct answer scores the most.",
+  "how": "Name a valid Pokémon for each prompt, skipping the obvious picks everyone else will choose. New questions every day, free.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "pokemon",
+   "rare-answer",
+   "fandom-characters",
+   "trivia"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "EarthChasers",
+  "slug": "earthchasers",
+  "url": "https://earthchasers.com/",
+  "category": "Geography",
+  "description": "Drop into a real place in 3D from the air and pin where in the world you are.",
+  "how": "Look around the aerial scene for clues, then drop your pin on the world map. Three free games each UTC day plus a daily challenge.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "EuroGuess",
+  "slug": "euroguess",
+  "url": "https://euroguess.pages.dev/",
+  "category": "Sports",
+  "description": "Guess the mystery EuroLeague basketball player in eight tries from stat clues.",
+  "how": "Each guess reveals how the player's team, nationality, position, age and height compare. One hidden player every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Ascent",
+  "slug": "ascent",
+  "url": "https://climbascent.com/",
+  "category": "Rare answers",
+  "description": "Seven daily prompts where the rarest correct answers climb you up Everest.",
+  "how": "Answer each prompt with a valid pick nobody else would think of — common answers barely move, deep cuts climb fast. About four minutes, no download.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "On Your Toes",
+  "slug": "on-your-toes",
+  "url": "https://onyourtoes.app/",
+  "category": "Arcade",
+  "description": "A daily reaction game: a gecko by a rainforest creek snapping moths as they fly past.",
+  "how": "Three catches a day — tap each moth as fast and as close as you can, follow the flyers, then trace a trail from memory.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly",
+   "guessing"
+  ],
+  "added": "2026-12-21"
  }
 ]
