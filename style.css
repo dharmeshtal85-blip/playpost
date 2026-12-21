@@ -266,6 +266,20 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .sponbuy h3{font-size:26px;color:#fff;line-height:1.12}
 .sponbuy p{color:var(--muted);margin-top:7px;font-size:14.5px}
 .sponbuy .price{color:var(--lime);font-weight:900;font-size:19px;margin-top:12px}
+.sponbuy.v2{padding:0;border:1.5px solid #3a5216;background:var(--surface);justify-content:flex-start;transition:border-color .15s,transform .15s,box-shadow .15s}
+.sponbuy.v2:hover{border-color:var(--lime);transform:translateY(-2px);box-shadow:0 14px 34px rgba(163,230,53,.12)}
+.sponbuy .sponvisual{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;min-height:118px;padding:46px 16px 18px;background:radial-gradient(circle at 85% 15%,rgba(163,230,53,.28),transparent 55%),linear-gradient(140deg,#1c2f0d,#101a2e 75%)}
+.sponbuy.alt .sponvisual{background:radial-gradient(circle at 85% 15%,rgba(192,132,252,.30),transparent 55%),linear-gradient(140deg,#2a1230,#101a2e 75%)}
+.sponbuy .sponvisual .sponlabel{top:12px;left:12px}
+.sponplus{display:flex;align-items:center;justify-content:center;width:52px;height:52px;flex:0 0 52px;border:2px dashed var(--lime);border-radius:50%;color:var(--lime);font-size:32px;font-weight:900;line-height:1}
+.sponbuy.alt .sponplus{border-color:#c084fc;color:#c084fc}
+.sponvisual-text{color:#fff;font-size:25px;font-weight:900;line-height:1.08;letter-spacing:-.5px}
+.sponbuy-body{display:flex;flex-direction:column;padding:16px 20px 18px;flex:1}
+.sponbuy-body h3{font-size:21px}
+.sponbuy-body p{flex:1}
+.sponbuy .price{align-self:flex-start;background:var(--lime);color:var(--on-lime);padding:8px 16px;border-radius:999px;font-size:16px}
+.sponbuy.alt .price{background:#c084fc;color:#1c0a2e}
+@media(max-width:640px){.sponbuy .sponvisual{min-height:96px;padding:40px 10px 12px;gap:9px}.sponplus{width:38px;height:38px;flex-basis:38px;font-size:24px}.sponvisual-text{font-size:17px}.sponbuy-body{padding:12px 14px 14px}.sponbuy-body h3{font-size:16px;margin-top:0}.sponbuy-body p{display:block;font-size:12.5px;margin-top:5px}.sponbuy .price{font-size:13.5px;padding:6px 12px}}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:18px}.hero-collage{min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hero-collage a{position:static;width:auto;transform:none!important;border-width:1.5px;border-radius:12px}}
 @media(max-width:860px){.spongrid{grid-template-columns:1fr}.sponside{grid-template-rows:none;grid-template-columns:1fr 1fr}}
 @media(max-width:640px){

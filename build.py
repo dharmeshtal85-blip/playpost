@@ -370,6 +370,20 @@ nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32p
 .sponbuy h3{font-size:26px;color:#fff;line-height:1.12}
 .sponbuy p{color:var(--muted);margin-top:7px;font-size:14.5px}
 .sponbuy .price{color:var(--lime);font-weight:900;font-size:19px;margin-top:12px}
+.sponbuy.v2{padding:0;border:1.5px solid #3a5216;background:var(--surface);justify-content:flex-start;transition:border-color .15s,transform .15s,box-shadow .15s}
+.sponbuy.v2:hover{border-color:var(--lime);transform:translateY(-2px);box-shadow:0 14px 34px rgba(163,230,53,.12)}
+.sponbuy .sponvisual{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;min-height:118px;padding:46px 16px 18px;background:radial-gradient(circle at 85% 15%,rgba(163,230,53,.28),transparent 55%),linear-gradient(140deg,#1c2f0d,#101a2e 75%)}
+.sponbuy.alt .sponvisual{background:radial-gradient(circle at 85% 15%,rgba(192,132,252,.30),transparent 55%),linear-gradient(140deg,#2a1230,#101a2e 75%)}
+.sponbuy .sponvisual .sponlabel{top:12px;left:12px}
+.sponplus{display:flex;align-items:center;justify-content:center;width:52px;height:52px;flex:0 0 52px;border:2px dashed var(--lime);border-radius:50%;color:var(--lime);font-size:32px;font-weight:900;line-height:1}
+.sponbuy.alt .sponplus{border-color:#c084fc;color:#c084fc}
+.sponvisual-text{color:#fff;font-size:25px;font-weight:900;line-height:1.08;letter-spacing:-.5px}
+.sponbuy-body{display:flex;flex-direction:column;padding:16px 20px 18px;flex:1}
+.sponbuy-body h3{font-size:21px}
+.sponbuy-body p{flex:1}
+.sponbuy .price{align-self:flex-start;background:var(--lime);color:var(--on-lime);padding:8px 16px;border-radius:999px;font-size:16px}
+.sponbuy.alt .price{background:#c084fc;color:#1c0a2e}
+@media(max-width:640px){.sponbuy .sponvisual{min-height:96px;padding:40px 10px 12px;gap:9px}.sponplus{width:38px;height:38px;flex-basis:38px;font-size:24px}.sponvisual-text{font-size:17px}.sponbuy-body{padding:12px 14px 14px}.sponbuy-body h3{font-size:16px;margin-top:0}.sponbuy-body p{display:block;font-size:12.5px;margin-top:5px}.sponbuy .price{font-size:13.5px;padding:6px 12px}}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:18px}.hero-collage{min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hero-collage a{position:static;width:auto;transform:none!important;border-width:1.5px;border-radius:12px}}
 @media(max-width:860px){.spongrid{grid-template-columns:1fr}.sponside{grid-template-rows:none;grid-template-columns:1fr 1fr}}
 @media(max-width:640px){
@@ -1046,21 +1060,21 @@ body = f"""
 <div class="newstrip" id="new-week-strip"></div></div>
 
 <section class="sponshow" aria-label="Sponsored games">
-<div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost — makers pay for counted plays, always labelled.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
+<div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost Daily — your game at the top of the homepage, always labelled Sponsored.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
 <div class="spongrid">
 <div class="sponbig">
 <a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True)}</a><span class="sponlabel big">Sponsored</span>
 <span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a></span></span></div>
 <div class="sponside">
-<a class="sponbuy" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Your game here</h3><p>The big slot every visitor sees first.</p><span class="price">Launch $39 · 250 plays →</span></a>
-<a class="sponbuy alt" href="{BASE}/advertise/"><span class="sponlabel big" style="position:static;align-self:flex-start;margin-bottom:auto">Sponsored</span><h3>Boost your game</h3><p>Homepage + section spots, counted plays.</p><span class="price">From $5 · 20 plays →</span></a>
+<a class="sponbuy v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Your game<br>here</span></span><span class="sponbuy-body"><h3>Launch — the top slot</h3><p>We put your game at the top of the homepage — the first thing every visitor sees.</p><span class="price">Launch $39 →</span></span></a>
+<a class="sponbuy alt v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
 </div></div></section>
 <section class="promote" aria-label="Promote your daily game">
 <div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is always free — you only pay for Boost. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
 <div class="pricegrid">
-<a class="pricecard" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">20 counted plays</span><p>A first taste of Playpost traffic.</p></a>
-<a class="pricecard" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">75 counted plays</span><p>Homepage + your section page.</p></a>
-<a class="pricecard hot" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">250 counted plays</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
+<a class="pricecard" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">Top sponsored spot</span><p>A first taste of Playpost traffic.</p></a>
+<a class="pricecard" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">Homepage + section top spots</span><p>Homepage + your section page.</p></a>
+<a class="pricecard hot" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">The big top slot + Spotlight</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
 </div></section>
 
 <h2 class="section">Popular searches</h2>
@@ -2322,18 +2336,18 @@ reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "&body=Game+name%3A%0APlay+link%3A%0APlan+(Boost%2FBoost+Plus%2FLaunch)%3A%0A")
 b = f"""
 <section class="hero"><h1>Advertise on Playpost</h1>
-<p>Listing is always free. Boost is how a listed game buys counted plays from Playpost readers — the people who play a puzzle every single morning.</p></section>
+<p>Listing is always free. Boost puts your game at the top of Playpost Daily, in a sponsored spot every visitor sees first. We count every Play click honestly and report it — no fake counts, ever.</p></section>
 <div class="plans">
-<div class="plan"><h3>Boost</h3><div class="price">$5</div><p><b>20 counted plays</b> from a sponsored spot, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
-<div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p><b>75 counted plays</b>, sponsored spots on the homepage and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
-<div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p><b>250 counted plays</b> plus the <b>big homepage sponsored slot</b> (the first thing every visitor sees) and a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
+<div class="plan"><h3>Boost</h3><div class="price">$5</div><p>Your game in the sponsored spot at the <b>top of the homepage</b>, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
+<div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p>Sponsored spots at the <b>top of the homepage</b> and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
+<div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p>The <b>big homepage top slot</b> (the first thing every visitor sees) plus a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
 </div>
 <div class="prose">
 <h2>How it works</h2>
 <ul>
 <li>Your game is listed free first — <a href="{BASE}/submit/">submit it here</a>.</li>
-<li>A Boost puts it in sponsored spots, always labelled <b>Sponsored</b>, until it has received the plays you bought. A play is a reader clicking Play from Playpost, counted once per reader per day.</li>
-<li>Plays not delivered are refunded. No fake counts, ever — our trending chart runs on the same honest counter.</li>
+<li>A Boost puts it at the top in sponsored spots, always labelled <b>Sponsored</b>. A play is a reader clicking Play from Playpost, counted once per reader per day, and we show you the count.</li>
+<li>We promise the top placement — clicks are in the readers' hands, so no one can honestly guarantee them. No fake counts, ever — our trending chart runs on the same honest counter.</li>
 </ul>
 <h2>Pay for your Boost</h2>
 <p>Payments are live through PayPal — pay by card or PayPal, no PayPal account needed. After paying, tell us your game name through the GitHub issue below so we can switch your sponsored spot on. Listing your game stays free either way.</p>
@@ -2342,7 +2356,7 @@ b = f"""
 </div>
 """
 write("advertise/index.html", page("Advertise on Playpost — Boost Your Daily Game",
-      "Boost plans for daily game makers: counted plays from sponsored spots on Playpost. Listing stays free.",
+      "Boost plans for daily game makers: your game at the top of Playpost Daily, in sponsored spots. Listing stays free.",
       "/advertise/", b, breadcrumbs([("Front page", "/"), ("Advertise", "/advertise/")])))
 new_urls.append("/advertise/")
 
@@ -2365,7 +2379,7 @@ b = f"""
 </ul>
 <h2>What a spotlight includes</h2>
 <p>A spotlight feature puts the maker, not just the game, in front of readers: a short story about who built the game and why, a link straight to the daily puzzle, and a place on the Playpost homepage while the feature runs. Daily games live or die on habit, and readers keep habits with people they recognise — a name and a story turn a one-off click into a morning ritual. Features stay on this page afterwards, so new readers can always find the makers behind the games they love.</p>
-<p>Want more reach on top? <a href="{BASE}/advertise/">Boost plans</a> put your game in sponsored spots with counted plays.</p>
+<p>Want more reach on top? <a href="{BASE}/advertise/">Boost plans</a> put your game at the top of the homepage in sponsored spots.</p>
 </div>
 """
 write("spotlight/index.html", page("Creator Spotlight — Daily Game Makers | Playpost",
