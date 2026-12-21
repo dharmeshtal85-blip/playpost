@@ -1058,9 +1058,9 @@ body = f"""
 <section class="promote" aria-label="Promote your daily game">
 <div class="promote-head"><h2>📣 Promote your game</h2><span>Listing is always free — you only pay for Boost. Sponsored spots are labelled, plays are counted honestly.</span><a href="{BASE}/advertise/">All plans →</a></div>
 <div class="pricegrid">
-<a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">20 counted plays</span><p>A first taste of Playpost traffic.</p></a>
-<a class="pricecard" href="{BASE}/advertise/"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">75 counted plays</span><p>Homepage + your section page.</p></a>
-<a class="pricecard hot" href="{BASE}/advertise/"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">250 counted plays</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
+<a class="pricecard" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer"><span class="pname">Boost</span><div class="pprice">$5</div><span class="pplays">20 counted plays</span><p>A first taste of Playpost traffic.</p></a>
+<a class="pricecard" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer"><span class="pname">Boost Plus</span><div class="pprice">$15</div><span class="pplays">75 counted plays</span><p>Homepage + your section page.</p></a>
+<a class="pricecard hot" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer"><span class="pname">Launch ★</span><div class="pprice">$39</div><span class="pplays">250 counted plays</span><p>Homepage Takeover — the big slot above + Creator Spotlight.</p></a>
 </div></section>
 
 <h2 class="section">Popular searches</h2>
@@ -2324,9 +2324,9 @@ b = f"""
 <section class="hero"><h1>Advertise on Playpost</h1>
 <p>Listing is always free. Boost is how a listed game buys counted plays from Playpost readers — the people who play a puzzle every single morning.</p></section>
 <div class="plans">
-<div class="plan"><h3>Boost</h3><div class="price">$5</div><p><b>20 counted plays</b> from a sponsored spot, labelled Sponsored. A first taste of Playpost traffic.</p></div>
-<div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p><b>75 counted plays</b>, sponsored spots on the homepage and your game's section page.</p></div>
-<div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p><b>250 counted plays</b> plus the <b>big homepage sponsored slot</b> (the first thing every visitor sees) and a Creator Spotlight feature.</p></div>
+<div class="plan"><h3>Boost</h3><div class="price">$5</div><p><b>20 counted plays</b> from a sponsored spot, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
+<div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p><b>75 counted plays</b>, sponsored spots on the homepage and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
+<div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p><b>250 counted plays</b> plus the <b>big homepage sponsored slot</b> (the first thing every visitor sees) and a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
 </div>
 <div class="prose">
 <h2>How it works</h2>
@@ -2335,9 +2335,10 @@ b = f"""
 <li>A Boost puts it in sponsored spots, always labelled <b>Sponsored</b>, until it has received the plays you bought. A play is a reader clicking Play from Playpost, counted once per reader per day.</li>
 <li>Plays not delivered are refunded. No fake counts, ever — our trending chart runs on the same honest counter.</li>
 </ul>
-<h2>Payments opening soon</h2>
-<p>Boost payments are opening soon — card payment is not switched on yet. Until the payment button is live, contact us through the GitHub issue below (or by email) to reserve a Boost, and you will be first in line when payments open. Reserving costs nothing, and listing your game stays free either way.</p>
-<p><a class="btn" href="{reserve}" rel="noopener noreferrer">Reserve a Boost</a></p>
+<h2>Pay for your Boost</h2>
+<p>Payments are live through PayPal — pay by card or PayPal, no PayPal account needed. After paying, tell us your game name through the GitHub issue below so we can switch your sponsored spot on. Listing your game stays free either way.</p>
+<p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a> <a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a> <a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p>
+<p><a href="{reserve}" rel="noopener noreferrer">Paid already? Tell us your game name →</a></p>
 </div>
 """
 write("advertise/index.html", page("Advertise on Playpost — Boost Your Daily Game",
