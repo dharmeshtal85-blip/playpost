@@ -175,6 +175,7 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .prose p{margin-bottom:12px;color:#c8d4e6}
 .prose ul{margin:0 0 12px 20px;color:#c8d4e6}
 .prose a{color:var(--lime)}
+.prose a.btn{color:var(--on-lime);text-decoration:none}
 .rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
 .rank .num{flex:0 0 40px;font-size:32px;font-weight:850;color:var(--lime);text-align:center;padding-top:8px}
 .rank .card{flex:1;max-width:560px}

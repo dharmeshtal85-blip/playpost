@@ -278,6 +278,7 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .prose p{margin-bottom:12px;color:#c8d4e6}
 .prose ul{margin:0 0 12px 20px;color:#c8d4e6}
 .prose a{color:var(--lime)}
+.prose a.btn{color:var(--on-lime);text-decoration:none}
 .rank{display:flex;gap:16px;align-items:flex-start;margin:18px 0}
 .rank .num{flex:0 0 40px;font-size:32px;font-weight:850;color:var(--lime);text-align:center;padding-top:8px}
 .rank .card{flex:1;max-width:560px}
@@ -2336,11 +2337,12 @@ reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "&body=Game+name%3A%0APlay+link%3A%0APlan+(Boost%2FBoost+Plus%2FLaunch)%3A%0A")
 b = f"""
 <section class="hero"><h1>Advertise on Playpost</h1>
-<p>Listing is always free. Boost puts your game at the top of Playpost Daily, in a sponsored spot every visitor sees first. We count every Play click honestly and report it — no fake counts, ever.</p></section>
+<p>Listing is always free. Boost puts your game at the top of Playpost Daily, in a sponsored spot every visitor sees first. We count every Play click honestly and report it — no fake counts, ever. Milepost, our own game, sits in the big Sponsored banner on the homepage — that is the Full Sponsor spot.</p></section>
 <div class="plans">
 <div class="plan"><h3>Boost</h3><div class="price">$5</div><p>Your game in the sponsored spot at the <b>top of the homepage</b>, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
 <div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p>Sponsored spots at the <b>top of the homepage</b> and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
 <div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p>The <b>big homepage top slot</b> (the first thing every visitor sees) plus a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
+<div class="plan" style="border:2px solid #c084fc"><h3>Full Sponsor — Pura Game Sponsor</h3><div class="price">$299</div><p>Your game stays the <b>full sponsor at the top of the homepage</b> — the big Sponsored banner every visitor sees first, like Milepost above. We put your game at the top and count plays honestly; clicks are in the readers' hands, so no one can honestly guarantee them.</p><p><a class="btn" href="{reserve}" rel="noopener noreferrer">Full Sponsor — $299, reserve</a></p></div>
 </div>
 <div class="prose">
 <h2>How it works</h2>
