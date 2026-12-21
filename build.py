@@ -1077,7 +1077,7 @@ def write(path, content):
 # ---- homepage ----
 ours = next(g for g in GAMES if g.get("ours"))
 picks = [g for g in GAMES if g.get("pick") and not g.get("ours")]
-newest = sorted(GAMES, key=lambda g: g.get("added",""), reverse=True)[:8]
+newest = sorted(DAILY_GAMES, key=lambda g: g.get("added",""), reverse=True)[:8]
 faq = [
     ("What is Playpost Daily?", f"Playpost Daily is a free directory of {DAILY_COUNT} daily games — word, geography, logic, trivia and more — plus a growing Action shelf, in one place. Every daily game gives everyone the same puzzle once a day, plays free in the browser with no download and no sign-up on Playpost, and new games drop twice a day at 6 AM and 6 PM Pacific."),
     ("How many daily games are on Playpost Daily?", f"Playpost Daily lists {DAILY_COUNT} free daily games across word, trivia and guessing, logic, movies and music, fandom, geography, sports, rare-answer and arcade categories, plus browser Action games on their own shelf, with 20 new games added in each twice-daily drop."),
@@ -1161,7 +1161,7 @@ def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
             f'<span class="chip">{esc(input_tag(g))}</span></div></div></a></div>')
 _today_key = _drop_day.isoformat()
 _cut_key = (_drop_day - _td(days=6)).isoformat()
-_fresh = [g for g in GAMES if g.get("added") and _cut_key <= g["added"] <= _today_key][::-1]
+_fresh = [g for g in DAILY_GAMES if g.get("added") and _cut_key <= g["added"] <= _today_key][::-1]
 new_week_hidden = "" if _fresh else " hidden"
 new_week_note = f"{len(_fresh)} new games this week." if _fresh else ""
 new_week_cards = "".join(_lean_card(g, "(max-width:640px) 78vw, 300px") for g in _fresh[:6])
@@ -1546,7 +1546,7 @@ tick();setInterval(tick,1000);
 // New this week: games added in the last 7 Pacific days, newest first.
 (function(){var today=ppDayKey();var cut=new Date(today+"T12:00:00Z");cut.setUTCDate(cut.getUTCDate()-6);
 var cutKey=cut.toISOString().slice(0,10);
-var fresh=PP_GAMES.filter(function(g){return g.added&&g.added>=cutKey&&g.added<=today;})
+var fresh=PP_GAMES.filter(function(g){return g.daily!==false&&g.added&&g.added>=cutKey&&g.added<=today;})
 .slice().reverse();
 if(!fresh.length)return;
 document.getElementById("new-week").hidden=false;
@@ -1556,7 +1556,7 @@ document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(functi
 ppMarkFavs();})();
 // Play 3 quick games playlist: 3 five-minute games, saved for today.
 (function(){var box=document.getElementById("playlist-checks");if(!box)return;
-function pick3(){var pool=PP_GAMES.filter(function(g){return g.minutes<=5;});
+function pick3(){var pool=PP_GAMES.filter(function(g){return g.daily!==false&&g.minutes<=5;});
 for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
 var out=[],cats={};
 pool.forEach(function(g){if(out.length<3&&!cats[g.category]){cats[g.category]=1;out.push(g);}});
@@ -1716,7 +1716,7 @@ for gi, g in enumerate(GAMES):
     _fact_value = "Every day" if _is_daily else g.get("platform", "PC browser")
     _about = (f"{g['name']} is a daily game, which means everyone gets the same puzzle and it resets once a day. It plays free in your browser — no download, and the Play button above takes you straight to the game on its own site."
               if _is_daily else
-              f"{g['name']} is not a daily puzzle — it is a browser action game you can play any time on a PC. It is listed here with its maker, {g.get('maker','')}, named clearly; the Play button above takes you to the game on CrazyGames.")
+              f"{g['name']} is not a daily puzzle — it is a browser action game you can play any time ({g.get('platform','Web browser')}). It is listed here with its maker, {g.get('maker','')}, named clearly; the Play button above takes you to the game on CrazyGames. Playpost Daily does not host or copy it.")
     _more_label = f"{g['category'].lower()} daily games" if _is_daily else f"{g['category'].lower()} browser games"
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(g['category'])}</a> / {esc(g['name'])}</div>
@@ -1762,12 +1762,12 @@ for gi, g in enumerate(GAMES):
           breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
                        (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
-          page(f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'on PC Browser'} | Playpost Daily",
+          page(f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'Browser Game'} | Playpost Daily",
                (f"{g['description']} Play {g['name']} free in your browser, one puzzle a day." if _is_daily
-                else f"{g['description']} Play {g['name']} by {g.get('maker','')} free on CrazyGames. PC browser only."),
+                else f"{g['description']} Play {g['name']} by {g.get('maker','')} free on CrazyGames — {g.get('platform','Web browser')}."),
                f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g),
                keywords=(f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily" if _is_daily
-                         else f"{g['name']}, {g['name']} TapNation, gangster browser game, action browser game, PC browser game, Playpost Daily")))
+                         else f"{g['name']}, {g['name']} {g.get('maker','')}, action browser game, free browser game, Playpost Daily")))
 
 # ---- all-games index (/games/) ----
 b = f"""
@@ -1854,10 +1854,13 @@ for c in CATS:
     _cat_intro = ("Every game in this section is free, plays in your browser with no download, and gives everyone the same puzzle once a day."
                   if _cat_daily else
                   "Action games on Playpost Daily are browser games you can play any time — not daily puzzles. Each listing names its maker clearly and Play opens the game on the maker's chosen page; we do not host or copy the game. PC browser games say so on the card.")
+    _cat_para = (f"Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href=\"{BASE}/\">Today's Drop</a> on the front page. Not sure where to start? The picks marked on each card show roughly how long a game takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> or check the <a href=\"{BASE}/faq/\">daily games FAQ</a> for reset times and beginner picks."
+                 if _cat_daily else
+                 f"Action games here take longer than a daily puzzle — open one when you have ten minutes for a city to explore or a match to finish. Cards say clearly whether a game wants a PC keyboard or also works on a phone. Our daily games are untouched on their own shelves: browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> for today's puzzles.")
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / {esc(c)}</div>
 <section class="hero"><h1>{esc(c)} {'daily games' if _cat_daily else 'browser games'}</h1><p>{esc(CAT_BLURB[c])}</p></section>
-<div class="prose"><p>{_cat_intro} Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href="{BASE}/">Today's Drop</a> on the front page. Not sure where to start? The picks marked on each card show roughly how long a game takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href="{BASE}/best-daily-games/">the best daily games</a> or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and beginner picks.</p></div>
+<div class="prose"><p>{_cat_intro} {_cat_para}</p></div>
 <p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>
 <div class="grid liked-grid">{''.join(card(g) for g in games)}</div>
 {liked_sort_script([g['slug'] for g in games])}
