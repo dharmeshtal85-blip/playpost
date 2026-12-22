@@ -421,12 +421,12 @@ var tState={filter:"all",sort:"plays",counts:null,upcounts:null};
 var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
 PP_GAMES.forEach(function(g){if(CAND.length<15&&CAND.indexOf(g)===-1)CAND.push(g);});
 function mcardHtml(g,rank,big,sponsored){
-return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'" style="left:auto;right:0">♡</button>'+
+return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="❤️ '+g.name+'" style="left:auto;right:8px">❤️ <span data-upcount="'+g.slug+'">·</span></button>'+
 '<a class="mthumb" href="__BASE__/games/'+g.slug+'/">'+(sponsored?'<span class="sponlabel">'+PP_T.sponsored+'</span>':'<span class="rankbadge">'+rank+'</span>')+
 '<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">'+PP_T.play+'</span></a>'+
 '<a class="mname" href="__BASE__/games/'+g.slug+'/">'+g.name+'</a>'+
 '<div class="mmeta"><span>'+((tState.counts&&tState.counts[g.slug])||0)+' '+PP_T.plays+'</span><span>'+inputName(g)+'</span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="▲ '+g.name+'">▲ <span data-upcount="'+g.slug+'">·</span></button></div></div>';}
+'<button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡ Save</button></div></div>';}
 function renderTrend(){
 var oursG=PP_GAMES.filter(function(g){return g.ours;})[0];
 var pool=CAND.filter(function(g){return !g.ours&&(tState.filter==="all"||g.phone);});

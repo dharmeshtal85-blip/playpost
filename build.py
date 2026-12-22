@@ -256,7 +256,7 @@ font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px}
 .mcard .mname{display:block;font-size:13.5px;font-weight:700;color:#fff;text-decoration:none;margin-top:3px;padding:5px 0;
 white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mcard .mmeta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--faint);margin-top:3px}
-.mcard .mmeta .upvote{min-width:0;padding:8px 11px;font-size:12px;border-radius:999px;margin-left:auto}
+.mcard .mmeta .upvote,.mcard .mmeta .savebtn{min-width:0;padding:8px 11px;font-size:12px;border-radius:999px;margin-left:auto}
 .mcard.big .mname{font-size:16px}
 .faq h3{font-size:17px;font-weight:750;color:#fff;margin:20px 0 4px}
 .faq p{color:var(--muted)}
@@ -784,7 +784,7 @@ q.push({{key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++}});q.sort(byPr
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261222a">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261222b">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
@@ -1151,14 +1151,14 @@ def mcard(g, rank=None, big=False, sponsored=False, t=None):
     badge = ('<span class="sponlabel">' + esc(t["sponsored_ours"].split(" — ")[0] if t else "Sponsored") + '</span>' if sponsored
              else f'<span class="rankbadge">{rank}</span>')
     return (f'<div class="mcard{" big" if big else ""}">'
-            f'<button type="button" class="favbtn" data-fav="{g["slug"]}" '
-            f'aria-label="Save {esc(g["name"])} to favourites" style="left:auto;right:0">♡</button>'
+            f'<button type="button" class="votepill" data-upvote="{g["slug"]}" '
+            f'aria-label="Vote for {esc(g["name"])}" style="left:auto;right:8px">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
             f'<a class="mthumb" href="{BASE}/games/{g["slug"]}/">{badge}{thumb_img(g, eager=big)}'
             f'<span class="playpill">{esc(t["play"] if t else "Play ↗")}</span></a>'
             f'<a class="mname" href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>'
             f'<div class="mmeta"><span data-plays="{g["slug"]}"></span>'
             f'<span>{esc(t["input"].get(g.get("input", "both"), input_tag(g)) if t else input_tag(g))}</span>'
-            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote for {esc(g["name"])}">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div></div>')
+            f'<button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div></div>')
 def trend_row(g, rank, sponsored=False):
     maker = f' · by {esc(g["maker"])}' if g.get("maker") else ""
     platform = f' · {esc(g["platform"])}' if g.get("platform") else f' · {esc(input_tag(g))}'
@@ -1170,7 +1170,7 @@ def trend_row(g, rank, sponsored=False):
             f'<span class="t-desc">{esc(g["description"])}</span>'
             f'<span class="t-meta">{esc(g["category"])}{maker}{platform}</span></span></a>'
             f'<span class="plays"><b data-trend-plays="{g["slug"]}">0 plays yet</b><span>in 48 hours</span></span>'
-            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div>')
+            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote">❤️ Vote <span data-upcount="{g["slug"]}">·</span></button></div>')
 _trend_seed = picks[:]
 trend_fallback = "".join(trend_row(g, i + 1, sponsored=bool(g.get("ours"))) for i, g in enumerate(_trend_seed[:5]))
 
@@ -1251,7 +1251,7 @@ body = f"""
 <div class="spongrid">
 <div class="sponbig">
 <a href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost" aria-label="Play Milepost">{thumb_img(ours, "", eager=True, sizes="(max-width:860px) calc(100vw - 36px), 820px")}</a><span class="sponlabel big">Sponsored</span>
-<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a><button type="button" class="upvote" data-upvote="{ours["slug"]}" aria-label="Vote for {esc(ours["name"])}">▲ Vote <span data-upcount="{ours["slug"]}">·</span></button></span></span></div>
+<span class="sponbody"><span class="sponkicker">Sponsored — our game</span><h3>{esc(ours["name"])}</h3><p>{esc(ours["description"])}</p><span class="sponbtns"><a class="playbig" href="{ours["url"]}" rel="noopener noreferrer" data-play="milepost" data-play-name="Milepost">▶ Play</a><a class="detailsbtn" href="{BASE}/games/{ours["slug"]}/">Details</a><button type="button" class="upvote" data-upvote="{ours["slug"]}" aria-label="Vote for {esc(ours["name"])}">❤️ Vote <span data-upcount="{ours["slug"]}">·</span></button></span></span></div>
 <div class="sponside">
 <a class="sponbuy v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Your game<br>here</span></span><span class="sponbuy-body"><h3>Launch — the top slot</h3><p>We put your game at the top of the homepage — the first thing every visitor sees.</p><span class="price">Launch $39 →</span></span></a>
 <a class="sponbuy alt v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
@@ -1646,7 +1646,7 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">❤️ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}
 function renderTrend(animate){
 var counts=tState.cache[tState.window]||{};
 var votes=tState.votes||{};
@@ -1809,7 +1809,7 @@ for gi, g in enumerate(GAMES):
 {('<p class="meta">By <a href="' + BASE + '/creators/' + slugify(g['maker']) + '/" style="color:var(--lime);font-weight:700">' + esc(g['maker']) + '</a></p>') if g.get('maker') else ''}
 <div class="chips">{tag_chips(g)}</div>
 <a class="btn big" href="{g['url']}" rel="noopener noreferrer" data-play="{g['slug']}" data-play-name="{esc(g['name'])}">▶ Play on {esc(g['url'].split('/')[2])}</a>
-<button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Vote for {esc(g['name'])}">▲ Vote <span data-upcount="{g['slug']}">·</span></button>
+<button type="button" class="upvote" data-upvote="{g['slug']}" style="margin-left:10px;vertical-align:2px" aria-label="Vote for {esc(g['name'])}">❤️ Vote <span data-upcount="{g['slug']}">·</span></button>
 <div class="meta" id="playcount"></div>
 <div class="ratebox"><b>Rate {esc(g['name'])}</b>
 <span class="stars" role="group" aria-label="Rate {esc(g['name'])} from 1 to 5 stars">{''.join(f'<button type="button" data-star-slug="{g["slug"]}" data-star="{v}" aria-label="{v} star{"s" if v > 1 else ""}">☆</button>' for v in range(1, 6))}</span>
@@ -3286,7 +3286,7 @@ _trend_json = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Trending</div>
 <section class="hero"><h1>Trending games</h1>
-<p>Playpost games ranked by real play clicks — the most-played game sits at number one, then fewer plays below. ▲ reader votes break ties. Play the games you love and watch them climb. No fake numbers.</p></section>
+<p>Playpost games ranked by real play clicks — the most-played game sits at number one, then fewer plays below. ❤️ reader votes break ties. Play the games you love and watch them climb. No fake numbers.</p></section>
 <p class="section-note" id="trend-note" role="status">Ranked by real plays — most played first. Votes break ties. Play counts shown for the last 48 hours. No fake numbers.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
@@ -3307,7 +3307,7 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="{BASE}/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="{BASE}/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">❤️ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}}
 function render(animate){{
 var counts=tState.cache[tState.window]||{{}};
 var votes=tState.votes||{{}};
@@ -3743,7 +3743,7 @@ write("manifest.json", json.dumps({
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
 write("sw.js", """const CACHE="playpost-v4";
-const CORE=["/playpost/","/playpost/style.css?v=20261222a","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+const CORE=["/playpost/","/playpost/style.css?v=20261222b","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
