@@ -191,7 +191,7 @@ link_url:a.href,transport_type:"beacon"});}catch(_e){}
 var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
 var u2=u+"-d"+ppDayKey().replace(/-/g,"");
 var u3=u+"-h"+ppHourKey();
-[u,u2,u3].forEach(function(x){try{if(navigator.sendBeacon){navigator.sendBeacon(x);}else{fetch(x,{keepalive:true,mode:"no-cors"});}}catch(_){
+[u,u2,u3].forEach(function(x){try{fetch(x,{keepalive:true,mode:"no-cors"});}catch(_){
 try{fetch(x,{keepalive:true,mode:"no-cors"});}catch(__){}}});});
 window.ppSearch=function(){var i=document.getElementById("pp-search");
 if(i){i.scrollIntoView({behavior:"smooth",block:"center"});setTimeout(function(){i.focus();},350);}
