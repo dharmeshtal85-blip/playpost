@@ -18,7 +18,7 @@ Subject: Your game Krillion Geo is live on Playpost Daily
 Hi,
 
 Thanks for submitting Krillion Geo — it is listed free on Playpost Daily,
-our directory of more than 1,175 daily games:
+our directory of more than 1,195 daily games:
 https://dharmeshtal85-blip.github.io/playpost/games/krillion-geo/
 
 If you would like your players to find their next daily game (and new
@@ -27,9 +27,9 @@ badge for your finish screen and an embed widget for your site:
 https://dharmeshtal85-blip.github.io/playpost/makers/?game=krillion-geo
 
 If you would like your game at the top of the homepage instead, Boost
-puts it in the sponsored spot: $5 for 20 plays, $15 for 75 plays, or
-$39 for 250 plays. Payment is opening very soon — you can reserve a
-spot now and we will message you the moment it opens:
+puts it in the sponsored spot at the top of the homepage: $5, $15, or
+$39. Payments are live through PayPal — we show your game at the top
+and count the plays honestly; we do not promise clicks:
 https://dharmeshtal85-blip.github.io/playpost/advertise/
 
 No obligation — your listing stays free either way. If anything on the
@@ -44,7 +44,7 @@ Subject: Your game Daily Skyline is live on Playpost Daily
 Hi,
 
 Thanks for submitting Daily Skyline — it is listed free on Playpost Daily,
-our directory of more than 1,175 daily games:
+our directory of more than 1,195 daily games:
 https://dharmeshtal85-blip.github.io/playpost/games/daily-skyline/
 
 If you would like your players to find their next daily game (and new
@@ -53,9 +53,9 @@ badge for your finish screen and an embed widget for your site:
 https://dharmeshtal85-blip.github.io/playpost/makers/?game=daily-skyline
 
 If you would like your game at the top of the homepage instead, Boost
-puts it in the sponsored spot: $5 for 20 plays, $15 for 75 plays, or
-$39 for 250 plays. Payment is opening very soon — you can reserve a
-spot now and we will message you the moment it opens:
+puts it in the sponsored spot at the top of the homepage: $5, $15, or
+$39. Payments are live through PayPal — we show your game at the top
+and count the plays honestly; we do not promise clicks:
 https://dharmeshtal85-blip.github.io/playpost/advertise/
 
 No obligation — your listing stays free either way. If anything on the
@@ -70,7 +70,7 @@ Subject: Your game Died Here is live on Playpost Daily
 Hi Quang Trung Nguyen,
 
 Thanks for submitting Died Here: The Shifting Hall — it is listed free on
-Playpost Daily, our directory of more than 1,175 daily games:
+Playpost Daily, our directory of more than 1,195 daily games:
 https://dharmeshtal85-blip.github.io/playpost/games/died-here/
 
 If you would like your players to find their next daily game (and new
@@ -79,9 +79,9 @@ badge for your finish screen and an embed widget for your site:
 https://dharmeshtal85-blip.github.io/playpost/makers/?game=died-here
 
 If you would like your game at the top of the homepage instead, Boost
-puts it in the sponsored spot: $5 for 20 plays, $15 for 75 plays, or
-$39 for 250 plays. Payment is opening very soon — you can reserve a
-spot now and we will message you the moment it opens:
+puts it in the sponsored spot at the top of the homepage: $5, $15, or
+$39. Payments are live through PayPal — we show your game at the top
+and count the plays honestly; we do not promise clicks:
 https://dharmeshtal85-blip.github.io/playpost/advertise/
 
 No obligation — your listing stays free either way. If anything on the
@@ -96,7 +96,7 @@ Subject: Your game 3Pick2 is live on Playpost Daily
 Hi,
 
 Thanks for submitting 3Pick2 — it is listed free on Playpost Daily,
-our directory of more than 1,175 daily games:
+our directory of more than 1,195 daily games:
 https://dharmeshtal85-blip.github.io/playpost/games/3pick2/
 
 If you would like your players to find their next daily game (and new
@@ -105,9 +105,9 @@ badge for your finish screen and an embed widget for your site:
 https://dharmeshtal85-blip.github.io/playpost/makers/?game=3pick2
 
 If you would like your game at the top of the homepage instead, Boost
-puts it in the sponsored spot: $5 for 20 plays, $15 for 75 plays, or
-$39 for 250 plays. Payment is opening very soon — you can reserve a
-spot now and we will message you the moment it opens:
+puts it in the sponsored spot at the top of the homepage: $5, $15, or
+$39. Payments are live through PayPal — we show your game at the top
+and count the plays honestly; we do not promise clicks:
 https://dharmeshtal85-blip.github.io/playpost/advertise/
 
 No obligation — your listing stays free either way. If anything on the
@@ -122,7 +122,7 @@ Subject: Your game Tenpai Daily Riichi Puzzle is listed on Playpost Daily
 Hi Tenpai.gg Team,
 
 Thanks for reaching out — Tenpai Daily Riichi Puzzle is listed free on
-Playpost Daily, our directory of more than 1,175 daily games, with you credited
+Playpost Daily, our directory of more than 1,195 daily games, with you credited
 as the maker:
 https://dharmeshtal85-blip.github.io/playpost/games/tenpai-daily-riichi-puzzle/
 
@@ -132,9 +132,9 @@ badge for your finish screen and an embed widget for your site:
 https://dharmeshtal85-blip.github.io/playpost/makers/?game=tenpai-daily-riichi-puzzle
 
 If you would like your game at the top of the homepage instead, Boost
-puts it in the sponsored spot: $5 for 20 plays, $15 for 75 plays, or
-$39 for 250 plays. Payment is opening very soon — you can reserve a
-spot now and we will message you the moment it opens:
+puts it in the sponsored spot at the top of the homepage: $5, $15, or
+$39. Payments are live through PayPal — we show your game at the top
+and count the plays honestly; we do not promise clicks:
 https://dharmeshtal85-blip.github.io/playpost/advertise/
 
 No obligation — your listing stays free either way. If anything on the

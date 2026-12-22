@@ -114,27 +114,48 @@ var played=pool.filter(function(g){return (counts[g.slug]||0)>0;}).length;
 document.getElementById("trend-note").textContent="Ranked by real plays — most played first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" Votes break ties. No fake numbers.";
 if(animate){list.classList.remove("pp-fade");void list.offsetWidth;list.classList.add("pp-fade");}
 loadUpvotes(pool.map(function(g){return g.slug;}));}
+/* Abacus rate limit 30/10s: plays first, 6 at a time, retry 429s after a
+   staggered gap instead of counting them as 0 (bug 2026-12-22). cb fires
+   after the first pass, then again when retries land. */
 function fetchOne(slug,suffix){return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
-.then(function(r){return r.json();}).then(function(d){return (d&&d.value>0)?d.value:0;}).catch(function(){return 0;});}
-function fetchBatched(jobs,cb){var out={},i=0,active=0,done=0;
-function next(){while(active<24&&i<jobs.length){(function(job){active++;fetchOne(job.slug,job.suffix).then(function(n){out[job.slug]=(out[job.slug]||0)+n;}).finally(function(){active--;if(++done===jobs.length)cb(out);else next();});})(jobs[i++]);}}
+.then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+.then(function(d){return (d&&d.value>0)?d.value:0;});}
+function fetchBatched(jobs,cb){var out={},queue=jobs.map(function(j,idx){return {slug:j.slug,suffix:j.suffix,idx:idx,tries:0};});
+var active=0,firstDone=0,remaining=queue.length,firstFired=false;
+function maybeFirst(){if(!firstFired&&firstDone>=jobs.length){firstFired=true;cb(out);}}
+function next(){while(active<6&&queue.length){(function(job){active++;
+fetchOne(job.slug,job.suffix).then(function(n){out[job.slug]=(out[job.slug]||0)+n;
+if(job.tries===0)firstDone++;remaining--;})
+.catch(function(){if(job.tries===0)firstDone++;
+if(job.tries<2){job.tries++;setTimeout(function(){queue.push(job);next();},3500+(job.idx%14)*450);}
+else remaining--;})
+.finally(function(){active--;maybeFirst();if(remaining<=0&&firstFired)cb(out);else next();});})(queue.shift());}}
 if(!jobs.length)cb(out);else next();}
 function daySuffixes(days){var today=ppDayKey(),keys=[];for(var k=0;k<days;k++){var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push("-d"+d.toISOString().slice(0,10).replace(/-/g,""));}return keys;}
 function hourSuffixes(){var now=new Date(),keys=[];for(var k=0;k<12;k++){var d=new Date(now.getTime()-k*36e5);var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value;});keys.push("-h"+o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0"));}return keys;}
 function fetchWindow(win,cb){
 if(tState.cache[win]){cb(tState.cache[win]);return;}
 var suffixes=win==="all"?[""]:win==="12h"?hourSuffixes():daySuffixes(win==="24h"?2:win==="48h"?2:win==="7d"?7:30);
-var jobs=[];CAND.forEach(function(g){suffixes.forEach(function(suf){jobs.push({slug:g.slug,suffix:suf});});});
+var jobs=[];suffixes.forEach(function(suf){CAND.forEach(function(g){jobs.push({slug:g.slug,suffix:suf});});});
 fetchBatched(jobs,function(out){tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);});}
 document.querySelectorAll("[data-twindow]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-twindow]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
 if(!tState.cache[tState.window])document.getElementById("trend-note").textContent="Counting real votes and plays…";
-fetchWindow(tState.window,function(){render(true);});});});
+var win=tState.window;fetchWindow(win,function(){if(tState.window===win)render(true);});});});
 function fetchVotes(cb){if(tState.votes){cb(tState.votes);return;}
+if(tState.votesLoading){tState.votesCbs.push(cb);return;}
+tState.votesLoading=true;tState.votesCbs=[cb];
+CAND.forEach(function(g){ppVoteSeen[g.slug]=1;});
 fetchBatched(CAND.map(function(g){return {slug:g.slug,suffix:"-up"};}),function(out){
-tState.votes=out;CAND.forEach(function(g){ppVoteCache[g.slug]=out[g.slug]||0;});cb(out);});}
-fetchVotes(function(){fetchWindow("all",function(){fetchWindow(tState.window,function(){render(false);});});});
+tState.votes=out;CAND.forEach(function(g){ppVoteCache[g.slug]=out[g.slug]||0;
+document.querySelectorAll('[data-upcount="'+g.slug+'"]').forEach(function(el){el.textContent=out[g.slug]||0;});});
+var cbs=tState.votesCbs;tState.votesCbs=[];cbs.forEach(function(f){f(out);});});}
+/* Plays first (ranking), votes after (tie-break). No upfront all-time
+   fetch: it only ate rate limit (2026-12-22). */
+var win0=tState.window;
+fetchWindow(win0,function(){if(tState.window===win0)render(false);
+fetchVotes(function(){if(tState.window===win0)render(false);});});
 })();</script>
 
 </main>
@@ -178,8 +199,9 @@ voted.forEach(function(slug){document.querySelectorAll('[data-upvote="'+slug+'"]
 function ppFetchVotes(slug){if(ppVoteCache[slug]!==undefined){document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=ppVoteCache[slug];});return;}
 if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
 fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
-.then(function(r){return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
-document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){delete ppVoteSeen[slug];});}
+.then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){delete ppVoteSeen[slug];
+setTimeout(function(){ppFetchVotes(slug);},6000);});}
 window.loadUpvotes=function(slugs){ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);};
 /* Vote counts load only when a card nears the screen: real counts, no speed load. */
 (function(){function scan(){ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");

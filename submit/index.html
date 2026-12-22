@@ -183,8 +183,9 @@ voted.forEach(function(slug){document.querySelectorAll('[data-upvote="'+slug+'"]
 function ppFetchVotes(slug){if(ppVoteCache[slug]!==undefined){document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=ppVoteCache[slug];});return;}
 if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
 fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
-.then(function(r){return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
-document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){delete ppVoteSeen[slug];});}
+.then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});}).catch(function(){delete ppVoteSeen[slug];
+setTimeout(function(){ppFetchVotes(slug);},6000);});}
 window.loadUpvotes=function(slugs){ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);};
 /* Vote counts load only when a card nears the screen: real counts, no speed load. */
 (function(){function scan(){ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");
