@@ -23718,5 +23718,379 @@
   ],
   "maker": "lynsea Ye",
   "maker_url": "https://mineillion.app"
+ },
+ {
+  "name": "NoAds Puzzles",
+  "slug": "noads-puzzles",
+  "url": "https://noadspuzzles.com",
+  "category": "Logic",
+  "description": "Large-print daily puzzles with no ads and no account: Solitaire, Mahjong, Word Search, Sudoku and a daily word.",
+  "how": "Pick a puzzle and play straight away — big letters and big buttons, made to be easy on the eyes. The Sudoku and Daily Word refresh each day; nothing pops up over the game.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21",
+  "maker": "NoAds Puzzles",
+  "maker_url": "https://noadspuzzles.com",
+  "sponsored": false
+ },
+ {
+  "name": "NoWayWhere?",
+  "slug": "nowaywhere",
+  "url": "https://nowaywhere.vercel.app/",
+  "category": "Geography",
+  "description": "A daily five-round world map game where every clue is an origin plot twist — the thing you think comes from one country really comes from another.",
+  "how": "Read the clue, tap or search the country you believe on the 233-country map, and lock it in. Five rounds a day paint your permanent world atlas, and the results show which trap countries caught other players.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21",
+  "maker": "playnowaywhere",
+  "maker_url": "https://nowaywhere.vercel.app/",
+  "sponsored": false
+ },
+ {
+  "name": "Letterlock",
+  "slug": "letterlock",
+  "url": "https://epiccade.com/play/letterlock/",
+  "category": "Word",
+  "description": "Guess the shared five-letter word of the day in six tries, with colour feedback after every guess.",
+  "how": "Type any five-letter word; tiles show which letters are right, misplaced or absent. Everyone gets the same word each day, so six tries is all you have to crack it.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Word Find Daily",
+  "slug": "word-find-daily",
+  "url": "https://wordfinddaily.com/",
+  "category": "Word",
+  "description": "Find ten hidden words in today's shared themed 10x10 letter grid.",
+  "how": "Scan the grid for the day's ten themed words hiding across, down and diagonally. Same puzzle for everyone, fresh theme tomorrow.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "alphaguess",
+  "slug": "alphaguess",
+  "url": "https://alphaguess.com/",
+  "category": "Word",
+  "description": "Find the daily word using only alphabetical clues — each guess tells you whether the answer comes before or after it.",
+  "how": "Guess any word and you learn if today's word sits earlier or later in the dictionary. Narrow the gap guess by guess until you land exactly on it.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Smartle",
+  "slug": "smartle",
+  "url": "https://smartle.net/",
+  "category": "Word",
+  "description": "Swap letters on today's 5x5 board until all five rows spell valid five-letter words.",
+  "how": "The day's board holds scrambled letters; swap pairs to fix one row at a time without breaking the others, until every row is a real word.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Puzzday Spelling Bee",
+  "slug": "puzzday-spelling-bee",
+  "url": "https://puzzday.fun/spelling-bee-game",
+  "category": "Word",
+  "description": "Build words of four letters or more from today's seven-letter hive, always using the centre letter.",
+  "how": "Every word must include the centre letter and can reuse hive letters. Longer words and pangrams using all seven letters score the most.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Six-Clue Daily Trivia",
+  "slug": "six-clue-daily-trivia",
+  "url": "https://arcadestreak.com/six-clue-trivia",
+  "category": "Trivia and guessing",
+  "description": "Guess one mystery answer from six clues that get easier — solving earlier scores more.",
+  "how": "Clues arrive one at a time, from cryptic to giveaway. Guess as soon as you dare: the fewer clues you needed, the bigger your score.",
+  "minutes": 1,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Guessing Game",
+  "slug": "daily-guessing-game",
+  "url": "https://dailyguessinggame.com/",
+  "category": "Trivia and guessing",
+  "description": "Deduce the day's hidden everyday subject from five clue cards that unlock after each miss.",
+  "how": "Start with one vague clue and guess; every wrong answer reveals another card. Name the subject before the clues run out.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Trivia",
+  "slug": "daily-trivia-fyi",
+  "url": "https://dailytrivia.fyi/",
+  "category": "Trivia and guessing",
+  "description": "Answer today's shared set of ten multiple-choice questions across seven subjects.",
+  "how": "Ten questions, four options each, same set for everyone today. See how your score stacks up, then come back tomorrow for a fresh ten.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Strange Measures",
+  "slug": "strange-measures",
+  "url": "https://echofeatherinteractive.itch.io/strange-measures",
+  "category": "Trivia and guessing",
+  "description": "Estimate a bizarre real-world measurement in odd units in the daily challenge.",
+  "how": "Each day poses one strange quantity and an even stranger unit. Make your best estimate and see how close you landed.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Trivium",
+  "slug": "trivium",
+  "url": "https://yasminmirza.itch.io/trivium-daily-trivia-quiz",
+  "category": "Trivia and guessing",
+  "description": "Five new multiple-choice trivia questions each day, the same set for every player.",
+  "how": "Answer the day's five questions and chase a perfect score. A fresh set lands tomorrow, so streaks are on the line.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Sharpday",
+  "slug": "sharpday",
+  "url": "https://sharpday.online/",
+  "category": "Logic",
+  "description": "One shared daily logic puzzle rotating between code-breaking, wiring, weighing and one-stroke challenges.",
+  "how": "The puzzle type changes day to day, but there is always exactly one to solve. Work it out with pure deduction — no guessing needed.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Dominoes Puzzle",
+  "slug": "dominoes-puzzle",
+  "url": "https://gridleveling.com/games/domino-puzzle",
+  "category": "Logic",
+  "description": "Place every domino on the daily board so each coloured region obeys its rule.",
+  "how": "Fit the full set of dominoes into the grid while satisfying every region's condition. One board a day, one clean solution.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Pseudoku",
+  "slug": "pseudoku",
+  "url": "https://jdegbau.com/projects/pseudoku/",
+  "category": "Logic",
+  "description": "Fill a daily 4x4 number grid so every row and column matches its clue, in five guesses or fewer.",
+  "how": "Place numbers so each row and column satisfies the hint beside it. Feedback after each guess narrows the grid down.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "MovieSpot",
+  "slug": "moviespot",
+  "url": "https://moviespot.org/",
+  "category": "Movies and music",
+  "description": "Name the day's hidden film in ten guesses using cast, director, year and other attribute clues.",
+  "how": "Guess a movie and the grid compares its cast, director, year and more against the hidden film. Use the matches to home in within ten tries.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Animedle",
+  "slug": "daily-animedle",
+  "url": "https://dailyanimedle.com/",
+  "category": "Fandom",
+  "description": "Identify the day's mystery anime character in eight guesses from colour-coded attribute clues.",
+  "how": "Name a character and see how their series, role and traits compare to the hidden one. Green means a match — use it to narrow down in eight guesses.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Paddockdle",
+  "slug": "paddockdle",
+  "url": "https://paddockdle.com/",
+  "category": "Sports",
+  "description": "Guess the day's Formula 1 driver from team, nationality, age, titles and wins clues.",
+  "how": "Each guess compares the driver's team, nationality, age, championships and wins with the hidden driver. Read the arrows and close in.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Cosmillion",
+  "slug": "cosmillion",
+  "url": "https://cosmillion.com/",
+  "category": "Rare answers",
+  "description": "Seven timed prompts a day where rarer valid answers launch your rocket higher.",
+  "how": "Answer each prompt with something correct but uncommon — obvious picks barely lift off, deep cuts fly. Chain seven good answers to reach orbit.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "name": "Daily Challenge",
+  "slug": "daily-challenge-click",
+  "url": "https://dailychallenge.click/",
+  "category": "Arcade",
+  "description": "One retro arcade game a day, same seed for everyone, with a single try for the daily top 10.",
+  "how": "Today's arcade challenge is identical for every player and you get one run at it. Make it count and chase a spot on the daily leaderboard.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-21"
  }
 ]
