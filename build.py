@@ -1218,7 +1218,7 @@ body = f"""
 <a class="sponbuy alt v2" href="{BASE}/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
 </div></div></section>
 <div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="{BASE}/trending/">Full chart →</a></div>
-<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real Playpost play clicks. No fake numbers — 12-hour counting starts today.</p>
+<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real reader votes — most votes first. Play counts are real too, no fake numbers.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
 <button type="button" class="fpill" data-twindow="24h">24 hours</button>
@@ -1595,8 +1595,9 @@ document.getElementById("playlist-btn").addEventListener("click",function(){
 cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}
 render(cur);});})();
-// Foundplay-type trending rows: ranked by real Abacus play clicks only.
-var tState={window:"48h",cache:{},all:null,upcounts:null};
+// Trending rows: ranked by real Abacus reader votes first (most votes on
+// top, Dharmesh 2026-12-22); play clicks in the chosen window break ties.
+var tState={window:"48h",cache:{},all:null,votes:null};
 var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
 for(var ci=PP_GAMES.length-1;ci>=0&&CAND.length<14;ci--){if(CAND.indexOf(PP_GAMES[ci])===-1)CAND.push(PP_GAMES[ci]);}
 var TLABELS={"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"in 7 days","30d":"in 30 days","all":"all time"};
@@ -1606,16 +1607,16 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}
 function renderTrend(animate){
 var counts=tState.cache[tState.window]||{};
-var pool=CAND.slice().sort(function(a,b){return ((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
+var votes=tState.votes||{};
+var pool=CAND.slice().sort(function(a,b){return ((votes[b.slug]||0)-(votes[a.slug]||0))||((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
 var top=pool.slice(0,5),tl2=document.getElementById("trending-list");
 tl2.innerHTML=top.map(function(g,i){return trendRowHtml(g,i+1,counts[g.slug]||0);}).join("");
 var played=top.filter(function(g){return (counts[g.slug]||0)>0;}).length;
 var note=document.getElementById("trend-note");
-if(note)note.textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+" — ▲ Vote shows real reader votes. "+played+" of these games were played in this window."):
-("No plays counted yet "+TLABELS[tState.window]+" — be the first to play one and start the chart. No fake numbers.");
+if(note)note.textContent="Ranked by real reader votes — most votes first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" No fake numbers.";
 if(animate){tl2.classList.remove("pp-fade");void tl2.offsetWidth;tl2.classList.add("pp-fade");}
 loadUpvotes(top.map(function(g){return g.slug;}));}
 function fetchOne(slug,suffix){return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
@@ -1633,9 +1634,12 @@ fetchBatched(jobs,function(out){tState.cache[win]=out;if(win==="all")tState.all=
 document.querySelectorAll("[data-twindow]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-twindow]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
-var note=document.getElementById("trend-note");if(note&&!tState.cache[tState.window])note.textContent="Counting real plays…";
+var note=document.getElementById("trend-note");if(note&&!tState.cache[tState.window])note.textContent="Counting real votes and plays…";
 fetchWindow(tState.window,function(){renderTrend(true);});});});
-function loadTrend(){fetchWindow("all",function(){fetchWindow(tState.window,function(){renderTrend(false);});});}
+function fetchVotes(cb){if(tState.votes){cb(tState.votes);return;}
+fetchBatched(CAND.map(function(g){return {slug:g.slug,suffix:"-up"};}),function(out){
+tState.votes=out;CAND.forEach(function(g){ppVoteCache[g.slug]=out[g.slug]||0;});cb(out);});}
+function loadTrend(){fetchVotes(function(){fetchWindow("all",function(){fetchWindow(tState.window,function(){renderTrend(false);});});});}
 var tl=document.getElementById("trending-list");
 if(tl&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();loadTrend();}});},{rootMargin:"300px"});io.observe(tl);}
 else loadTrend();
@@ -3217,8 +3221,8 @@ _trend_json = json.dumps([{"slug": g["slug"], "name": g["name"], "category": g["
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Trending</div>
 <section class="hero"><h1>Trending games</h1>
-<p>Playpost games ranked by real play clicks from readers, with real ▲ reader votes on every row — vote for the games you love and see which ones go viral. No fake numbers — daily counting started 17 December 2026 and 12-hour counting starts today, so the chart fills up as readers play.</p></section>
-<p class="section-note" id="trend-note" role="status">Ranked by real Playpost play clicks in the last 48 hours.</p>
+<p>Playpost games ranked by real ▲ reader votes — the most-voted game sits at number one, then fewer votes below. Play clicks are counted honestly too and break ties. Vote for the games you love and watch them climb. No fake numbers.</p></section>
+<p class="section-note" id="trend-note" role="status">Ranked by real reader votes — most votes first. Play counts shown for the last 48 hours.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
 <button type="button" class="fpill" data-twindow="24h">24 hours</button>
@@ -3230,7 +3234,7 @@ b = f"""
 <div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games/">All {DAILY_COUNT} games</a><a href="{BASE}/categories/action/">Action games</a><a href="{BASE}/diary/">Drop Diary</a><a href="{BASE}/today/">Daily games today</a><a href="{BASE}/submit/">Submit your game — free</a></div>
 <script>(function(){{
 var CAND={_trend_json};
-var tState={{window:"48h",cache:{{}},all:null}};
+var tState={{window:"48h",cache:{{}},all:null,votes:null}};
 var TLABELS={{"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"in 7 days","30d":"in 30 days","all":"all time"}};
 function rowHtml(g,rank,n){{
 var meta=ppEsc(g.category)+(g.maker?" · by "+ppEsc(g.maker):"")+" · "+ppEsc(g.platform||g.input);
@@ -3238,15 +3242,15 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 '<a class="main-link" href="{BASE}/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="{BASE}/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
 '<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
-'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+'<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}}
 function render(animate){{
 var counts=tState.cache[tState.window]||{{}};
-var pool=CAND.slice().sort(function(a,b){{return ((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");}});
+var votes=tState.votes||{{}};
+var pool=CAND.slice().sort(function(a,b){{return ((votes[b.slug]||0)-(votes[a.slug]||0))||((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");}});
 var list=document.getElementById("trend-list");
 list.innerHTML=pool.map(function(g,i){{return rowHtml(g,i+1,counts[g.slug]||0);}}).join("");
 var played=pool.filter(function(g){{return (counts[g.slug]||0)>0;}}).length;
-document.getElementById("trend-note").textContent=played?("Ranked by real Playpost play clicks "+TLABELS[tState.window]+" — ▲ Vote shows real reader votes. "+played+" of these games were played in this window."):
-("No plays counted yet "+TLABELS[tState.window]+" — be the first to play one and start the chart. No fake numbers.");
+document.getElementById("trend-note").textContent="Ranked by real reader votes — most votes first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" No fake numbers.";
 if(animate){{list.classList.remove("pp-fade");void list.offsetWidth;list.classList.add("pp-fade");}}
 loadUpvotes(pool.map(function(g){{return g.slug;}}));}}
 function fetchOne(slug,suffix){{return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
@@ -3264,14 +3268,17 @@ fetchBatched(jobs,function(out){{tState.cache[win]=out;if(win==="all")tState.all
 document.querySelectorAll("[data-twindow]").forEach(function(b){{b.addEventListener("click",function(){{
 document.querySelectorAll("[data-twindow]").forEach(function(x){{x.classList.remove("active");}});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
-if(!tState.cache[tState.window])document.getElementById("trend-note").textContent="Counting real plays…";
+if(!tState.cache[tState.window])document.getElementById("trend-note").textContent="Counting real votes and plays…";
 fetchWindow(tState.window,function(){{render(true);}});}});}});
-fetchWindow("all",function(){{fetchWindow(tState.window,function(){{render(false);}});}});
+function fetchVotes(cb){{if(tState.votes){{cb(tState.votes);return;}}
+fetchBatched(CAND.map(function(g){{return {{slug:g.slug,suffix:"-up"}};}}),function(out){{
+tState.votes=out;CAND.forEach(function(g){{ppVoteCache[g.slug]=out[g.slug]||0;}});cb(out);}});}}
+fetchVotes(function(){{fetchWindow("all",function(){{fetchWindow(tState.window,function(){{render(false);}});}});}});
 }})();</script>
 """
 ld = [breadcrumbs([("Front page", "/"), ("Trending games", "/trending/")])]
-write("trending/index.html", page("Trending Games — Most Played on Playpost Daily",
-      "Trending games on Playpost Daily, ranked by real reader play clicks in 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.",
+write("trending/index.html", page("Trending Games — Most Voted on Playpost Daily",
+      "Trending games on Playpost Daily, ranked by real reader votes — most votes first — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.",
       "/trending/", b, ld, keywords="trending daily games, most played daily games, popular daily games today, trending browser games"))
 new_urls.append("/trending/")
 
