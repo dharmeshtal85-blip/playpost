@@ -490,7 +490,7 @@ try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}
 render(cur);});})();
 // Trending rows: ranked by real Abacus play clicks first (most played on
 // top, Dharmesh 2026-12-22); reader votes break ties, then all-time plays.
-var tState={window:"48h",cache:{},all:null,votes:null};
+var tState={window:"48h",cache:{},all:null,votes:null,fin:{},loading:{},winCbs:{}};
 var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
 for(var ci=PP_GAMES.length-1;ci>=0&&CAND.length<14;ci--){if(CAND.indexOf(PP_GAMES[ci])===-1)CAND.push(PP_GAMES[ci]);}
 var TLABELS={"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"in 7 days","30d":"in 30 days","all":"all time"};
@@ -520,12 +520,28 @@ jobs.forEach(function(job){ppAbacus(job.slug+job.suffix,prio).then(function(n){
 out[job.slug]=(out[job.slug]||0)+n;done++;
 if(n>0||done%7===0||done===jobs.length)cb(out,done===jobs.length);});});}
 function daySuffixes(days){var today=ppDayKey(),keys=[];for(var k=0;k<days;k++){var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push("-d"+d.toISOString().slice(0,10).replace(/-/g,""));}return keys;}
-function hourSuffixes(){var now=new Date(),keys=[];for(var k=0;k<12;k++){var d=new Date(now.getTime()-k*36e5);var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value;});keys.push("-h"+o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0"));}return keys;}
+function hourSuffixes(n){var now=new Date(),keys=[];for(var k=0;k<n;k++){var d=new Date(now.getTime()-k*36e5);var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value;});keys.push("-h"+o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0"));}return keys;}
+/* 12h/24h: real hourly buckets, fetched only for games played in 48h
+   (rest are truly 0) so a 24h click is 24 requests per played game. */
 function fetchWindow(win,cb){
-if(tState.cache[win]){cb(tState.cache[win]);return;}
-var suffixes=win==="all"?[""]:win==="12h"?hourSuffixes():daySuffixes(win==="24h"?2:win==="48h"?2:win==="7d"?7:30);
-var jobs=[];suffixes.forEach(function(suf){CAND.forEach(function(g){jobs.push({slug:g.slug,suffix:suf});});});
-fetchBatched(jobs,function(out){tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);},0);}
+if(tState.fin[win]){cb(tState.cache[win],true);return;}
+(tState.winCbs[win]=tState.winCbs[win]||[]).push(cb);
+if(tState.loading[win])return;
+tState.loading[win]=1;
+function done(out,fin){tState.cache[win]=out;if(win==="all")tState.all=out;
+var cbs=tState.winCbs[win]||[];if(fin){tState.fin[win]=1;tState.winCbs[win]=[];}
+cbs.forEach(function(f){f(out,fin);});}
+function start(){
+var suffixes=win==="all"?[""]:win==="12h"?hourSuffixes(12):win==="24h"?hourSuffixes(24):daySuffixes(win==="48h"?2:win==="7d"?7:30);
+var pool=CAND;
+if(win==="12h"||win==="24h"){var base=(win==="12h"&&tState.fin["24h"])?tState.cache["24h"]:tState.cache["48h"];
+pool=CAND.filter(function(g){return ((base&&base[g.slug])||0)>0;});}
+var jobs=[];suffixes.forEach(function(suf){pool.forEach(function(g){jobs.push({slug:g.slug,suffix:suf});});});
+if(!jobs.length){done({},true);return;}
+fetchBatched(jobs,done,0);}
+if((win==="12h"||win==="24h")&&!tState.fin["48h"]){
+fetchWindow("48h",function(o,fin){if(fin)start();});return;}
+start();}
 document.querySelectorAll("[data-twindow]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-twindow]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
