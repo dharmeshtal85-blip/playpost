@@ -83,6 +83,21 @@ _REWARD_SHORT = _kit("""
 <p>Visitors arriving through your badge, share posts or referral link are counted honestly (once per session, from zero). <b>Every 3 visitors = 1 free Boost play</b> in the Sponsored rotation at the top of the homepage, and the maker who brings the most visitors each week gets the <b>homepage Creator Spotlight</b>. We check counters and switch rewards on by hand each week — top placement is promised, clicks never are. See your visitors and earned plays on the <a href="__BASE__/refer/">referral page</a>.</p></div>
 """)
 
+# Boost $5 card (2026-12-22, Dharmesh haan): maker pages had no buy
+# button — makers landed here (Referral 36 / Promotion Kit 35 views on
+# 2026-12-22) and had to click through to /advertise/ to pay. Same live
+# PayPal link as Advertise/homepage; no click/play promise; free-reward
+# line keeps the $5 value balance (3 visitors = 1 free play).
+_BOOST_CARD = """
+<div style="max-width:740px;margin:26px 0;padding:26px;border:2px solid var(--lime);border-radius:20px;background:linear-gradient(135deg,#12260a,#0b1a10)">
+<h2 style="color:#fff;font-size:26px;margin:0 0 6px">Want the top spot today?</h2>
+<p style="color:var(--lime);font-size:34px;font-weight:850;margin:0 0 10px">Boost — $5</p>
+<p style="color:#dbe7c8;margin:0 0 18px">Your game at the top of the homepage, labelled Sponsored. Listing stays free. No guaranteed clicks — honest counted plays.</p>
+<p style="margin:0 0 12px"><a class="btn big" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost my game — $5</a></p>
+<p class="fine" style="margin:0">Or earn it free: every 3 visitors you bring = 1 free Boost play.</p>
+</div>
+"""
+
 # ---- /makers/ hub ----
 b = _kit("""
 <div class="crumbs"><a href="__BASE__/">Front page</a> / Makers</div>
@@ -106,7 +121,7 @@ b = _kit("""
 </ol>
 <p>Why it works: daily-game players are collectors. Someone who finishes your puzzle at 8:04 is looking for the 8:05 game. Playpost is where that next game lives — __COUNT__ of them, including yours. Every badge and widget you place sends players into that loop, and the loop sends players back to every listed game, yours included.</p>
 </div>
-""") + _REWARD + _RULES
+""") + _REWARD + _BOOST_CARD + _RULES
 ld = [{"@context": "https://schema.org", "@type": "WebPage",
        "name": "Playpost Daily Maker Promotion Kit", "url": BASE + "/makers/",
        "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost Daily. Share and earn free Boost plays: every 3 referral visitors earn 1."},
@@ -183,7 +198,7 @@ document.getElementById("badge-svg-btn").addEventListener("click",function(){
  a.download="listed-on-playpost-badge.svg";document.body.appendChild(a);a.click();a.remove();});
 render();})();
 </script>
-""").replace("__PICKER__", _kit(_PICKER)) + _REWARD_SHORT + _RULES
+""").replace("__PICKER__", _kit(_PICKER)) + _REWARD_SHORT + _BOOST_CARD + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Listed badge", "/badge/")])]
 write("badge/index.html", page(
     "Listed on Playpost Daily Badge for Game Makers | Playpost Daily",
@@ -449,7 +464,7 @@ document.getElementById("share-card-btn").addEventListener("click",function(){
  logo.onerror=one;logo.src=BASE+"/assets/logo-emblem.webp";});
 render();})();
 </script>
-""").replace("__PICKER__", _kit(_PICKER)) + _REWARD_SHORT + _RULES
+""").replace("__PICKER__", _kit(_PICKER)) + _REWARD_SHORT + _BOOST_CARD + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Share kit", "/share-kit/")])]
 write("share-kit/index.html", page(
     "Share Kit for Daily Game Makers | Playpost Daily",
@@ -501,7 +516,7 @@ function render(){
 document.addEventListener("pp-kit-game",render);
 render();})();
 </script>
-""").replace("__PICKER__", _kit(_PICKER)) + _RULES
+""").replace("__PICKER__", _kit(_PICKER)) + _BOOST_CARD + _RULES
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Referral link", "/refer/")])]
 write("refer/index.html", page(
     "Maker Referral Link — Invite Players & Makers | Playpost Daily",
