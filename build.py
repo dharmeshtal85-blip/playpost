@@ -727,7 +727,24 @@ def page(title, desc, path, body, jsonld=None, lang="en", og_image=None, keyword
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; media-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
-<script>window.ppEsc=function(v){{return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}};</script>
+<script>window.ppEsc=function(v){{return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}};
+/* Abacus limit 30 req/10s per visitor: every count fetch goes through this
+   paced queue (burst 12, then ~2.2/s, 6 parallel) so card votes cannot eat
+   the budget before Trending plays. Lower prio runs first: 0 plays,
+   1 trending votes, 2 card votes, 3 ratings. 429s requeue, never fake 0. */
+(function(){{var q=[],tokens=12,last=Date.now(),active=0,timer=null,seq=0;
+function pump(){{var now=Date.now();tokens=Math.min(12,tokens+(now-last)/450);last=now;
+while(tokens>=1&&active<6&&q.length){{tokens--;active++;(function(job){{
+fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+job.key)
+.then(function(r){{if(!r.ok)throw new Error(r.status);return r.json();}})
+.then(function(d){{job.res((d&&d.value>0)?d.value:0);}})
+.catch(function(){{if(job.tries<3){{job.tries++;setTimeout(function(){{q.push(job);q.sort(byPrio);pump();}},4000*job.tries);}}
+else job.res(0);}})
+.finally(function(){{active--;pump();}});}})(q.shift());}}
+if(q.length&&!timer)timer=setTimeout(function(){{timer=null;pump();}},460);}}
+function byPrio(a,b){{return (a.prio-b.prio)||(a.seq-b.seq);}}
+window.ppAbacus=function(key,prio){{return new Promise(function(res){{
+q.push({{key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++}});q.sort(byPrio);pump();}});}};}})();</script>
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 {'<meta name="keywords" content="' + esc(keywords) + '">' if keywords else ''}
@@ -821,10 +838,8 @@ function ppMarkVoted(){{var voted=[];try{{voted=JSON.parse(localStorage.getItem(
 voted.forEach(function(slug){{document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){{b.classList.add("voted");b.setAttribute("aria-pressed","true");}});}});}}
 function ppFetchVotes(slug){{if(ppVoteCache[slug]!==undefined){{document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=ppVoteCache[slug];}});return;}}
 if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
-fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-up")
-.then(function(r){{if(!r.ok)throw new Error(r.status);return r.json()}}).then(function(d){{var n=(d&&d.value>0)?d.value:0;ppVoteCache[slug]=n;
-document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}}).catch(function(){{delete ppVoteSeen[slug];
-setTimeout(function(){{ppFetchVotes(slug);}},6000);}});}}
+ppAbacus(slug+"-up",2).then(function(n){{ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}});}}
 window.loadUpvotes=function(slugs){{ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);}};
 /* Vote counts load only when a card nears the screen: real counts, no speed load. */
 (function(){{function scan(){{ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");
@@ -933,9 +948,9 @@ window.ppLoadRating=function(slug){{var note=document.getElementById("rate-note-
 var mine=ppRatings()[slug]||0;if(mine){{ppPaintStars(slug,mine);
 document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){{b.disabled=true;}});}}
 var counts=[0,0,0,0,0],done=0;
-[1,2,3,4,5].forEach(function(v){{fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-r"+v)
-.then(function(r){{return r.json()}}).then(function(d){{counts[v-1]=(d&&d.value>0)?d.value:0;}})
-.catch(function(){{}}).finally(function(){{if(++done<5)return;
+[1,2,3,4,5].forEach(function(v){{ppAbacus(slug+"-r"+v,3)
+.then(function(n){{counts[v-1]=n;}})
+.finally(function(){{if(++done<5)return;
 var total=counts.reduce(function(a,b){{return a+b;}},0);
 var sum=counts.reduce(function(a,c,i){{return a+c*(i+1);}},0);
 if(total>0){{var avg=(sum/total).toFixed(1);
@@ -1620,29 +1635,20 @@ var note=document.getElementById("trend-note");
 if(note)note.textContent="Ranked by real plays — most played first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" Votes break ties. No fake numbers.";
 if(animate){tl2.classList.remove("pp-fade");void tl2.offsetWidth;tl2.classList.add("pp-fade");}
 loadUpvotes(top.map(function(g){return g.slug;}));}
-/* Abacus limit 30/10s: plays first, 6 at a time, retry 429s staggered
-   instead of counting 0 (bug 2026-12-22). cb: first pass, then retries. */
-function fetchOne(slug,suffix){return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
-.then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-.then(function(d){return (d&&d.value>0)?d.value:0;});}
-function fetchBatched(jobs,cb){var out={},queue=jobs.map(function(j,idx){return {slug:j.slug,suffix:j.suffix,idx:idx,tries:0};});
-var active=0,firstDone=0,remaining=queue.length,firstFired=false;
-function maybeFirst(){if(!firstFired&&firstDone>=jobs.length){firstFired=true;cb(out);}}
-function next(){while(active<6&&queue.length){(function(job){active++;
-fetchOne(job.slug,job.suffix).then(function(n){out[job.slug]=(out[job.slug]||0)+n;
-if(job.tries===0)firstDone++;remaining--;})
-.catch(function(){if(job.tries===0)firstDone++;
-if(job.tries<2){job.tries++;setTimeout(function(){queue.push(job);next();},3500+(job.idx%14)*450);}
-else remaining--;})
-.finally(function(){active--;maybeFirst();if(remaining<=0&&firstFired)cb(out);else next();});})(queue.shift());}}
-if(!jobs.length)cb(out);else next();}
+/* Counts via ppAbacus paced queue (plays prio 0, votes prio 1); cb fires
+   as counts land so real plays render early, then at the end. */
+function fetchBatched(jobs,cb,prio){var out={},done=0;
+if(!jobs.length){cb(out);return;}
+jobs.forEach(function(job){ppAbacus(job.slug+job.suffix,prio).then(function(n){
+out[job.slug]=(out[job.slug]||0)+n;done++;
+if(n>0||done%7===0||done===jobs.length)cb(out,done===jobs.length);});});}
 function daySuffixes(days){var today=ppDayKey(),keys=[];for(var k=0;k<days;k++){var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push("-d"+d.toISOString().slice(0,10).replace(/-/g,""));}return keys;}
 function hourSuffixes(){var now=new Date(),keys=[];for(var k=0;k<12;k++){var d=new Date(now.getTime()-k*36e5);var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value;});keys.push("-h"+o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0"));}return keys;}
 function fetchWindow(win,cb){
 if(tState.cache[win]){cb(tState.cache[win]);return;}
 var suffixes=win==="all"?[""]:win==="12h"?hourSuffixes():daySuffixes(win==="24h"?2:win==="48h"?2:win==="7d"?7:30);
 var jobs=[];suffixes.forEach(function(suf){CAND.forEach(function(g){jobs.push({slug:g.slug,suffix:suf});});});
-fetchBatched(jobs,function(out){tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);});}
+fetchBatched(jobs,function(out){tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);},0);}
 document.querySelectorAll("[data-twindow]").forEach(function(b){b.addEventListener("click",function(){
 document.querySelectorAll("[data-twindow]").forEach(function(x){x.classList.remove("active");});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
@@ -1652,12 +1658,12 @@ function fetchVotes(cb){if(tState.votes){cb(tState.votes);return;}
 if(tState.votesLoading){tState.votesCbs.push(cb);return;}
 tState.votesLoading=true;tState.votesCbs=[cb];
 CAND.forEach(function(g){ppVoteSeen[g.slug]=1;});
-fetchBatched(CAND.map(function(g){return {slug:g.slug,suffix:"-up"};}),function(out){
+fetchBatched(CAND.map(function(g){return {slug:g.slug,suffix:"-up"};}),function(out,fin){
 tState.votes=out;CAND.forEach(function(g){ppVoteCache[g.slug]=out[g.slug]||0;
 document.querySelectorAll('[data-upcount="'+g.slug+'"]').forEach(function(el){el.textContent=out[g.slug]||0;});});
-var cbs=tState.votesCbs;tState.votesCbs=[];cbs.forEach(function(f){f(out);});});}
+var cbs=tState.votesCbs;if(fin)tState.votesCbs=[];cbs.forEach(function(f){f(out);});},1);}
 /* Plays first, votes after; no upfront all-time fetch (rate limit). */
-function loadTrend(){var win=tState.window;
+function loadTrend(){var win=tState.window;CAND.forEach(function(g){ppVoteSeen[g.slug]=1;});
 fetchWindow(win,function(){if(tState.window===win)renderTrend(false);
 fetchVotes(function(){if(tState.window===win)renderTrend(false);});});}
 var tl=document.getElementById("trending-list");
@@ -1787,7 +1793,7 @@ for gi, g in enumerate(GAMES):
 <p>Looking for more like this? Browse all <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(_more_label)}</a>, see our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}, or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and free-play answers.</p>
 <div class="catlinks"><a href="{BASE}/categories/{slugify(g['category'])}/">More {esc(g['category'].lower())} games</a><a href="{BASE}/best-daily-games/">Best daily games</a>{'<a href="' + BASE + '/phone-daily-games/">Phone daily games</a>' if g.get('input') != 'keyboard' else '<a href="' + BASE + '/chromebook-daily-games/">Chromebook daily games</a>'}<a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">FAQ</a></div>
 </div>
-<script>loadUpvotes(["{g['slug']}"]);ppLoadRating("{g['slug']}");fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/{g['slug']}").then(function(r){{return r.json()}}).then(function(d){{if(d&&d.value>0){{document.getElementById("playcount").textContent=d.value+" plays via Playpost so far";}}}}).catch(function(){{}});</script>
+<script>loadUpvotes(["{g['slug']}"]);ppLoadRating("{g['slug']}");ppAbacus("{g['slug']}",1).then(function(n){{if(n>0){{document.getElementById("playcount").textContent=n+" plays via Playpost so far";}}}});</script>
 <h2 class="section">More {esc(g['category'].lower())} games</h2>
 <div class="grid">{''.join(card(x) for x in similar)}</div>
 """
@@ -3273,30 +3279,20 @@ var played=pool.filter(function(g){{return (counts[g.slug]||0)>0;}}).length;
 document.getElementById("trend-note").textContent="Ranked by real plays — most played first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" Votes break ties. No fake numbers.";
 if(animate){{list.classList.remove("pp-fade");void list.offsetWidth;list.classList.add("pp-fade");}}
 loadUpvotes(pool.map(function(g){{return g.slug;}}));}}
-/* Abacus rate limit 30/10s: plays first, 6 at a time, retry 429s after a
-   staggered gap instead of counting them as 0 (bug 2026-12-22). cb fires
-   after the first pass, then again when retries land. */
-function fetchOne(slug,suffix){{return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
-.then(function(r){{if(!r.ok)throw new Error(r.status);return r.json();}})
-.then(function(d){{return (d&&d.value>0)?d.value:0;}});}}
-function fetchBatched(jobs,cb){{var out={{}},queue=jobs.map(function(j,idx){{return {{slug:j.slug,suffix:j.suffix,idx:idx,tries:0}};}});
-var active=0,firstDone=0,remaining=queue.length,firstFired=false;
-function maybeFirst(){{if(!firstFired&&firstDone>=jobs.length){{firstFired=true;cb(out);}}}}
-function next(){{while(active<6&&queue.length){{(function(job){{active++;
-fetchOne(job.slug,job.suffix).then(function(n){{out[job.slug]=(out[job.slug]||0)+n;
-if(job.tries===0)firstDone++;remaining--;}})
-.catch(function(){{if(job.tries===0)firstDone++;
-if(job.tries<2){{job.tries++;setTimeout(function(){{queue.push(job);next();}},3500+(job.idx%14)*450);}}
-else remaining--;}})
-.finally(function(){{active--;maybeFirst();if(remaining<=0&&firstFired)cb(out);else next();}});}})(queue.shift());}}}}
-if(!jobs.length)cb(out);else next();}}
+/* Counts via ppAbacus paced queue (plays prio 0, votes prio 1); cb fires
+   as counts land so real plays render early, then at the end. */
+function fetchBatched(jobs,cb,prio){{var out={{}},done=0;
+if(!jobs.length){{cb(out);return;}}
+jobs.forEach(function(job){{ppAbacus(job.slug+job.suffix,prio).then(function(n){{
+out[job.slug]=(out[job.slug]||0)+n;done++;
+if(n>0||done%7===0||done===jobs.length)cb(out,done===jobs.length);}});}});}}
 function daySuffixes(days){{var today=ppDayKey(),keys=[];for(var k=0;k<days;k++){{var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push("-d"+d.toISOString().slice(0,10).replace(/-/g,""));}}return keys;}}
 function hourSuffixes(){{var now=new Date(),keys=[];for(var k=0;k<12;k++){{var d=new Date(now.getTime()-k*36e5);var f=new Intl.DateTimeFormat("en-CA",{{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}});var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});keys.push("-h"+o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0"));}}return keys;}}
 function fetchWindow(win,cb){{
 if(tState.cache[win]){{cb(tState.cache[win]);return;}}
 var suffixes=win==="all"?[""]:win==="12h"?hourSuffixes():daySuffixes(win==="24h"?2:win==="48h"?2:win==="7d"?7:30);
 var jobs=[];suffixes.forEach(function(suf){{CAND.forEach(function(g){{jobs.push({{slug:g.slug,suffix:suf}});}});}});
-fetchBatched(jobs,function(out){{tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);}});}}
+fetchBatched(jobs,function(out){{tState.cache[win]=out;if(win==="all")tState.all=out;cb(out);}},0);}}
 document.querySelectorAll("[data-twindow]").forEach(function(b){{b.addEventListener("click",function(){{
 document.querySelectorAll("[data-twindow]").forEach(function(x){{x.classList.remove("active");}});
 b.classList.add("active");tState.window=b.getAttribute("data-twindow");
@@ -3306,13 +3302,13 @@ function fetchVotes(cb){{if(tState.votes){{cb(tState.votes);return;}}
 if(tState.votesLoading){{tState.votesCbs.push(cb);return;}}
 tState.votesLoading=true;tState.votesCbs=[cb];
 CAND.forEach(function(g){{ppVoteSeen[g.slug]=1;}});
-fetchBatched(CAND.map(function(g){{return {{slug:g.slug,suffix:"-up"}};}}),function(out){{
+fetchBatched(CAND.map(function(g){{return {{slug:g.slug,suffix:"-up"}};}}),function(out,fin){{
 tState.votes=out;CAND.forEach(function(g){{ppVoteCache[g.slug]=out[g.slug]||0;
 document.querySelectorAll('[data-upcount="'+g.slug+'"]').forEach(function(el){{el.textContent=out[g.slug]||0;}});}});
-var cbs=tState.votesCbs;tState.votesCbs=[];cbs.forEach(function(f){{f(out);}});}});}}
+var cbs=tState.votesCbs;if(fin)tState.votesCbs=[];cbs.forEach(function(f){{f(out);}});}},1);}}
 /* Plays first (ranking), votes after (tie-break). No upfront all-time
    fetch: it only ate rate limit (2026-12-22). */
-var win0=tState.window;
+var win0=tState.window;if(window.ppVoteSeen)CAND.forEach(function(g){{ppVoteSeen[g.slug]=1;}});
 fetchWindow(win0,function(){{if(tState.window===win0)render(false);
 fetchVotes(function(){{if(tState.window===win0)render(false);}});}});
 }})();</script>
