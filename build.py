@@ -311,6 +311,17 @@ padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px;min-width:64px}
 .upvote.voted{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
 .card>.upvote{margin:0 12px 12px;padding:6px 12px;font-size:13px;min-width:58px}
 @media(max-width:640px){.card>.upvote{margin:0 8px 8px;padding:5px 9px;font-size:12px;min-width:50px}}
+/* Card swap (Dharmesh 2026-12-22): ❤️ vote pill top-left on photo, ♡ Save below. */
+.votepill{position:absolute;top:8px;left:8px;z-index:3;background:rgba(4,8,16,.72);color:#fff;
+border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 11px;font:800 12.5px inherit;cursor:pointer;line-height:1.2}
+.votepill:hover{border-color:var(--lime)}
+.votepill.voted{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
+.savebtn{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:12px;
+padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px}
+.savebtn:hover{border-color:#fb7185;color:#fb7185}
+.savebtn.faved{color:#fb7185;border-color:#fb7185}
+.card>.savebtn{margin:0 12px 12px;padding:6px 12px;font-size:13px}
+@media(max-width:640px){.card>.savebtn{margin:0 8px 8px;padding:5px 9px;font-size:12px}}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .sharebar a,.sharebar button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;
 padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color:#fff}
@@ -773,7 +784,7 @@ q.push({{key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++}});q.sort(byPr
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261221e">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261222a">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
@@ -923,7 +934,8 @@ window.ppFavs=function(){{try{{return JSON.parse(localStorage.getItem("pp_favs")
 window.ppMarkFavs=function(){{var f=ppFavs();
 document.querySelectorAll("[data-fav]").forEach(function(b){{
 b.classList.toggle("faved",f.indexOf(b.getAttribute("data-fav"))>-1);
-b.textContent=f.indexOf(b.getAttribute("data-fav"))>-1?"♥":"♡";}});}};
+var on=f.indexOf(b.getAttribute("data-fav"))>-1;
+b.textContent=b.classList.contains("savebtn")?(on?"♥ Saved":"♡ Save"):(on?"♥":"♡");}});}};
 document.addEventListener("click",function(e){{var b=e.target.closest("[data-fav]");if(!b)return;
 e.preventDefault();e.stopPropagation();var slug=b.getAttribute("data-fav");var f=ppFavs();
 var removing=f.indexOf(slug)>-1;
@@ -1097,15 +1109,15 @@ def card(g, t=None):
     return (f'<div class="card" data-slug="{g["slug"]}" data-name="{esc(g["name"].lower())}" '
             f'data-category="{esc(g["category"])}" data-minutes="{g["minutes"]}" '
             f'data-input="{g.get("input", "both")}" data-added="{g.get("added", "")}" '
-            f'data-search="{esc((g["name"] + " " + g["category"] + " " + g["description"] + " " + " ".join(g.get("tags", []))).lower())}"><button type="button" class="favbtn" data-fav="{g["slug"]}" '
-            f'aria-label="Save {esc(g["name"])} to favourites">♡</button>'
+            f'data-search="{esc((g["name"] + " " + g["category"] + " " + g["description"] + " " + " ".join(g.get("tags", []))).lower())}"><button type="button" class="votepill" data-upvote="{g["slug"]}" '
+            f'aria-label="Vote for {esc(g["name"])}">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
             f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}'
             f'<span class="playpill">{esc(play_label)}</span></a>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
             f'<div class="chips"><span class="chip lime">{esc(cat_label)}</span>'
             f'<span class="chip">~{g["minutes"]} {esc(min_label)}</span><span class="chip">{esc(phone)}</span></div>'
-            f'</div></a><button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote">▲ Vote <span data-upcount="{g["slug"]}">·</span></button></div>')
+            f'</div></a><button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div>')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -1185,8 +1197,8 @@ drop_sub_html = f'Next up: {esc(_drop5[0]["name"])} · ~{_drop5[0]["minutes"]} m
 drop_next_html = (f'<a class="dropnext" id="drop-next" href="{BASE}/games/{_drop5[0]["slug"]}/">'
                   f'▶ {esc(_drop5[0]["name"])}</a>')
 def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
-    return (f'<div class="card"><button type="button" class="favbtn" data-fav="{g["slug"]}" '
-            f'aria-label="Save {esc(g["name"])} to favourites">♡</button>'
+    return (f'<div class="card"><button type="button" class="votepill" data-upvote="{g["slug"]}" '
+            f'aria-label="Vote for {esc(g["name"])}">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
             f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">'
             f'<img class="thumb" src="{BASE}/assets/thumbs-320/{g["slug"]}.webp" '
             f'srcset="{BASE}/assets/thumbs-320/{g["slug"]}.webp 320w, {BASE}/assets/thumbs/{g["slug"]}.webp 640w" '
@@ -1197,7 +1209,8 @@ def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
             f'<h3>{esc(g["name"])}</h3><p>{esc(g["description"])}</p>'
             f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
             f'<span class="chip">~{g["minutes"]} min</span>'
-            f'<span class="chip">{esc(input_tag(g))}</span></div></div></a></div>')
+            f'<span class="chip">{esc(input_tag(g))}</span></div></div></a>'
+            f'<button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div>')
 _today_key = _drop_day.isoformat()
 _cut_key = (_drop_day - _td(days=6)).isoformat()
 _fresh = [g for g in DAILY_GAMES if g.get("added") and _cut_key <= g["added"] <= _today_key][::-1]
@@ -1391,7 +1404,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g,sz){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}
+function cardHtml(g,sz){return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -2892,7 +2905,7 @@ b = f"""
 <script>
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var q=new URLSearchParams(location.search);
 var list=(q.get("list")||"").split(",").map(function(s){{return s.trim();}}).filter(Boolean);
 var seen={{}};var games=[];
@@ -2986,7 +2999,7 @@ var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});return 
 function dropDate(){{var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}}
 function seedRand(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var dd=dropDate();
 document.getElementById("today-date").textContent=
 dd.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
@@ -3388,7 +3401,7 @@ b = f"""
 <script>
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g,done){{return '<div class="card"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+function cardHtml(g,done){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
 document.getElementById("ch-date").textContent=d.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
 var seed=+today.replace(/-/g,"");var rnd=sr(seed);
@@ -3501,7 +3514,7 @@ b = f"""
 <script>
 (function(){{
 var filter="all";
-function cardHtml(g){{return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+'">♡</button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">▲ Vote <span data-upcount="'+g.slug+'">·</span></button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 function deal(){{var pool=PP_GAMES.filter(function(g){{if(g.daily===false)return false;
 if(filter==="all")return true;if(filter==="quick")return g.minutes<=2;
 if(filter==="phone")return g.input==="both";return g.category===filter;}});
@@ -3730,7 +3743,7 @@ write("manifest.json", json.dumps({
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
 write("sw.js", """const CACHE="playpost-v4";
-const CORE=["/playpost/","/playpost/style.css?v=20261221e","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+const CORE=["/playpost/","/playpost/style.css?v=20261222a","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
