@@ -6,8 +6,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; media-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <script>window.ppEsc=function(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");};</script>
-<title>Trending Games — Most Voted on Playpost Daily</title>
-<meta name="description" content="Trending games on Playpost Daily, ranked by real reader votes — most votes first — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
+<title>Trending Games — Most Played on Playpost Daily</title>
+<meta name="description" content="Trending games on Playpost Daily, ranked by real plays — most played first, votes break ties — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
 <meta name="keywords" content="trending daily games, most played daily games, popular daily games today, trending browser games">
 <link rel="canonical" href="https://dharmeshtal85-blip.github.io/playpost/trending/">
 <link rel="alternate" hreflang="en" href="https://dharmeshtal85-blip.github.io/playpost/trending/"><link rel="alternate" hreflang="x-default" href="https://dharmeshtal85-blip.github.io/playpost/trending/">
@@ -19,16 +19,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Playpost Daily">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Trending Games — Most Voted on Playpost Daily">
-<meta property="og:description" content="Trending games on Playpost Daily, ranked by real reader votes — most votes first — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
+<meta property="og:title" content="Trending Games — Most Played on Playpost Daily">
+<meta property="og:description" content="Trending games on Playpost Daily, ranked by real plays — most played first, votes break ties — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
 <meta property="og:url" content="https://dharmeshtal85-blip.github.io/playpost/trending/">
 <meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image-daily.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Playpost Daily — every daily game, one stop">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trending Games — Most Voted on Playpost Daily">
-<meta name="twitter:description" content="Trending games on Playpost Daily, ranked by real reader votes — most votes first — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
+<meta name="twitter:title" content="Trending Games — Most Played on Playpost Daily">
+<meta name="twitter:description" content="Trending games on Playpost Daily, ranked by real plays — most played first, votes break ties — with honest play counts for 12 hours, 24 hours, 48 hours, 7 days, 30 days or all time. No fake numbers.">
 <meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/og-image-daily.png">
 <link rel="apple-touch-icon" href="https://dharmeshtal85-blip.github.io/playpost/apple-touch-icon.png">
 <link rel="manifest" href="https://dharmeshtal85-blip.github.io/playpost/manifest.json">
@@ -82,8 +82,8 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 
 <div class="crumbs"><a href="https://dharmeshtal85-blip.github.io/playpost/">Front page</a> / Trending</div>
 <section class="hero"><h1>Trending games</h1>
-<p>Playpost games ranked by real ▲ reader votes — the most-voted game sits at number one, then fewer votes below. Play clicks are counted honestly too and break ties. Vote for the games you love and watch them climb. No fake numbers.</p></section>
-<p class="section-note" id="trend-note" role="status">Ranked by real reader votes — most votes first. Play counts shown for the last 48 hours.</p>
+<p>Playpost games ranked by real play clicks — the most-played game sits at number one, then fewer plays below. ▲ reader votes break ties. Play the games you love and watch them climb. No fake numbers.</p></section>
+<p class="section-note" id="trend-note" role="status">Ranked by real plays — most played first. Votes break ties. Play counts shown for the last 48 hours. No fake numbers.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
 <button type="button" class="fpill" data-twindow="24h">24 hours</button>
@@ -107,11 +107,11 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 function render(animate){
 var counts=tState.cache[tState.window]||{};
 var votes=tState.votes||{};
-var pool=CAND.slice().sort(function(a,b){return ((votes[b.slug]||0)-(votes[a.slug]||0))||((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
+var pool=CAND.slice().sort(function(a,b){return ((counts[b.slug]||0)-(counts[a.slug]||0))||((votes[b.slug]||0)-(votes[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
 var list=document.getElementById("trend-list");
 list.innerHTML=pool.map(function(g,i){return rowHtml(g,i+1,counts[g.slug]||0);}).join("");
 var played=pool.filter(function(g){return (counts[g.slug]||0)>0;}).length;
-document.getElementById("trend-note").textContent="Ranked by real reader votes — most votes first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" No fake numbers.";
+document.getElementById("trend-note").textContent="Ranked by real plays — most played first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" Votes break ties. No fake numbers.";
 if(animate){list.classList.remove("pp-fade");void list.offsetWidth;list.classList.add("pp-fade");}
 loadUpvotes(pool.map(function(g){return g.slug;}));}
 function fetchOne(slug,suffix){return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)

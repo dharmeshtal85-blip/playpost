@@ -116,7 +116,7 @@ gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
 <a class="sponbuy alt v2" href="https://dharmeshtal85-blip.github.io/playpost/advertise/"><span class="sponvisual"><span class="sponlabel big">Sponsored</span><span class="sponplus">+</span><span class="sponvisual-text">Boost your<br>game</span></span><span class="sponbuy-body"><h3>Boost — top spot</h3><p>A sponsored spot at the top of the homepage, labelled Sponsored. Plays counted honestly.</p><span class="price">From $5 →</span></span></a>
 </div></div></section>
 <div class="section-head" id="trending"><h2>🔥 Trending</h2><a href="https://dharmeshtal85-blip.github.io/playpost/trending/">Full chart →</a></div>
-<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real reader votes — most votes first. Play counts are real too, no fake numbers.</p>
+<p class="section-note" id="trend-note" style="margin-top:0">Ranked by real plays — most played first. Votes break ties. No fake numbers.</p>
 <div class="filterrow" id="trend-sort" aria-label="Trending time filter">
 <button type="button" class="fpill" data-twindow="12h">12 hours</button>
 <button type="button" class="fpill" data-twindow="24h">24 hours</button>
@@ -471,8 +471,8 @@ document.getElementById("playlist-btn").addEventListener("click",function(){
 cur=pick3().map(function(g){return g.slug;});
 try{localStorage.setItem("pp_playlist",JSON.stringify({day:ppDayKey(),slugs:cur}));}catch(e){}
 render(cur);});})();
-// Trending rows: ranked by real Abacus reader votes first (most votes on
-// top, Dharmesh 2026-12-22); play clicks in the chosen window break ties.
+// Trending rows: ranked by real Abacus play clicks first (most played on
+// top, Dharmesh 2026-12-22); reader votes break ties, then all-time plays.
 var tState={window:"48h",cache:{},all:null,votes:null};
 var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
 for(var ci=PP_GAMES.length-1;ci>=0&&CAND.length<14;ci--){if(CAND.indexOf(PP_GAMES[ci])===-1)CAND.push(PP_GAMES[ci]);}
@@ -487,12 +487,12 @@ return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+r
 function renderTrend(animate){
 var counts=tState.cache[tState.window]||{};
 var votes=tState.votes||{};
-var pool=CAND.slice().sort(function(a,b){return ((votes[b.slug]||0)-(votes[a.slug]||0))||((counts[b.slug]||0)-(counts[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
+var pool=CAND.slice().sort(function(a,b){return ((counts[b.slug]||0)-(counts[a.slug]||0))||((votes[b.slug]||0)-(votes[a.slug]||0))||((tState.all&&tState.all[b.slug])||0)-((tState.all&&tState.all[a.slug])||0)||(b.pick-a.pick)||(b.added||"").localeCompare(a.added||"");});
 var top=pool.slice(0,5),tl2=document.getElementById("trending-list");
 tl2.innerHTML=top.map(function(g,i){return trendRowHtml(g,i+1,counts[g.slug]||0);}).join("");
 var played=top.filter(function(g){return (counts[g.slug]||0)>0;}).length;
 var note=document.getElementById("trend-note");
-if(note)note.textContent="Ranked by real reader votes — most votes first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" No fake numbers.";
+if(note)note.textContent="Ranked by real plays — most played first. Play counts shown "+TLABELS[tState.window]+(played?(" ("+played+" of these games were played in this window)."):".")+" Votes break ties. No fake numbers.";
 if(animate){tl2.classList.remove("pp-fade");void tl2.offsetWidth;tl2.classList.add("pp-fade");}
 loadUpvotes(top.map(function(g){return g.slug;}));}
 function fetchOne(slug,suffix){return fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+suffix)
