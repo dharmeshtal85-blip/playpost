@@ -998,16 +998,28 @@ x.fillText(g.category+" · ~"+g.minutes+" min",150,y+102);
 var img=new Image();img.onload=function(){{x.save();rr(824,y+12,176,96,16);x.clip();
 x.drawImage(img,824,y+12,176,96);x.restore();one();}};img.onerror=one;
 img.src="{BASE}/assets/thumbs/"+g.slug+".webp";}});}};
-/* Maker referral: ?ref=<game-slug> counted once per session (Abacus total
-   only, no identity); remembered locally so a later submission can credit
-   the maker who invited them. */
+/* Maker referral: ?ref=<game-slug> counted once per browser per day, and
+   only after a human signal (page visible for a few seconds, or a first
+   tap/keypress), so link scanners that just fetch the page do not count.
+   Abacus total only, no identity; remembered locally so a later submission
+   can credit the maker who invited them. */
 try{{var ppRef=new URLSearchParams(location.search).get("ref");
 if(ppRef&&/^[a-z0-9][a-z0-9-]{{1,59}}$/.test(ppRef)){{
 try{{localStorage.setItem("pp_ref",ppRef);}}catch(e){{}}
-if(!sessionStorage.getItem("pp_ref_counted")){{
-sessionStorage.setItem("pp_ref_counted","1");
+var ppRefDay=new Date(),ppRefKey="pp_ref_counted_"+ppRef;
+ppRefDay=ppRefDay.getFullYear()+"-"+String(ppRefDay.getMonth()+1).padStart(2,"0")+"-"+String(ppRefDay.getDate()).padStart(2,"0");
+var ppRefDone=false;
+try{{ppRefDone=localStorage.getItem(ppRefKey)===ppRefDay;}}catch(e){{}}
+if(!ppRefDone){{
+var ppRefCount=function(){{if(ppRefDone||document.visibilityState!=="visible")return;ppRefDone=true;
+try{{localStorage.setItem(ppRefKey,ppRefDay);}}catch(e){{}}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/ref-"+ppRef).catch(function(){{}});
-if(window.gtag)gtag("event","maker_referral",{{ref:ppRef}});}}}}}}catch(e){{}}
+if(window.gtag)gtag("event","maker_referral",{{ref:ppRef}});}};
+var ppRefArm=function(){{if(document.visibilityState==="visible")setTimeout(ppRefCount,4000);
+else document.addEventListener("visibilitychange",function ppRefVis(){{if(document.visibilityState==="visible"){{document.removeEventListener("visibilitychange",ppRefVis);setTimeout(ppRefCount,4000);}}}});}};
+ppRefArm();
+["pointerdown","keydown","touchstart"].forEach(function(ev){{document.addEventListener(ev,ppRefCount,{{once:true,passive:true}});}});
+}}}}}}catch(e){{}}
 window.ppCookieSettings=function(){{try{{localStorage.removeItem("pp_consent");}}catch(e){{}}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");}};
 (function(){{var choice=null;try{{choice=localStorage.getItem("pp_consent");}}catch(e){{}}
 var bar=document.getElementById("cookiebar");if(!bar)return;
@@ -2184,7 +2196,7 @@ b = f"""
 <h2>Play, upvote and rating counters</h2>
 <p>When you tap Play, upvote a game or give it a star rating, we increment a public counter for that game using the Abacus counter service. The counter records only totals — all-time plays, plays per day (used for the honest Trending 48h chart), upvotes and ratings. No name, no account, nothing that identifies you.</p>
 <h2>Maker referral links</h2>
-<p>Links shared by game makers may carry a <code>ref</code> tag naming their game. When you arrive through one, we increment a public counter for that game (once per browser session, totals only — the same Abacus service as play counts) and remember the tag in your browser so a later game submission can credit the maker who invited you. It does not identify you.</p>
+<p>Links shared by game makers may carry a <code>ref</code> tag naming their game. When you arrive through one, we increment a public counter for that game (once per browser per day, totals only — the same Abacus service as play counts) and remember the tag in your browser so a later game submission can credit the maker who invited you. It does not identify you.</p>
 <h2>Newsletter</h2>
 <p>The Friday Post sign-up opens your own email app with a pre-written message; nothing is submitted to a server here. If you send that email, we use your address only to send the newsletter, and you can unsubscribe any time.</p>
 <h2>Submissions and contact</h2>
@@ -2583,7 +2595,7 @@ b = f"""
 <p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a> <a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a> <a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p>
 <p><a href="{reserve}" rel="noopener noreferrer">Paid already? Tell us your game name →</a></p>
 <h2>Or earn Boost plays free by sharing</h2>
-<p>Prefer not to pay? Share Playpost Daily with your own players and earn promotion back. Put the <a href="{BASE}/badge/">Listed badge</a> on your site, post from the <a href="{BASE}/share-kit/">share kit</a>, or send your <a href="{BASE}/refer/">referral link</a>. Visitors arriving through your link are counted honestly, once per session: <b>every 3 visitors earn your game 1 free Boost play</b> in the Sponsored rotation at the top of the homepage, and the maker who brings the most visitors each week gets the homepage Creator Spotlight. We check counters and switch rewards on by hand each week, so free plays may queue behind paid sponsors — and as with paid Boost, we promise the top placement, never guaranteed clicks. Check your balance on the <a href="{BASE}/refer/">referral page</a>.</p>
+<p>Prefer not to pay? Share Playpost Daily with your own players and earn promotion back. Put the <a href="{BASE}/badge/">Listed badge</a> on your site, post from the <a href="{BASE}/share-kit/">share kit</a>, or send your <a href="{BASE}/refer/">referral link</a>. Visitors arriving through your link are counted honestly, once per browser per day: <b>every 3 visitors earn your game 1 free Boost play</b> in the Sponsored rotation at the top of the homepage, and the maker who brings the most visitors each week gets the homepage Creator Spotlight. We check counters and switch rewards on by hand each week, so free plays may queue behind paid sponsors — and as with paid Boost, we promise the top placement, never guaranteed clicks. Check your balance on the <a href="{BASE}/refer/">referral page</a>.</p>
 </div>
 """
 write("advertise/index.html", page("Advertise on Playpost Daily — Boost Your Daily Game",

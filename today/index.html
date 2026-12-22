@@ -365,16 +365,28 @@ x.fillText(g.category+" · ~"+g.minutes+" min",150,y+102);
 var img=new Image();img.onload=function(){x.save();rr(824,y+12,176,96,16);x.clip();
 x.drawImage(img,824,y+12,176,96);x.restore();one();};img.onerror=one;
 img.src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/"+g.slug+".webp";});};
-/* Maker referral: ?ref=<game-slug> counted once per session (Abacus total
-   only, no identity); remembered locally so a later submission can credit
-   the maker who invited them. */
+/* Maker referral: ?ref=<game-slug> counted once per browser per day, and
+   only after a human signal (page visible for a few seconds, or a first
+   tap/keypress), so link scanners that just fetch the page do not count.
+   Abacus total only, no identity; remembered locally so a later submission
+   can credit the maker who invited them. */
 try{var ppRef=new URLSearchParams(location.search).get("ref");
 if(ppRef&&/^[a-z0-9][a-z0-9-]{1,59}$/.test(ppRef)){
 try{localStorage.setItem("pp_ref",ppRef);}catch(e){}
-if(!sessionStorage.getItem("pp_ref_counted")){
-sessionStorage.setItem("pp_ref_counted","1");
+var ppRefDay=new Date(),ppRefKey="pp_ref_counted_"+ppRef;
+ppRefDay=ppRefDay.getFullYear()+"-"+String(ppRefDay.getMonth()+1).padStart(2,"0")+"-"+String(ppRefDay.getDate()).padStart(2,"0");
+var ppRefDone=false;
+try{ppRefDone=localStorage.getItem(ppRefKey)===ppRefDay;}catch(e){}
+if(!ppRefDone){
+var ppRefCount=function(){if(ppRefDone||document.visibilityState!=="visible")return;ppRefDone=true;
+try{localStorage.setItem(ppRefKey,ppRefDay);}catch(e){}
 fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/ref-"+ppRef).catch(function(){});
-if(window.gtag)gtag("event","maker_referral",{ref:ppRef});}}}catch(e){}
+if(window.gtag)gtag("event","maker_referral",{ref:ppRef});};
+var ppRefArm=function(){if(document.visibilityState==="visible")setTimeout(ppRefCount,4000);
+else document.addEventListener("visibilitychange",function ppRefVis(){if(document.visibilityState==="visible"){document.removeEventListener("visibilitychange",ppRefVis);setTimeout(ppRefCount,4000);}});};
+ppRefArm();
+["pointerdown","keydown","touchstart"].forEach(function(ev){document.addEventListener(ev,ppRefCount,{once:true,passive:true});});
+}}}catch(e){}
 window.ppCookieSettings=function(){try{localStorage.removeItem("pp_consent");}catch(e){}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");};
 (function(){var choice=null;try{choice=localStorage.getItem("pp_consent");}catch(e){}
 var bar=document.getElementById("cookiebar");if(!bar)return;
