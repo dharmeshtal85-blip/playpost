@@ -85,10 +85,8 @@ def liked_sort_script(slugs):
             "cards.sort(function(a,b){return (score[b.getAttribute('data-slug')]||0)-(score[a.getAttribute('data-slug')]||0);});"
             "cards.forEach(function(c){grid.appendChild(c);});}"
             "slugs.forEach(function(slug){['','-up'].forEach(function(suf){"
-            "fetch('https://abacus.jasoncameron.dev/info/playpost-dharmesh/'+slug+suf)"
-            ".then(function(r){return r.json()}).then(function(d){"
-            "score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);})"
-            ".catch(function(){}).finally(fin);});});})();</script>")
+            "ppAbacus(slug+suf,2).then(function(n){"
+            "score[slug]=(score[slug]||0)+n;}).finally(fin);});});})();</script>")
 
 def slugify(s):
     import unicodedata
@@ -1904,7 +1902,7 @@ for c in CATS:
 <div class="crumbs"><a href="{BASE}/">Front page</a> / {esc(c)}</div>
 <section class="hero"><h1>{esc(c)} {'daily games' if _cat_daily else 'browser games'}</h1><p>{esc(CAT_BLURB[c])}</p></section>
 <div class="prose"><p>{_cat_intro} {_cat_para}</p></div>
-<p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>
+{'<p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>' if len(games) <= 24 else ''}
 <div class="grid liked-grid">{''.join(card(g) for g in games)}</div>
 {liked_sort_script([g['slug'] for g in games])}
 <h2 class="section">Other sections</h2>
@@ -2648,7 +2646,7 @@ for t in TAGS:
 <div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/tags/">Tags</a> / {esc(label)}</div>
 <section class="hero"><h1>{esc(label)} daily games</h1>
 <p>{esc(blurb)} {len(games)} free daily games carry the #{esc(label)} tag — one puzzle a day, each, in your browser.</p></section>
-<p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>
+{'<p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>' if len(games) <= 24 else ''}
 <div class="grid liked-grid">{''.join(card(g) for g in games)}</div>
 {liked_sort_script([g['slug'] for g in games])}
 <h2 class="section">Related tags</h2>
@@ -3408,37 +3406,32 @@ _chart_games = _chart_games[:25]
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Weekly 25</div>
 <section class="hero"><h1>Playpost Weekly 25</h1>
-<p>The week's most-played daily games on Playpost, ranked by real play clicks from readers — no paid placement, Boost never buys a chart position. A fresh chart every Monday.</p></section>
-<p class="section-note" id="chart-note" role="status">Ranked by real play clicks from readers, last 7 days.</p>
+<p>The most-played daily games on Playpost, ranked by total real play clicks from readers so far — no paid placement, Boost never buys a chart position.</p></section>
+<p class="section-note" id="chart-note" role="status">Ranked by total plays via Playpost so far.</p>
 <div class="grid" id="chart-grid">{''.join(card(g) for g in _chart_games[:25])}</div>
 <div class="prose"><h2>How the chart works</h2>
-<p>Every Play click from Playpost is counted anonymously. The Weekly 25 ranks our editor-picked daily games by those real counts over the last seven days, so the chart is only as big as our readership — when counts are small we say so instead of dressing them up. Makers: your chart position is free to share, and listing is always free.</p>
+<p>Every Play click from Playpost is counted anonymously. The Weekly 25 ranks our editor-picked daily games by their total real play counts via Playpost so far, so the chart is only as big as our readership — when counts are small we say so instead of dressing them up. Makers: your chart position is free to share, and listing is always free.</p>
 <p>See also <a href="{BASE}/trending/">Trending (48 hours)</a>, <a href="{BASE}/challenge/">today's Daily Challenge</a> and <a href="{BASE}/best-daily-games/">the best daily games</a>.</p></div>
 <script>(function(){{
 var slugs={json.dumps([g["slug"] for g in _chart_games])};
 var grid=document.getElementById("chart-grid");var note=document.getElementById("chart-note");
-var today=ppDayKey();var keys=[];
-for(var k=0;k<7;k++){{var d=new Date(today+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-k);keys.push(d.toISOString().slice(0,10).replace(/-/g,""));}}
-var score={{}},done=0,total=slugs.length*keys.length,finished=false;
-function fin(){{if(finished)return;if(++done<total&&done<999999)return;finished=true;
+var score={{}},done=0,total=slugs.length,finished=false;
+function fin(){{if(finished)return;if(++done<total)return;finished=true;
 var cards=[].slice.call(grid.children);
 cards.sort(function(a,b){{return (score[b.getAttribute("data-slug")]||0)-(score[a.getAttribute("data-slug")]||0);}});
 cards.forEach(function(c,i){{grid.appendChild(c);var p=c.querySelector(".cardbody p");
 var n=score[c.getAttribute("data-slug")]||0;
 if(p&&p.getAttribute("data-charted")!=="1"){{p.setAttribute("data-charted","1");
-p.textContent="#"+(i+1)+" · "+n+" play"+(n===1?"":"s")+" this week — "+p.textContent;}}}});
+p.textContent="#"+(i+1)+" · "+n+" play"+(n===1?"":"s")+" via Playpost — "+p.textContent;}}}});
 var played=Object.keys(score).filter(function(k){{return score[k]>0;}}).length;
-note.textContent=played?("Ranked by real Playpost play clicks, last 7 days. "+played+" chart games were played this week."):
-"No plays counted yet this week — play one and start the chart.";}}
-setTimeout(function(){{done=999999;fin();}},7000);
-slugs.forEach(function(slug){{keys.forEach(function(k){{
-fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+slug+"-d"+k)
-.then(function(r){{return r.json()}}).then(function(d){{score[slug]=(score[slug]||0)+((d&&d.value>0)?d.value:0);}})
-.catch(function(){{}}).finally(fin);}});}});
+note.textContent=played?("Ranked by total plays via Playpost so far. "+played+" chart games have been played."):
+"No plays counted yet — play one and start the chart.";}}
+slugs.forEach(function(slug){{
+ppAbacus(slug,0).then(function(n){{score[slug]=n;}}).finally(fin);}});
 }})();</script>
 """
-write("chart/index.html", page("Playpost Weekly 25 — Most-Played Daily Games This Week | Playpost Daily",
-      "The Playpost Weekly 25: most-played free daily games this week, ranked by real reader play clicks. No paid placement.",
+write("chart/index.html", page("Playpost Weekly 25 — Most-Played Daily Games | Playpost Daily",
+      "The Playpost Weekly 25: most-played free daily games, ranked by total real reader play clicks via Playpost so far. No paid placement.",
       "/chart/", b, [breadcrumbs([("Front page", "/"), ("Weekly 25", "/chart/")])],
       keywords="most played daily games, daily games chart, top daily games this week"))
 new_urls.append("/chart/")
