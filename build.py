@@ -2082,7 +2082,7 @@ window.open(issue,"_blank","noopener,noreferrer");
 <li>Phone-friendly is a plus; keyboard games are listed honestly as such.</li>
 </ul>
 <h2>What happens next</h2>
-<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="{BASE}/creators/">maker page</a>, or removal at any time. After listing, open the <a href="{BASE}/makers/">maker promotion kit</a> — badge, embed widget, ready-made posts and your referral link, so your own players bring the next ones.</p>
+<p>We open every submitted link ourselves before listing it. If the game plays free, resets daily and works as described, it goes in — usually in the very next drop. The GitHub issue thread stays your line to us for updates, corrections, claiming your <a href="{BASE}/creators/">maker page</a>, or removal at any time. After listing, open the <a href="{BASE}/makers/">maker promotion kit</a> — badge, embed widget, ready-made posts and your referral link, so your own players bring the next ones. Sharing also earns you promotion: <b>every 3 visitors who arrive through your link earn your game 1 free Boost play</b> at the top of the homepage, and each week's top sharer gets the homepage Creator Spotlight (checked and switched on by hand weekly; see the <a href="{BASE}/refer/">referral page</a>).</p>
 <h2>Listing tips</h2>
 <ul>
 <li>Send the direct play link, not a landing page with a download wall.</li>
@@ -2538,6 +2538,8 @@ b = f"""
 <p>Payments are live through PayPal — pay by card or PayPal, no PayPal account needed. After paying, tell us your game name through the GitHub issue below so we can switch your sponsored spot on. Listing your game stays free either way.</p>
 <p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a> <a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a> <a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p>
 <p><a href="{reserve}" rel="noopener noreferrer">Paid already? Tell us your game name →</a></p>
+<h2>Or earn Boost plays free by sharing</h2>
+<p>Prefer not to pay? Share Playpost Daily with your own players and earn promotion back. Put the <a href="{BASE}/badge/">Listed badge</a> on your site, post from the <a href="{BASE}/share-kit/">share kit</a>, or send your <a href="{BASE}/refer/">referral link</a>. Visitors arriving through your link are counted honestly, once per session: <b>every 3 visitors earn your game 1 free Boost play</b> in the Sponsored rotation at the top of the homepage, and the maker who brings the most visitors each week gets the homepage Creator Spotlight. We check counters and switch rewards on by hand each week, so free plays may queue behind paid sponsors — and as with paid Boost, we promise the top placement, never guaranteed clicks. Check your balance on the <a href="{BASE}/refer/">referral page</a>.</p>
 </div>
 """
 write("advertise/index.html", page("Advertise on Playpost Daily — Boost Your Daily Game",
