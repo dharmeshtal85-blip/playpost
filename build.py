@@ -1222,6 +1222,33 @@ new_week_hidden = "" if _fresh else " hidden"
 new_week_note = f"{len(_fresh)} new games this week." if _fresh else ""
 new_week_cards = "".join(_lean_card(g, "(max-width:640px) 78vw, 300px") for g in _fresh[:6])
 
+# Christmas strip (Dharmesh, 2026-12-23): Advent of Puzzles ends Christmas Day,
+# so surface it near the top only through 25 Dec; the 26 Dec drop rebuild
+# removes it automatically. Lower Christmas banner stays untouched.
+christmas_strip = (
+    '<section aria-label="Christmas pick: Advent of Puzzles" '
+    'style="display:flex;gap:14px;align-items:center;margin-top:14px;padding:12px;'
+    'border:1px solid var(--line);border-radius:16px;'
+    'background:linear-gradient(120deg,#3a1230,#123524)">'
+    '<span style="position:relative;flex:0 0 38%;max-width:300px;min-width:0">'
+    f'<a href="{BASE}/games/advent-of-puzzles/" aria-label="Advent of Puzzles details">'
+    f'<img src="{BASE}/assets/thumbs-320/advent-of-puzzles.webp" width="320" height="200" '
+    'loading="lazy" alt="Advent of Puzzles thumbnail" '
+    'style="display:block;width:100%;height:auto;border-radius:10px"></a>'
+    '<a href="https://adventofpuzzles.io/" target="_blank" rel="noopener noreferrer" '
+    'data-play="advent-of-puzzles" data-play-name="Advent of Puzzles" '
+    'aria-label="Play Advent of Puzzles" '
+    'style="position:absolute;left:8px;bottom:8px;background:var(--lime);color:var(--on-lime);'
+    'font-weight:800;font-size:13.5px;padding:7px 16px;border-radius:999px;text-decoration:none">Play ↗</a></span>'
+    '<span style="min-width:0">'
+    '<span style="display:block;color:#ffd84d;font-weight:800;font-size:12px;letter-spacing:.06em">CHRISTMAS · LAST DOORS</span>'
+    '<span style="display:block;color:#fff;font-weight:850;font-size:clamp(19px,4.5vw,26px);line-height:1.15;margin-top:3px">Advent of Puzzles</span>'
+    '<span style="display:block;color:var(--muted);font-size:14px;margin-top:3px">Ends Christmas Day — catch the last doors</span>'
+    f'<a href="{BASE}/collections/christmas-daily-games/" '
+    'style="display:inline-block;color:var(--lime);font-weight:750;font-size:14px;margin-top:5px;text-decoration:none">All Christmas picks →</a>'
+    '</span></section>'
+) if _today_key <= "2026-12-25" else ""
+
 phone_count = sum(1 for g in GAMES if g.get("input") != "keyboard")
 quick_count = sum(1 for g in GAMES if g["minutes"] <= 5)
 body = f"""
@@ -1246,6 +1273,7 @@ body = f"""
 {drop_next_html}
 </section>
 <nav class="quickbar" aria-label="Daily challenge and chart"><a class="hot" href="{BASE}/challenge/">🎯 Daily Challenge</a><a href="{BASE}/game-of-the-day/">🏆 Game of the Day</a><a href="{BASE}/chart/">📈 Weekly 25</a><a href="{BASE}/unlimited/">♾️ Unlimited shuffle</a></nav>
+{christmas_strip}
 <div id="new-week"{new_week_hidden}><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
 <p class="section-note" id="new-week-note" style="margin-top:0">{new_week_note}</p>
 <div class="newstrip" id="new-week-strip">{new_week_cards}</div></div>
