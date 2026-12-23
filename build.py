@@ -154,24 +154,26 @@ h2.section{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff;margin
 .section-head h2{font-size:24px;font-weight:800;letter-spacing:-.5px;color:#fff}
 .section-head a{color:var(--lime);font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 .section-note{color:var(--muted);font-size:14.5px;margin:4px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:14px}
-.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
-display:flex;flex-direction:column;transition:border-color .15s,transform .15s;content-visibility:auto;contain-intrinsic-size:auto 300px}
-.card:hover{border-color:var(--lime);transform:translateY(-3px)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 14px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:860px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;background:transparent;border:0;border-radius:0;overflow:visible;
+display:flex;flex-direction:column;transition:transform .15s;content-visibility:auto;contain-intrinsic-size:none}
+.card:hover{transform:translateY(-2px)}
 .thumbwrap{position:relative;display:block}
-.cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:1}
+.cardbody-link{text-decoration:none;color:inherit;display:flex;flex-direction:column;flex:none}
 .favbtn{position:absolute;top:0;left:0;z-index:3;width:44px;height:44px;border-radius:50%;border:0;
 background:radial-gradient(circle,rgba(4,8,16,.55) 0 15px,transparent 16px);color:#fff;font-size:15px;line-height:1;cursor:pointer;padding:0}
 .favbtn:hover{color:#fb7185}
 .favbtn.faved{color:#fb7185}
 .card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220;transition:transform .25s}
 .card:hover img.thumb{transform:scale(1.045)}
-.thumbwrap{overflow:hidden;background:#0b1220}
+.thumbwrap{overflow:hidden;background:#0b1220;border:1px solid var(--line);border-radius:12px}
 .thumbbox{position:relative}
-.playpill{position:absolute;right:8px;bottom:8px;background:rgba(4,8,16,.72);color:#fff;z-index:2;
-font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px;text-decoration:none}
-.card .cardbody{padding:9px 11px 11px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:15px;font-weight:750;color:#fff;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.playpill{position:absolute;right:6px;bottom:6px;background:rgba(4,8,16,.78);color:#fff;z-index:2;
+font-weight:700;font-size:11px;padding:3px 9px;border-radius:999px;text-decoration:none}
+.card .cardbody{padding:7px 0 1px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:14.5px;font-weight:750;color:#fff;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card p{font-size:13.5px;color:var(--muted);margin-top:4px}
 .meta{font-size:12px;color:var(--faint);margin-top:auto;padding-top:10px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
@@ -315,16 +317,16 @@ padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px;min-width:64px}
 .card>.upvote{margin:0 12px 12px;padding:6px 12px;font-size:13px;min-width:58px}
 @media(max-width:640px){.card>.upvote{margin:0 8px 8px;padding:5px 9px;font-size:12px;min-width:50px}}
 /* Card swap (Dharmesh 2026-12-22): ❤️ vote pill top-left on photo, ♡ Save below. */
-.votepill{position:absolute;top:8px;left:8px;z-index:3;background:rgba(4,8,16,.72);color:#fff;
-border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 11px;font:800 12.5px inherit;cursor:pointer;line-height:1.2}
+.votepill{position:absolute;top:6px;left:6px;z-index:3;background:rgba(4,8,16,.78);color:#fff;
+border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 8px;font:800 11.5px inherit;cursor:pointer;line-height:1.2}
 .votepill:hover{border-color:var(--lime)}
 .votepill.voted{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
 .savebtn{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:12px;
 padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px}
 .savebtn:hover{border-color:#fb7185;color:#fb7185}
 .savebtn.faved{color:#fb7185;border-color:#fb7185}
-.card>.savebtn{margin:0 12px 12px;padding:6px 12px;font-size:13px}
-@media(max-width:640px){.card>.savebtn{margin:0 8px 8px;padding:5px 9px;font-size:12px}}
+.card>.savebtn{align-self:flex-start;margin:5px 0 0;padding:5px 10px;font-size:12px;border-radius:999px}
+@media(max-width:640px){.card>.savebtn{margin:4px 0 0;padding:4px 8px;font-size:11px}}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .sharebar a,.sharebar button{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;
 padding:8px 17px;font:650 14px inherit;text-decoration:none;cursor:pointer;color:#fff}
@@ -351,9 +353,9 @@ padding:10px 8px;min-height:44px;font:600 12.5px inherit;cursor:pointer;max-widt
 @media(max-width:640px){.logo{gap:7px}.logo img{width:30px;height:30px}.wm{gap:6px}.wm-main{font-size:17px;letter-spacing:-.4px}.wm-daily{font-size:9px;padding:5px 6px 5px 8px}nav.main a{padding:6px 7px;font-size:12.5px}
 nav.main a.hide-m{display:none}.hero{padding-top:20px}.gamehead h1{font-size:32px}
 .dateline{font-size:10px}.grid{grid-template-columns:repeat(3,1fr);gap:8px}
-.card{border-radius:11px}.card h3{font-size:12.5px}.card p{display:none}
-.card .chips{display:none}.card .cardbody{padding:6px 8px 8px}
-.card .playpill{font-size:10.5px;padding:3px 8px;right:5px;bottom:5px}
+.card h3{font-size:12px}.card .cardbody{padding:5px 0 0}
+.card .playpill{font-size:10px;padding:2px 7px;right:4px;bottom:4px}
+.card .votepill{top:4px;left:4px;padding:3px 6px;font-size:10.5px}
 .favbtn{width:44px;height:44px;font-size:13px;top:0;left:0;background:radial-gradient(circle,rgba(4,8,16,.55) 0 12px,transparent 13px)}
 .herostrip{grid-template-columns:repeat(4,1fr);gap:7px}
 .cattiles{grid-template-columns:repeat(4,1fr);gap:7px}
@@ -506,8 +508,8 @@ h2.section{font-size:20px;margin:26px 0 4px}
 .stars button.on{color:#facc15}
 .stars button:disabled{cursor:default;opacity:.85}
 .rate-note{color:var(--muted);font-size:14px}
-.newstrip{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
-.newstrip .card{min-width:300px;max-width:300px;scroll-snap-align:start}@media(max-width:640px){.newstrip .card{min-width:78vw;max-width:78vw}.newstrip .card p{display:block}}
+.newstrip{display:flex;align-items:flex-start;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.newstrip .card{min-width:230px;max-width:230px;scroll-snap-align:start}@media(max-width:640px){.newstrip .card{min-width:39vw;max-width:39vw}}
 .playlist{margin:22px 0;padding:18px;border:1.5px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#101a2e,#12261a)}
 .playlist .checks{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .playlist .check{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none}
@@ -625,10 +627,10 @@ body.menu-open{overflow:hidden}
 .dateline{min-height:20px}
 .dropchips{min-height:34px}
 .dropstrip-main>span{min-height:20px}
-.newstrip{min-height:338px}
+.newstrip{min-height:218px}
 .trend-row{min-height:82px}
 .trend .upvote{min-width:58px}
-@media(max-width:640px){.newstrip{min-height:330px}.trend-row{min-height:66px}}
+@media(max-width:640px){.newstrip{min-height:calc(39vw*.625 + 70px)}.trend-row{min-height:66px}}
 """
 
 # Christmas snow (Dharmesh, 2026-12-19): halki barf, 26 Dec 2026 tak.
@@ -787,7 +789,7 @@ q.push({{key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++}});q.sort(byPr
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261222b">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261223a">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
@@ -1117,10 +1119,7 @@ def card(g, t=None):
             f'<div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}</a>'
             f'<a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">{esc(play_label)}</a></div>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
-            f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
-            f'<div class="chips"><span class="chip lime">{esc(cat_label)}</span>'
-            f'<span class="chip">~{g["minutes"]} {esc(min_label)}</span><span class="chip">{esc(phone)}</span></div>'
-            f'</div></a><button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div>')
+            f'<h3>{esc(g["name"])}{ours}</h3></div></a><button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div>')
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -1210,17 +1209,14 @@ def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
             f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">'
             f'</a><a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">Play ↗</a></div>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
-            f'<h3>{esc(g["name"])}</h3><p>{esc(g["description"])}</p>'
-            f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
-            f'<span class="chip">~{g["minutes"]} min</span>'
-            f'<span class="chip">{esc(input_tag(g))}</span></div></div></a>'
+            f'<h3>{esc(g["name"])}</h3></div></a>'
             f'<button type="button" class="savebtn" data-fav="{g["slug"]}" aria-label="Save {esc(g["name"])} to favourites">♡ Save</button></div>')
 _today_key = _drop_day.isoformat()
 _cut_key = (_drop_day - _td(days=6)).isoformat()
 _fresh = [g for g in DAILY_GAMES if g.get("added") and _cut_key <= g["added"] <= _today_key][::-1]
 new_week_hidden = "" if _fresh else " hidden"
 new_week_note = f"{len(_fresh)} new games this week." if _fresh else ""
-new_week_cards = "".join(_lean_card(g, "(max-width:640px) 78vw, 300px") for g in _fresh[:6])
+new_week_cards = "".join(_lean_card(g, "(max-width:640px) 39vw, 230px") for g in _fresh[:6])
 
 # Christmas strip (Dharmesh, 2026-12-23): Advent of Puzzles ends Christmas Day,
 # so surface it near the top only through 25 Dec; the 26 Dec drop rebuild
@@ -1436,7 +1432,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g,sz){return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}
+function cardHtml(g,sz){return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 32vw, 220px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -1636,7 +1632,7 @@ if(!fresh.length)return;
 document.getElementById("new-week").hidden=false;
 document.getElementById("new-week-note").textContent=
 fresh.length+" new games this week.";
-document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(function(g){return cardHtml(g,"(max-width:640px) 78vw, 300px");}).join("");
+document.getElementById("new-week-strip").innerHTML=fresh.slice(0,10).map(function(g){return cardHtml(g,"(max-width:640px) 39vw, 230px");}).join("");
 ppMarkFavs();})();
 // Play 3 quick games playlist: 3 five-minute games, saved for today.
 (function(){var box=document.getElementById("playlist-checks");if(!box)return;
@@ -1968,7 +1964,7 @@ for c in CATS:
     _cat_intro = ("Every game in this section is free, plays in your browser with no download, and gives everyone the same puzzle once a day."
                   if _cat_daily else
                   "These are free action games you can play online in your browser — no download, no install, and no Playpost account. They are not daily puzzles: open one any time and play as long as you like. Each listing names its maker clearly and Play opens the game on the maker's chosen page; we do not host or copy the game. PC browser games say so on the card.")
-    _cat_para = (f"Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href=\"{BASE}/\">Today's Drop</a> on the front page. Not sure where to start? The picks marked on each card show roughly how long a game takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> or check the <a href=\"{BASE}/faq/\">daily games FAQ</a> for reset times and beginner picks."
+    _cat_para = (f"Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href=\"{BASE}/\">Today's Drop</a> on the front page. Not sure where to start? Each game's page shows roughly how long it takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> or check the <a href=\"{BASE}/faq/\">daily games FAQ</a> for reset times and beginner picks."
                  if _cat_daily else
                  f"Open-world gangster games, bike driving, kart battles and multiplayer shooting games — the full shelf is also collected on our <a href=\"{BASE}/free-action-games/\">free action games online</a> page. Action games here take longer than a daily puzzle — open one when you have ten minutes for a city to explore or a match to finish. Cards say clearly whether a game wants a PC keyboard or also works on a phone, so you can pick a free browser game that fits your device. Our daily games are untouched on their own shelves: browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> for today's puzzles.")
     b = f"""
@@ -2998,7 +2994,7 @@ b = f"""
 <script>
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var q=new URLSearchParams(location.search);
 var list=(q.get("list")||"").split(",").map(function(s){{return s.trim();}}).filter(Boolean);
 var seen={{}};var games=[];
@@ -3092,7 +3088,7 @@ var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});return 
 function dropDate(){{var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}}
 function seedRand(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var dd=dropDate();
 document.getElementById("today-date").textContent=
 dd.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
@@ -3494,7 +3490,7 @@ b = f"""
 <script>
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g,done){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">'+(done?"Played ✓":"Play ↗")+'</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g,done){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">'+(done?"Played ✓":"Play ↗")+'</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
 document.getElementById("ch-date").textContent=d.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
 var seed=+today.replace(/-/g,"");var rnd=sr(seed);
@@ -3607,7 +3603,7 @@ b = f"""
 <script>
 (function(){{
 var filter="all";
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 function deal(){{var pool=PP_GAMES.filter(function(g){{if(g.daily===false)return false;
 if(filter==="all")return true;if(filter==="quick")return g.minutes<=2;
 if(filter==="phone")return g.input==="both";return g.category===filter;}});
@@ -3841,7 +3837,7 @@ write("manifest.json", json.dumps({
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
 write("sw.js", """const CACHE="playpost-v4";
-const CORE=["/playpost/","/playpost/style.css?v=20261222b","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+const CORE=["/playpost/","/playpost/style.css?v=20261223a","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
