@@ -167,8 +167,9 @@ background:radial-gradient(circle,rgba(4,8,16,.55) 0 15px,transparent 16px);colo
 .card img.thumb{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220;transition:transform .25s}
 .card:hover img.thumb{transform:scale(1.045)}
 .thumbwrap{overflow:hidden;background:#0b1220}
-.playpill{position:absolute;right:8px;bottom:8px;background:rgba(4,8,16,.72);color:#fff;
-font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px}
+.thumbbox{position:relative}
+.playpill{position:absolute;right:8px;bottom:8px;background:rgba(4,8,16,.72);color:#fff;z-index:2;
+font-weight:700;font-size:12px;padding:4px 11px;border-radius:999px;text-decoration:none}
 .card .cardbody{padding:9px 11px 11px;display:flex;flex-direction:column;flex:1}
 .card h3{font-size:15px;font-weight:750;color:#fff;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card p{font-size:13.5px;color:var(--muted);margin-top:4px}
@@ -247,6 +248,7 @@ padding:11px 16px;font:650 13.5px inherit;cursor:pointer}
 .mcard.big{grid-column:span 2;grid-row:span 2}
 .mcard .mthumb{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 .mcard .mthumb img{width:100%;height:auto;display:block;aspect-ratio:8/5;object-fit:cover;object-position:center;background:#0b1220}
+.mcard.big .thumbbox{height:100%}
 .mcard.big .mthumb,.mcard.big .mthumb img{height:100%}
 .mcard.big .mthumb img{aspect-ratio:auto;min-height:100%}
 .rankbadge{position:absolute;top:7px;left:7px;z-index:3;background:rgba(4,8,16,.72);color:#fff;
@@ -303,6 +305,7 @@ footer a{color:var(--lime);text-decoration:none}
 .trend .t-meta{font-size:12px;color:var(--faint)}
 .trend img.t-thumb{flex:0 0 92px;width:92px;height:58px;object-fit:cover;border-radius:10px}
 .trend .t-thumbwrap{position:relative;flex:0 0 92px}
+.trend .t-thumbwrap img{display:block}
 .trend .t-thumbwrap .playpill{right:5px;bottom:5px;font-size:11px;padding:3px 9px}
 .trend .plays{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap;text-align:right}
 .upvote{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:12px;
@@ -1111,8 +1114,8 @@ def card(g, t=None):
             f'data-input="{g.get("input", "both")}" data-added="{g.get("added", "")}" '
             f'data-search="{esc((g["name"] + " " + g["category"] + " " + g["description"] + " " + " ".join(g.get("tags", []))).lower())}"><button type="button" class="votepill" data-upvote="{g["slug"]}" '
             f'aria-label="Vote for {esc(g["name"])}">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
-            f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}'
-            f'<span class="playpill">{esc(play_label)}</span></a>'
+            f'<div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">{thumb_img(g)}</a>'
+            f'<a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">{esc(play_label)}</a></div>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
             f'<h3>{esc(g["name"])}{ours}</h3><p>{esc(g["description"])}</p>'
             f'<div class="chips"><span class="chip lime">{esc(cat_label)}</span>'
@@ -1153,8 +1156,8 @@ def mcard(g, rank=None, big=False, sponsored=False, t=None):
     return (f'<div class="mcard{" big" if big else ""}">'
             f'<button type="button" class="votepill" data-upvote="{g["slug"]}" '
             f'aria-label="Vote for {esc(g["name"])}" style="left:auto;right:8px">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
-            f'<a class="mthumb" href="{BASE}/games/{g["slug"]}/">{badge}{thumb_img(g, eager=big)}'
-            f'<span class="playpill">{esc(t["play"] if t else "Play ↗")}</span></a>'
+            f'<div class="thumbbox"><a class="mthumb" href="{BASE}/games/{g["slug"]}/">{badge}{thumb_img(g, eager=big)}</a>'
+            f'<a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">{esc(t["play"] if t else "Play ↗")}</a></div>'
             f'<a class="mname" href="{BASE}/games/{g["slug"]}/">{esc(g["name"])}</a>'
             f'<div class="mmeta"><span data-plays="{g["slug"]}"></span>'
             f'<span>{esc(t["input"].get(g.get("input", "both"), input_tag(g)) if t else input_tag(g))}</span>'
@@ -1164,9 +1167,10 @@ def trend_row(g, rank, sponsored=False):
     platform = f' · {esc(g["platform"])}' if g.get("platform") else f' · {esc(input_tag(g))}'
     spon = '<span class="spon-mini">Sponsored</span>' if sponsored else ""
     return (f'<div class="trend-row" data-slug="{g["slug"]}"><span class="rank-num">{rank}</span>'
-            f'<a class="main-link" href="{BASE}/games/{g["slug"]}/"><span class="t-thumbwrap">'
-            f'<img class="t-thumb" src="{BASE}/assets/thumbs-192/{g["slug"]}.webp" width="192" height="120" loading="lazy" alt="{esc(g["name"])} thumbnail">'
-            f'<span class="playpill">Play ↗</span></span><span class="t-main"><span class="t-name">{esc(g["name"])}{spon}</span>'
+            f'<span class="t-thumbwrap"><a href="{BASE}/games/{g["slug"]}/">'
+            f'<img class="t-thumb" src="{BASE}/assets/thumbs-192/{g["slug"]}.webp" width="192" height="120" loading="lazy" alt="{esc(g["name"])} thumbnail"></a>'
+            f'<a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">Play ↗</a></span>'
+            f'<a class="main-link" href="{BASE}/games/{g["slug"]}/"><span class="t-main"><span class="t-name">{esc(g["name"])}{spon}</span>'
             f'<span class="t-desc">{esc(g["description"])}</span>'
             f'<span class="t-meta">{esc(g["category"])}{maker}{platform}</span></span></a>'
             f'<span class="plays"><b data-trend-plays="{g["slug"]}">0 plays yet</b><span>in 48 hours</span></span>'
@@ -1199,12 +1203,12 @@ drop_next_html = (f'<a class="dropnext" id="drop-next" href="{BASE}/games/{_drop
 def _lean_card(g, sizes="(max-width:640px) 46vw, 320px"):
     return (f'<div class="card"><button type="button" class="votepill" data-upvote="{g["slug"]}" '
             f'aria-label="Vote for {esc(g["name"])}">❤️ <span data-upcount="{g["slug"]}">·</span></button>'
-            f'<a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">'
+            f'<div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/{g["slug"]}/">'
             f'<img class="thumb" src="{BASE}/assets/thumbs-320/{g["slug"]}.webp" '
             f'srcset="{BASE}/assets/thumbs-320/{g["slug"]}.webp 320w, {BASE}/assets/thumbs/{g["slug"]}.webp 640w" '
             f'sizes="{sizes}" width="640" height="400" loading="lazy" '
             f'alt="{esc(g["name"])} — {esc(g["category"].lower())} daily game thumbnail">'
-            f'<span class="playpill">Play ↗</span></a>'
+            f'</a><a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">Play ↗</a></div>'
             f'<a class="cardbody-link" href="{BASE}/games/{g["slug"]}/"><div class="cardbody">'
             f'<h3>{esc(g["name"])}</h3><p>{esc(g["description"])}</p>'
             f'<div class="chips"><span class="chip lime">{esc(g["category"])}</span>'
@@ -1404,7 +1408,7 @@ var o={};f.formatToParts(d).forEach(function(x){o[x.type]=x.value});return o;}
 function dropDate(){var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}
 function seedRand(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};}
-function cardHtml(g,sz){return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}
+function cardHtml(g,sz){return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs-320/'+g.slug+'.webp" srcset="__BASE__/assets/thumbs-320/'+g.slug+'.webp 320w, __BASE__/assets/thumbs/'+g.slug+'.webp 640w" sizes="'+(sz||"(max-width:640px) 46vw, 320px")+'" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();
@@ -1643,8 +1647,8 @@ var TLABELS={"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"i
 function trendRowHtml(g,rank,n){
 var meta=ppEsc(g.category)+(g.maker?" · by "+ppEsc(g.maker):"")+" · "+ppEsc(g.platform||g.input);
 return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+rank+'</span>'+
-'<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
-'<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
+'<span class="t-thumbwrap"><a href="__BASE__/games/'+g.slug+'/"><img class="t-thumb" src="__BASE__/assets/thumbs-192/'+g.slug+'.webp" width="192" height="120" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></span>'+
+'<a class="main-link" href="__BASE__/games/'+g.slug+'/"><span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">❤️ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}
 function renderTrend(animate){
@@ -2905,7 +2909,7 @@ b = f"""
 <script>
 (function(){{
 function bySlug(s){{for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===s)return PP_GAMES[i];return null;}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var q=new URLSearchParams(location.search);
 var list=(q.get("list")||"").split(",").map(function(s){{return s.trim();}}).filter(Boolean);
 var seen={{}};var games=[];
@@ -2999,7 +3003,7 @@ var o={{}};f.formatToParts(d).forEach(function(x){{o[x.type]=x.value;}});return 
 function dropDate(){{var p=pacificParts(new Date());var d=new Date(Date.UTC(+p.year,+p.month-1,+p.day));
 if(+p.hour<6)d.setUTCDate(d.getUTCDate()-1);return d;}}
 function seedRand(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' — '+ppEsc(g.category.toLowerCase())+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span><span class="chip">'+ppEsc(g.input)+'</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var dd=dropDate();
 document.getElementById("today-date").textContent=
 dd.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
@@ -3304,8 +3308,8 @@ var TLABELS={{"12h":"in 12 hours","24h":"in 24 hours","48h":"in 48 hours","7d":"
 function rowHtml(g,rank,n){{
 var meta=ppEsc(g.category)+(g.maker?" · by "+ppEsc(g.maker):"")+" · "+ppEsc(g.platform||g.input);
 return '<div class="trend-row" data-slug="'+g.slug+'"><span class="rank-num">'+rank+'</span>'+
-'<a class="main-link" href="{BASE}/games/'+g.slug+'/"><span class="t-thumbwrap"><img class="t-thumb" src="{BASE}/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></span>'+
-'<span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
+'<span class="t-thumbwrap"><a href="{BASE}/games/'+g.slug+'/"><img class="t-thumb" src="{BASE}/assets/thumbs-320/'+g.slug+'.webp" width="320" height="200" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></span>'+
+'<a class="main-link" href="{BASE}/games/'+g.slug+'/"><span class="t-main"><span class="t-name">'+ppEsc(g.name)+(g.ours?'<span class="spon-mini">Sponsored</span>':"")+'</span><span class="t-desc">'+ppEsc(g.description)+'</span><span class="t-meta">'+meta+'</span></span></a>'+
 '<span class="plays"><b>'+(n>0?n+" play"+(n===1?"":"s"):"0 plays yet")+'</b><span>'+TLABELS[tState.window]+'</span></span>'+
 '<button type="button" class="upvote" data-upvote="'+g.slug+'" aria-label="Vote">❤️ Vote <span data-upcount="'+g.slug+'">'+(tState.votes?(tState.votes[g.slug]||0):"·")+'</span></button></div>';}}
 function render(animate){{
@@ -3401,7 +3405,7 @@ b = f"""
 <script>
 (function(){{
 function sr(seed){{return function(){{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}};}}
-function cardHtml(g,done){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">'+(done?"Played ✓":"Play ↗")+'</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g,done){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">'+(done?"Played ✓":"Play ↗")+'</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+(done?"🟩 ":"⬜ ")+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 var today=ppDayKey();var d=new Date(today+"T12:00:00Z");
 document.getElementById("ch-date").textContent=d.toLocaleDateString("en-US",{{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}});
 var seed=+today.replace(/-/g,"");var rnd=sr(seed);
@@ -3514,7 +3518,7 @@ b = f"""
 <script>
 (function(){{
 var filter="all";
-function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"><span class="playpill">Play ↗</span></a><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
+function cardHtml(g){{return '<div class="card"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="Vote for '+ppEsc(g.name)+'">❤️ <span data-upcount="'+g.slug+'">·</span></button><div class="thumbbox"><a class="thumbwrap" href="{BASE}/games/'+g.slug+'/"><img class="thumb" src="{BASE}/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+ppEsc(g.name)+' thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">Play ↗</a></div><a class="cardbody-link" href="{BASE}/games/'+g.slug+'/"><div class="cardbody"><h3>'+ppEsc(g.name)+'</h3><p>'+ppEsc(g.description)+'</p><div class="chips"><span class="chip lime">'+ppEsc(g.category)+'</span><span class="chip">~'+g.minutes+' min</span></div></div></a><button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="Save '+ppEsc(g.name)+' to favourites">♡ Save</button></div>';}}
 function deal(){{var pool=PP_GAMES.filter(function(g){{if(g.daily===false)return false;
 if(filter==="all")return true;if(filter==="quick")return g.minutes<=2;
 if(filter==="phone")return g.input==="both";return g.category===filter;}});

@@ -378,7 +378,7 @@ function seedRand(seed){return function(){seed=(seed*1103515245+12345)%214748364
 function bySlug(slug){for(var i=0;i<PP_GAMES.length;i++)if(PP_GAMES[i].slug===slug)return PP_GAMES[i];return null;}
 function catName(c){return PP_T.cats[c]||c;}
 function inputName(g){return g.inputKey?PP_T.input[g.inputKey]:g.input;}
-function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡</button><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">'+PP_T.play+'</span></a><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+catName(g.category)+'</span><span class="chip">~'+g.minutes+' '+PP_T.min+'</span><span class="chip">'+inputName(g)+'</span></div></div></a></div>';}
+function cardHtml(g){return '<div class="card"><button type="button" class="favbtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡</button><div class="thumbbox"><a class="thumbwrap" href="__BASE__/games/'+g.slug+'/"><img class="thumb" src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">'+PP_T.play+'</a></div><a class="cardbody-link" href="__BASE__/games/'+g.slug+'/"><div class="cardbody"><h3>'+g.name+'</h3><p>'+g.description+'</p><div class="chips"><span class="chip lime">'+catName(g.category)+'</span><span class="chip">~'+g.minutes+' '+PP_T.min+'</span><span class="chip">'+inputName(g)+'</span></div></div></a></div>';}
 function renderFavs(){var f=ppFavs().map(bySlug).filter(Boolean);var box=document.getElementById("favourites");
 if(!box)return;box.hidden=!f.length;
 document.getElementById("favourites-grid").innerHTML=f.map(cardHtml).join("");ppMarkFavs();}
@@ -422,8 +422,8 @@ var CAND=[];PP_GAMES.forEach(function(g){if(g.pick)CAND.push(g);});
 PP_GAMES.forEach(function(g){if(CAND.length<15&&CAND.indexOf(g)===-1)CAND.push(g);});
 function mcardHtml(g,rank,big,sponsored){
 return '<div class="mcard'+(big?" big":"")+'"><button type="button" class="votepill" data-upvote="'+g.slug+'" aria-label="❤️ '+g.name+'" style="left:auto;right:8px">❤️ <span data-upcount="'+g.slug+'">·</span></button>'+
-'<a class="mthumb" href="__BASE__/games/'+g.slug+'/">'+(sponsored?'<span class="sponlabel">'+PP_T.sponsored+'</span>':'<span class="rankbadge">'+rank+'</span>')+
-'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"><span class="playpill">'+PP_T.play+'</span></a>'+
+'<div class="thumbbox"><a class="mthumb" href="__BASE__/games/'+g.slug+'/">'+(sponsored?'<span class="sponlabel">'+PP_T.sponsored+'</span>':'<span class="rankbadge">'+rank+'</span>')+
+'<img src="__BASE__/assets/thumbs/'+g.slug+'.webp" width="640" height="400" loading="lazy" alt="'+g.name+' — '+g.category.toLowerCase()+' daily game thumbnail"></a><a class="playpill" href="'+ppEsc(g.url)+'" target="_blank" rel="noopener noreferrer" data-play="'+g.slug+'" data-play-name="'+ppEsc(g.name)+'" aria-label="Play '+ppEsc(g.name)+'">'+PP_T.play+'</a></div>'+
 '<a class="mname" href="__BASE__/games/'+g.slug+'/">'+g.name+'</a>'+
 '<div class="mmeta"><span>'+((tState.counts&&tState.counts[g.slug])||0)+' '+PP_T.plays+'</span><span>'+inputName(g)+'</span>'+
 '<button type="button" class="savebtn" data-fav="'+g.slug+'" aria-label="♥ '+g.name+'">♡ Save</button></div></div>';}
