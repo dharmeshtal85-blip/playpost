@@ -15642,5 +15642,19 @@
   "bytes": 9110,
   "white_frac": 0.005,
   "kind": "og"
+ },
+ {
+  "slug": "wordjump",
+  "name": "WordJump",
+  "page": "https://wordjump.fun/",
+  "source": "https://wordjump.fun/og/classic.png",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://wordjump.fun/og/classic.png",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 13476,
+  "white_frac": 0.551,
+  "kind": "og"
  }
 ]

@@ -24845,5 +24845,27 @@
    "phone-friendly"
   ],
   "added": "2026-12-22"
+ },
+ {
+  "name": "WordJump",
+  "slug": "wordjump",
+  "url": "https://wordjump.fun/",
+  "category": "Word",
+  "description": "Climb a daily word ladder, changing just one letter at a time to turn the starting word into the target.",
+  "how": "Everyone gets today's start and target words. Each step must be a real English word and differ from the last by only one letter; reach the target in as few moves as you can. Free in your browser on phone or keyboard, no account needed to play.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-22",
+  "sponsored": false,
+  "maker": "Gzamon",
+  "maker_url": "https://wordjump.fun/"
  }
 ]
