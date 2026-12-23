@@ -25242,5 +25242,28 @@
    "keyboard"
   ],
   "added": "2026-12-23"
+ },
+ {
+  "name": "Otakillion",
+  "slug": "otakillion",
+  "url": "https://otakillion.io/",
+  "category": "Rare answers",
+  "description": "A daily anime and manga quiz where the most obscure correct answer scores the most.",
+  "how": "Seven prompts cover series, characters, manga, creators, films and fan life, with 25 seconds for each. Any correct answer counts, but obvious picks earn little while rare deep cuts can score 100, for a 700-point maximum. The same quiz resets at 00:00 UTC, with free practice and an archive and no account needed.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "fandom-characters",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "greenham13",
+  "maker_url": "https://otakillion.io/"
  }
 ]

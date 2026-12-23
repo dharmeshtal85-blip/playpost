@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com; font-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; media-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<script>window.ppEsc=function(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");};
+/* Abacus limit 30 req/10s per visitor: every count fetch goes through this
+   paced queue (burst 12, then ~2.2/s, 6 parallel) so card votes cannot eat
+   the budget before Trending plays. Lower prio runs first: 0 plays,
+   1 trending votes, 2 card votes, 3 ratings. 429s requeue, never fake 0. */
+(function(){var q=[],tokens=12,last=Date.now(),active=0,timer=null,seq=0;
+function pump(){var now=Date.now();tokens=Math.min(12,tokens+(now-last)/450);last=now;
+while(tokens>=1&&active<6&&q.length){tokens--;active++;(function(job){
+fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/"+job.key)
+.then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+.then(function(d){job.res((d&&d.value>0)?d.value:0);})
+.catch(function(){if(job.tries<3){job.tries++;setTimeout(function(){q.push(job);q.sort(byPrio);pump();},4000*job.tries);}
+else job.res(0);})
+.finally(function(){active--;pump();});})(q.shift());}
+if(q.length&&!timer)timer=setTimeout(function(){timer=null;pump();},460);}
+function byPrio(a,b){return (a.prio-b.prio)||(a.seq-b.seq);}
+window.ppAbacus=function(key,prio){return new Promise(function(res){
+q.push({key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++});q.sort(byPrio);pump();});};})();</script>
+<title>New Daily Games — Thursday, December 24, 2026 | Playpost Daily</title>
+<meta name="description" content="1 new free daily games added on Thursday, December 24, 2026: Otakillion. One fresh puzzle a day, free in your browser.">
+<meta name="keywords" content="daily games, free daily games, daily puzzle games, daily games today, Playpost Daily">
+<link rel="canonical" href="https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-24/">
+<link rel="alternate" hreflang="en" href="https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-24/"><link rel="alternate" hreflang="x-default" href="https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-24/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Playpost Daily">
+<meta name="application-name" content="Playpost Daily">
+<meta name="apple-mobile-web-app-title" content="Playpost Daily">
+<meta name="theme-color" content="#070b14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Playpost Daily">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="New Daily Games — Thursday, December 24, 2026 | Playpost Daily">
+<meta property="og:description" content="1 new free daily games added on Thursday, December 24, 2026: Otakillion. One fresh puzzle a day, free in your browser.">
+<meta property="og:url" content="https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-24/">
+<meta property="og:image" content="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/otakillion.webp">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="Playpost Daily — every daily game, one stop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="New Daily Games — Thursday, December 24, 2026 | Playpost Daily">
+<meta name="twitter:description" content="1 new free daily games added on Thursday, December 24, 2026: Otakillion. One fresh puzzle a day, free in your browser.">
+<meta name="twitter:image" content="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/otakillion.webp">
+<link rel="apple-touch-icon" href="https://dharmeshtal85-blip.github.io/playpost/apple-touch-icon.png">
+<link rel="manifest" href="https://dharmeshtal85-blip.github.io/playpost/manifest.json">
+<link rel="alternate" type="application/rss+xml" title="Playpost Daily — new daily games" href="https://dharmeshtal85-blip.github.io/playpost/feed.xml">
+<link rel="icon" type="image/png" sizes="32x32" href="https://dharmeshtal85-blip.github.io/playpost/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://dharmeshtal85-blip.github.io/playpost/icon-192.png">
+
+<link rel="stylesheet" href="https://dharmeshtal85-blip.github.io/playpost/style.css?v=20261223a">
+<script>(function(){var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-YPFSQHQY8Q";document.head.appendChild(s);}
+["pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
+if("requestIdleCallback" in window)requestIdleCallback(load,{timeout:4000});else addEventListener("load",function(){setTimeout(load,2500);});})();</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'granted'});
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+try{var ppC=localStorage.getItem('pp_consent');if(ppC==='granted'||ppC==='denied')gtag('consent','update',{'analytics_storage':ppC});}catch(e){}
+gtag('js',new Date());gtag('config','G-YPFSQHQY8Q');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ItemList", "name": "New daily games \u2014 Thursday, December 24, 2026", "numberOfItems": 1, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Otakillion", "url": "https://dharmeshtal85-blip.github.io/playpost/games/otakillion/"}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Front page", "item": "https://dharmeshtal85-blip.github.io/playpost/"}, {"@type": "ListItem", "position": 2, "name": "Drops", "item": "https://dharmeshtal85-blip.github.io/playpost/drops/"}, {"@type": "ListItem", "position": 3, "name": "Thursday, December 24, 2026", "item": "https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-24/"}]}]</script>
+</head>
+<body>
+<a class="skiplink" href="#main">Skip to games</a>
+<header class="topbar"><div class="wrap topbar-in">
+<button type="button" class="menu-btn" id="menu-btn" aria-label="Open game categories" aria-controls="side-menu" aria-expanded="false">☰</button>
+<a class="logo" href="https://dharmeshtal85-blip.github.io/playpost/" aria-label="Playpost Daily — home"><img src="https://dharmeshtal85-blip.github.io/playpost/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38"><span class="wm"><span class="wm-main">Playpost</span> <span class="wm-daily">Daily</span></span></a>
+<nav class="main"><a href="https://dharmeshtal85-blip.github.io/playpost/#browse">Browse</a><a class="hide-m" href="https://dharmeshtal85-blip.github.io/playpost/advertise/">Advertise</a><a href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit</a><a class="cta hide-m" href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit your game</a>
+<button type="button" class="search-icon" aria-label="Search daily games" onclick="ppSearch()">⌕</button><select class="langsel" aria-label="Language / Sprache / Idioma" onchange="if(this.value)location.href=this.value"><option value="https://dharmeshtal85-blip.github.io/playpost/" selected>English</option><option value="https://dharmeshtal85-blip.github.io/playpost/de/">Deutsch</option><option value="https://dharmeshtal85-blip.github.io/playpost/es/">Español</option><option value="https://dharmeshtal85-blip.github.io/playpost/hi/">हिन्दी</option><option value="https://dharmeshtal85-blip.github.io/playpost/pt/">Português</option><option value="https://dharmeshtal85-blip.github.io/playpost/fr/">Français</option><option value="https://dharmeshtal85-blip.github.io/playpost/it/">Italiano</option><option value="https://dharmeshtal85-blip.github.io/playpost/nl/">Nederlands</option><option value="https://dharmeshtal85-blip.github.io/playpost/ja/">日本語</option></select></nav>
+</div></header>
+
+<div class="side-scrim" id="side-scrim" hidden></div>
+<aside class="side-menu" id="side-menu" aria-label="Game categories" aria-hidden="true" style="visibility:hidden">
+<div class="side-head"><b>Game categories</b><button type="button" class="side-close" id="side-close" aria-label="Close menu">✕</button></div>
+<div class="side-sec">New shelves</div>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/action/"><span class="side-ico" aria-hidden="true">💥</span><span><b>Action</b><small>Browser action · PC games</small></span><span class="side-new">NEW</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/submit/"><span class="side-ico" aria-hidden="true">🏎️</span><span><b>Racing</b><small>Maker games coming — submit free</small></span><span class="side-new">NEW</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/submit/"><span class="side-ico" aria-hidden="true">🎯</span><span><b>Shooting</b><small>Maker games coming — submit free</small></span><span class="side-new">NEW</span></a>
+<div class="side-sec">Daily games</div>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/word/"><span class="side-ico" aria-hidden="true">🔤</span><span><b>Word</b><small>Letters, clues and hidden words</small></span><span class="side-count">343</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/logic/"><span class="side-ico" aria-hidden="true">🧩</span><span><b>Logic</b><small>Grids, queens and deduction</small></span><span class="side-count">246</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/geography/"><span class="side-ico" aria-hidden="true">🌍</span><span><b>Geography</b><small>Countries, flags and maps</small></span><span class="side-count">90</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/trivia-and-guessing/"><span class="side-ico" aria-hidden="true">❓</span><span><b>Trivia</b><small>Questions and deep cuts</small></span><span class="side-count">281</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/movies-and-music/"><span class="side-ico" aria-hidden="true">🎬</span><span><b>Movies &amp; music</b><small>Name the film or song</small></span><span class="side-count">113</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/rare-answers/"><span class="side-ico" aria-hidden="true">💎</span><span><b>Rare answers</b><small>Obvious answers score least</small></span><span class="side-count">40</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/sports/"><span class="side-ico" aria-hidden="true">🏆</span><span><b>Sports</b><small>Rosters, grids and scores</small></span><span class="side-count">55</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/arcade/"><span class="side-ico" aria-hidden="true">🕹️</span><span><b>Arcade</b><small>Jump, run and react</small></span><span class="side-count">27</span></a>
+<a class="side-link" href="https://dharmeshtal85-blip.github.io/playpost/categories/fandom/"><span class="side-ico" aria-hidden="true">⭐</span><span><b>Fandom</b><small>Characters fans love</small></span><span class="side-count">103</span></a>
+<a class="side-boost" href="https://dharmeshtal85-blip.github.io/playpost/advertise/"><b>Sponsored / Boost</b><span>Your game at the top — from $5</span></a>
+<a class="side-submit" href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit your game — FREE</a>
+<p class="side-note">Listing free forever</p>
+</aside>
+<div class="wrap"><div class="dateline"><span id="dateline">Today's edition</span><span id="edition"></span></div></div>
+<main class="wrap" id="main">
+
+<div class="crumbs"><a href="https://dharmeshtal85-blip.github.io/playpost/">Front page</a> / <a href="https://dharmeshtal85-blip.github.io/playpost/drops/">Drops</a> / Thursday, December 24, 2026</div>
+<section class="hero"><h1>New daily games — Thursday, December 24, 2026</h1>
+<p>1 free daily game joined Playpost Daily on Thursday, December 24, 2026: Otakillion. Each plays free in your browser with one fresh puzzle a day, no download.</p></section>
+<div class="grid"><div class="card" data-slug="otakillion" data-name="otakillion" data-category="Rare answers" data-minutes="3" data-input="both" data-added="2026-12-24" data-search="otakillion rare answers a daily anime and manga quiz where the most obscure correct answer scores the most. rare-answer fandom-characters trivia five-minute phone-friendly"><button type="button" class="votepill" data-upvote="otakillion" aria-label="Vote for Otakillion">❤️ <span data-upcount="otakillion">·</span></button><div class="thumbbox"><a class="thumbwrap" href="https://dharmeshtal85-blip.github.io/playpost/games/otakillion/"><img class="thumb" src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/otakillion.webp" srcset="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs-320/otakillion.webp 320w, https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/otakillion.webp 640w" sizes="(max-width:640px) 46vw, 320px" width="640" height="400" loading="lazy" decoding="async" alt="Otakillion — rare answers daily game thumbnail"></a><a class="playpill" href="https://otakillion.io/" target="_blank" rel="noopener noreferrer" data-play="otakillion" data-play-name="Otakillion" aria-label="Play Otakillion">Play ↗</a></div><a class="cardbody-link" href="https://dharmeshtal85-blip.github.io/playpost/games/otakillion/"><div class="cardbody"><h3>Otakillion</h3></div></a><button type="button" class="savebtn" data-fav="otakillion" aria-label="Save Otakillion to favourites">♡ Save</button></div></div>
+<div class="catlinks"><a href="https://dharmeshtal85-blip.github.io/playpost/drops/2026-12-23/">← Wednesday, December 23, 2026</a><a href="https://dharmeshtal85-blip.github.io/playpost/drops/">All drops</a><a href="https://dharmeshtal85-blip.github.io/playpost/today/">Today's daily games</a></div>
+<div class="prose">
+<h2>About this drop</h2>
+<p>Playpost Daily adds new games in drops twice a day, at 6 AM and 6 PM Pacific, and logs each day here and in the <a href="https://dharmeshtal85-blip.github.io/playpost/diary/">Drop Diary</a>. Every listing links straight to the maker's own site and uses the game's own original image. Missed a day? Browse <a href="https://dharmeshtal85-blip.github.io/playpost/drops/">all drops by date</a>, or start from <a href="https://dharmeshtal85-blip.github.io/playpost/best-daily-games/">the best daily games</a>.</p>
+</div>
+
+</main>
+<footer><div class="wrap cols">
+<div><a class="logo" href="https://dharmeshtal85-blip.github.io/playpost/" aria-label="Playpost Daily — home"><img src="https://dharmeshtal85-blip.github.io/playpost/assets/logo-emblem-96.webp" alt="Playpost Daily logo" width="38" height="38" loading="lazy"><span class="wm"><span class="wm-main">Playpost</span> <span class="wm-daily">Daily</span></span></a>
+<p style="margin-top:8px">Playpost Daily — every daily game. One stop.<br>Free to play in your browser.<br>Playpost Daily is not affiliated with the games it lists.</p>
+<p class="langs" style="margin-top:10px"><a href="https://dharmeshtal85-blip.github.io/playpost/">English</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/de/">Deutsch</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/es/">Español</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/hi/">हिन्दी</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/pt/">Português</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/fr/">Français</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/it/">Italiano</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/nl/">Nederlands</a> · <a href="https://dharmeshtal85-blip.github.io/playpost/ja/">日本語</a></p>
+<div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">Threads @sherplay.gamer.free</a></div></div>
+<div><b style="color:#fff">Discover</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/games/">All games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/trending/">Trending games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/best-daily-games/">Best daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-word-games/">Daily word games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-puzzle-games/">Daily puzzle games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-wordle/">Games like Wordle</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-krillion/">Games like Krillion</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-connections/">Games like Connections</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-like-worldle/">Games like Worldle</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/collections/two-minute-games/">2-minute daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/phone-daily-games/">Phone games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/chromebook-daily-games/">Chromebook games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/ai-made-daily-games/">AI-made games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/faq/">Daily games FAQ</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/today/">Daily games today</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/tags/">Browse by tag</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/diary/">Drop Diary</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/drops/">Drops by date</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-puzzle-games-directory/">Daily puzzle games directory</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-word-games-hub/">Daily word games hub</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/free-browser-daily-games/">Free browser daily games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/games-to-play-when-bored/">Games to play when bored</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-geography-games/">Daily geography games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-trivia-games/">Daily trivia games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/daily-sports-games/">Daily sports games</a><a href="https://dharmeshtal85-blip.github.io/playpost/daily-crossword-games/">Daily crossword games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/challenge/">Daily Challenge</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/chart/">Weekly 25 chart</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/creators/">Game makers</a></div>
+<div><b style="color:#fff">Collections</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/collections/five-minute-games/">Five-minute games</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/bundles/">Game bundles</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/collection/">Make your collection</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/spotlight/">Creator spotlight</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/feed.xml">RSS — The Friday Post</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/sitemap/">Sitemap — every page</a></div>
+<div><b style="color:#fff">Makers</b><br><a href="https://dharmeshtal85-blip.github.io/playpost/submit/">Submit your game — free</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/submit-your-daily-game/">Submit your daily game</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/makers/">Maker promotion kit</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/badge/">Listed on Playpost Daily badge</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/widget/">Embed widget</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/share-kit/">Share kit</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/refer/">Referral link</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/press-kit/">Press kit</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/advertise/">Advertise / Boost</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/about/">About Playpost Daily</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/privacy/">Privacy policy</a><br><a href="https://dharmeshtal85-blip.github.io/playpost/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the Playpost Daily team — makers of <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer">Milepost</a></div>
+</div></footer>
+<div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
+<p>Analytics cookies count visitors. <a href="https://dharmeshtal85-blip.github.io/playpost/privacy/" style="color:var(--lime)">Privacy</a></p>
+<div class="row"><button type="button" class="accept" data-consent="granted">Accept</button>
+<button type="button" data-consent="denied">Decline</button></div></div>
+<script>
+(function(){var d=new Date();var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+document.getElementById("dateline").textContent=days[d.getDay()]+", "+months[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear();
+var ed=Math.floor((d-new Date(2026,0,1))/864e5)+1;
+document.getElementById("edition").textContent="Edition No. "+ed;})();
+window.ppHourKey=function(){try{var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});var o={};f.formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});return o.year+o.month+o.day+String(+o.hour%24).padStart(2,"0");}catch(e){var d=new Date();return d.toISOString().slice(0,10).replace(/-/g,"")+String(d.getUTCHours()).padStart(2,"0");}};
+(function(){var btn=document.getElementById("menu-btn"),menu=document.getElementById("side-menu"),scrim=document.getElementById("side-scrim"),close=document.getElementById("side-close");if(!btn||!menu||!scrim)return;
+function set(open){if(open)menu.style.visibility="visible";menu.classList.toggle("open",open);if(!open)setTimeout(function(){if(!menu.classList.contains("open"))menu.style.visibility="hidden";},260);scrim.classList.toggle("open",open);scrim.hidden=!open;menu.setAttribute("aria-hidden",open?"false":"true");btn.setAttribute("aria-expanded",open?"true":"false");document.body.classList.toggle("menu-open",open);if(open&&close)close.focus();}
+btn.addEventListener("click",function(){set(true);});if(close)close.addEventListener("click",function(){set(false);btn.focus();});
+scrim.addEventListener("click",function(){set(false);});menu.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.classList.contains("open")){set(false);btn.focus();}});})();
+window.ppPop=function(el){if(!el)return;el.classList.remove("pp-pop");void el.offsetWidth;el.classList.add("pp-pop");
+setTimeout(function(){el.classList.remove("pp-pop");},420);};
+window.ppToast=function(msg,undoFn){var old=document.querySelector(".pp-toast");if(old)old.remove();
+var t=document.createElement("div");t.className="pp-toast";t.setAttribute("role","status");
+var s=document.createElement("span");s.textContent=msg;t.appendChild(s);
+var timer=setTimeout(function(){t.classList.remove("show");setTimeout(function(){t.remove();},300);},4200);
+if(undoFn){var b=document.createElement("button");b.type="button";b.textContent="Undo";
+b.addEventListener("click",function(){clearTimeout(timer);t.remove();undoFn();});t.appendChild(b);}
+document.body.appendChild(t);requestAnimationFrame(function(){t.classList.add("show");});};
+var ppVoteCache={},ppVoteSeen={};
+function ppMarkVoted(){var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(e){}
+voted.forEach(function(slug){document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");b.setAttribute("aria-pressed","true");});});}
+function ppFetchVotes(slug){if(ppVoteCache[slug]!==undefined){document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=ppVoteCache[slug];});return;}
+if(ppVoteSeen[slug])return;ppVoteSeen[slug]=1;
+ppAbacus(slug+"-up",2).then(function(n){ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=n;});});}
+window.loadUpvotes=function(slugs){ppMarkVoted();(slugs||[]).forEach(ppFetchVotes);};
+/* Vote counts load only when a card nears the screen: real counts, no speed load. */
+(function(){function scan(){ppMarkVoted();var btns=document.querySelectorAll("[data-upvote]:not([data-vseen])");
+if(!("IntersectionObserver" in window)){btns.forEach(function(b){b.setAttribute("data-vseen","1");ppFetchVotes(b.getAttribute("data-upvote"));});return;}
+var io=window.__ppVoteIO||(window.__ppVoteIO=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){io.unobserve(en.target);ppFetchVotes(en.target.getAttribute("data-upvote"));}});},{rootMargin:"300px"}));
+btns.forEach(function(b){b.setAttribute("data-vseen","1");io.observe(b);});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",scan);else scan();
+var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(scan,250);}).observe(document.documentElement,{childList:true,subtree:true});})();
+document.addEventListener("click",function(e){var up=e.target.closest("[data-upvote]");
+if(up){var slug=up.getAttribute("data-upvote");var voted=[];try{voted=JSON.parse(localStorage.getItem("pp_upvoted")||"[]");}catch(err){}
+if(voted.indexOf(slug)===-1){up.dataset.justVoted="1";voted.push(slug);try{localStorage.setItem("pp_upvoted",JSON.stringify(voted));}catch(err){}
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-up").then(function(r){return r.json()})
+.then(function(d){if(d&&d.value>0){ppVoteCache[slug]=d.value;document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){el.textContent=d.value;});}}).catch(function(){});}
+document.querySelectorAll('[data-upvote="'+slug+'"]').forEach(function(b){b.classList.add("voted");b.setAttribute("aria-pressed","true");});
+ppPop(up);if(window.ppToast)ppToast(up.dataset.justVoted==="1"?"Vote counted ✓":"Already voted — one vote per browser");delete up.dataset.justVoted;return;}
+var a=e.target.closest("[data-play]");if(!a)return;
+try{if(!a.classList.contains("pp-opening")&&!a.querySelector("img")){var orig=a.innerHTML;
+a.classList.add("pp-opening");a.innerHTML='<span class="pp-spinner" aria-hidden="true"></span>Opening…';
+setTimeout(function(){a.classList.remove("pp-opening");a.innerHTML=orig;},2600);}}catch(_e){}
+try{var recent=JSON.parse(localStorage.getItem("pp_recent")||"[]");
+recent=[a.getAttribute("data-play")].concat(recent.filter(function(x){return x!==a.getAttribute("data-play");})).slice(0,8);
+localStorage.setItem("pp_recent",JSON.stringify(recent));
+var played=ppPlayed();var dk=ppDayKey();played[dk]=played[dk]||[];
+if(played[dk].indexOf(a.getAttribute("data-play"))===-1)played[dk].push(a.getAttribute("data-play"));
+localStorage.setItem("pp_played",JSON.stringify(played));}catch(err){}
+try{localStorage.setItem("pp_last_out",JSON.stringify({slug:a.getAttribute("data-play"),
+name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),ts:Date.now()}));}catch(err){}
+try{if(window.gtag)gtag("event","play_click",{game_slug:a.getAttribute("data-play"),
+game_name:a.getAttribute("data-play-name")||a.getAttribute("data-play"),
+link_url:a.href,transport_type:"beacon"});}catch(_e){}
+var u="https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+a.getAttribute("data-play");
+var u2=u+"-d"+ppDayKey().replace(/-/g,"");
+var u3=u+"-h"+ppHourKey();
+[u,u2,u3].forEach(function(x){try{fetch(x,{keepalive:true,mode:"no-cors"});}catch(_){
+try{fetch(x,{keepalive:true,mode:"no-cors"});}catch(__){}}});});
+window.ppSearch=function(){var i=document.getElementById("pp-search");
+if(i){i.scrollIntoView({behavior:"smooth",block:"center"});setTimeout(function(){i.focus();},350);}
+else location.href="https://dharmeshtal85-blip.github.io/playpost/#search";};
+window.ppDayKey=function(){try{var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});
+var o={};f.formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});
+var d=new Date(Date.UTC(+o.year,+o.month-1,+o.day));if(+o.hour<6)d.setUTCDate(d.getUTCDate()-1);
+return d.toISOString().slice(0,10);}catch(e){return new Date().toISOString().slice(0,10);}};
+window.ppPlayed=function(){try{return JSON.parse(localStorage.getItem("pp_played")||"{}");}catch(e){return{};}};
+window.ppStreak=function(){var days={};try{JSON.parse(localStorage.getItem("pp_visit_days")||"[]").forEach(function(d){days[d]=1;});}catch(e){}
+Object.keys(ppPlayed()).forEach(function(d){if(ppPlayed()[d].length)days[d]=1;});
+var d=new Date(ppDayKey()+"T12:00:00Z");if(!days[d.toISOString().slice(0,10)])d.setUTCDate(d.getUTCDate()-1);
+var n=0;while(days[d.toISOString().slice(0,10)]){n++;d.setUTCDate(d.getUTCDate()-1);}return n;};
+try{var vd=JSON.parse(localStorage.getItem("pp_visit_days")||"[]");var tk=ppDayKey();
+if(vd.indexOf(tk)===-1){vd.push(tk);localStorage.setItem("pp_visit_days",JSON.stringify(vd.slice(-400)));}}catch(e){}
+window.ppShareSet=function(slugs,name){var url="https://dharmeshtal85-blip.github.io/playpost/collection/?list="+slugs.join(",");
+if(name)url+="&name="+encodeURIComponent(name);
+url+="&utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share";
+var text="My daily games set on Playpost — "+slugs.length+" free puzzles a day:";
+return {url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
+x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)};};
+window.ppBestStreak=function(){var days={};try{JSON.parse(localStorage.getItem("pp_visit_days")||"[]").forEach(function(d){days[d]=1;});}catch(e){}
+Object.keys(ppPlayed()).forEach(function(d){if(ppPlayed()[d].length)days[d]=1;});
+var keys=Object.keys(days).sort();var best=0,run=0,prev=null;
+keys.forEach(function(k){var t=Date.parse(k+"T12:00:00Z");run=(prev!==null&&t-prev===864e5)?run+1:1;prev=t;if(run>best)best=run;});
+return best;};
+window.ppBadges=function(){var best=Math.max(ppStreak(),ppBestStreak());var total=0;
+Object.keys(ppPlayed()).forEach(function(d){total+=ppPlayed()[d].length;});
+var defs=[["🌱","First play","Play 1 game",total>=1],["🔥","3-day streak","Come back 3 days in a row",best>=3],
+["🏅","7-day streak","A full week of daily games",best>=7],["⭐","14-day streak","Two weeks, no misses",best>=14],
+["🏆","30-day streak","A month of morning puzzles",best>=30],["👑","100-day streak","Daily games royalty",best>=100]];
+return defs.map(function(d){return {icon:d[0],label:d[1],hint:d[2],earned:d[3]};});};
+window.ppShareText=function(text,url){url+=(url.indexOf("?")===-1?"?":"&")+"utm_source=playpost_share&utm_medium=social&utm_campaign=daily_game_share";
+return {url:url,wa:"https://wa.me/?text="+encodeURIComponent(text+" "+url),
+x:"https://twitter.com/intent/tweet?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url)};};
+window.ppReminder=function(){var f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false});
+var o={};f.formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});
+var d=new Date(Date.UTC(+o.year,+o.month-1,+o.day));if(+o.hour>=6)d.setUTCDate(d.getUTCDate()+1);
+var ds=d.toISOString().slice(0,10).replace(/-/g,"");
+var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Playpost//Daily Drop//EN","BEGIN:VTIMEZONE","TZID:America/Los_Angeles",
+"BEGIN:DAYLIGHT","TZOFFSETFROM:-0800","TZOFFSETTO:-0700","TZNAME:PDT","DTSTART:19700308T020000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU","END:DAYLIGHT",
+"BEGIN:STANDARD","TZOFFSETFROM:-0700","TZOFFSETTO:-0800","TZNAME:PST","DTSTART:19701101T020000","RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU","END:STANDARD","END:VTIMEZONE",
+"BEGIN:VEVENT","UID:playpost-daily-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T060000",
+"DTEND;TZID=America/Los_Angeles:"+ds+"T061500","RRULE:FREQ=DAILY","SUMMARY:Playpost — morning drop is in",
+"DESCRIPTION:Fresh daily puzzles on Playpost: https://dharmeshtal85-blip.github.io/playpost/today/","URL:https://dharmeshtal85-blip.github.io/playpost/today/","END:VEVENT","BEGIN:VEVENT","UID:playpost-evening-drop@playpost","DTSTAMP:"+ds+"T140000Z","DTSTART;TZID=America/Los_Angeles:"+ds+"T180000","DTEND;TZID=America/Los_Angeles:"+ds+"T181500","RRULE:FREQ=DAILY","SUMMARY:Playpost — evening drop is in","DESCRIPTION:Fresh daily games on Playpost: https://dharmeshtal85-blip.github.io/playpost/today/","URL:https://dharmeshtal85-blip.github.io/playpost/today/","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
+var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));
+a.download="playpost-daily-drop.ics";document.body.appendChild(a);a.click();a.remove();};
+window.ppFavs=function(){try{return JSON.parse(localStorage.getItem("pp_favs")||"[]");}catch(e){return[];}};
+window.ppMarkFavs=function(){var f=ppFavs();
+document.querySelectorAll("[data-fav]").forEach(function(b){
+b.classList.toggle("faved",f.indexOf(b.getAttribute("data-fav"))>-1);
+var on=f.indexOf(b.getAttribute("data-fav"))>-1;
+b.textContent=b.classList.contains("savebtn")?(on?"♥ Saved":"♡ Save"):(on?"♥":"♡");});};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-fav]");if(!b)return;
+e.preventDefault();e.stopPropagation();var slug=b.getAttribute("data-fav");var f=ppFavs();
+var removing=f.indexOf(slug)>-1;
+f=removing?f.filter(function(x){return x!==slug;}):[slug].concat(f);
+try{localStorage.setItem("pp_favs",JSON.stringify(f));}catch(err){}
+ppMarkFavs();ppPop(b);
+var card=b.closest("#favourites-grid .card");
+if(removing&&card){card.classList.add("pp-removing");
+setTimeout(function(){document.dispatchEvent(new CustomEvent("pp-favs"));},290);
+ppToast("Removed from favourites",function(){var f2=ppFavs();
+if(f2.indexOf(slug)===-1){f2=[slug].concat(f2);
+try{localStorage.setItem("pp_favs",JSON.stringify(f2));}catch(err){}}
+ppMarkFavs();document.dispatchEvent(new CustomEvent("pp-favs"));});}
+else document.dispatchEvent(new CustomEvent("pp-favs"));});
+document.addEventListener("DOMContentLoaded",ppMarkFavs);
+window.ppRatings=function(){try{return JSON.parse(localStorage.getItem("pp_ratings")||"{}");}catch(e){return{};}};
+window.ppPaintStars=function(slug,n){document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){
+var v=+b.getAttribute("data-star");b.classList.toggle("on",v<=n);b.textContent=v<=n?"★":"☆";});};
+window.ppLoadRating=function(slug){var note=document.getElementById("rate-note-"+slug);if(!note)return;
+var mine=ppRatings()[slug]||0;if(mine){ppPaintStars(slug,mine);
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(b){b.disabled=true;});}
+var counts=[0,0,0,0,0],done=0;
+[1,2,3,4,5].forEach(function(v){ppAbacus(slug+"-r"+v,3)
+.then(function(n){counts[v-1]=n;})
+.finally(function(){if(++done<5)return;
+var total=counts.reduce(function(a,b){return a+b;},0);
+var sum=counts.reduce(function(a,c,i){return a+c*(i+1);},0);
+if(total>0){var avg=(sum/total).toFixed(1);
+if(!mine)ppPaintStars(slug,Math.round(sum/total));
+note.textContent="★ "+avg+" average from "+total+" rating"+(total>1?"s":"")+" by Playpost readers"+(mine?" — you gave "+mine+"★. Thanks!":". Tap a star to rate it.");}
+else note.textContent=mine?"You gave "+mine+"★ — thanks for rating!":"No ratings yet — be the first to rate it.";});});};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-star-slug]");if(!b||b.disabled)return;
+var slug=b.getAttribute("data-star-slug"),v=+b.getAttribute("data-star");var r=ppRatings();
+if(r[slug])return;r[slug]=v;try{localStorage.setItem("pp_ratings",JSON.stringify(r));}catch(err){}
+ppPaintStars(slug,v);
+document.querySelectorAll('[data-star-slug="'+slug+'"]').forEach(function(x,i){
+if(+x.getAttribute("data-star")<=v)setTimeout(function(){ppPop(x);},i*55);x.disabled=true;});
+var note=document.getElementById("rate-note-"+slug);if(note)note.textContent="You gave "+v+"★ — thanks for rating!";
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/"+slug+"-r"+v).catch(function(){});});
+window.ppDropCard=function(){var drop=window.PP_DROP||[];if(!drop.length)return;
+var c=document.createElement("canvas");c.width=1080;c.height=1080;var x=c.getContext("2d");
+x.fillStyle="#070b14";x.fillRect(0,0,1080,1080);
+var grad=x.createLinearGradient(0,0,1080,420);grad.addColorStop(0,"#14264a");grad.addColorStop(1,"#070b14");
+x.fillStyle=grad;x.fillRect(0,0,1080,420);
+function rr(a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);
+x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+function finish(){x.fillStyle="#a3e635";x.font="800 44px Arial";x.fillText("PLAYPOST",64,110);
+x.fillStyle="#ffffff";x.font="800 62px Arial";x.fillText("Today's 5 daily games",64,190);
+x.fillStyle="#9fb0c7";x.font="400 34px Arial";
+x.fillText(new Date().toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}),64,248);
+x.fillStyle="#a3e635";x.font="700 32px Arial";
+x.fillText("Free · one puzzle a day · no sign-up",64,1018);
+x.fillStyle="#ffffff";x.font="700 30px Arial";x.fillText("dharmeshtal85-blip.github.io/playpost",64,1062-18);
+c.toBlob(function(blob){if(!blob)return;var file=new File([blob],"playpost-todays-5.png",{type:"image/png"});
+if(navigator.canShare&&navigator.canShare({files:[file]})){
+navigator.share({files:[file],title:"Today's 5 daily games on Playpost",
+text:"Today's 5 free daily games on Playpost: "+drop.map(function(g){return g.name;}).join(", ")}).catch(function(){});
+}else{var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+a.download="playpost-todays-5.png";document.body.appendChild(a);a.click();a.remove();}},"image/png");}
+var loaded=0,total=drop.length+1;
+function one(){if(++loaded>=total)finish();}
+var logo=new Image();logo.onload=function(){x.save();rr(880,44,140,140,28);x.clip();
+x.drawImage(logo,880,44,140,140);x.restore();one();};logo.onerror=one;
+logo.src="https://dharmeshtal85-blip.github.io/playpost/assets/logo-emblem.webp";
+drop.forEach(function(g,i){var y=300+i*140;
+x.fillStyle="#101a2e";rr(64,y,952,120,24);x.fill();
+x.strokeStyle="#1f2d4a";x.lineWidth=2;rr(64,y,952,120,24);x.stroke();
+x.fillStyle="#a3e635";x.font="800 40px Arial";x.fillText(String(i+1),92,y+74);
+x.fillStyle="#ffffff";x.font="800 44px Arial";x.fillText(g.name,150,y+62);
+x.fillStyle="#9fb0c7";x.font="400 30px Arial";
+x.fillText(g.category+" · ~"+g.minutes+" min",150,y+102);
+var img=new Image();img.onload=function(){x.save();rr(824,y+12,176,96,16);x.clip();
+x.drawImage(img,824,y+12,176,96);x.restore();one();};img.onerror=one;
+img.src="https://dharmeshtal85-blip.github.io/playpost/assets/thumbs/"+g.slug+".webp";});};
+/* Maker referral: ?ref=<game-slug> counted once per browser per day, and
+   only after a human signal (page visible for a few seconds, or a first
+   tap/keypress), so link scanners that just fetch the page do not count.
+   Abacus total only, no identity; remembered locally so a later submission
+   can credit the maker who invited them. */
+try{var ppRef=new URLSearchParams(location.search).get("ref");
+if(ppRef&&/^[a-z0-9][a-z0-9-]{1,59}$/.test(ppRef)){
+try{localStorage.setItem("pp_ref",ppRef);}catch(e){}
+var ppRefDay=new Date(),ppRefKey="pp_ref_counted_"+ppRef;
+ppRefDay=ppRefDay.getFullYear()+"-"+String(ppRefDay.getMonth()+1).padStart(2,"0")+"-"+String(ppRefDay.getDate()).padStart(2,"0");
+var ppRefDone=false;
+try{ppRefDone=localStorage.getItem(ppRefKey)===ppRefDay;}catch(e){}
+if(!ppRefDone){
+var ppRefCount=function(){if(ppRefDone||document.visibilityState!=="visible")return;ppRefDone=true;
+try{localStorage.setItem(ppRefKey,ppRefDay);}catch(e){}
+fetch("https://abacus.jasoncameron.dev/hit/playpost-dharmesh/ref-"+ppRef).catch(function(){});
+if(window.gtag)gtag("event","maker_referral",{ref:ppRef});};
+var ppRefArm=function(){if(document.visibilityState==="visible")setTimeout(ppRefCount,4000);
+else document.addEventListener("visibilitychange",function ppRefVis(){if(document.visibilityState==="visible"){document.removeEventListener("visibilitychange",ppRefVis);setTimeout(ppRefCount,4000);}});};
+ppRefArm();
+["pointerdown","keydown","touchstart"].forEach(function(ev){document.addEventListener(ev,ppRefCount,{once:true,passive:true});});
+}}}catch(e){}
+window.ppCookieSettings=function(){try{localStorage.removeItem("pp_consent");}catch(e){}var b=document.getElementById("cookiebar");if(b)b.classList.add("show");};
+(function(){var choice=null;try{choice=localStorage.getItem("pp_consent");}catch(e){}
+var bar=document.getElementById("cookiebar");if(!bar)return;
+if(!choice)bar.classList.add("show");
+bar.addEventListener("click",function(e){var v=e.target.getAttribute("data-consent");if(!v)return;
+try{localStorage.setItem("pp_consent",v);}catch(err){}
+if(window.gtag)gtag("consent","update",{"analytics_storage":v});
+bar.classList.remove("show");});})();
+window.ppInstallPrompt=null;
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.ppInstallPrompt=e;
+var b=document.getElementById("install-btn");if(b)b.hidden=false;});
+window.ppInstall=function(){if(!window.ppInstallPrompt)return;window.ppInstallPrompt.prompt();
+window.ppInstallPrompt.userChoice.finally(function(){window.ppInstallPrompt=null;
+var b=document.getElementById("install-btn");if(b)b.hidden=true;});};
+if("serviceWorker" in navigator&&location.protocol==="https:"){
+window.addEventListener("load",function(){navigator.serviceWorker.register("https://dharmeshtal85-blip.github.io/playpost/sw.js").catch(function(){});});}
+function copyShare(btn){var t=btn.getAttribute("data-copy");var orig=btn.textContent;
+function done(){btn.textContent="Copied ✓";btn.classList.add("pp-copied");ppPop(btn);
+setTimeout(function(){btn.textContent=orig;btn.classList.remove("pp-copied");},2200);}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(function(){});}}
+</script>
+<script>
+/* Playpost Daily Christmas snow — 26 Dec 2026 tak, fir khud band.
+   Halka version: snowflake aakriti ek baar bana kar sprite se chipkate hain,
+   mobile par kam flakes, 30fps — scroll atakna nahi chahiye. */
+(function(){
+try{
+var now=new Date();
+if(now>new Date(2026,11,26,23,59,59))return;
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function sprite(blue){
+var s=document.createElement("canvas");s.width=s.height=36;
+var g=s.getContext("2d");g.translate(18,18);
+g.strokeStyle=blue?"rgba(186,225,255,.95)":"rgba(255,255,255,.95)";
+g.lineWidth=2.2;g.lineCap="round";
+for(var a=0;a<6;a++){g.rotate(1.0472);
+g.beginPath();g.moveTo(0,0);g.lineTo(0,-15);
+g.moveTo(0,-9.5);g.lineTo(-5,-14.5);g.moveTo(0,-9.5);g.lineTo(5,-14.5);
+g.moveTo(0,-5);g.lineTo(-3,-8);g.moveTo(0,-5);g.lineTo(3,-8);g.stroke();}
+return s;}
+var SPR=[sprite(false),sprite(true)];
+var c=document.createElement("canvas");
+c.setAttribute("aria-hidden","true");
+c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";
+var x=c.getContext("2d"),W=0,H=0,flakes=[],raf=0,last=0;
+function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;
+var n=W<700?20:34;
+flakes=[];
+for(var i=0;i<n;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,
+r:7+Math.random()*10,s:15+Math.random()*26,ph:Math.random()*6.28,
+sw:7+Math.random()*13,o:.4+Math.random()*.5,rot:Math.random()*6.28,
+vr:(Math.random()-.5)*.6,blue:Math.random()<.3});}
+function tick(t){
+raf=requestAnimationFrame(tick);
+if(t-last<33)return; /* 30fps */
+var dt=Math.min(66,t-last||33)/1000;last=t;
+x.clearRect(0,0,W,H);
+for(var i=0;i<flakes.length;i++){var f=flakes[i];
+f.y+=f.s*dt;f.ph+=dt*.9;f.x+=Math.sin(f.ph)*f.sw*dt;f.rot+=f.vr*dt;
+if(f.y>H+16){f.y=-16;f.x=Math.random()*W;}
+if(f.x>W+16)f.x=-16;else if(f.x<-16)f.x=W+16;
+x.save();x.translate(f.x,f.y);x.rotate(f.rot);x.globalAlpha=f.o;
+x.drawImage(SPR[f.blue?1:0],-f.r,-f.r,f.r*2,f.r*2);x.restore();}}
+function start(){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
+function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
+function init(){document.body.appendChild(c);size();start();
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
+document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
+if(document.readyState==="complete")setTimeout(init,2500);
+else window.addEventListener("load",function(){setTimeout(init,2500);});
+}catch(e){}
+})();
+</script>
+</body>
+</html>
