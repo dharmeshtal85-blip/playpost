@@ -19,6 +19,7 @@
 - [Trending daily games](https://dharmeshtal85-blip.github.io/playpost/trending/): most played in the last 48 hours
 - [Daily word games](https://dharmeshtal85-blip.github.io/playpost/daily-word-games/)
 - [Daily puzzle games](https://dharmeshtal85-blip.github.io/playpost/daily-puzzle-games/)
+- [Daily crossword games](https://dharmeshtal85-blip.github.io/playpost/daily-crossword-games/): free daily crosswords, minis and cryptics
 - [No sign-up daily games](https://dharmeshtal85-blip.github.io/playpost/no-sign-up-daily-games/)
 - [Games like Wordle](https://dharmeshtal85-blip.github.io/playpost/games-like-wordle/)
 - [Games like Connections](https://dharmeshtal85-blip.github.io/playpost/games-like-connections/)
