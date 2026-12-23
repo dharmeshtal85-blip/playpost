@@ -24867,5 +24867,380 @@
   "sponsored": false,
   "maker": "Gzamon",
   "maker_url": "https://wordjump.fun/"
+ },
+ {
+  "name": "Blossom Word Game",
+  "slug": "blossom-word-game",
+  "url": "https://blossomword.com/",
+  "category": "Word",
+  "description": "A daily seven-letter hive: build as many words as you can around today's letters.",
+  "how": "Everyone gets the same hive each day. Make words from the seven letters, chase the daily challenge flowers, and come back tomorrow for a fresh hive.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Word Stages",
+  "slug": "word-stages",
+  "url": "https://wordstages.com/",
+  "category": "Word",
+  "description": "Answer, then morph your word through seven timed rule stages.",
+  "how": "Each day brings one puzzle: answer the opening question, then change the word stage by stage, obeying a new rule each time before the clock runs out.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "ScrambleBoss",
+  "slug": "scrambleboss",
+  "url": "https://www.scrambleboss.com/",
+  "category": "Word",
+  "description": "Daily anagram Rush and Classic puzzles with the same letters for everyone.",
+  "how": "Unscramble today's letters in the quick Rush round or the longer Classic. New puzzles drop every day and everyone plays the same set.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Word Guess",
+  "slug": "word-guess-gametap",
+  "url": "https://www.gametap.app/games/word-guess",
+  "category": "Word",
+  "description": "One numbered five-letter word a day, six tries to find it.",
+  "how": "Guess today's five-letter word in six tries; tile colours show which letters are right, misplaced, or absent. Same puzzle for everyone, free with no account.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Cryptograms",
+  "slug": "cryptograms-rocket-games",
+  "url": "https://rocketgames.app/games/cryptograms/",
+  "category": "Word",
+  "description": "Decode a famous quote hidden in a letter-swap cipher, fresh daily.",
+  "how": "Every letter in today's quote stands for a different letter. Work out the swaps and reveal the saying; a new cryptogram arrives each day for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "The Daily Ten",
+  "slug": "the-daily-ten",
+  "url": "https://www.knowledgegame.io/",
+  "category": "Trivia and guessing",
+  "description": "Ten general-knowledge questions a day, the same ten for everyone.",
+  "how": "Answer today's ten questions: type your answer for full points or pick from four choices for half. A new Ten lands at midnight.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Quizette",
+  "slug": "quizette",
+  "url": "https://gamefinity.io/game/quizette",
+  "category": "Trivia and guessing",
+  "description": "Ten questions, twenty seconds each, one go a day.",
+  "how": "A fresh set of ten trivia questions opens every day, the same for everyone. You get twenty seconds per question and just one attempt.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Price Time Machine",
+  "slug": "price-time-machine",
+  "url": "https://pricetimemachine.com/",
+  "category": "Trivia and guessing",
+  "description": "Guess what famous products cost when they first launched.",
+  "how": "Each day's challenge shows ten products from the past; guess their original launch prices and score by how close you get. Same ten for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "The Daily Guessr",
+  "slug": "the-daily-guessr",
+  "url": "https://thedailyguessr.com/",
+  "category": "Trivia and guessing",
+  "description": "Drag six events from today's date in history into chronological order.",
+  "how": "Each day's puzzle takes six events that happened on this calendar date, hides the years, and asks you to sort them oldest to newest.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "ArtGuessr",
+  "slug": "artguessr",
+  "url": "https://playartguessr.com/",
+  "category": "Trivia and guessing",
+  "description": "Name five museum paintings a day from zoomed-in details.",
+  "how": "Everyone gets the same five paintings each day. Spot the work from a close-up detail and pick the right title from four choices against the clock.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "LogicSnack",
+  "slug": "logicsnack",
+  "url": "https://logicsnack.com/",
+  "category": "Logic",
+  "description": "Fifteen bite-size logic puzzles refreshed every day.",
+  "how": "Pick from fifteen daily boards — sudoku, queens-style placement, loops, tents, bridges and more. Every game gets a new board at midnight, the same for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Daily Binary Puzzle",
+  "slug": "daily-binary-puzzle",
+  "url": "https://binarypuzzlegame.com/daily",
+  "category": "Logic",
+  "description": "One 0-and-1 grid a day with exactly one solution.",
+  "how": "Fill today's grid with zeros and ones so every row and column balances and no three match in a row. One puzzle a day, the same for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Nonograms.gg",
+  "slug": "nonograms-gg",
+  "url": "https://nonograms.gg/",
+  "category": "Logic",
+  "description": "A free daily 10x10 picture puzzle, the same picture for everyone.",
+  "how": "Use the number clues to fill the right squares and reveal today's hidden picture. One nonogram a day, changing at midnight.",
+  "minutes": 7,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Untangle",
+  "slug": "untangle-wordle-global",
+  "url": "https://wordle.global/en/untangle",
+  "category": "Logic",
+  "description": "Drag the dots until no lines cross — a fresh board daily.",
+  "how": "Each day brings one tangled board at each level, the same for every player. Drag dots around until every line is clear of the others.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Spotle Movies",
+  "slug": "spotle-movies",
+  "url": "https://spotle.movie/",
+  "category": "Movies and music",
+  "description": "Guess the mystery film from eight clue tiles, ten tries.",
+  "how": "A new film is picked every day. Each guess reveals clue tiles — director, studio, year, box office, cast and more — to narrow it down.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "DCdle",
+  "slug": "dcdle",
+  "url": "https://bingedle.com/dc/",
+  "category": "Fandom",
+  "description": "Find the hidden DC Comics character from clue tiles daily.",
+  "how": "Guess today's DC character; every try shows how powers, base and debut era compare. A new fan-made puzzle every day, no account needed.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Guess the Country by Cities",
+  "slug": "guess-the-country-by-cities",
+  "url": "https://www.mappr.co/games/guess-the-country-by-cities/",
+  "category": "Geography",
+  "description": "Name the mystery country from its biggest cities, revealed one by one.",
+  "how": "One country a day for everyone: its cities appear biggest-first, and you have six guesses to name the country before they run out.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Who's That Guy?",
+  "slug": "whos-that-guy",
+  "url": "https://whosthatguy.app/",
+  "category": "Sports",
+  "description": "A daily mystery player for MLB, NFL and NBA fans.",
+  "how": "Each sport hides a new player every day. Study three career stats and name the athlete within four guesses; free with no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Rarest Answer Game",
+  "slug": "rarest-answer-game",
+  "url": "https://rarestanswergame.com/",
+  "category": "Rare answers",
+  "description": "Seven prompts, twenty-five seconds each — the rarest answer wins.",
+  "how": "Everyone gets the same seven prompts each day. Any correct answer scores, but the fewer players who gave yours, the more points you earn.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Daily Dungeon",
+  "slug": "daily-dungeon",
+  "url": "https://bossfeed.fun/games/daily-dungeon/",
+  "category": "Arcade",
+  "description": "One roguelike dungeon floor a day, the same floor for every player.",
+  "how": "Explore today's date-seeded floor, fight through its rooms and reach the exit. A new floor forms every midnight Pacific time.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
  }
 ]
