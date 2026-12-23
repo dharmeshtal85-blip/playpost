@@ -24467,5 +24467,383 @@
    "phone-friendly"
   ],
   "added": "2026-12-22"
+ },
+ {
+  "name": "Don't Wordle",
+  "slug": "dont-wordle",
+  "url": "https://dontwordle.com/",
+  "category": "Word",
+  "description": "Reverse Wordle: six guesses, and the one thing you must not do is name the hidden word.",
+  "how": "Guess five-letter words and read the green, yellow and grey clues as usual, but keep valid answers alive instead of solving. Survive all six tries without accidentally landing on the day's word.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Dito",
+  "slug": "dito",
+  "url": "https://dito.day/",
+  "category": "Word",
+  "description": "One saying a day from somewhere in the world — work out what it really means.",
+  "how": "Read today's proverb or idiom, choose what it means, then learn the story behind why people say it.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Feetle",
+  "slug": "feetle",
+  "url": "https://feetle.fun/",
+  "category": "Word",
+  "description": "A daily word ladder that always ends at FEET, one letter at a time.",
+  "how": "Change one letter at a time to turn today's starting word into FEET, making a real word at every step.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Caseboard",
+  "slug": "caseboard",
+  "url": "https://froobaloo.com/caseboard/",
+  "category": "Word",
+  "description": "Follow the clues to find eight hidden words on the board, dodging red herrings.",
+  "how": "Use the clue trail to pick out eight hidden words from the board. Some tempting words are decoys, so check each clue before you commit.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Eyeful",
+  "slug": "eyeful",
+  "url": "https://eyefulgame.com/",
+  "category": "Word",
+  "description": "Letters flash and vanish — remember them, then build your words.",
+  "how": "Watch the letters appear briefly, hold them in memory, then spell words from what you saw. A fresh memory test arrives daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Alpha-Bit",
+  "slug": "alpha-bit",
+  "url": "https://alphabit.run/",
+  "category": "Trivia and guessing",
+  "description": "Daily trivia where every answer starts further along the alphabet.",
+  "how": "Answer questions in order, each answer beginning with a later letter than the last. Small alphabetical steps score more as you help Wolfgang through seven battles.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Blurrle",
+  "slug": "blurrle",
+  "url": "https://blurrle.vercel.app/",
+  "category": "Trivia and guessing",
+  "description": "Five famous faces, ten seconds each, revealed through the blur.",
+  "how": "Name each celebrity portrait before the timer runs out while the image sharpens. Five faces a day, ten seconds apiece.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Chuggy",
+  "slug": "chuggy",
+  "url": "https://chuggy.app/",
+  "category": "Trivia and guessing",
+  "description": "Reverse trivia: you get the answer, you write the question nobody else asks.",
+  "how": "For each daily answer, write a question it fits. The fewer other players who asked the same thing, the further your steam train climbs.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "rare-answer",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Cliffle",
+  "slug": "cliffle",
+  "url": "https://cliffle.net/",
+  "category": "Trivia and guessing",
+  "description": "Seven top-10 lists a day, one guess each — how deep do you dare go?",
+  "how": "For each list, name one entry. Answers near the bottom score more, but fall off the list and you get nothing.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Dartle",
+  "slug": "dartle",
+  "url": "https://dartle.net/",
+  "category": "Trivia and guessing",
+  "description": "Trivia darts: name up to three things and check out on exactly 100.",
+  "how": "Pick up to three answers from today's category whose values add to exactly 100, like a darts finish.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Chaos Pendulum",
+  "slug": "chaos-pendulum",
+  "url": "https://chaos-pendulum.vercel.app/",
+  "category": "Logic",
+  "description": "Predict where a swinging double pendulum will go in the daily Call It game.",
+  "how": "Watch the chaotic pendulum, call where it will end up, and see if physics proves you right. A fresh prediction each day, plus a sandbox to play in.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Chirle",
+  "slug": "chirle",
+  "url": "https://chirle.signorovit.ch/",
+  "category": "Logic",
+  "description": "A daily mental-rotation puzzle: turn shapes in your head, not on screen.",
+  "how": "Compare the rotated shapes and pick the match using mental rotation alone. One new puzzle a day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Cube Snap",
+  "slug": "cube-snap",
+  "url": "https://cube-snap.xaplore.dev/",
+  "category": "Logic",
+  "description": "Turn and drop colourful 3D pieces until they form a perfect cube.",
+  "how": "Rotate each block piece and slot it into the growing cube. Clear today's daily puzzle or work through hand-checked levels.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Ayo Sudoku!",
+  "slug": "ayo-sudoku",
+  "url": "https://ayosudoku.vercel.app/",
+  "category": "Logic",
+  "description": "A friendly browser Sudoku with a fresh daily puzzle alongside classic modes.",
+  "how": "Fill the grid so every row, column and box holds 1 to 9 once. Play the daily puzzle, then keep going with classic, zen or challenge boards.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Blurdle",
+  "slug": "blurdle",
+  "url": "https://blurdle-five.vercel.app/",
+  "category": "Movies and music",
+  "description": "A blurred film frame sharpens guess by guess — name it before it's clear.",
+  "how": "Start with a heavily blurred movie still and guess the film. Each miss brings the picture closer to focus.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Dashllion",
+  "slug": "dashllion",
+  "url": "https://dashllion.com/",
+  "category": "Fandom",
+  "description": "Seven Geometry Dash questions a day, with rarer answers scoring more.",
+  "how": "Answer daily questions about Geometry Dash levels, creators and lore. Obvious answers score little; deep cuts climb higher.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Compass Rift",
+  "slug": "compass-rift",
+  "url": "https://compassrift.com/",
+  "category": "Geography",
+  "description": "Read the clue, tap the place on the world map, five stops a day.",
+  "how": "Follow five daily clues across a world route and pin each place on the map. Closer pins score more points.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Ball Recall",
+  "slug": "ball-recall",
+  "url": "https://ballrecall.io/",
+  "category": "Sports",
+  "description": "Five NFL questions a day — less common players march you further.",
+  "how": "Name players who fit each daily football prompt in 30-second plays. Rarer correct answers gain more yards down the field.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "sports",
+   "rare-answer",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Clamber",
+  "slug": "clamber",
+  "url": "https://clamber.me/",
+  "category": "Rare answers",
+  "description": "Ten prompts, rare answers, and a landmark to climb each day.",
+  "how": "Name answers to ten daily prompts; the rarer your answer, the higher you climb today's landmark, from the Eiffel Tower to Everest.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
+ },
+ {
+  "name": "Incremendle",
+  "slug": "incremendle",
+  "url": "https://incremendle.com/",
+  "category": "Arcade",
+  "description": "A new number-go-up game every day: grow the number, beat the day.",
+  "how": "Play today's incremental challenge and push your number as high as it will go before the run ends. Tomorrow brings a fresh twist.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-22"
  }
 ]
