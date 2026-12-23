@@ -1795,14 +1795,14 @@ for gi, g in enumerate(GAMES):
     _is_daily = g.get("daily", True)
     _lede = (f"{g['name']} is a free daily {g['category'].lower()} game you can play in about {g['minutes']} minutes, with no download. {g['description']}"
              if _is_daily else
-             f"{g['name']} is a free {g['category'].lower()} browser game by {g.get('maker','its maker')}. {g['description']} Play opens the game on CrazyGames — Playpost Daily does not host or copy it.")
+             f"{g['name']} is a free {g['category'].lower()} game you can play online in your browser, with no download — made by {g.get('maker','its maker')}. {g['description']} Play opens the game on CrazyGames — Playpost Daily does not host or copy it.")
     _share = (f"Today's daily game: {g['name']} — {g['description']}" if _is_daily
               else f"{g['name']} by {g.get('maker','')} — {g['description']}")
     _fact_label = "New puzzle" if _is_daily else "Platform"
     _fact_value = "Every day" if _is_daily else g.get("platform", "PC browser")
     _about = (f"{g['name']} is a daily game, which means everyone gets the same puzzle and it resets once a day. It plays free in your browser — no download, and the Play button above takes you straight to the game on its own site."
               if _is_daily else
-              f"{g['name']} is not a daily puzzle — it is a browser action game you can play any time ({g.get('platform','Web browser')}). It is listed here with its maker, {g.get('maker','')}, named clearly; the Play button above takes you to the game on CrazyGames. Playpost Daily does not host or copy it.")
+              f"{g['name']} is not a daily puzzle — it is a free action game online that you can play any time in your browser, with no download or install ({g.get('platform','Web browser')}). It is listed here with its maker, {g.get('maker','')}, named clearly; the Play button above takes you to the game on CrazyGames. Playpost Daily does not host or copy it. More like this are on our free action games online page.")
     _more_label = f"{g['category'].lower()} daily games" if _is_daily else f"{g['category'].lower()} browser games"
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(g['category'])}</a> / {esc(g['name'])}</div>
@@ -1833,7 +1833,7 @@ for gi, g in enumerate(GAMES):
 <h2>How {esc(g['name'])} works</h2>
 <p>{esc(g['how'])}</p>
 <p>{esc(_about)}</p>
-<p>Looking for more like this? Browse all <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(_more_label)}</a>, see our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}, or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and free-play answers.</p>
+<p>Looking for more like this? Browse all <a href="{BASE}/categories/{slugify(g['category'])}/">{esc(_more_label)}</a>, see our <a href="{BASE}/best-daily-games/">best daily games to play today</a>{' and <a href="' + BASE + '/games-like-krillion/">rare-answer games like Krillion</a>' if g['category'] == 'Rare answers' else ''}{' and <a href="' + BASE + '/games-like-wordle/">daily word games like Wordle</a>' if g['category'] == 'Word' else ''}{' and our <a href="' + BASE + '/free-action-games/">free action games online</a> shelf' if not _is_daily else ''}, or check the <a href="{BASE}/faq/">daily games FAQ</a> for reset times and free-play answers.</p>
 <div class="catlinks"><a href="{BASE}/categories/{slugify(g['category'])}/">More {esc(g['category'].lower())} games</a><a href="{BASE}/best-daily-games/">Best daily games</a>{'<a href="' + BASE + '/phone-daily-games/">Phone daily games</a>' if g.get('input') != 'keyboard' else '<a href="' + BASE + '/chromebook-daily-games/">Chromebook daily games</a>'}<a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">FAQ</a></div>
 </div>
 <script>loadUpvotes(["{g['slug']}"]);ppLoadRating("{g['slug']}");ppAbacus("{g['slug']}",1).then(function(n){{if(n>0){{document.getElementById("playcount").textContent=n+" plays via Playpost so far";}}}});</script>
@@ -1848,12 +1848,12 @@ for gi, g in enumerate(GAMES):
           breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
                        (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
-          page(f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'Browser Game'} | Playpost Daily",
+          page(f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'Action Game Online'} | Playpost Daily",
                (f"{g['description']} Play {g['name']} free in your browser, one puzzle a day." if _is_daily
-                else f"{g['description']} Play {g['name']} by {g.get('maker','')} free on CrazyGames — {g.get('platform','Web browser')}."),
+                else f"Play {g['name']} free online in your browser, no download. {g['description']} By {g.get('maker','')}, on CrazyGames — {g.get('platform','Web browser')}."),
                f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g),
                keywords=(f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily" if _is_daily
-                         else f"{g['name']}, {g['name']} {g.get('maker','')}, action browser game, free browser game, Playpost Daily")))
+                         else f"{g['name']}, play {g['name']} online, {g['name']} no download, {g['name']} {g.get('maker','')}, free action games online, action games in browser, Playpost Daily")))
 
 # ---- all-games index (/games/) ----
 b = f"""
@@ -1932,20 +1932,20 @@ CAT_BLURB = {
     "Trivia and guessing": "Photos, prices, dishes and categories. How close can you get?",
     "Fandom": "Daily guessing games built around the worlds fans live in.",
     "Arcade": "Jump, run and react — a fresh skill challenge every day.",
-    "Action": "Open-world browser action — drive, chase and fight on the maker's own page.",
+    "Action": "Free action games online — open-world driving, gangster missions and shooting, played in your browser with no download.",
 }
 for c in CATS:
     games = [g for g in GAMES if g["category"] == c]
     _cat_daily = c != "Action"
     _cat_intro = ("Every game in this section is free, plays in your browser with no download, and gives everyone the same puzzle once a day."
                   if _cat_daily else
-                  "Action games on Playpost Daily are browser games you can play any time — not daily puzzles. Each listing names its maker clearly and Play opens the game on the maker's chosen page; we do not host or copy the game. PC browser games say so on the card.")
+                  "These are free action games you can play online in your browser — no download, no install, and no Playpost account. They are not daily puzzles: open one any time and play as long as you like. Each listing names its maker clearly and Play opens the game on the maker's chosen page; we do not host or copy the game. PC browser games say so on the card.")
     _cat_para = (f"Most take two to five minutes — long enough to feel like a win, short enough to fit a coffee. New {esc(c.lower())} games join the edition as makers submit them, and the newest arrivals also appear in <a href=\"{BASE}/\">Today's Drop</a> on the front page. Not sure where to start? The picks marked on each card show roughly how long a game takes and whether it wants a keyboard or works happily on a phone. Keep a streak, compare scores with friends, and come back tomorrow for a fresh puzzle — that daily reset is the whole ritual. For the full picture, browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> or check the <a href=\"{BASE}/faq/\">daily games FAQ</a> for reset times and beginner picks."
                  if _cat_daily else
-                 f"Action games here take longer than a daily puzzle — open one when you have ten minutes for a city to explore or a match to finish. Cards say clearly whether a game wants a PC keyboard or also works on a phone. Our daily games are untouched on their own shelves: browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> for today's puzzles.")
+                 f"Open-world gangster games, bike driving, kart battles and multiplayer shooting games — the full shelf is also collected on our <a href=\"{BASE}/free-action-games/\">free action games online</a> page. Action games here take longer than a daily puzzle — open one when you have ten minutes for a city to explore or a match to finish. Cards say clearly whether a game wants a PC keyboard or also works on a phone, so you can pick a free browser game that fits your device. Our daily games are untouched on their own shelves: browse <a href=\"{BASE}/best-daily-games/\">the best daily games</a> for today's puzzles.")
     b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / {esc(c)}</div>
-<section class="hero"><h1>{esc(c)} {'daily games' if _cat_daily else 'browser games'}</h1><p>{esc(CAT_BLURB[c])}</p></section>
+<section class="hero"><h1>{esc(c) + ' daily games' if _cat_daily else 'Free action games online'}</h1><p>{esc(CAT_BLURB[c])}</p></section>
 <div class="prose"><p>{_cat_intro} {_cat_para}</p></div>
 {'<p class="section-note">Most loved first — order updates live from real plays and upvotes.</p>' if len(games) <= 24 else ''}
 <div class="grid liked-grid">{''.join(card(g) for g in games)}</div>
@@ -1955,11 +1955,24 @@ for c in CATS:
 <h2 class="section">Keep exploring</h2>
 <div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games/">All daily games</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><a href="{BASE}/faq/">Daily games FAQ</a></div>
 """
+    _cat_ld = breadcrumbs([("Front page", "/"), (c, f"/categories/{slugify(c)}/")])
+    if not _cat_daily:
+        _cat_ld = [_cat_ld]
+        _cat_ld.insert(0, {"@context": "https://schema.org", "@type": "ItemList",
+                           "name": "Free action games online on Playpost Daily",
+                           "numberOfItems": len(games),
+                           "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                                "name": g["name"],
+                                                "url": f"{BASE}/games/{g['slug']}/"}
+                                               for i, g in enumerate(games)]})
     write(f"categories/{slugify(c)}/index.html",
-          page(f"{c} {'Daily Games' if _cat_daily else 'Browser Games'} — Free to Play | Playpost Daily",
-               f"{len(games)} free {c.lower()} {'daily games' if _cat_daily else 'browser games'}. {CAT_BLURB[c]}",
-               f"/categories/{slugify(c)}/", b,
-               breadcrumbs([("Front page", "/"), (c, f"/categories/{slugify(c)}/")])))
+          page(f"{c} Daily Games \u2014 Free to Play | Playpost Daily" if _cat_daily
+               else "Free Action Games Online \u2014 Play in Browser, No Download | Playpost Daily",
+               f"{len(games)} free {c.lower()} daily games. {CAT_BLURB[c]}" if _cat_daily
+               else f"Play {len(games)} free action games online in your browser \u2014 open-world gangster games, driving, kart battles and shooting games. No download, no install; Play opens each game on its maker's page.",
+               f"/categories/{slugify(c)}/", b, _cat_ld,
+               keywords=None if _cat_daily else
+               "free action games online, action games online, play action games in browser, free browser action games, gangster games online, shooting games online, driving games online, no download games, Playpost Daily"))
 
 # ---- SEO listicle pages ----
 BY_SLUG = {g["slug"]: g for g in GAMES}
@@ -2263,7 +2276,7 @@ write("404.html", page("Page Not Found | Playpost Daily",
       "/404.html", b, robots="noindex,follow"))
 
 # ---- collections, SEO lists, advertise, spotlight, DE/ES, feed ----
-def list_page(path, title, desc, h1, intro, games, faq_items, why=None):
+def list_page(path, title, desc, h1, intro, games, faq_items, why=None, keywords=None):
     items = ""
     for i, g in enumerate(games, 1):
         items += f'<div class="rank"><div class="num">{i}</div>{card(g)}</div>'
@@ -2288,7 +2301,7 @@ def list_page(path, title, desc, h1, intro, games, faq_items, why=None):
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]},
           breadcrumbs([("Front page", "/"), (h1, path)])]
-    write(path.strip("/") + "/index.html", page(title, desc, path, b, ld))
+    write(path.strip("/") + "/index.html", page(title, desc, path, b, ld, keywords=keywords))
     return path
 
 new_urls = []
@@ -2362,6 +2375,29 @@ new_urls.append(list_page(
      ("Why only two games?", "Because disclosure is still rare. We would rather keep this list short and true than guess about other makers' tools."),
      ("Can I get my AI-made game listed?", "Yes — submit it free and describe how AI was used. Honest disclosure is the only requirement for this page.")],
     why={g["slug"]: g.get("ai_note", "") for g in ai_games}))
+
+# Free action games shelf (2026-12-23, Dharmesh): tell Google plainly that
+# Playpost also lists free browser action games, not only daily puzzles.
+# Action games stay OUT of the daily count (daily:false in games.json).
+_action_games = [g for g in GAMES if g.get("daily") is False]
+new_urls.append(list_page(
+    "/free-action-games/",
+    "Free Action Games Online \u2014 Play in Browser, No Download | Playpost Daily",
+    f"Play {len(_action_games)} free action games online in your browser: open-world gangster games, bike driving, kart battles and multiplayer shooting games. No download, no install.",
+    "Free action games online",
+    ["Playpost Daily is known for daily puzzles, but the Action shelf is different: free action games you can play online in your browser any time, with no download and no install. Open-world gangster cities, bike driving, kart battles with rockets, and multiplayer shooting games \u2014 pick one and play for as long as you like.",
+     "Every game below is listed with its maker named clearly, and Play opens the game on the maker's chosen page (CrazyGames). Playpost does not host or copy these games. Cards say honestly whether a game wants a PC keyboard or also works on a phone, so check the label before you start. These games are not daily puzzles and are not counted in our daily-games total."],
+    _action_games,
+    [("Can I play these action games free online with no download?",
+      "Yes. Every game on this page plays free in your web browser \u2014 nothing to download or install, and no Playpost account. Play opens the game on its maker's page."),
+     ("Which free action games work on a phone?",
+      "Indian Bike Driving 3D, The Mafia City Gangster Game, Blocktown Rumble, BayDay, Funny City: Gopniks and Smash Karts work on PC and phone browsers. The rest are PC browser games that want a keyboard, and their cards say so."),
+     ("Are these daily games?",
+      "No. Daily games give everyone one puzzle a day; these action games can be played any time, for as long as you like. They live on their own Action shelf and are not counted in the daily-games total."),
+     ("Where do the games open?",
+      "On CrazyGames, the page each maker chose. Playpost Daily is a directory: we list the game, name its maker, and link out \u2014 we do not host or copy the game.")],
+    why={g["slug"]: g["description"] for g in _action_games},
+    keywords="free action games online, action games online, play action games in browser, free browser games, gangster games online, shooting games online, driving games online, no download games, Playpost Daily"))
 
 # High-intent SEO collections (2026-12-17 growth push). Curated and
 # original; account/time claims come from catalogue fields, not guesses.
@@ -3624,6 +3660,8 @@ _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games to
     ("/daily-puzzle-games-directory/", "Daily puzzle games directory"),
     ("/daily-word-games-hub/", "Daily word games hub"),
     ("/free-browser-daily-games/", "Free browser daily games"),
+    ("/free-action-games/", "Free action games online"),
+    ("/categories/action/", "Action games"),
     ("/games-to-play-when-bored/", "Games to play when bored"),
     ("/daily-geography-games/", "Daily geography games"),
     ("/daily-trivia-games/", "Daily trivia games"),
@@ -3696,7 +3734,7 @@ write("llms.txt", f"""# Playpost Daily
 ## Key facts
 - Name: Playpost Daily (short name: Playpost)
 - Website: {BASE}/
-- Games listed: {DAILY_COUNT} free daily games
+- Games listed: {DAILY_COUNT} free daily games, plus a separate Action shelf of free browser action games (not counted in the daily total)
 - Categories: {", ".join(f"{c} ({n})" for c, n in sorted(_cat_counts.items(), key=lambda x: -x[1]))}
 - Languages: English, German, Spanish, Hindi, Portuguese, French, Italian, Dutch, Japanese homepages
 - Cost to play: free, no download, no Playpost account
@@ -3715,6 +3753,7 @@ write("llms.txt", f"""# Playpost Daily
 - [Games like Connections]({BASE}/games-like-connections/)
 - [Games like Krillion]({BASE}/games-like-krillion/)
 - [Phone daily games]({BASE}/phone-daily-games/)
+- [Free action games online]({BASE}/free-action-games/): browser action games, no download (separate Action shelf, not daily puzzles)
 - [FAQ]({BASE}/faq/): reset times, free play, listing answers
 - [Submit your game — free]({BASE}/submit/): makers list a daily game free
 - [Advertise / Boost]({BASE}/advertise/): optional paid promotion

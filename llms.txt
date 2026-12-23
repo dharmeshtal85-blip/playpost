@@ -5,7 +5,7 @@
 ## Key facts
 - Name: Playpost Daily (short name: Playpost)
 - Website: https://dharmeshtal85-blip.github.io/playpost/
-- Games listed: 1277 free daily games
+- Games listed: 1277 free daily games, plus a separate Action shelf of free browser action games (not counted in the daily total)
 - Categories: Word (338), Trivia and guessing (276), Logic (242), Movies and music (112), Fandom (102), Geography (89), Sports (54), Rare answers (38), Arcade (26), Action (16)
 - Languages: English, German, Spanish, Hindi, Portuguese, French, Italian, Dutch, Japanese homepages
 - Cost to play: free, no download, no Playpost account
@@ -24,6 +24,7 @@
 - [Games like Connections](https://dharmeshtal85-blip.github.io/playpost/games-like-connections/)
 - [Games like Krillion](https://dharmeshtal85-blip.github.io/playpost/games-like-krillion/)
 - [Phone daily games](https://dharmeshtal85-blip.github.io/playpost/phone-daily-games/)
+- [Free action games online](https://dharmeshtal85-blip.github.io/playpost/free-action-games/): browser action games, no download (separate Action shelf, not daily puzzles)
 - [FAQ](https://dharmeshtal85-blip.github.io/playpost/faq/): reset times, free play, listing answers
 - [Submit your game — free](https://dharmeshtal85-blip.github.io/playpost/submit/): makers list a daily game free
 - [Advertise / Boost](https://dharmeshtal85-blip.github.io/playpost/advertise/): optional paid promotion
