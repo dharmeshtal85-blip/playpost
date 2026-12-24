@@ -25265,5 +25265,382 @@
   "sponsored": false,
   "maker": "greenham13",
   "maker_url": "https://otakillion.io/"
+ },
+ {
+  "name": "Morning Scramble",
+  "slug": "morning-scramble",
+  "url": "https://morningscramble.app/",
+  "category": "Word",
+  "description": "Unscramble five growing words, then name the theme that links them all.",
+  "how": "Each day brings five scrambled words of increasing length, and some scrambles can form more than one real word, so only the one that fits the hidden theme counts. After solving all five, enter the single theme answer; your score is your time plus 30 seconds for each off-theme word, with an untimed option if you prefer. A new puzzle arrives at midnight in your own time zone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Word Chain Daily",
+  "slug": "word-chain-daily",
+  "url": "https://wordchaindaily.com/",
+  "category": "Word",
+  "description": "Fill the five missing links in a seven-word chain so every neighbouring pair forms a familiar phrase.",
+  "how": "You are given the first and last words of a seven-word chain, plus the first letter and length of each of the five missing words. Every neighbouring pair must make an accepted phrase or compound word, like coffee table or courtroom, and there is no timer or guess cap. A new chain starts at 08:00 UTC every day and stays the same for its whole daily window.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Word Weave",
+  "slug": "word-weave",
+  "url": "https://www.gamedavinci.com/game/word-weave/",
+  "category": "Word",
+  "description": "Trace every themed word hidden in a 6x8 letter grid until no letter is left over.",
+  "how": "All 48 letters in the grid belong to exactly one hidden themed word, including one long spanner that names the theme, and you are told only the theme. Drag or tap through touching squares in any direction, including diagonals, without reusing a square, until every letter is spoken for. There is one shared puzzle per day for everyone, and a new puzzle unlocks at midnight.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Word Blossom Game",
+  "slug": "word-blossom-game",
+  "url": "https://wordblossomgame.com/",
+  "category": "Word",
+  "description": "Build exactly 12 words from a seven-letter flower, chasing the rotating golden bonus petal.",
+  "how": "Each daily board shows six outer petals around a mandatory centre letter, and every word must be at least four letters and include that centre letter, with letters reusable. You submit exactly 12 words; longer words, pangrams using all seven letters, and the rotating golden bonus petal earn extra points toward unlocking a collectible bloom. A fresh board is served as today's puzzle each day, with past daily boards in the archive.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "ODDLINK",
+  "slug": "oddlink",
+  "url": "https://www.oddlink.me/",
+  "category": "Word",
+  "description": "Two pixel-art pictures, one linking word — and the rarer your link, the more it scores.",
+  "how": "Each round shows two pictures and you type one word that links them both within 30 seconds, with obvious links scoring least and rarer ones ranked up to legendary. Linking pairs in a row builds a streak bonus, and answers the game does not know are checked by an AI judge so creative links count. A new challenge of seven pairs opens every day at midnight in your own time zone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Hedgehogs",
+  "slug": "hedgehogs",
+  "url": "https://arling.sk/games/hedgehogs/",
+  "category": "Logic",
+  "description": "Place two hedgehogs in every row, column and flowerbed, with no two ever touching.",
+  "how": "Tap a cell to cycle between a dot note, a hedgehog and empty, aiming for exactly two hedgehogs in each row, column and outlined flowerbed. No two hedgehogs may touch, not even at a corner, and nothing lights up while you play, so mistakes are yours to find before pressing Check. A new garden arrives every day at midnight, the same for everyone, growing from 8x8 early in the week to 10x10 by the weekend.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Siestree",
+  "slug": "siestree",
+  "url": "https://puzzlefuse.com/siestree/",
+  "category": "Logic",
+  "description": "Plant as few trees as possible so every bench sits in shade at its own hour.",
+  "how": "Each bench carries an hour when someone wants to nap there, and a tree's shadow falls left in the morning, straight up at noon and right in the afternoon, so one tree can shade different benches at different hours. Tap a square to preview its shadows, tap again to plant, and match the exact par number of trees to finish, with no timer. Every day at midnight UTC there is a new garden, the same for everyone in the world.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Manor Hunch",
+  "slug": "manor-hunch",
+  "url": "https://puzzlefuse.com/manor-hunch/",
+  "category": "Logic",
+  "description": "Work out which room every manor guest was in, then accuse the one hiding the evidence.",
+  "how": "A floor plan and a list of true clues place each guest alone in their own room, with exactly one arrangement fitting everything. Place every guest, then press Accuse: you get three accusations, and a wrong plan names the first clue it breaks without saying who is misplaced. Every day at midnight UTC a new daily case appears, the same for every player, gentle on Monday and hardest on Sunday.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Logix",
+  "slug": "logix",
+  "url": "https://www.puzzlevitamin.com/logix",
+  "category": "Logic",
+  "description": "Fill a 6x6 grid with suns and moons so every line balances and no three ever line up.",
+  "how": "Tap cells to place a sun or a moon until each row and column holds exactly three of each, never three identical symbols in a row. Border badges add clues: an equals sign means neighbours match, while a cross means they must differ. It is a numbered daily puzzle with a fresh board each day, designed to solve by deduction with no guessing.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "DailyGraph",
+  "slug": "dailygraph",
+  "url": "https://dailygraph.app/",
+  "category": "Trivia and guessing",
+  "description": "Work out what a hand-drawn graph is showing before its hidden labels are revealed.",
+  "how": "Each day brings one chart with its title and labels covered, and you guess what the shape represents. Hints uncover parts of the graph if you get stuck, and most rounds give you three lives. Finishing reveals the story behind the numbers.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Pocket Almanac",
+  "slug": "pocket-almanac",
+  "url": "https://pocketalmanac.com/",
+  "category": "Trivia and guessing",
+  "description": "Four short daily puzzles mixing flags, history, geography and economics.",
+  "how": "The day's set can ask you to draw flags from memory, match events from the same year, balance economies to hit a target, or pick the closest city. Each puzzle is quick, and finishing all four completes today's almanac. A fresh set arrives every day.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "history",
+   "geography-map",
+   "guessing"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "RINGD",
+  "slug": "ringd",
+  "url": "https://ringd.me/",
+  "category": "Trivia and guessing",
+  "description": "Price the five real items on today's receipt as closely as you can.",
+  "how": "A daily receipt lists five items and their combined total, and you type in what you think each one costs. Every line is stamped by how close your price was to the real one. Everyone gets the same bill, which resets at 00:00 UTC.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Guess the Painter",
+  "slug": "guess-the-painter",
+  "url": "https://guessthepainter.com/",
+  "category": "Trivia and guessing",
+  "description": "Name the artist behind each of today's five paintings.",
+  "how": "A painting fills the screen and you pick its painter from four names. The daily run is five works, the same five for every player, drawn from a catalogue of over a thousand paintings. Correct answers reveal a short note on the artist's style.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "history",
+   "mystery"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Six Hunches",
+  "slug": "six-hunches",
+  "url": "https://sixhunches.com/",
+  "category": "Trivia and guessing",
+  "description": "Six daily trivia questions where getting close still scores.",
+  "how": "Each day's card has six questions across subjects like geography, history and entertainment. Instead of exact answers, you drop a pin on a map, pick a year or estimate a number, and closer guesses earn more points. A new card arrives at midnight New York time, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "geography-map",
+   "history"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Rarish",
+  "slug": "rarish",
+  "url": "https://rarish.app/",
+  "category": "Rare answers",
+  "description": "One shared question a day where you submit two correct answers and hope nobody else picked them.",
+  "how": "Everyone gets the same daily prompt and 60 seconds to enter a safe answer plus a bolder long shot. The rarer of your valid answers is the one that counts. Results arrive the next day, showing how many other players gave the same answers.",
+  "minutes": 1,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Pinball",
+  "slug": "pinball",
+  "url": "https://sidekickarcade.com/play/pinball/",
+  "category": "Arcade",
+  "description": "A full portrait pinball table where each day brings everyone the same table twist and score target.",
+  "how": "Hold the left or right side of the screen, or use keyboard keys, to work the matching flipper. Chase ramps, bumpers, lights and five missions in any order while trying to keep the ball alive. A new dated table challenge arrives at midnight Pacific time.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "phone-friendly",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Poorly Described Movies",
+  "slug": "poorly-described-movies",
+  "url": "https://www.schottlerworks.uk/games/dle/poorly-described-movies/",
+  "category": "Movies and music",
+  "description": "Name the day's well-known film from a deliberately unhelpful one-line description of its plot.",
+  "how": "Read the first vague description and guess the movie title; you get six guesses in total. Every miss unlocks another description that is a little more helpful than the last. A fresh film arrives daily at midnight Sydney time, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Kimetsudle",
+  "slug": "kimetsudle",
+  "url": "https://kimetsudle.net/games/kimetsudle",
+  "category": "Fandom",
+  "description": "Deduce the day's hidden Demon Slayer character from rank, arc, family and power clues.",
+  "how": "Pick a character name from the suggestions; each of your eight guesses is compared with the answer across species, gender, rank, affiliation, family, arc and more. Hints unlock as you play, including a blurred portrait after five guesses. Easy and Hard modes each hide a different character daily, resetting at midnight UTC.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "wordle-like",
+   "five-minute"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "Where in the World",
+  "slug": "where-in-the-world",
+  "url": "https://www.dailydle.com/country-game.html",
+  "category": "Geography",
+  "description": "Name the mystery country from its outline in five guesses, guided by distance and direction hints.",
+  "how": "Study the country silhouette and type your guess; colours show whether you hit the right continent. Every miss also reports how far away the answer is, which direction to head, and a closeness percentage. A new country arrives every day, resetting at midnight Eastern.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "name": "PuttDaily",
+  "slug": "puttdaily",
+  "url": "https://www.puttdaily.com/",
+  "category": "Sports",
+  "description": "A daily three-hole mini-golf course where everyone plays the same holes and compares stroke counts.",
+  "how": "Tap toward the hole, hold to charge your power, and release to putt, aiming to finish each hole in as few strokes as possible. The course is generated from the date, so every player worldwide faces identical holes. A brand-new course appears every day at midnight, with streaks tracked in your browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free",
+  "input": "both",
+  "tags": [
+   "sports",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-23"
  }
 ]
