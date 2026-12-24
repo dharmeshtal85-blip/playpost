@@ -1218,6 +1218,37 @@ new_week_hidden = "" if _fresh else " hidden"
 new_week_note = f"{len(_fresh)} new games this week." if _fresh else ""
 new_week_cards = "".join(_lean_card(g, "(max-width:640px) 39vw, 230px") for g in _fresh[:6])
 
+# Launch Week (2026-12-24): weekly ❤️ vote race for newly listed maker
+# games. Eligibility is automatic from games.json — no config to maintain:
+# daily games with a named maker (maker-submitted/claimed listings), added
+# in the last 7 days (Pacific drop day), our own game excluded, newest
+# first, capped at 20 entrants. If fewer than 5 qualify, the window widens
+# to 14 days so the race never looks empty; the twice-daily drop rebuild
+# rolls the cohort forward on its own as `added` dates age.
+def _launch_cohort(days):
+    cut = (_drop_day - _td(days=days - 1)).isoformat()
+    # No upper bound: a game dated ahead of the Pacific drop day is already
+    # listed in the catalogue, so it belongs in the race immediately.
+    pool = [g for g in DAILY_GAMES if g.get("maker") and not g.get("ours")
+            and g.get("added", "") >= cut]
+    return sorted(pool, key=lambda g: g["added"], reverse=True)[:20]
+LAUNCH_GAMES = _launch_cohort(7)
+LAUNCH_WINDOW = 7
+if len(LAUNCH_GAMES) < 5:
+    LAUNCH_GAMES = _launch_cohort(14)
+    LAUNCH_WINDOW = 14
+launch_strip = (
+    f'<a href="{BASE}/launch-week/" aria-label="Launch Week vote race" '
+    'style="display:flex;gap:10px;align-items:center;justify-content:space-between;'
+    'margin-top:12px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;'
+    'background:var(--surface);text-decoration:none">'
+    '<span style="min-width:0;color:var(--muted);font-size:14px">'
+    '<b style="color:#fff">🚀 Launch Week</b> · '
+    f'{len(LAUNCH_GAMES)} newly listed maker games, ranked by ❤️ votes — '
+    'play one, heart your favourite</span>'
+    '<span style="flex:0 0 auto;color:var(--lime);font-weight:750;font-size:14px">Vote →</span></a>'
+) if LAUNCH_GAMES else ""
+
 # Christmas strip (Dharmesh, 2026-12-23): Advent of Puzzles ends Christmas Day,
 # so surface it near the top only through 25 Dec; the 26 Dec drop rebuild
 # removes it automatically. Lower Christmas banner stays untouched.
@@ -1273,6 +1304,7 @@ body = f"""
 <div id="new-week"{new_week_hidden}><div class="section-head"><h2>✨ New this week</h2><a href="{BASE}/diary/">Drop Diary →</a></div>
 <p class="section-note" id="new-week-note" style="margin-top:0">{new_week_note}</p>
 <div class="newstrip" id="new-week-strip">{new_week_cards}</div></div>
+{launch_strip}
 
 <section class="sponshow" aria-label="Sponsored games">
 <div class="sponshow-head"><h2>Sponsored</h2><span>The biggest spots on Playpost Daily — your game at the top of the homepage, always labelled Sponsored.</span><a href="{BASE}/advertise/">Put your game here →</a></div>
@@ -3360,6 +3392,107 @@ write("submit-your-daily-game/index.html", page("Submit Your Daily Game — Free
       keywords="submit your daily game, submit game free, list my daily game, game directory submission, get players for my game"))
 new_urls.append("/submit-your-daily-game/")
 
+# ---- Launch Week page (/launch-week/): vote race for new maker games ----
+# Ranking is live client-side from the SAME Abacus counters as the cards
+# (votes: <slug>-up, plays: <slug>), so a vote here counts everywhere and
+# the one-vote-per-browser rule (localStorage pp_upvoted) is unchanged.
+# Because the ranking is live, the top-3 "Game of the Week" badge can only
+# be shown on this page — a static badge on cards/game pages would go stale
+# between drops, so we deliberately do not bake one in there.
+def _launch_row(g, rank):
+    return (f'<div class="trend-row" id="lw-{g["slug"]}" data-slug="{g["slug"]}" '
+            f'data-added="{g.get("added", "")}"><span class="rank-num" data-lw-rank>{rank}</span>'
+            f'<span class="t-thumbwrap"><a href="{BASE}/games/{g["slug"]}/">'
+            f'<img class="t-thumb" src="{BASE}/assets/thumbs-192/{g["slug"]}.webp" width="192" height="120" loading="lazy" alt="{esc(g["name"])} thumbnail"></a>'
+            f'<a class="playpill" href="{esc(g["url"])}" target="_blank" rel="noopener noreferrer" data-play="{g["slug"]}" data-play-name="{esc(g["name"])}" aria-label="Play {esc(g["name"])}">Play ↗</a></span>'
+            f'<a class="main-link" href="{BASE}/games/{g["slug"]}/"><span class="t-main">'
+            f'<span class="t-name">{esc(g["name"])}<span class="lw-badge" data-lw-badge hidden>🏆 Game of the Week · top 3</span></span>'
+            f'<span class="t-desc">{esc(g["description"])}</span>'
+            f'<span class="t-meta">{esc(g["category"])} · by {esc(g.get("maker", ""))} · listed {esc(g.get("added", ""))}</span></span></a>'
+            f'<span class="plays"><b data-lw-plays>· plays</b><span>via Playpost</span></span>'
+            f'<button type="button" class="upvote" data-upvote="{g["slug"]}" aria-label="Vote for {esc(g["name"])}">❤️ Vote <span data-upcount="{g["slug"]}">·</span></button>'
+            f'<button type="button" class="lw-share" data-lw-share="{g["slug"]}" aria-label="Copy share link for {esc(g["name"])}">Share</button></div>')
+_lw_rows = "".join(_launch_row(g, i + 1) for i, g in enumerate(LAUNCH_GAMES))
+_lw_empty = "" if len(LAUNCH_GAMES) >= 5 else (
+    '<p class="section-note">Only a few new maker games this week, so the race is '
+    'small — the next full race builds as new games are listed. Makers: '
+    f'<a href="{BASE}/submit/" style="color:var(--lime)">submit your daily game free</a> '
+    'and you are in the next Launch Week automatically.</p>')
+b = f"""
+<div class="crumbs"><a href="{BASE}/">Front page</a> / Launch Week</div>
+<section class="hero"><h1>🚀 Launch Week — new games, real votes</h1>
+<p>Every week the newest maker games listed on Playpost Daily race here. Play them, heart the one you love — ranked by ❤️ votes, plays break ties. The top 3 wear the 🏆 Game of the Week badge. Listing is always free; no votes or plays are ever faked or guaranteed.</p></section>
+<p class="section-note" id="lw-note" role="status" style="margin-top:0">{len(LAUNCH_GAMES)} newly listed maker games from the last {LAUNCH_WINDOW} days. Counting real votes…</p>
+{_lw_empty}
+<div class="trend" id="lw-list">{_lw_rows}</div>
+<div class="prose"><h2>How Launch Week works</h2>
+<ul>
+<li><b>Who is in:</b> daily games with a named maker, listed on Playpost Daily in the last {LAUNCH_WINDOW} days. New listings join automatically at the next drop (6 AM &amp; 6 PM Pacific) — makers do not need to enter or pay. Listing is always free.</li>
+<li><b>How ranking works:</b> ranked by ❤️ votes — the same vote counter as the game cards, so a vote here counts everywhere on the site. One vote per browser per game. Real play counts break ties. No fake numbers, ever.</li>
+<li><b>Game of the Week:</b> the current top 3 carry the badge on this page. Positions are live and can change any time someone votes — the badge follows the votes, it is not bought.</li>
+<li><b>Makers:</b> tap <b>Share</b> on your row to copy your race link and post it where your players already follow you. Say it is your game, and never buy or incentivise votes — honest counts are the whole point. Want ready-made posts? Use the free <a href="{BASE}/promo-pack/">Maker Promo Pack</a>.</li>
+</ul>
+<p class="fine">Just listed your game? It appears here automatically once it is in a drop. Not listed yet? <a href="{BASE}/submit/">Submit it free</a> — two minutes, no fee, and next week's race is yours to win.</p></div>
+<style>
+.lw-badge{{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--lime);color:var(--on-lime);font-size:11px;font-weight:800;vertical-align:2px;white-space:nowrap}}
+.lw-badge[hidden]{{display:none}}
+.lw-share{{background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:7px 10px;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}}
+.lw-share:hover{{border-color:var(--lime);color:var(--lime)}}
+.trend-row.lw-hl{{outline:2px solid var(--lime);outline-offset:-2px;background:var(--surface2)}}
+@media(max-width:640px){{.lw-share{{padding:6px 8px;font-size:11.5px}}.lw-badge{{margin-left:0;margin-top:3px}}#lw-list .plays{{display:none}}#lw-list .trend-row{{gap:8px;padding:10px}}#lw-list .upvote{{min-width:0;padding:6px 8px}}}}
+</style>
+<script>
+(function(){{
+var list=document.getElementById("lw-list"),note=document.getElementById("lw-note");
+if(!list)return;
+var rows=[].slice.call(list.children);
+var want=new URLSearchParams(location.search).get("game");
+function highlight(){{rows.forEach(function(r){{r.classList.toggle("lw-hl",!!want&&r.getAttribute("data-slug")===want);}});
+var el=want&&document.getElementById("lw-"+want);
+if(el)el.scrollIntoView({{behavior:"smooth",block:"center"}});}}
+document.addEventListener("click",function(e){{var b=e.target.closest("[data-lw-share]");if(!b)return;
+var url="{BASE}/launch-week/?game="+b.getAttribute("data-lw-share")+"#lw-"+b.getAttribute("data-lw-share");
+function done(){{b.textContent="Copied ✓";if(window.ppToast)ppToast("Race link copied — post it where your players are");
+setTimeout(function(){{b.textContent="Share";}},1800);}}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done).catch(function(){{prompt("Copy your Launch Week link:",url);}});
+else prompt("Copy your Launch Week link:",url);}});
+var votes={{}},plays={{}},done=0,total=rows.length*2,rendered=false;
+function fin(){{if(++done<total||rendered)return;rendered=true;
+rows.sort(function(a,b){{var sa=a.getAttribute("data-slug"),sb=b.getAttribute("data-slug");
+return ((votes[sb]||0)-(votes[sa]||0))||((plays[sb]||0)-(plays[sa]||0))||
+(b.getAttribute("data-added")||"").localeCompare(a.getAttribute("data-added")||"");}});
+var anyVotes=rows.some(function(r){{return (votes[r.getAttribute("data-slug")]||0)>0;}});
+rows.forEach(function(r,i){{list.appendChild(r);
+r.querySelector("[data-lw-rank]").textContent=i+1;
+var badge=r.querySelector("[data-lw-badge]");
+if(badge)badge.hidden=!(i<3&&(votes[r.getAttribute("data-slug")]||0)>0);}});
+if(note)note.textContent=anyVotes
+?"Ranked by ❤️ votes — most votes on top, real plays break ties. Top 3 wear the Game of the Week badge. Positions update live as people vote."
+:"No votes yet this week — play a game and tap ❤️ to cast the first one. Ranked by ❤️ votes, plays break ties; newest first until votes land.";
+highlight();}}
+/* Slow counter service must never leave the race unranked: after 12s,
+   rank with whatever real counts arrived (missing ones stay newest-first). */
+setTimeout(function(){{done=total-1;fin();}},12000);
+if(!rows.length){{if(note)note.textContent="No new maker games in the race right now — the next race starts as new games are listed.";return;}}
+rows.forEach(function(r){{var slug=r.getAttribute("data-slug");
+if(window.ppVoteSeen)ppVoteSeen[slug]=1;
+ppAbacus(slug+"-up",1).then(function(n){{votes[slug]=n;
+if(window.ppVoteCache)ppVoteCache[slug]=n;
+document.querySelectorAll('[data-upcount="'+slug+'"]').forEach(function(el){{el.textContent=n;}});}}).finally(fin);
+ppAbacus(slug,1).then(function(n){{plays[slug]=n;
+var el=r.querySelector("[data-lw-plays]");if(el)el.textContent=n+(n===1?" play":" plays");}}).finally(fin);}});
+highlight();
+}})();
+</script>
+"""
+ld = [breadcrumbs([("Front page", "/"), ("Launch Week", "/launch-week/")])]
+write("launch-week/index.html", page(
+    "Launch Week — New Daily Games Ranked by Votes | Playpost Daily",
+    "Launch Week on Playpost Daily: the newest maker-listed daily games race for Game of the Week, ranked by real reader votes. Play, heart your favourite, share your race link.",
+    "/launch-week/", b, ld,
+    keywords="launch week, new daily games, vote for daily games, game of the week, new puzzle games"))
+new_urls.append("/launch-week/")
+
 # ---- trending page (Foundplay-type ranked rows, real counts) ----
 _trend_games = picks[:]
 for _g in sorted(GAMES, key=lambda g: g.get("added", ""), reverse=True):
@@ -3717,6 +3850,7 @@ _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games to
     ("/daily-sports-games/", "Daily sports games"),
     ("/daily-crossword-games/", "Daily crossword games"),
     ("/challenge/", "Daily Challenge"), ("/chart/", "Playpost Weekly 25"),
+    ("/launch-week/", "Launch Week — new games vote race"),
     ("/unlimited/", "Unlimited daily games"), ("/game-of-the-day/", "Game of the day"),
     ("/wordle-alternatives/", "Wordle alternatives"),
     ("/nyt-games-alternatives/", "NYT Games alternatives"),
@@ -3725,7 +3859,8 @@ _sm_sections = [("Start here", [("/", "Front page"), ("/today/", "Daily games to
   ("Tags", [(f"/tags/{t}/", tag_label(t) + " daily games") for t in sorted(TAGS)]),
   ("For makers", [("/submit/", "Submit your game"), ("/submit-your-daily-game/", "Submit your daily game"),
     ("/makers/", "Maker promotion kit"), ("/badge/", "Listed on Playpost badge"),
-    ("/widget/", "Embed widget"), ("/share-kit/", "Share kit"), ("/refer/", "Referral link"),
+    ("/widget/", "Embed widget"), ("/share-kit/", "Share kit"),
+    ("/promo-pack/", "Maker Promo Pack — 7 ready posts"), ("/refer/", "Referral link"),
     ("/press-kit/", "Press kit"), ("/advertise/", "Advertise / Boost"),
     ("/about/", "About Playpost Daily"), ("/privacy/", "Privacy policy"), ("/terms/", "Terms of use")])]
 _sm_body = f"""

@@ -109,6 +109,8 @@ b = _kit("""
 <div class="plan"><h3>🏅 Listed badge</h3><p>A personalised badge for your site or README that links players to your Playpost page — and to their next daily game after yours.</p><a class="btn" href="__BASE__/badge/">Make my badge</a></div>
 <div class="plan"><h3>🧩 Embed widget</h3><p>One line of code puts your game card — or today's five daily games — on your site, blog or link-in-bio page. Updates itself daily.</p><a class="btn" href="__BASE__/widget/">Get the widget</a></div>
 <div class="plan"><h3>📣 Share kit</h3><p>Ready-to-post text for X, Threads, Bluesky and WhatsApp, plus a share card image with your game's artwork. Copy, post, done.</p><a class="btn" href="__BASE__/share-kit/">Open share kit</a></div>
+<div class="plan"><h3>🎁 Maker Promo Pack</h3><p>Seven ready-to-copy question-hook posts for Threads, X, Bluesky and Pinterest — plus a poster image. Type your game name, copy, post.</p><a class="btn" href="__BASE__/promo-pack/">Make my promo pack</a></div>
+<div class="plan"><h3>🚀 Launch Week</h3><p>Newly listed maker games race every week, ranked by real ❤️ votes. The top 3 wear the Game of the Week badge — share your race link.</p><a class="btn" href="__BASE__/launch-week/">See the race</a></div>
 <div class="plan"><h3>🔗 Referral link — earn free Boost</h3><p>Invite players and fellow makers with your own link. Visits are counted honestly (once per session): every 3 visitors earn your game 1 free Boost play at the top of the homepage.</p><a class="btn" href="__BASE__/refer/">Get my link</a></div>
 <div class="plan"><h3>🗞️ Press kit</h3><p>Logos, screenshots, one-line descriptions and polite outreach templates for blogs, newsletters and directories.</p><a class="btn" href="__BASE__/press-kit/">Press kit</a></div>
 <div class="plan"><h3>⭐ Creator spotlight</h3><p>Tell the story behind your game. Spotlight features are free while Playpost grows — each week the maker whose link brought the most visitors gets the homepage spotlight.</p><a class="btn" href="__BASE__/spotlight/">Get featured</a></div>
@@ -398,7 +400,7 @@ __PICKER__
 <h2>Share card image</h2>
 <p>A 1200×630 card with your game's own artwork — attach it to the post.</p>
 <p><button class="btn" type="button" id="share-card-btn">Download share card (PNG)</button></p>
-<p class="fine">Post where your players already follow you, once per platform per announcement. Repeating the same post daily reads as spam and gets muted — a fresh angle each week beats volume.</p>
+<p class="fine">Post where your players already follow you, once per platform per announcement. Repeating the same post daily reads as spam and gets muted — a fresh angle each week beats volume. Want a whole week of posts at once? The <a href="__BASE__/promo-pack/">Maker Promo Pack</a> writes 7 question-hook posts (Threads, X, Bluesky, Pinterest) plus a poster image from just your game name and category.</p>
 </div>
 <script>
 (function(){
@@ -576,3 +578,145 @@ write("press-kit/index.html", page(
     "/press-kit/", b, ld,
     keywords="playpost press kit, daily games directory press, media kit"))
 new_urls.append("/press-kit/")
+
+# ---- /promo-pack/ (2026-12-24): 7 ready-to-copy posts + poster ----
+# Template-based, runs entirely in the maker's browser: no AI API, no
+# account, no auto-posting. Honest wording throughout — ready posts, never
+# guaranteed players/plays. Listing stays free; Boost mentioned as optional.
+_promo_cats = [c for c in CATS if c != "Action"]
+_promo_opts = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in _promo_cats)
+b = _kit("""
+<div class="crumbs"><a href="__BASE__/">Front page</a> / <a href="__BASE__/makers/">Makers</a> / Promo pack</div>
+<section class="hero"><h1>🎁 Maker Promo Pack — 7 posts, ready to copy</h1>
+<p>Type your game name, pick its category, paste your Playpost page link (or just your slug). You get seven question-hook posts for Threads, X, Bluesky and Pinterest, plus a poster image — copy, post where your players already follow you, done. Free, no account, nothing posts itself.</p></section>
+<div class="prose">
+<label style="display:block;margin:14px 0 6px"><b style="color:#fff">Your game name</b><br>
+<input id="pp-name" list="pp-games" type="text" maxlength="60" autocomplete="off" placeholder="e.g. WordJump" style="width:100%;max-width:520px;padding:13px 16px;border-radius:12px;margin-top:6px">
+<datalist id="pp-games"></datalist></label>
+<label style="display:block;margin:14px 0 6px"><b style="color:#fff">Category</b><br>
+<select id="pp-cat" style="padding:12px 14px;border-radius:12px;margin-top:6px">__CATOPTS__</select></label>
+<label style="display:block;margin:14px 0 6px"><b style="color:#fff">Your Playpost page URL — or just your slug</b><br>
+<input id="pp-url" type="text" maxlength="200" autocomplete="off" placeholder="wordjump  —  or  __BASE__/games/wordjump/" style="width:100%;max-width:520px;padding:13px 16px;border-radius:12px;margin-top:6px"></label>
+<p class="fine" id="pp-note" role="status">Fill the three boxes and your 7 posts appear below. Not listed yet? <a href="__BASE__/submit/">Submit your game free first</a> — listing is always free.</p>
+<div id="pp-posts"></div>
+<h2>Poster image</h2>
+<p>A 1200×630 poster with your game name and category — attach it to any of the posts above.</p>
+<p><button class="btn" type="button" id="pp-poster">Download poster (PNG)</button></p>
+<h2>Honest fine print</h2>
+<p>These are ready-made posts, not a promise: no tool can guarantee players, clicks or plays, and we never claim otherwise. What the pack does is save you the blank-page hour — a playable question, a reply invite, and a tracked link so you can see visits arrive. Post once per platform, say the game is yours, and reply to everyone who answers. Want the top spot on the homepage as well? Optional <a href="__BASE__/advertise/">Boost starts at $5</a> — placement promised, clicks never guaranteed. Listing itself is always free.</p>
+</div>
+<style>
+.pp-post{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:16px;margin:14px 0}
+.pp-post h3{margin:0 0 8px;color:#fff;font-size:16px}
+.pp-post textarea{width:100%;border-radius:12px;padding:12px}
+.pp-meta{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.pp-count{color:var(--faint);font-size:13px}.pp-count.over{color:#f87171;font-weight:800}
+</style>
+<script src="__BASE__/assets/games-data.js"></script>
+<script>
+(function(){
+var BASE="__BASE__";
+var nameEl=document.getElementById("pp-name"),catEl=document.getElementById("pp-cat"),
+    urlEl=document.getElementById("pp-url"),note=document.getElementById("pp-note"),
+    box=document.getElementById("pp-posts");
+var dl=document.getElementById("pp-games");
+if(window.PP_GAMES)PP_GAMES.forEach(function(g){var o=document.createElement("option");o.value=g.name;dl.appendChild(o);});
+var Q={
+"Word":"Can you find today's hidden word before your coffee goes cold?",
+"Trivia and guessing":"How many of today's questions can you get right — no Googling?",
+"Logic":"Today's grid has exactly one solution. Can you find it without guessing?",
+"Geography":"Can you name today's place from the clues alone?",
+"Movies and music":"One frame, one guess — can you name today's film?",
+"Fandom":"True fans only: can you guess today's character from the first clue?",
+"Sports":"Can you fill today's grid without a single wrong pick?",
+"Rare answers":"Everyone says the obvious answer. Can you think of the rare one?",
+"Arcade":"Sixty seconds, one daily challenge — what score can you post?"};
+function slugOf(){var v=(urlEl.value||"").trim();
+ var m=v.match(/\\/games\\/([a-z0-9-]+)/i);if(m)return m[1].toLowerCase();
+ if(/^[a-z0-9-]+$/i.test(v))return v.toLowerCase();return "";}
+function link(src){var v=(urlEl.value||"").trim(),slug=slugOf(),u;
+ if(slug)u=BASE+"/games/"+slug+"/";
+ else if(/^https?:\\/\\//i.test(v))u=v;
+ else u=BASE+"/";
+ return u+(u.indexOf("?")===-1?"?":"&")+"utm_source="+src+"&utm_medium=social&utm_campaign=maker_promo_pack"+(slug?"&ref="+slug:"");}
+function posts(name,cat){
+ var q=Q[cat]||"Can you beat today's puzzle?";
+ var c=cat.toLowerCase();
+ return [
+ {p:"Threads",src:"threads",t:q+"\\n\\nThat's today's "+name+" — my free daily "+c+" game, one puzzle a day, no sign-up. Play it, then reply with your score (no spoilers!): "+link("threads")},
+ {p:"X",src:"x",t:q+"\\n\\nToday's "+name+" is live — my free daily "+c+" game on Playpost Daily. Reply with your score 👇 "+link("x")},
+ {p:"Bluesky",src:"bluesky",t:"Morning puzzle check ☕ "+q+"\\n\\nI made "+name+", a free daily "+c+" game — one puzzle a day in your browser. Try today's and tell me how you did: "+link("bluesky")},
+ {p:"Pinterest",src:"pinterest",t:name+" — free daily "+c+" game. "+q+" One fresh puzzle every day, plays in your browser, no download and no sign-up. Save this pin for your morning routine and play today's: "+link("pinterest")},
+ {p:"Threads",src:"threads",t:"Honest question: how long did today's "+name+" take you?\\n\\nIt's my daily "+c+" game — most people finish with their coffee. Beat it and reply with your time: "+link("threads")},
+ {p:"X",src:"x",t:"New daily game alert 🚀 "+name+" just joined Playpost Daily alongside __COUNT__ free daily games. "+q+" "+link("x")},
+ {p:"Pinterest",src:"pinterest",t:"Your next morning ritual: "+name+", a free daily "+c+" puzzle. "+q+" New puzzle every day, phone-friendly, no app to install. Play today's here: "+link("pinterest")}];}
+function render(){
+ var name=(nameEl.value||"").trim(),cat=catEl.value;
+ if(!name||!(urlEl.value||"").trim()){box.innerHTML="";
+  note.textContent="Fill the three boxes and your 7 posts appear below. Not listed yet? Listing is always free — submit first, then come back.";return;}
+ note.innerHTML="✓ 7 posts ready for <b>"+ppEsc(name)+"</b>. Copy one, post it where your players already are, and reply to everyone who answers. One post per platform — repeats read as spam.";
+ box.innerHTML=posts(name,cat).map(function(x,i){
+  var over=x.p==="X"&&x.t.length>280;
+  return '<div class="pp-post"><h3>Post '+(i+1)+' · '+x.p+'</h3>'+
+  '<textarea readonly rows="5" id="pp-post-'+i+'">'+ppEsc(x.t)+'</textarea>'+
+  '<div class="pp-meta"><button class="btn" type="button" data-copy-post="'+i+'">Copy post</button>'+
+  '<span class="pp-count'+(over?" over":"")+'">'+x.t.length+' characters'+(x.p==="X"?" / 280 for X":"")+'</span></div></div>';}).join("");}
+box.addEventListener("click",function(e){var b=e.target.closest("[data-copy-post]");if(!b)return;
+ var t=document.getElementById("pp-post-"+b.getAttribute("data-copy-post"));t.select();
+ if(navigator.clipboard)navigator.clipboard.writeText(t.value);
+ b.textContent="Copied ✓";setTimeout(function(){b.textContent="Copy post";},1800);});
+function autofill(){var v=(nameEl.value||"").trim().toLowerCase();if(!window.PP_GAMES||!v)return;
+ for(var i=0;i<PP_GAMES.length;i++){var g=PP_GAMES[i];
+  if(g.name.toLowerCase()===v){catEl.value=g.category;
+   if(!(urlEl.value||"").trim())urlEl.value=g.slug;break;}}}
+[nameEl,catEl,urlEl].forEach(function(el){el.addEventListener("input",function(){autofill();render();});
+ el.addEventListener("change",function(){autofill();render();});});
+var q=new URLSearchParams(location.search).get("game");
+if(q&&window.PP_GAMES){for(var i=0;i<PP_GAMES.length;i++){if(PP_GAMES[i].slug===q){
+ nameEl.value=PP_GAMES[i].name;catEl.value=PP_GAMES[i].category;urlEl.value=q;break;}}}
+render();
+document.getElementById("pp-poster").addEventListener("click",function(){
+ var name=(nameEl.value||"").trim()||"My Daily Game",cat=catEl.value,slug=slugOf();
+ var c=document.createElement("canvas");c.width=1200;c.height=630;var x=c.getContext("2d");
+ var grad=x.createLinearGradient(0,0,1200,630);
+ grad.addColorStop(0,"#14264a");grad.addColorStop(1,"#070b14");
+ x.fillStyle=grad;x.fillRect(0,0,1200,630);
+ function rr(a,b2,w,h,r){x.beginPath();x.moveTo(a+r,b2);
+  x.arcTo(a+w,b2,a+w,b2+h,r);x.arcTo(a+w,b2+h,a,b2+h,r);
+  x.arcTo(a,b2+h,a,b2,r);x.arcTo(a,b2,a+w,b2,r);x.closePath();}
+ function finish(){
+  x.fillStyle="#a3e635";x.font="800 40px Arial";x.fillText("PLAYPOST DAILY",64,96);
+  x.fillStyle="#ffffff";x.font="800 76px Arial";
+  var n=name;while(x.measureText(n).width>660&&n.length>4)n=n.slice(0,-1);
+  x.fillText(n,64,224);
+  x.fillStyle="#9fb0c7";x.font="400 36px Arial";
+  x.fillText(cat+" · one puzzle a day · free",64,290);
+  x.font="400 32px Arial";
+  var question=Q[cat]||"Can you beat today's puzzle?",words=question.split(" "),line="",yy=356;
+  words.forEach(function(w){if(x.measureText(line+" "+w).width>640){x.fillText(line,64,yy);yy+=44;line=w;}
+   else line=line?line+" "+w:w;});
+  if(line)x.fillText(line,64,yy);
+  x.fillStyle="#a3e635";rr(64,470,300,72,36);x.fill();
+  x.fillStyle="#16260a";x.font="800 34px Arial";x.fillText("Play today →",104,518);
+  x.fillStyle="#ffffff";x.font="700 28px Arial";
+  x.fillText("dharmeshtal85-blip.github.io/playpost",64,592);
+  c.toBlob(function(blob){if(!blob)return;
+   var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+   a.download=(slug||"my-game")+"-promo-poster.png";
+   document.body.appendChild(a);a.click();a.remove();},"image/png");}
+ if(slug){var img=new Image();
+  img.onload=function(){x.save();rr(760,90,380,238,20);x.clip();
+   x.drawImage(img,760,90,380,238);x.restore();
+   x.strokeStyle="#a3e635";x.lineWidth=3;rr(760,90,380,238,20);x.stroke();finish();};
+  img.onerror=finish;img.src=BASE+"/assets/thumbs/"+slug+".webp";}
+ else finish();});
+})();
+</script>
+""").replace("__CATOPTS__", _promo_opts) + _RULES
+ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Promo pack", "/promo-pack/")])]
+write("promo-pack/index.html", page(
+    "Maker Promo Pack — 7 Ready-to-Post Social Posts | Playpost Daily",
+    "Daily game makers: type your game name and category, get 7 ready-to-copy question-hook posts for Threads, X, Bluesky and Pinterest plus a poster image. Free, no account, no auto-posting.",
+    "/promo-pack/", b, ld,
+    keywords="promote my game, social media posts for game makers, maker promo pack, daily game promotion"))
+new_urls.append("/promo-pack/")
