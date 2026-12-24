@@ -25642,5 +25642,27 @@
    "phone-friendly"
   ],
   "added": "2026-12-23"
+ },
+ {
+  "name": "Linklit.site",
+  "slug": "linklit",
+  "url": "https://linklit.site/",
+  "category": "Word",
+  "description": "A daily seven-word chain where each neighbouring pair must form a familiar compound word or common phrase.",
+  "how": "The first and last words of the chain are given; you fill the five in between so every link makes a real phrase, working from either end. Completed links light up as you go, the first letter of each word is free, and extra hint letters add 15 seconds to your time. One new chain every day, with archive replays and custom challenges, free in the browser with no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Linklit.site",
+  "maker_url": "https://linklit.site/"
  }
 ]
