@@ -26375,5 +26375,229 @@
   ],
   "added": "2026-12-24",
   "sponsored": false
+ },
+ {
+  "name": "Daily Dually",
+  "slug": "daily-dually",
+  "url": "https://www.dailydually.com/",
+  "category": "Word",
+  "description": "Two hidden answers, one secret link — hot-and-cold clues point you to both.",
+  "how": "Every guess scores how close it is to each of today's two answers. Find both, then explain in one sentence what connects them for bonus points. Free, no sign-up, new puzzle at midnight Eastern.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Drake Nabozny"
+ },
+ {
+  "name": "PuzzleVitamin",
+  "slug": "puzzlevitamin",
+  "url": "https://www.puzzlevitamin.com/",
+  "category": "Logic",
+  "description": "Eighteen small daily puzzles — words, colours, flags and grids — in one calm hub.",
+  "how": "Pick a single game or run the five-game morning playlist. Every board refreshes daily at local midnight, streaks save in your browser, and archive plus unlimited practice are free with no login.",
+  "minutes": 10,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Delta",
+  "slug": "daily-delta",
+  "url": "https://dailydelta.org/",
+  "category": "Logic",
+  "description": "See a mystery curve, type the function that draws it — six guesses, scored by closeness.",
+  "how": "Each guess is plotted over today's graph and given a percentage match; reach 99.5% to solve it. Puzzles get harder through the week and the answer is explained the next day. Free, no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "maths",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Puzzli",
+  "slug": "puzzli",
+  "url": "https://puzzli.io/",
+  "category": "Trivia and guessing",
+  "description": "Six sharp number-and-logic questions a day on a pixel trip from Sydney to New York.",
+  "how": "Everyone gets the same six quant-style puzzles daily. Solve them to travel further, race friends live on the same set, or play the market-making duel. Free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "maths",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Turn Once",
+  "slug": "turn-once",
+  "url": "https://turnonce.com/",
+  "category": "Logic",
+  "description": "Pick one launch angle and send a brass shuttle through all three turning gates.",
+  "how": "The daily rail is the same for everyone: set your angle once, launch, and watch each gate rotate or mirror the piece before the final shutter. Free as a guest, new rail at midnight UTC.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Rookwell Mysteries",
+  "slug": "rookwell-mysteries",
+  "url": "https://rookwellmysteries.com/",
+  "category": "Logic",
+  "description": "A tiny daily whodunit — work out who went when, then name the culprit.",
+  "how": "Read the case clues and mark a four-by-four logic grid to match each suspect to their turn, using two hints if needed. A fresh case opens at local midnight, with a 30-day archive, free and no account.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "mystery",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Clara D Rookwell"
+ },
+ {
+  "name": "Ribblix",
+  "slug": "ribblix",
+  "url": "https://ribblix.io/",
+  "category": "Logic",
+  "description": "Hop a frog across every lily pad exactly once — each pad sinks behind you.",
+  "how": "Three daily ponds, same for everyone, one clock across all of them. Plan the whole route before you hop, because there are no second hops. Free, no download or sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Achoo",
+  "slug": "achoo",
+  "url": "https://achoo.fun/",
+  "category": "Trivia and guessing",
+  "description": "Pick patient zero in five themed rooms and watch one sneeze spread.",
+  "how": "Each room has its own rule for who can catch a sneeze from whom. You get 30 seconds to choose the one guest who starts the biggest outbreak. A new daily puzzle, free with no accounts or ads.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Arrow Puzzle",
+  "slug": "arrow-puzzle",
+  "url": "https://arrowpuzzle.app/",
+  "category": "Logic",
+  "description": "Clear a board of arrows in the right order — one wrong tap can jam the whole grid.",
+  "how": "Today's shared daily board resets at midnight UTC with a strict one-life rule, alongside 100 journey levels. Free in the browser, no download or account.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Hedgehoku",
+  "slug": "hedgehoku",
+  "url": "https://garliccheesegames.com/hedgehoku/daily/",
+  "category": "Logic",
+  "description": "Place one hedgehog in every row, column and colour region — no touching allowed.",
+  "how": "A fresh board every day: tap to mark crosses, double-tap to place a hedgehog, and use hints or pencil marks when stuck. Free in the browser, no download.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Garlic Cheese Games"
+ },
+ {
+  "name": "Does Monday Work?",
+  "slug": "does-monday-work",
+  "url": "https://www.doesmondaywork.com/",
+  "category": "Logic",
+  "description": "Fit every event onto a monthly calendar so all the scheduling rules hold.",
+  "how": "Place events day by day while new rules and disruptions arrive mid-puzzle; the daily challenge is the same for everyone, with archive and streaks. Free, playable as a guest.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Raymart Pamplona"
  }
 ]
