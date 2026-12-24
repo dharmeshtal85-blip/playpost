@@ -25977,5 +25977,403 @@
   "sponsored": false,
   "maker": "Lz020316",
   "maker_url": "https://github.com/Lz020316"
+ },
+ {
+  "name": "Cipherwink",
+  "slug": "cipherwink",
+  "url": "https://cipherwink.com/cryptoquote",
+  "category": "Word",
+  "description": "A daily cryptogram quote: every letter stands for another, and the author is your first clue.",
+  "how": "Work out the substitution alphabet a letter at a time until the famous quote reads clearly. There is no timer and no account, and past days sit in the archive if you want another round. Free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "keyboard"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Samey",
+  "slug": "samey",
+  "url": "https://samey.uk/",
+  "category": "Word",
+  "description": "Four goes to find the hidden word that means the same as the one you are given.",
+  "how": "Each guess earns a clue about the kind of word you are hunting — a thing word, a doing word or a describing word — and the answer is always the same kind as the starter. One puzzle a day, free and ad-free, with streaks kept on your device.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "REDUCE",
+  "slug": "reduce",
+  "url": "https://reduce.games/",
+  "category": "Word",
+  "description": "Shrink a seven-letter root word down to three letters in four careful moves.",
+  "how": "Each move trims the word while keeping it a real word, so the order you cut in decides whether you reach a valid three-letter finish. A fresh root lands daily; play free in the browser with no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Flipside",
+  "slug": "flipside",
+  "url": "https://flipside.clevergoat.com/",
+  "category": "Word",
+  "description": "One board, two answers: guess the front word, flip it over, then guess the word on the back.",
+  "how": "The front plays like a familiar letter-guessing board; turning it over reveals a second hidden word that shares the same day's puzzle. A new pair arrives every day from CleverGoat, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Gramlet",
+  "slug": "gramlet",
+  "url": "https://gramlet.co.uk/",
+  "category": "Word",
+  "description": "Claim letters on a hidden 8x8 grid, then spell the best word you can from what you hold.",
+  "how": "Everyone gets the same grid each day with only the edge showing. On each of eight turns you claim a letter next to one you already hold and spell one word from your letters. A new grid arrives at midnight UK time; free, no sign-up.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Wrong Answers Only",
+  "slug": "wrong-answers-only",
+  "url": "https://wrong-answers-only.com/",
+  "category": "Trivia and guessing",
+  "description": "Being right scores nothing: guess the wrong answer most people would give.",
+  "how": "Three questions a day, 25 seconds each. You are not hunting the correct answer but the popular wrong one, so think like the crowd rather than the textbook. A new set unlocks at midnight Eastern, with an archive for missed days.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Changel",
+  "slug": "changel",
+  "url": "https://changel.app/",
+  "category": "Trivia and guessing",
+  "description": "A real number from the past — how many times bigger or smaller did it get?",
+  "how": "Five rounds a day: slide right if the number grew, left if it shrank, and the closer your size guess the more points you earn. You get 20 seconds a round and the wrong direction scores zero. Free, no account needed.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Roll",
+  "slug": "daily-roll",
+  "url": "https://playdailyroll.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily naming game: name as many as you can and keep your snowball rolling.",
+  "how": "Each day hides a category — states, teams, countries, elements and the like — revealed when you start. Every correct name keeps the roll going and builds your score. Free in the browser, with an archive of past days.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Fall in Line",
+  "slug": "fall-in-line",
+  "url": "https://fallinline.app/",
+  "category": "Trivia and guessing",
+  "description": "Five lines of five ducklings a day: drag each line into the right order.",
+  "how": "Every line is five things of a kind plus a way to order them — widest first, earliest first, fastest first. Arrange the ducklings behind their mother and lock in to see how many fell in line. Free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Topple",
+  "slug": "topple",
+  "url": "https://topple.fun/",
+  "category": "Trivia and guessing",
+  "description": "A daily guessing game built on answers from real people: are you normal?",
+  "how": "Guess where the crowd landed on each day's question and see how your instincts compare with everyone else's. A new puzzle lands daily, free in the browser with no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Foldlet",
+  "slug": "foldlet",
+  "url": "https://foldlet.net/",
+  "category": "Logic",
+  "description": "Help a tiny astronaut reach the exit by folding the world between dimensions.",
+  "how": "Flatten the world into 2D to cross a gap, fold it into a single line, or step into the fourth dimension to find another way through. Everyone gets the same spatial puzzle each day, free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Glacier Glide",
+  "slug": "glacier-glide",
+  "url": "https://www.glacierglide.app/",
+  "category": "Logic",
+  "description": "Slide every penguin across the ice into the igloo of its own colour.",
+  "how": "One swipe moves every penguin together in that direction, so each slide has to set up the next. A new daily challenge sits alongside 150 levels, free in the browser with no account.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Nuzzle",
+  "slug": "nuzzle",
+  "url": "https://absurdlyobvious.com/nuzzle/",
+  "category": "Logic",
+  "description": "One counter in every row and column, and each number counts the counters touching it.",
+  "how": "Place the counters so every row and column holds exactly one and every number's touching count adds up. One small board a day, with past boards and a hard mode if you want more. Free, no account.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Hawfold",
+  "slug": "hawfold",
+  "url": "https://hawfold.com/",
+  "category": "Logic",
+  "description": "A daily logic puzzle drawn as an English parish map, solved by planting hedges.",
+  "how": "Plant hedges until every numbered field has exactly the right count; get it right and the hedges form a single loop that never branches or crosses. Everyone gets the same parish on the same day, and a teacher explains why each step is forced. Free, no advertising.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Matinee",
+  "slug": "matinee",
+  "url": "https://matineegame.com/",
+  "category": "Movies and music",
+  "description": "Six famous films a day: type the year each one came out, closer years rate higher.",
+  "how": "You get 20 seconds per film and a rating out of 10 for the set — an exact year scores best, a year or two off still earns plenty. A free daily movie game with no ads or sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Spawnle",
+  "slug": "spawnle",
+  "url": "https://www.spawnle.online/",
+  "category": "Fandom",
+  "description": "Find the mystery video game in ten guesses, with eleven clues to work from.",
+  "how": "Search for a title and select it to reveal clues: pink for an exact match, yellow for close or shared details, gray for no match, with arrows pointing toward the answer. One mystery game a day, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "video-games",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "WorldGuessr",
+  "slug": "worldguessr",
+  "url": "https://www.worldguessr.com/daily",
+  "category": "Geography",
+  "description": "Three Street View locations a day, 60 seconds each: drop your pin where you think you are.",
+  "how": "Everyone gets the same three locations at midnight, one attempt a day, each round worth up to 5,000 points for a 15,000-point perfect day. Keep a streak and see how you rank, no account needed.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Holes",
+  "slug": "daily-holes",
+  "url": "https://dailyholes.com/",
+  "category": "Sports",
+  "description": "A new nine-hole golf course every day, played on pure timing.",
+  "how": "Set your line, then stop the swing meter at the right moment — every shot comes down to timing as you chase hole-in-ones and compare your round on the daily leaderboard. Free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Think Rarer",
+  "slug": "think-rarer",
+  "url": "https://thinkrarer.com/",
+  "category": "Rare answers",
+  "description": "Name a cheese, a dog breed or a Pixar film — the fewer people who would say it, the more you score.",
+  "how": "Today's fixed seven prompts accept any correct answer, but the obvious first thought scores least, so dig for the deep cut that still fits. Free in the browser, with an archive and unlimited mode.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Sandfall",
+  "slug": "sandfall",
+  "url": "https://camibleid.itch.io/sandfall",
+  "category": "Arcade",
+  "description": "Drop blocks that melt into falling sand; connect one colour wall to wall to clear it.",
+  "how": "The daily challenge gives everyone the same dunes with 15 pieces, rotating weather and three stars to earn, alongside a relaxing classic mode and a two-minute time attack. Free on itch.io, plays best on a phone in portrait.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
  }
 ]
