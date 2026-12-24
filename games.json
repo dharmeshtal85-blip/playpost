@@ -25955,5 +25955,27 @@
   "sponsored": false,
   "maker": "Amol Kamble",
   "maker_url": "https://netsudoku.com/about/"
+ },
+ {
+  "name": "Sundial Strait",
+  "slug": "sundial-strait",
+  "url": "https://lz020316.github.io/sundial-strait/#daily",
+  "category": "Logic",
+  "description": "A daily ferry-route puzzle: sail every dashed route exactly once and finish at the striped lighthouse.",
+  "how": "Tap a ringed island to sail there, using each route once before docking at the lighthouse — islands can be revisited, routes cannot. Every crossing flips the sky between day and night, and sun- and moon-gated routes only open in their own light, so the order you choose decides what stays reachable. A fresh daily challenge sits alongside 18 charts, with undo, restart and hints. Free in the browser, no account.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false,
+  "maker": "Lz020316",
+  "maker_url": "https://github.com/Lz020316"
  }
 ]
