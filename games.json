@@ -27010,5 +27010,403 @@
   "sponsored": false,
   "maker": "Kibuma",
   "maker_url": "https://kibuma.site/"
+ },
+ {
+  "name": "Lingerleaf",
+  "slug": "lingerleaf",
+  "url": "https://tapgrovegames.com/g/lingerleaf/?daily",
+  "category": "Word",
+  "description": "A cosy themed word-search where the day's grid also hides a secret message.",
+  "how": "Find the 9 to 12 listed words around one theme hidden in the letter grid by dragging across them. Once every word is found, the leftover letters reveal the day's message. One new puzzle a day, the same for everyone, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Pirmyd",
+  "slug": "pirmyd",
+  "url": "https://wordfinder.yourdictionary.com/play/pirmyd/",
+  "category": "Word",
+  "description": "Climb a word pyramid, solving a clued anagram that shrinks by one letter at each level.",
+  "how": "Solve the long base word from its clue using the given letters, then build each next word only from the letters of the one below, dropping one letter each time. Tries shrink as you climb, down to a single shot at the top. A fresh pyramid drops every night at midnight.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Cheapz",
+  "slug": "cheapz",
+  "url": "https://cheapz.app/en/",
+  "category": "Word",
+  "description": "A friendly word sorter with its own hand-written daily groups of four.",
+  "how": "Sixteen mixed-up words must be sorted into four groups of four by what they share. You have four mistakes before the puzzle ends, and a new puzzle arrives every day at midnight.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Glyphmere",
+  "slug": "glyphmere",
+  "url": "https://pnscripts.itch.io/glyphmere",
+  "category": "Word",
+  "description": "Spell words from a ring of letter stones to light lanterns on a moonlit lake.",
+  "how": "Drag, tap or type letters from the ring to spell words; each correct lantern word lights a lantern. Short bonus words earn hints that reveal one letter at a time, and the daily puzzle gives everyone the same letters.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Plusword Seven",
+  "slug": "plusword-seven",
+  "url": "https://plusword.co.uk/7-letter-word-game/",
+  "category": "Word",
+  "description": "The seven-letter stretch of the guessing game — eight tries and longer words to spot patterns in.",
+  "how": "Guess the hidden seven-letter word in eight tries, reading the green, yellow and grey tile feedback after each guess. Daily mode is one shared puzzle, free with no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Uniko",
+  "slug": "uniko",
+  "url": "https://www.playuniko.com/",
+  "category": "Trivia and guessing",
+  "description": "Ten open trivia questions where one correct answer each day is secretly forbidden.",
+  "how": "Type any valid answer within 20 seconds for each of the 10 questions, which narrow from hundreds of answers to just a few. Hit the day's hidden trap answer and your run ends instantly. Everyone gets the same ten questions and the same ten traps.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Floatillion",
+  "slug": "floatillion",
+  "url": "https://floatillion.online/",
+  "category": "Trivia and guessing",
+  "description": "Seven prompts where the most common answer, not the cleverest, floats you highest.",
+  "how": "Type one answer per prompt before the timer ends; answers are tiered by how common they are, the top tier scoring 100. Seven prompts make a perfect 700 as you rise from the deep ocean to the light. A new puzzle goes live once a day for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Poillirk",
+  "slug": "poillirk",
+  "url": "https://poillirk.com/",
+  "category": "Trivia and guessing",
+  "description": "Guess what most people would say first and climb a pixel balloon.",
+  "how": "Seven open survey prompts, 25 seconds each — type your first-instinct answer. Matching the number-one crowd answer lifts you 100 metres, with a speed bonus for answering in under 6 seconds. The daily climb is synced worldwide by UTC date.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Histoguessr",
+  "slug": "histoguessr",
+  "url": "https://histoguessr.fun/en/daily-history-challenge/",
+  "category": "Trivia and guessing",
+  "description": "Five historical events a day — pin each one to its year on a timeline.",
+  "how": "Read the event with its year hidden, drag the timeline to your best year and lock it in. Closer guesses score more, up to 1,000 per event and 5,000 for a perfect day. Everyone gets the same five events each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "history",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Motodle",
+  "slug": "motodle",
+  "url": "https://playmotodle.com/",
+  "category": "Trivia and guessing",
+  "description": "Name the day's motorbike — make, model and year — from a tight close-up photo.",
+  "how": "You get five guesses; each wrong one zooms the photo out to reveal more of the bike. Tiles hint at same-country makes, era-matching models and near years, and a new motorbike arrives each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Quorum",
+  "slug": "quorum",
+  "url": "https://www.quorum.day/",
+  "category": "Logic",
+  "description": "A one-rule number board where every touching group of equal numbers must be exactly that size.",
+  "how": "Fill the board with numbers so each connected group of equal numbers contains exactly that many cells. There is exactly one solution and every cell can be deduced without guessing. One new board a day, the same for everyone.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Zag Ultimate",
+  "slug": "zag-ultimate",
+  "url": "https://zagultimate.com/",
+  "category": "Logic",
+  "description": "Draw one unbroken line through every numbered checkpoint in order while filling the whole grid.",
+  "how": "Start on 1 and drag a single path that visits 2, 3 and so on in ascending order. The line must cover every square exactly once and end on the highest number. The Daily Mini is one puzzle a day, the same for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Otters",
+  "slug": "otters",
+  "url": "https://arling.sk/games/otters/",
+  "category": "Logic",
+  "description": "A river-loop puzzle where one closed loop must hug the numbered patches just right.",
+  "how": "Draw one closed loop along the grid lines so each numbered patch has exactly that many of its sides on the loop. Difficulty grows through the week, easy Monday to hardest Sunday, with a new river every day and exactly one solution.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Magpies",
+  "slug": "magpies",
+  "url": "https://arling.sk/games/magpies/",
+  "category": "Logic",
+  "description": "A nonogram picture puzzle where row and column counts reveal what the magpies brought home.",
+  "how": "Use the number clues beside each row and above each column to fill in runs of cells in order, with gaps between runs. The finished grid reveals a hidden picture, and a new one appears at midnight for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Strumdle",
+  "slug": "strumdle",
+  "url": "https://strumdle.com/",
+  "category": "Movies and music",
+  "description": "Recognise a song purely from its scrolling guitar-style note chart.",
+  "how": "Press play and watch coloured notes run down five lanes with simulated guitar sounds, then type the song name. Each wrong guess lets the chart play two seconds longer, with six attempts in all and one numbered song per day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "AOTdle",
+  "slug": "aotdle",
+  "url": "https://aotdle.net/games/aotdle",
+  "category": "Fandom",
+  "description": "Work out the day's Attack on Titan character from regiment, Titan power and other traits.",
+  "how": "Type any character name and read the colour-coded row comparing regiment, status, age and origin with the hidden answer. You have eight guesses, with hint cards unlocking as you go, and a new character every day at midnight UTC.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Atlas Daily",
+  "slug": "atlas-daily",
+  "url": "https://atlasdaily.day/",
+  "category": "Geography",
+  "description": "Find five mystery places a day on a borderless 3D globe using escalating clues.",
+  "how": "Each round starts with a hard clue about history or landscape, and you may reveal up to four easier ones. Pin your answer on the nameless globe — fewer clues and closer pins score more, up to 1,000 a day, with the same five places for everyone.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Badgedle",
+  "slug": "badgedle",
+  "url": "https://badgedle.com/",
+  "category": "Sports",
+  "description": "Name eight football clubs a day from cropped, blurred or pixelated crests.",
+  "how": "Type a club name for each disguised badge, with three guesses per crest. Wrong guesses reveal more of the badge, and optional hints cost points. The same eight badges for everyone, with a new set each day.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Hopdown",
+  "slug": "hopdown",
+  "url": "https://www.hopdown.io/",
+  "category": "Rare answers",
+  "description": "Rare answers dig your bunny deeper — seven prompts on a shrinking clock.",
+  "how": "Type anything that fits each prompt; wrong guesses cost nothing while time remains. The rarer your accepted answer across six rarity tiers, the more metres your bunny digs. Every day has a new set of seven questions, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "ForkFree",
+  "slug": "forkfree",
+  "url": "https://forkfree.dev/games",
+  "category": "Arcade",
+  "description": "Five one-tap arcade games, each with one date-built course a day that everyone plays.",
+  "how": "Tap, click or press Space — the only control — in games like Orbit Snap, slinging between planets, or Stack Pulse, dropping sliding slabs. Run the day's course as often as you like; your best score counts and courses change at midnight UTC.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
  }
 ]
