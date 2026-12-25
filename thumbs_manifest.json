@@ -16899,5 +16899,18 @@
   "orig_h": 630,
   "bytes": 19478,
   "white_frac": null
+ },
+ {
+  "slug": "kibuma",
+  "name": "Kibuma",
+  "page": "https://kibuma.site/",
+  "source": "https://kibuma.site/og.png",
+  "status": "og",
+  "reason": null,
+  "final_image_url": "https://kibuma.site/og.png",
+  "orig_w": 1200,
+  "orig_h": 630,
+  "bytes": 10226,
+  "white_frac": 0.0
  }
 ]

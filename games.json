@@ -26989,5 +26989,26 @@
   ],
   "added": "2026-12-24",
   "sponsored": false
+ },
+ {
+  "name": "Kibuma",
+  "slug": "kibuma",
+  "url": "https://kibuma.site/",
+  "category": "Trivia and guessing",
+  "description": "Five instinct prompts a day — choose a colour, shape, speed, rhythm and sound, then see how close your gut feeling lands.",
+  "how": "Each day brings five sensory prompts. Turn the colour ring, bend the shape, set the pace, tap the rhythm and tune the tone, locking in each pick to score out of 500 and reveal your intuition compass. Free in the browser, no sign-up, new five at local midnight.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "Kibuma",
+  "maker_url": "https://kibuma.site/"
  }
 ]
