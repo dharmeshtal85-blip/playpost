@@ -26599,5 +26599,395 @@
   "added": "2026-12-24",
   "sponsored": false,
   "maker": "Raymart Pamplona"
+ },
+ {
+  "name": "WordSlip",
+  "slug": "wordslip",
+  "url": "https://dailyplay.com/play/wordslip",
+  "category": "Word",
+  "description": "Unscramble seven letters on a hex grid, then trace one path through every cell that spells the word.",
+  "how": "The day's seven letters sit scattered on a hexagonal board. Work out the word they make, then drag a single path that visits every cell in the right order. One board a day, free in the browser.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "18 Words",
+  "slug": "18-words",
+  "url": "https://18words.com/",
+  "category": "Word",
+  "description": "Unscramble 18 words against the clock, once a day.",
+  "how": "Each day brings a fresh set of 18 scrambled words to put back in order as fast as you can. One timed run a day, free to play, with your time to beat tomorrow.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "A to Z Today",
+  "slug": "a-to-z-today",
+  "url": "https://atoztoday.com/",
+  "category": "Word",
+  "description": "Find the day's five-letter word by narrowing it down alphabetically.",
+  "how": "Every guess tells you where the hidden word sits in the dictionary compared with your try, so the A-to-Z range keeps shrinking until only one word fits. A new puzzle every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Aura Clue",
+  "slug": "aura-clue",
+  "url": "https://auraclue.com/",
+  "category": "Word",
+  "description": "Hunt the secret word with alphabetical clues: earlier, later, and how many words lie between.",
+  "how": "Guess a word and learn whether the answer comes before or after it in the dictionary, plus roughly how many words separate the two. Close the gap until you land on today's word.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Anagramish",
+  "slug": "anagramish",
+  "url": "https://anagramish.com/",
+  "category": "Word",
+  "description": "Connect two five-letter words by changing one letter and rearranging the rest, step by step.",
+  "how": "Start from the day's first word and reach the target word in a chain: each step swaps a single letter and shuffles the others into a new real word. Free daily puzzle, no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "100 of Us",
+  "slug": "100-of-us",
+  "url": "https://logicers.com/100-of-us/",
+  "category": "Trivia and guessing",
+  "description": "Of 100 people in a country or the world, how many? One guess a day.",
+  "how": "Each day asks one question about the world's people framed as 100 of us. Give your single best number and see how close you came to the real share.",
+  "minutes": 1,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Allegedly",
+  "slug": "allegedly",
+  "url": "https://playallegedly.com/",
+  "category": "Trivia and guessing",
+  "description": "One blind item a day: name the redacted celebrity in three strikes.",
+  "how": "Read the day's gossip-style blind item with the name blacked out and work out which celebrity it describes. Three wrong guesses and the day is done.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "mystery",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Am I Dead?",
+  "slug": "am-i-dead",
+  "url": "https://www.amidead.gg/",
+  "category": "Trivia and guessing",
+  "description": "Ten famous faces a day: alive or dead, and how sure are you?",
+  "how": "Each day shows ten well-known people and asks the blunt question for every one. Call alive or dead, rate your confidence, and share your score.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Amist",
+  "slug": "amist",
+  "url": "https://amist.app/",
+  "category": "Trivia and guessing",
+  "description": "Put the day's five items in the right order before the clock runs out.",
+  "how": "Five things, one correct ranking, and about 25 seconds to arrange them. A new ranking puzzle lands every day.",
+  "minutes": 1,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "alikely",
+  "slug": "alikely",
+  "url": "https://www.lostartgames.com/alikely",
+  "category": "Trivia and guessing",
+  "description": "Tap the emojis that share today's hidden connection before your lives run out.",
+  "how": "A board of emojis hides one secret link between some of them. Pick out every emoji that belongs to the connection; wrong taps cost lives. New puzzle daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "0h n0",
+  "slug": "0h-n0",
+  "url": "https://0hn0.com/",
+  "category": "Logic",
+  "description": "Fill a grid of blue and red dots so every numbered blue dot sees exactly its count.",
+  "how": "Blue dots look along their row and column until a red dot blocks the view. Colour the grid so each number matches how many blue dots it can see. Fresh grids every day from the makers of 0h h1.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Agent Caesar",
+  "slug": "agent-caesar",
+  "url": "https://agentcaesar.com/",
+  "category": "Logic",
+  "description": "Decode the day's intercepted message by laying Caesar-shift blocks over the cipher.",
+  "how": "You are handed an encrypted intel message and a set of cipher blocks. Place the blocks so each shifted section turns back into readable words. A new daily cipher puzzle.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Alibi",
+  "slug": "alibi",
+  "url": "https://meridiangame.itch.io/alibi",
+  "category": "Logic",
+  "description": "Six witness statements, one impossible alibi: spot the lie in a new case each day.",
+  "how": "Read the day's short case and the six statements around it. Exactly one alibi cannot hold together — find the contradiction and accuse. About ninety seconds a day.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "ARCaptcha",
+  "slug": "arcaptcha",
+  "url": "https://arcaptcha.io/",
+  "category": "Logic",
+  "description": "Work out the rules of a tiny unexplained game by playing it — one game a day.",
+  "how": "No rules, no instructions: each day drops you into a small mystery game and you must figure out what it wants purely by experimenting. Built on the ARC-AGI-3 idea.",
+  "minutes": 8,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "mystery"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "CineGuessr Daily",
+  "slug": "cineguessr-daily",
+  "url": "https://cineguessr.com/en/daily",
+  "category": "Movies and music",
+  "description": "Name the day's film from six frames, starting with the least revealing.",
+  "how": "One film a day, the same for everyone: six stills appear one at a time from vaguest to clearest, and you have six tries to name the movie. Keep the streak going.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Bonedle",
+  "slug": "bonedle",
+  "url": "https://bonedle.rito.lol/",
+  "category": "Fandom",
+  "description": "Name the League of Legends champion from its skeleton moving through its animations.",
+  "how": "Each day one champion is reduced to a moving skeleton performing its real in-game animations. Watch the bones and guess who it is.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "video-games",
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Antipodal",
+  "slug": "antipodal",
+  "url": "https://antipodal.fun/",
+  "category": "Geography",
+  "description": "A marker sits on the globe: name the place on the exact opposite side of Earth.",
+  "how": "You are shown a hidden location and must find its antipode — the point straight through the planet. Five guesses with warmer-and-colder hints, a new spot daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Crestle",
+  "slug": "crestle",
+  "url": "https://playcrestle.com/",
+  "category": "Sports",
+  "description": "Name the hidden football club as each wrong crest uncovers the pixels it shares with it.",
+  "how": "Guess a club and the mystery crest reveals the parts your pick has in common with it — colours and shapes light up where they match. Ten tries to find today's club.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Bullseye 100",
+  "slug": "bullseye-100",
+  "url": "https://rarestanswer.com/bullseye-100/",
+  "category": "Rare answers",
+  "description": "One category a day, every answer worth its number: throw up to three darts to hit exactly 100.",
+  "how": "Pick answers from the day's category; each is worth points by how common it is. Combine up to three to total exactly 100 — go over and you bust. New category daily.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
+ },
+ {
+  "name": "Bonkle",
+  "slug": "bonkle",
+  "url": "https://bonkle.io/",
+  "category": "Arcade",
+  "description": "Aim a volley of balls at a board of numbered blocks and bonk the day's monster within five shots.",
+  "how": "Everyone gets the same board and the same monster each day. Angle each volley to chew through the numbered blocks and finish the monster in five volleys or fewer.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-24",
+  "sponsored": false
  }
 ]
