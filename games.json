@@ -27408,5 +27408,119 @@
   ],
   "added": "2026-12-25",
   "sponsored": false
+ },
+ {
+  "name": "RAREBOT",
+  "slug": "rarebot",
+  "url": "https://rarebot.finnstergram.com/?from=site-playpost",
+  "category": "Rare answers",
+  "description": "Seven prompts a day from a robot host — the answer nobody else thinks of scores highest.",
+  "how": "Answer each of the day's seven prompts. The obvious pick scores about 1, while the rarest answer on the list scores 100, so it pays to think sideways. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "WHENBOT",
+  "slug": "whenbot",
+  "url": "https://whenbot.finnstergram.com/?from=site-playpost",
+  "category": "Trivia and guessing",
+  "description": "Drag six real events into the order they happened — three fresh rounds every day.",
+  "how": "Each round shows six things that really happened. Put them oldest-first across easy, medium and hard sets, with a limited number of checks to fix your order. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "history",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "GOLFBOT",
+  "slug": "golfbot",
+  "url": "https://golfbot.finnstergram.com/?from=site-playpost",
+  "category": "Arcade",
+  "description": "Three holes of robot mini golf a day, against a rival bot sure it is the best golfer alive.",
+  "how": "Drag back anywhere and let go to putt through the day's three holes — easy, medium and hard — while a smug robot rival keeps score. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "BETWEENBOT",
+  "slug": "betweenbot",
+  "url": "https://betweenbot.finnstergram.com/?from=site-playpost",
+  "category": "Word",
+  "description": "A secret word hides between two dictionary neighbours — every guess narrows the gap.",
+  "how": "You are shown two words and the hidden word sits alphabetically between them. Each guess closes the gap from one side, and there are three new words to corner every day. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "keyboard",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "TONBOT",
+  "slug": "tonbot",
+  "url": "https://tonbot.finnstergram.com/?from=site-playpost",
+  "category": "Trivia and guessing",
+  "description": "Name answers that add up to exactly 100 in three darts — go over and you are bust.",
+  "how": "A new category lands every day. Pick three answers whose values total exactly 100; overshoot and the run is bust, so the last dart is where nerve matters. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
  }
 ]
