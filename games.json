@@ -27522,5 +27522,405 @@
   "sponsored": false,
   "maker": "FinnBots",
   "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "Pyragrams",
+  "slug": "pyragrams",
+  "url": "https://www.pyralinks.com/puzzle/pyragrams/",
+  "category": "Word",
+  "description": "Rearrange the words in a little tree so every link makes a familiar two-word phrase.",
+  "how": "Words sit on a branching tree and each connection has to read as a common phrase, like 'peanut butter'. Swap words around until every branch fits. A fresh tree lands daily and it plays free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Pyraphemes",
+  "slug": "pyraphemes",
+  "url": "https://www.pyralinks.com/puzzle/pyraphemes/",
+  "category": "Word",
+  "description": "Shuffle loose word fragments on a tree until every connection joins into a real word.",
+  "how": "Each branch joins two fragments into one word, so moving a single piece can fix one link and break another. Rearrange the tree until all connections form proper words. New puzzle daily, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Rungs",
+  "slug": "rungs",
+  "url": "https://games.oddvale.com/rungs/",
+  "category": "Word",
+  "description": "Climb a word ladder one letter at a time, from the start word to the target.",
+  "how": "Change exactly one letter per rung, keeping every step a real word, until you reach the goal word. Three fresh ladders arrive every day, with a longer journey and endless practice if you want more. Free, no ads.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "keyboard",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Soupspell",
+  "slug": "soupspell",
+  "url": "https://games.oddvale.com/soupspell/",
+  "category": "Word",
+  "description": "Stir a bowl of floating letters and trace touching ones to spell words.",
+  "how": "Letters bob around in alphabet soup; drag through touching letters to build words before the bowl cools. Everyone gets the same Daily Bowl, plus a 90-second Rush and a relaxed Zen mode. Free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Overprint",
+  "slug": "overprint",
+  "url": "https://games.oddvale.com/overprint/",
+  "category": "Word",
+  "description": "Turn and restack punched cards until every row spells a word.",
+  "how": "Cards with punched holes layer over each other, and only the letters showing through count. Rotate and reorder the stack so each row reads as a proper word. Two solver-checked sheets a day, free with no ads.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Peekpedia",
+  "slug": "peekpedia",
+  "url": "https://peekpedia.com",
+  "category": "Trivia and guessing",
+  "description": "Guess the Wikipedia article from its pictures before the clues give it away.",
+  "how": "You are shown images from a mystery Wikipedia page and have to name the article they belong to. Each wrong guess reveals more to work with. One new article a day, the same for everyone, free in the browser.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Ordeno",
+  "slug": "ordeno",
+  "url": "https://ordeno.ws/en/daily",
+  "category": "Trivia and guessing",
+  "description": "Put the day's items in the right order, one placement at a time.",
+  "how": "A new category arrives daily and you slot each item into its correct place in the ranking, building the list piece by piece. Get the order right with as few misplacements as you can. Free in the browser.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Arena Rank",
+  "slug": "arena-rank",
+  "url": "https://playnewt.com/games/arena-rank/",
+  "category": "Trivia and guessing",
+  "description": "Rank five things in the right order in three tries, over three rounds a day.",
+  "how": "Each round gives you five items — planets, countries, films and more — and three attempts to line them up in the correct order, with feedback after every try. Three rounds daily plus unlimited practice, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "The Painting Code",
+  "slug": "the-painting-code",
+  "url": "https://playnewt.com/games/thepaintingcode/",
+  "category": "Trivia and guessing",
+  "description": "Name five famous paintings reduced to stripes of colour.",
+  "how": "Each artwork is squeezed into 120 colour stripes, hiding everything except its palette. Name the painting, reveal extra clues if you are stuck, and find which museum holds it. A new daily set, free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "history",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Upwell",
+  "slug": "upwell",
+  "url": "https://dailypuzzlegame.net/upwell",
+  "category": "Trivia and guessing",
+  "description": "Guess the answer most people will give and float your lantern crow to the moon.",
+  "how": "Six prompts a day, 30 seconds each, and the obvious answer is the winning one — the more common your pick, the higher the crow climbs. A fresh climb daily, free with no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Metro Maneuver",
+  "slug": "metro-maneuver",
+  "url": "https://metromaneuver.com",
+  "category": "Logic",
+  "description": "Connect pairs of metro stations on the day's map and chase a higher score.",
+  "how": "Draw lines linking each pair of matching stations without tangling the network, squeezing extra points from clever routing. A new transit-map puzzle every day, free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "geography-map",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Number Salad",
+  "slug": "number-salad",
+  "url": "https://numbersalad.com",
+  "category": "Logic",
+  "description": "Trace through numbers to build each target value in the daily challenge.",
+  "how": "Pick a path through the number grid so the values you collect add up to the target, then do it again for the next one. Open the Daily Challenge from the menu for today's set. Free in the browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Lookout",
+  "slug": "lookout",
+  "url": "https://games.oddvale.com/lookout/",
+  "category": "Logic",
+  "description": "Plant hedges so every robot lookout sees exactly its number of tiles.",
+  "how": "Each robot wants an exact count of visible tiles along its row and column. Place hedges to block views — never side by side, never splitting the field in two. Three fresh grids a day with hints that explain the logic.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Blinkwire",
+  "slug": "blinkwire",
+  "url": "https://games.oddvale.com/blinkwire/",
+  "category": "Logic",
+  "description": "Rotate wire tiles until every sleepy eye connects to the Big Eye.",
+  "how": "Turn each wire tile so the whole board links into one network feeding the Big Eye in the middle. A new daily board with streaks, plus journey levels and free play. Free, no ads.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Bollywoodle",
+  "slug": "bollywoodle",
+  "url": "https://bollywoodle.app",
+  "category": "Movies and music",
+  "description": "Name the day's Bollywood song by ear, by translated lyrics, or by instrument stems.",
+  "how": "Three daily modes for Hindi film music: short clips that lengthen after misses, lyrics revealed one translated line at a time, and separated drum, bass and melody tracks. Six tries each, new puzzles at midnight India time, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "music",
+   "movies",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Guess the Pokémon",
+  "slug": "guess-the-pokemon",
+  "url": "https://pokemondungeon.com/guess-the-pokemon/",
+  "category": "Fandom",
+  "description": "Guess the hidden Pokémon in eight tries from generation, type, height and weight clues.",
+  "how": "Name any of the 1,025 Pokémon and the board shows how close you are on generation, both types, height and weight, with arrows for higher or lower. Everyone gets the same Pokémon each day, free in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "pokemon",
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Flag a Day",
+  "slug": "flag-a-day",
+  "url": "https://flagaday.com",
+  "category": "Geography",
+  "description": "Name the day's hidden flag in six tries as its six tiles open.",
+  "how": "One flag a day hides under grey tiles. Every wrong country guess opens a tile and shows the distance and direction to the answer. Bonus rounds on the same country follow, free in the browser.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Connections: Soccer Edition",
+  "slug": "connections-soccer-edition",
+  "url": "https://www.nytimes.com/athletic/connections-soccer-edition/",
+  "category": "Sports",
+  "description": "Group sixteen soccer terms into four sets that share a hidden thread.",
+  "how": "The Athletic's soccer take on Connections: sort the sixteen terms into four groups of four, where each group shares a common link. Four mistakes and the day's puzzle is over. Free daily in the browser.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "word-hunt",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Rarewell",
+  "slug": "rarewell",
+  "url": "https://dailypuzzlegame.net/rarewell",
+  "category": "Rare answers",
+  "description": "Six prompts a day where the rarest correct answer wins the dive.",
+  "how": "Type something real that almost nobody else will say — the rarer your answer next to the crowd's favourite, the more points it earns and the deeper your little submersible slides. Same six prompts for everyone daily, free with no sign-up.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
+ },
+ {
+  "name": "Star Post",
+  "slug": "star-post",
+  "url": "https://games.oddvale.com/star-post/",
+  "category": "Arcade",
+  "description": "One launch, then gravity slingshots your robot courier through every mailbox.",
+  "how": "Aim a single launch and let each planet's gravity bend your courier's path through all the mailboxes to the dock. A new daily delivery for everyone, plus hand-built star systems. Free, no ads.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-25",
+  "sponsored": false
  }
 ]
