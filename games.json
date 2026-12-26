@@ -27922,5 +27922,393 @@
   ],
   "added": "2026-12-25",
   "sponsored": false
+ },
+ {
+  "name": "Daily Arrow Words",
+  "slug": "daily-arrow-words",
+  "url": "https://jeuxpixel.com/en/game/daily-arrow-words",
+  "category": "Word",
+  "description": "Arrow-word crosswords where the clues live inside the grid.",
+  "how": "Each clue sits in a blue square with an arrow pointing at its answer — fill the whole grid cleanly. Three fresh puzzles (easy, medium, hard) unlock every day at midnight, free in your browser.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "crossword",
+   "word-hunt",
+   "grid"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Word Tower",
+  "slug": "word-tower",
+  "url": "https://wordtower.itch.io/word-tower",
+  "category": "Word",
+  "description": "Spell words from falling letters before the seesaw tower tips over.",
+  "how": "Letter tiles drop onto a plank — build 4+ letter words across and down to clear them before the tower topples. Everyone gets the same 60 letters each day, with streaks and bonus words.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Mutatle",
+  "slug": "mutatle",
+  "url": "https://kaisalmon.itch.io/mutatle",
+  "category": "Word",
+  "description": "Unscramble six words by picking the exact four mutations, in order.",
+  "how": "Choose 4 of 12 letter mutations in the right sequence to fix today's six scrambled words, with colour feedback after each attempt. A new set arrives every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "logic-puzzle"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "WordMason",
+  "slug": "wordmason",
+  "url": "https://creadiv.itch.io/wordmason",
+  "category": "Word",
+  "description": "Slide rows of words to reveal the hidden vertical meta-word.",
+  "how": "Shift word rows sideways to line the grid up and uncover a secret word running down the middle, scoring as high as you can. A fresh daily challenge every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "ChainWork",
+  "slug": "chainwork",
+  "url": "https://highlyslow.itch.io/chainwork",
+  "category": "Word",
+  "description": "A daily word ladder from start anchor to goal, one letter at a time.",
+  "how": "Connect the two anchor words changing exactly one letter per rung, every step a real 4-letter word, with colour clues and hints. Today's edition plus an archive of past chains.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "wordle-like",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Noilion",
+  "slug": "noilion",
+  "url": "https://noilion.app/",
+  "category": "Trivia and guessing",
+  "description": "Aim for the middle: neither the obvious answer nor the obscure one.",
+  "how": "Name something in each of five daily categories, but the answer closest to 50% popularity moves your train furthest. Same deck for everyone, new prompts at midnight ET.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "rare-answer",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "QTNest Daily Trivia",
+  "slug": "qtnest-daily-trivia",
+  "url": "https://qtnest.com/games/daily-trivia",
+  "category": "Trivia and guessing",
+  "description": "Five mixed trivia questions a day, one go each.",
+  "how": "Geography, science, history, animals and food — the same five multiple-choice questions for everyone, with an explanation after each answer. New set at local midnight.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "HowMany",
+  "slug": "howmany",
+  "url": "https://howmany.at/",
+  "category": "Trivia and guessing",
+  "description": "One real-world quantity to estimate, six guesses to get close.",
+  "how": "Guess how many — of whatever today's question asks — with higher/lower and closeness hints, aiming to land within 20% of the real number. One numbered question a day for everyone.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Flyway",
+  "slug": "flyway",
+  "url": "https://flyway.gg/",
+  "category": "Trivia and guessing",
+  "description": "Drop a pin where each of today's five birds lives this month.",
+  "how": "Five bird species a day, the same for everyone — pin inside its current range for full marks, farther outside scores less. A map-guessing test for birders and the bird-curious.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "geography-map",
+   "trivia",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "ArtZoom",
+  "slug": "artzoom",
+  "url": "https://art-zoom.com/",
+  "category": "Trivia and guessing",
+  "description": "Name the painting from an extreme close-up that slowly zooms out.",
+  "how": "Start at a 12x canvas close-up and guess the artist or painting in six tries — every miss reveals more of the artwork. A free daily art puzzle.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Ballast",
+  "slug": "ballast",
+  "url": "https://ballast.yukigames.workers.dev/",
+  "category": "Logic",
+  "description": "Weigh five mystery crates and deduce their order in fewest weighings.",
+  "how": "Five identical crates weigh 1–5 kg — use the balance scale smartly to work out the full lightest-to-heaviest order. One puzzle a day, identical for everyone, resets at midnight.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Crown Puzzle",
+  "slug": "daily-crown-puzzle",
+  "url": "https://crowns.game/daily-crown-puzzle",
+  "category": "Logic",
+  "description": "One crown per row, column and region — none touching.",
+  "how": "Place crowns by pure deduction: exactly one in every row, column and coloured region, with no two touching. The board grows through the week, same puzzle for every player daily.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Petaldoku",
+  "slug": "petaldoku",
+  "url": "https://bonartgames.itch.io/petaldoku",
+  "category": "Logic",
+  "description": "A cozy Queens-style puzzle where solved flowers grow your garden.",
+  "how": "Place one flower per row, column and coloured region, none touching even diagonally. A new daily puzzle with difficulty label and streak, free with no ads.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Solodoku",
+  "slug": "solodoku",
+  "url": "https://matthodges.itch.io/solodoku",
+  "category": "Logic",
+  "description": "Star Battle logic: one item per row, column and colour region.",
+  "how": "Place exactly one themed item in each row, column and region with none touching — pure logic, no guessing. The Daily Challenge is the same puzzle for everyone, every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Emovi",
+  "slug": "emovi",
+  "url": "https://emovi.teuteuf.fr/",
+  "category": "Movies and music",
+  "description": "Name today's film from a short row of emoji, in three tries.",
+  "how": "Read the emoji clue and name the movie — hints like year, then director and cast, cost you a try. A new film puzzle every day at midnight.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "FNAF Wordle",
+  "slug": "fnaf-wordle",
+  "url": "https://ohmydle.com/games/fnaf/",
+  "category": "Fandom",
+  "description": "Guess the daily Five Nights at Freddy's animatronic in eight tries.",
+  "how": "Each guess reveals how close you are on type, species, colour, pronouns and debut game and year. A new animatronic every day at midnight UTC, same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "PlayPinDrop",
+  "slug": "playpindrop",
+  "url": "https://playpindrop.app/",
+  "category": "Geography",
+  "description": "Drop pins for five named places on an unlabeled world map.",
+  "how": "The same five places for everyone each day — the closer your pin, the more points, up to 1,000. A free daily geography game with a new puzzle at midnight.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Ball Don't Cry",
+  "slug": "ball-dont-cry",
+  "url": "https://www.balldontcry.com/",
+  "category": "Sports",
+  "description": "Name three NBA players a day from their blurred career stat lines.",
+  "how": "Season-by-season stats with the teams hidden — identify each of today's three players in three guesses. A numbered daily NBA puzzle for hoop heads.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Stardrift",
+  "slug": "stardrift",
+  "url": "https://stardrift.co/",
+  "category": "Rare answers",
+  "description": "Rare answers launch your ship further among the stars.",
+  "how": "Ten nightly prompts, 30 seconds each — the fewer players who give your valid answer, the higher your rarity tier and the further your ship climbs, from Stardust to Supernova.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Skyline Stack",
+  "slug": "skyline-stack",
+  "url": "https://pixelsmaya.com/games/skyline-stack",
+  "category": "Arcade",
+  "description": "Drop swinging blocks from a crane to build the tallest tower.",
+  "how": "Time each drop to stack blocks into a skyline — the Daily Challenge gives everyone the same seed and modifiers with three counted attempts and a daily leaderboard.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
  }
 ]
