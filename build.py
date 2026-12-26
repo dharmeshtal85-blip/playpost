@@ -1069,7 +1069,7 @@ gtag('js',new Date());gtag('config','{GA}');</script>
 <p class="langs" style="margin-top:10px">{' · '.join(f'<a href="{BASE}{lang_path(c)}">{name}</a>' for c, name, _ in LANGS_META)}</p>
 <div class="footsocial"><a href="https://x.com/DharmeshTay87" rel="noopener noreferrer">𝕏 @DharmeshTay87</a><a href="https://www.threads.com/@sherplay.gamer.free" rel="noopener noreferrer">Threads @sherplay.gamer.free</a></div></div>
 <div><b style="color:#fff">Discover</b><br><a href="{BASE}/games/">All games</a><br><a href="{BASE}/trending/">Trending games</a><br><a href="{BASE}/best-daily-games/">Best daily games</a><br><a href="{BASE}/daily-word-games/">Daily word games</a><br><a href="{BASE}/daily-puzzle-games/">Daily puzzle games</a><br><a href="{BASE}/games-like-wordle/">Games like Wordle</a><br><a href="{BASE}/games-like-krillion/">Games like Krillion</a><br><a href="{BASE}/games-like-connections/">Games like Connections</a><br><a href="{BASE}/games-like-worldle/">Games like Worldle</a><br><a href="{BASE}/linkedin-games-alternatives/">LinkedIn Games alternatives</a><br><a href="{BASE}/no-sign-up-daily-games/">No sign-up daily games</a><br><a href="{BASE}/collections/two-minute-games/">2-minute daily games</a><br><a href="{BASE}/phone-daily-games/">Phone games</a><br><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><br><a href="{BASE}/ai-made-daily-games/">AI-made games</a><br><a href="{BASE}/faq/">Daily games FAQ</a><br><a href="{BASE}/today/">Daily games today</a><br><a href="{BASE}/tags/">Browse by tag</a><br><a href="{BASE}/diary/">Drop Diary</a><br><a href="{BASE}/drops/">Drops by date</a><br><a href="{BASE}/daily-puzzle-games-directory/">Daily puzzle games directory</a><br><a href="{BASE}/daily-word-games-hub/">Daily word games hub</a><br><a href="{BASE}/free-browser-daily-games/">Free browser daily games</a><br><a href="{BASE}/games-to-play-when-bored/">Games to play when bored</a><br><a href="{BASE}/daily-geography-games/">Daily geography games</a><br><a href="{BASE}/daily-trivia-games/">Daily trivia games</a><br><a href="{BASE}/daily-sports-games/">Daily sports games</a><a href="{BASE}/daily-crossword-games/">Daily crossword games</a><br><a href="{BASE}/challenge/">Daily Challenge</a><br><a href="{BASE}/chart/">Weekly 25 chart</a><br><a href="{BASE}/creators/">Game makers</a></div>
-<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
+<div><b style="color:#fff">Collections</b><br><a href="{BASE}/collections/five-minute-games/">Five-minute games</a><br><a href="{BASE}/collections/christmas-daily-games/">Christmas &amp; winter picks</a><br><a href="{BASE}/collections/new-year-daily-games/">New Year daily games</a><br><a href="{BASE}/bundles/">Game bundles</a><br><a href="{BASE}/collection/">Make your collection</a><br><a href="{BASE}/spotlight/">Creator spotlight</a><br><a href="{BASE}/feed.xml">RSS — The Friday Post</a><br><a href="{BASE}/sitemap/">Sitemap — every page</a></div>
 <div><b style="color:#fff">Makers</b><br><a href="{BASE}/submit/">Submit your game — free</a><br><a href="{BASE}/submit-your-daily-game/">Submit your daily game</a><br><a href="{BASE}/makers/">Maker promotion kit</a><br><a href="{BASE}/badge/">Listed on Playpost Daily badge</a><br><a href="{BASE}/widget/">Embed widget</a><br><a href="{BASE}/share-kit/">Share kit</a><br><a href="{BASE}/refer/">Referral link</a><br><a href="{BASE}/press-kit/">Press kit</a><br><a href="{BASE}/advertise/">Advertise / Boost</a><br><a href="{BASE}/about/">About Playpost Daily</a><br><a href="{BASE}/privacy/">Privacy policy</a><br><a href="{BASE}/terms/">Terms of use</a><br><a href="#" onclick="ppCookieSettings();return false">Cookie settings</a><br>Made by the Playpost Daily team — makers of <a href="https://dharmeshtal85-blip.github.io/milepost-game/" rel="noopener noreferrer">Milepost</a></div>
 </div></footer>
 <div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookie consent">
@@ -1526,6 +1526,21 @@ christmas_strip = (
     '</span></section>'
 ) if _today_key <= "2026-12-25" else ""
 
+# New Year strip (Dharmesh haan 2026-12-24, live 27 Dec 08:00 IST =
+# 26 Dec Pacific, isliye gate Pacific date par hai; 1 Jan ke baad khud band).
+# Wordle top par, Milepost top par nahi (Dharmesh, 26 Dec).
+newyear_strip = (
+    '<section class="pp-ny-strip" aria-label="New Year daily games">'
+    f'<a href="{BASE}/collections/new-year-daily-games/" aria-label="New Year daily games">'
+    f'<img src="{BASE}/assets/thumbs-320/wordle.webp" width="320" height="200" '
+    'loading="lazy" alt="Wordle thumbnail"></a>'
+    '<div><small>NEW YEAR \u00b7 DAILY STREAK</small>'
+    '<h2>New year, one puzzle a day</h2>'
+    '<p>Pick one five-minute game and keep the streak alive through January.</p></div>'
+    f'<a class="go" href="{BASE}/collections/new-year-daily-games/">Start your streak \u2192</a>'
+    '</section>'
+) if "2026-12-26" <= _today_key <= "2027-01-01" else ""
+
 PP_UI_JS = r'''
 <script>
 /* New UI v6 sliders + Ask Playpost helper (2026-12-26, free in-site logic) */
@@ -1796,7 +1811,7 @@ body = f"""
 </section>
 <nav class="quickbar" aria-label="Daily challenge and chart"><a class="hot" href="{BASE}/challenge/">🎯 Daily Challenge</a><a href="{BASE}/game-of-the-day/">🏆 Game of the Day</a><a href="{BASE}/chart/">📈 Weekly 25</a><a href="{BASE}/unlimited/">♾️ Unlimited shuffle</a></nav>
 {christmas_strip}
-<!-- pp-new-year-strip-slot -->
+{newyear_strip}
 
 {sponsored_slider_html}
 <div class="section-head"><h2>⭐ Today's drop</h2><a href="{BASE}/games/">All {DAILY_COUNT:,} games →</a></div>
@@ -1878,7 +1893,7 @@ body = f"""
 <p style="color:var(--faint);font-size:13px;margin-top:10px" id="playlist-note">Your three stay saved for today in this browser. Tap Pick again any time for a fresh three.</p>
 </section>
 <div class="banner"><div><h2>Can't pick? Surprise me 🎲</h2><p>One tap, one random daily game. Your next morning ritual might be hiding in here.</p></div><button type="button" class="btn" id="surprise-btn-2">Surprise me</button></div>
-<div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="{BASE}/collections/christmas-daily-games/">See the picks</a></div>
+{('<div class="banner" style="background:linear-gradient(120deg,#1b2a52,#123524)"><div><h2>🎆 New Year daily games</h2><p>One puzzle a day, five minutes or less — start a streak that actually sticks.</p></div><a class="btn" href="' + BASE + '/collections/new-year-daily-games/">Start your streak</a></div>') if newyear_strip else '<div class="banner" style="background:linear-gradient(120deg,#3a1230,#123524)"><div><h2>🎄 Christmas &amp; winter picks</h2><p>Cozy daily games for December mornings — five-minute puzzles to play with a hot drink.</p></div><a class="btn" href="' + BASE + '/collections/christmas-daily-games/">See the picks</a></div>'}
 <h2 class="section">Editor's picks</h2>
 <p class="section-note">The games we would hand to a friend first.</p>
 <div class="grid">{''.join(card(g) for g in picks)}</div>
@@ -2877,6 +2892,24 @@ new_urls.append(list_page(
     [("Are these Christmas games?", "Advent of Puzzles is — a new advent-calendar logic puzzle every day until Christmas. The rest are our honest winter collection of cozy daily games for December. Makers of more Christmas daily games can submit free and get listed here."),
      ("What makes a good winter daily game?", "Short, gentle and warm: a puzzle that pairs with coffee and does not punish a sleepy brain. Strands, Waffle and Tango are the softest starts."),
      ("Are they free?", "Yes, every pick plays free in your browser.")]))
+
+newyear_slugs = ["wordle", "connections", "queens", "globle", "framed",
+                 "tango", "waffle", "pinpoint", "boreen", "milepost"]
+new_urls.append(list_page(
+    "/collections/new-year-daily-games/",
+    "New Year Daily Games \u2014 Start a Daily Puzzle Streak | Playpost Daily",
+    "New year, one puzzle a day: five-minute daily games to start a streak that sticks \u2014 Wordle, Connections, Queens, Globle and Framed, free in your browser.",
+    "New Year daily games",
+    ["Pick one daily game and keep the streak alive through January. Every game here resets once a day, plays free in your browser, and takes five minutes or less \u2014 a small habit that actually sticks.",
+     "Start with Wordle, the classic three-minute word streak, then add Connections and a logic game like Queens. Three puzzles, fifteen minutes, every morning."],
+    [BY_SLUG[s] for s in newyear_slugs],
+    [("Are these New Year games?", "Honestly, they are our best streak-friendly daily picks \u2014 no fake New Year reskins. Each one is a real daily game that resets every day, which is exactly what a January streak needs."),
+     ("How long does a streak take each day?", "Five minutes or less per game. Wordle, Connections and Queens together take about ten minutes."),
+     ("Are they free?", "Yes \u2014 every pick plays free in your browser, no download and no sign-up.")],
+    why={"wordle": "The classic three-minute word streak \u2014 the one to start with.",
+         "milepost": "Our own rare-answer road trip, for when you want a twist: name answers nobody else thought of.",
+         "queens": "Pure logic, no guessing \u2014 a calm three minutes.",
+         "globle": "One mystery country a day; your geography quietly improves."}))
 
 phone_games = sorted([g for g in GAMES if g.get("input") == "both"],
                      key=lambda g: (not g.get("pick"), g["minutes"]))[:15]
