@@ -809,6 +809,78 @@ body:has(.pp-bottomnav) .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 @media(max-width:760px){body:has(.pp-bottomnav) nav.main a[href$="#browse"]{display:none}
 body:has(.pp-bottomnav) .langsel{max-width:92px}
 body:has(.pp-bottomnav) .cookiebar{bottom:152px}}
+
+/* Mobile overlap fix (Dharmesh video, 2026-12-26): koi section dusre par na chadhe */
+html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%}
+@media(max-width:760px){
+.pp-cols{grid-template-columns:minmax(0,1fr)}
+.pp-cols>*{min-width:0}
+.quickbar{position:static}
+[id^="cat-"],#browse,#trending,#shelf{scroll-margin-top:76px}
+.section-head{flex-wrap:wrap}
+.pp-askbtn{padding:12px 16px;font-size:14px;bottom:88px}
+}
+@media(max-width:640px){
+.wrap{padding:0 14px}
+nav.main{display:none}
+.topbar-in{justify-content:flex-start}
+.langsel{margin-left:auto}
+.pp-livechips{margin-left:-14px;margin-right:-14px;padding:0 14px}
+.pp-heroshow{margin-left:-14px;margin-right:-14px}
+.pp-hslide{padding:0 14px}
+.pp-gameline{margin-left:-14px;margin-right:-14px}
+.pp-fbar{padding:38px 12px 12px;gap:8px}
+.pp-fbar b{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pp-fbar>div{min-width:0}
+.pp-fbar span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pp-fplay{padding:10px 15px;font-size:14px}
+.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 10px}
+.card h3{font-size:13.5px}
+.card .playpill{font-size:11px;padding:4px 9px;right:6px;bottom:6px}
+.card .votepill{top:6px;left:6px;padding:4px 8px;font-size:11.5px}
+.mosaic{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 10px}
+.mcard.big{grid-column:span 2;grid-row:auto}
+.mcard .mname{font-size:13.5px}
+.cattiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.cattile .catlabel{font-size:15px;font-weight:800;padding:30px 12px 10px;line-height:1.25}
+.cattile .catlabel small{font-size:12px;margin-top:2px}
+.newstrip .card{min-width:44vw;max-width:44vw}
+.newstrip{min-height:0}
+.shelf{padding:16px 14px}
+.shelf h2{font-size:21px}
+.shelf .stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
+.shelf .stat{min-width:0;padding:10px 12px}
+.shelf .stat b{font-size:20px}
+.badges{display:flex;flex-wrap:wrap;gap:6px 10px;line-height:1.7}
+.sharebar a,.sharebar button{font-size:13.5px}
+.promote{padding:14px 12px}
+.pricegrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.pricecard{padding:12px 8px;min-width:0}
+.pricecard .pprice{font-size:23px}
+.pricecard .pplays{font-size:11.5px}
+.trend-row{padding:10px 8px;gap:8px}
+.trend img.t-thumb,.trend .t-thumbwrap{flex-basis:56px;width:56px}
+.trend .rank-num{flex-basis:18px;font-size:17px}
+.trend .upvote{min-width:50px;padding:7px 5px;font-size:12px}
+.pp-heroslot{padding:15px 46px}
+.pp-sponbtns{flex-wrap:wrap}
+footer .cols{grid-template-columns:1fr 1fr}
+}
+
+/* Categories + slider saaf (Dharmesh dusra video, 2026-12-26) */
+.pp-htrack{transition-duration:.5s}
+.pp-spontrack{transition-duration:.45s}
+.cattile .catlabel{background:linear-gradient(transparent,rgba(4,7,13,.92) 45%);text-shadow:0 1px 6px rgba(0,0,0,.8)}
+@media(min-width:641px){.cattile .catlabel{font-size:16px;font-weight:800}}
+@media(max-width:640px){
+.cattile img{aspect-ratio:4/3}
+.cattile .catlabel{padding-top:44px}
+.pp-gameline{-webkit-mask-image:none;mask-image:none}
+.pp-glitem{width:142px;height:90px}
+body:has(.pp-bottomnav){padding-bottom:104px}
+.pp-hslide{padding:0 14px}
+}
 """
 
 # Christmas snow (Dharmesh, 2026-12-19): halki barf, 26 Dec 2026 tak.
@@ -821,7 +893,7 @@ SNOW_JS = """<script>
 (function(){
 try{
 var now=new Date();
-if(now>new Date(2026,11,26,23,59,59))return;
+if(now>new Date(2026,11,25,23,59,59))return;
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
 function sprite(blue){
 var s=document.createElement("canvas");s.width=s.height=36;
@@ -967,7 +1039,7 @@ q.push({{key:key,prio:prio==null?2:prio,res:res,tries:0,seq:seq++}});q.sort(byPr
 <link rel="icon" type="image/png" sizes="32x32" href="{BASE}/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{BASE}/icon-192.png">
 {extra_head}
-<link rel="stylesheet" href="{BASE}/style.css?v=20261226a">
+<link rel="stylesheet" href="{BASE}/style.css?v=20261226b">
 <script>(function(){{var done=false;function load(){{if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA}";document.head.appendChild(s);}}
 ["pointerdown","keydown","touchstart"].forEach(function(e){{addEventListener(e,load,{{once:true,passive:true}});}});
 if("requestIdleCallback" in window)requestIdleCallback(load,{{timeout:4000}});else addEventListener("load",function(){{setTimeout(load,2500);}});}})();</script>
@@ -4389,7 +4461,7 @@ write("manifest.json", json.dumps({
                "type": "image/png", "purpose": "any"}],
 }, indent=2))
 write("sw.js", """const CACHE="playpost-v4";
-const CORE=["/playpost/","/playpost/style.css?v=20261226a","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
+const CORE=["/playpost/","/playpost/style.css?v=20261226b","/playpost/manifest.json","/playpost/icon-192.png","/playpost/icon-512.png","/playpost/assets/logo-emblem-96.webp"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
