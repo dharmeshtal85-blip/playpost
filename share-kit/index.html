@@ -483,57 +483,5 @@ function done(){btn.textContent="Copied ✓";btn.classList.add("pp-copied");ppPo
 setTimeout(function(){btn.textContent=orig;btn.classList.remove("pp-copied");},2200);}
 if(navigator.clipboard){navigator.clipboard.writeText(t).then(done).catch(function(){});}}
 </script>
-<script>
-/* Playpost Daily Christmas snow — 26 Dec 2026 tak, fir khud band.
-   Halka version: snowflake aakriti ek baar bana kar sprite se chipkate hain,
-   mobile par kam flakes, 30fps — scroll atakna nahi chahiye. */
-(function(){
-try{
-var now=new Date();
-if(now>new Date(2026,11,25,23,59,59))return;
-if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-function sprite(blue){
-var s=document.createElement("canvas");s.width=s.height=36;
-var g=s.getContext("2d");g.translate(18,18);
-g.strokeStyle=blue?"rgba(186,225,255,.95)":"rgba(255,255,255,.95)";
-g.lineWidth=2.2;g.lineCap="round";
-for(var a=0;a<6;a++){g.rotate(1.0472);
-g.beginPath();g.moveTo(0,0);g.lineTo(0,-15);
-g.moveTo(0,-9.5);g.lineTo(-5,-14.5);g.moveTo(0,-9.5);g.lineTo(5,-14.5);
-g.moveTo(0,-5);g.lineTo(-3,-8);g.moveTo(0,-5);g.lineTo(3,-8);g.stroke();}
-return s;}
-var SPR=[sprite(false),sprite(true)];
-var c=document.createElement("canvas");
-c.setAttribute("aria-hidden","true");
-c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40";
-var x=c.getContext("2d"),W=0,H=0,flakes=[],raf=0,last=0;
-function size(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;
-var n=W<700?20:34;
-flakes=[];
-for(var i=0;i<n;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,
-r:7+Math.random()*10,s:15+Math.random()*26,ph:Math.random()*6.28,
-sw:7+Math.random()*13,o:.4+Math.random()*.5,rot:Math.random()*6.28,
-vr:(Math.random()-.5)*.6,blue:Math.random()<.3});}
-function tick(t){
-raf=requestAnimationFrame(tick);
-if(t-last<33)return; /* 30fps */
-var dt=Math.min(66,t-last||33)/1000;last=t;
-x.clearRect(0,0,W,H);
-for(var i=0;i<flakes.length;i++){var f=flakes[i];
-f.y+=f.s*dt;f.ph+=dt*.9;f.x+=Math.sin(f.ph)*f.sw*dt;f.rot+=f.vr*dt;
-if(f.y>H+16){f.y=-16;f.x=Math.random()*W;}
-if(f.x>W+16)f.x=-16;else if(f.x<-16)f.x=W+16;
-x.save();x.translate(f.x,f.y);x.rotate(f.rot);x.globalAlpha=f.o;
-x.drawImage(SPR[f.blue?1:0],-f.r,-f.r,f.r*2,f.r*2);x.restore();}}
-function start(){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
-function stop(){if(raf){cancelAnimationFrame(raf);raf=0;}}
-function init(){document.body.appendChild(c);size();start();
-var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(size,250);});
-document.addEventListener("visibilitychange",function(){document.hidden?stop():start();});}
-if(document.readyState==="complete")setTimeout(init,2500);
-else window.addEventListener("load",function(){setTimeout(init,2500);});
-}catch(e){}
-})();
-</script>
 </body>
 </html>
