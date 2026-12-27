@@ -28690,5 +28690,382 @@
   ],
   "added": "2026-12-26",
   "sponsored": false
+ },
+ {
+  "name": "Hurdle",
+  "slug": "hurdle",
+  "url": "https://www.arkadium.com/games/hurdle/",
+  "category": "Word",
+  "description": "Five Wordle-style boards in a row, where each answer becomes the opening guess for the next.",
+  "how": "Solve the first hidden word, then carry it into the next board as your first guess. Clear all five hurdles; the last board leaves you just two tries after the four earlier answers.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Unwordle",
+  "slug": "unwordle",
+  "url": "https://unwordle.org/",
+  "category": "Word",
+  "description": "Wordle in reverse: the answer is given, and you rebuild the guesses that produced the coloured grid.",
+  "how": "You see the final word and the tile colours from a finished game. Fill in earlier guesses that could have produced exactly those clues.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Hang Five",
+  "slug": "hang-five",
+  "url": "https://playhangfive.com/",
+  "category": "Word",
+  "description": "Five related words revealed letter by letter, hangman-style, before your lives run out.",
+  "how": "Guess letters to fill in five linked words at once. Every wrong letter costs a life, so use the shared theme to work out the set.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Hunch",
+  "slug": "hunch",
+  "url": "https://hunch.game/",
+  "category": "Word",
+  "description": "A five-letter word hunt where each guess only tells you how many letters are right or misplaced.",
+  "how": "Like Mastermind with words: no tile positions are shown, just counts of correct and misplaced letters. Deduce the daily word from those numbers.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "logic-puzzle",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Ribbit",
+  "slug": "ribbit",
+  "url": "https://www.puzzmo.com/play/ribbit",
+  "category": "Word",
+  "description": "Trace words through a web of linked letters and turn them into frogs until the board is clear.",
+  "how": "Drag through connected letters to spell words; each word becomes a frog and clears space. Finish the whole board in as few words as you can.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Elementle",
+  "slug": "elementle",
+  "url": "https://elementlegame.com/",
+  "category": "Trivia and guessing",
+  "description": "Guess the mystery chemical element in eight tries, with arrows for its atomic number.",
+  "how": "Each guess shows how close you are: arrows point toward the right atomic number and colours hint at the element symbol and group.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Namesake",
+  "slug": "namesake",
+  "url": "https://www.namesakegame.com/",
+  "category": "Trivia and guessing",
+  "description": "Pair up twelve surnames to find the famous people and characters who share a first name.",
+  "how": "Match last names into pairs that belong to two well-known namesakes with the same first name, then name that shared first name.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "NewsFlash",
+  "slug": "newsflash",
+  "url": "https://playnewsflash.com/daily",
+  "category": "Trivia and guessing",
+  "description": "Ten quick questions mixing recent headlines with this day in history.",
+  "how": "Answer ten multiple-choice questions about the news and historical anniversaries, then see your score for the day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "history",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Quizle",
+  "slug": "quizle",
+  "url": "https://quizle.me/",
+  "category": "Trivia and guessing",
+  "description": "Nine daily trivia questions spread across three categories.",
+  "how": "Work through three rounds of three questions each. A fresh set of categories and questions arrives every day.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Foreshadle",
+  "slug": "foreshadle",
+  "url": "https://foreshadle.com/",
+  "category": "Trivia and guessing",
+  "description": "Light torches with trivia answers to reveal cave paintings that hint at the final round.",
+  "how": "Correct trivia answers light torches and uncover more of the cave wall. Use the revealed paintings to crack the last question.",
+  "minutes": 6,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "mystery"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Beam Room",
+  "slug": "beam-room",
+  "url": "https://billiem.uk/games/beam-room/",
+  "category": "Logic",
+  "description": "Turn mirrors to light both receivers with a single beam, in three shots or fewer.",
+  "how": "Rotate the mirrors so one beam of light reaches both receivers. Each day is a new room, and fewer shots means a better score.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "BlockCutPuzzle",
+  "slug": "blockcutpuzzle",
+  "url": "https://blockcutpuzzle.com/daily",
+  "category": "Logic",
+  "description": "Fit clay pieces into the daily mold with a single wire cut along a glowing seam.",
+  "how": "Study the mold and the clay block, then make one straight cut that splits the pieces so they fit the shape exactly.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Orbitlet Nonogram",
+  "slug": "orbitlet-nonogram",
+  "url": "https://orbitlet.com/nonogram/daily/",
+  "category": "Logic",
+  "description": "One nonogram a day: fill the grid from number clues to reveal a hidden picture.",
+  "how": "Row and column numbers tell you which squares to fill. Complete the grid to uncover the picture, as fast as you can.",
+  "minutes": 7,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Triad",
+  "slug": "triad",
+  "url": "https://billiem.uk/games/triad/",
+  "category": "Logic",
+  "description": "Split twelve cards into four trios where every feature is all alike or all different.",
+  "how": "Group the cards into sets of three. In a valid trio, each feature is either identical on all three cards or different on all three.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "SongSlice",
+  "slug": "songslice",
+  "url": "https://sillybakery.com/songslice/",
+  "category": "Movies and music",
+  "description": "Name five songs from clips that start at just a tenth of a second long.",
+  "how": "Listen to a tiny slice of each song and name it; longer clips unlock if you need them, but early guesses earn collectible vinyl cards.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Frame Club",
+  "slug": "frame-club",
+  "url": "https://frameclub.net/",
+  "category": "Fandom",
+  "description": "Identify a movie, anime or TV show from up to four stills, with fresh daily puzzles per category.",
+  "how": "Each wrong guess reveals another frame. Name the title in as few stills as possible across the daily categories and difficulties.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "fandom-characters",
+   "guessing"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "After Dark",
+  "slug": "after-dark",
+  "url": "https://billiem.uk/games/after-dark/",
+  "category": "Geography",
+  "description": "Find the place in a NASA photo of Earth at night, in five guesses.",
+  "how": "The satellite photo shows city lights with no labels. Each miss zooms the view out and tells you how far off your guess was.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Athleticle",
+  "slug": "athleticle",
+  "url": "https://athleticle.com/",
+  "category": "Sports",
+  "description": "Warm up for a rotating daily sports event, then take one official attempt at a medal.",
+  "how": "Practice the day’s event first, then make your single official attempt count. The sport rotates, so every day tests something new.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "arcade",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Basic or Bold",
+  "slug": "basic-or-bold",
+  "url": "https://basicorbold.com/?lang=en",
+  "category": "Rare answers",
+  "description": "Pick BASIC or BOLD for five daily prompts, then give an answer everyone or hardly anyone will choose.",
+  "how": "For each prompt, decide whether to play it safe with a common answer or go bold with an unusual one. Scoring rewards reading the crowd right.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Jeo",
+  "slug": "daily-jeo",
+  "url": "https://dailyjeo.com/",
+  "category": "Arcade",
+  "description": "Collect gems in a new mine each day and find your way back to the exit.",
+  "how": "Dig through the daily mine gathering gems while watching your route back. Escape with as much treasure as you can carry.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-27",
+  "sponsored": false
  }
 ]
