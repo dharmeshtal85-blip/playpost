@@ -29067,5 +29067,71 @@
   ],
   "added": "2026-12-27",
   "sponsored": false
+ },
+ {
+  "name": "GROUPBOT",
+  "slug": "groupbot",
+  "url": "https://groupbot.finnstergram.com/?from=site-playpost",
+  "category": "Word",
+  "description": "Sixteen words, four hidden groups — and the obvious grouping is a trap.",
+  "how": "Sort the day's 16 words into four secret groups of four. The grouping that looks right first is usually the decoy, and four mistakes end the run. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "SUMBOT",
+  "slug": "sumbot",
+  "url": "https://sumbot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Hit the target number using every digit once, before the clock runs out.",
+  "how": "Combine the day's numbers with + − × ÷ to land exactly on the target — each number used once, every step a whole number, against the clock. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "SORTBOT",
+  "slug": "sortbot",
+  "url": "https://sortbot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Five trays of jumbled robot parts — get one kind in each tray and match par.",
+  "how": "Shuffle the robot parts between five trays until each tray holds a single kind, in as few moves as you can against the day's par. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
  }
 ]
