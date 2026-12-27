@@ -2352,11 +2352,11 @@ for gi, g in enumerate(GAMES):
           breadcrumbs([("Front page", "/"), (g["category"], f"/categories/{slugify(g['category'])}/"),
                        (g["name"], f"/games/{g['slug']}/")])]
     write(f"games/{g['slug']}/index.html",
-          page(f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'Action Game Online'} | Playpost Daily",
-               (f"{g['description']} Play {g['name']} free in your browser, one puzzle a day." if _is_daily
+          page(g.get("seo_title") or f"{g['name']} — Play Free {'Daily Game' if _is_daily else 'Action Game Online'} | Playpost Daily",
+               g.get("seo_desc") or (f"{g['description']} Play {g['name']} free in your browser, one puzzle a day." if _is_daily
                 else f"Play {g['name']} free online in your browser, no download. {g['description']} By {g.get('maker','')}, on CrazyGames — {g.get('platform','Web browser')}."),
                f"/games/{g['slug']}/", b, ld, og_image=thumb_url(g),
-               keywords=(f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily" if _is_daily
+               keywords=g.get("seo_keywords") or (f"{g['name']}, {g['name']} daily game, daily {g['category'].lower()} game, free daily games, Playpost Daily" if _is_daily
                          else f"{g['name']}, play {g['name']} online, {g['name']} no download, {g['name']} {g.get('maker','')}, free action games online, action games in browser, Playpost Daily")))
 
 # ---- all-games index (/games/) ----
@@ -2503,6 +2503,7 @@ LISTICLES = [
             ("squaredle", "Find every word hiding in a daily letter grid, Boggle style. The most moreish word hunt on this list — clearing the whole grid feels great."),
         ],
         "faq": [
+            ("What are the most popular games people play once a day online?", "Wordle, Connections, Queens, Globle, Framed and Krillion are among the best-known once-a-day games people play online. Each gives everyone the same puzzle once a day and takes only a few minutes. Playpost Daily collects these popular picks alongside many more free daily word, trivia, logic, geography and rare-answer games."),
             ("What is the best daily game for beginners?", "Start with Wordle for words or Globle for geography — both take two minutes and explain themselves. If you want something with a twist, Milepost and Krillion reward unusual answers instead of correct ones, which makes them forgiving for beginners."),
             ("Are these daily games really free?", "Yes. Every game on this list plays free in your browser with no download. A few offer optional paid extras on their own sites, but the daily puzzle itself is free."),
             ("How long does a daily game take?", "Most take two to five minutes. That is the point of the format: one puzzle, a coffee, done until tomorrow."),
@@ -2591,13 +2592,14 @@ for L in LISTICLES:
 
 
 # ---- FAQ page (real search questions) ----
+faq_page = [("What are the most popular games people play once a day online?", "Wordle, Connections, Queens, Globle, Framed and Krillion are among the best-known once-a-day games people play online. Each gives everyone the same puzzle once a day and takes only a few minutes. Playpost Daily collects these popular picks alongside many more free daily word, trivia, logic, geography and rare-answer games.")] + faq
 b = f"""
 <div class="crumbs"><a href="{BASE}/">Front page</a> / Daily games FAQ</div>
 <section class="hero"><h1>Daily games FAQ</h1>
 <p>Real questions people ask about daily games — reset times, free play, the best word games, and playing on a phone or Chromebook — answered plainly.</p></section>
 <div class="catlinks"><a href="{BASE}/best-daily-games/">Best daily games</a><a href="{BASE}/games-like-wordle/">Games like Wordle</a><a href="{BASE}/games-like-krillion/">Games like Krillion</a><a href="{BASE}/phone-daily-games/">Phone games</a><a href="{BASE}/chromebook-daily-games/">Chromebook games</a><a href="{BASE}/collections/five-minute-games/">Five-minute games</a></div>
 <h2 class="section">Questions, answered</h2>
-<div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)}</div>
+<div class="faq">{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq_page)}</div>
 <div class="prose">
 <h2>Still deciding where to start?</h2>
 <p>New players usually start with our <a href="{BASE}/best-daily-games/">best daily games to play today</a>. Word lovers should see <a href="{BASE}/games-like-wordle/">free games like Wordle</a>, rare-answer fans the <a href="{BASE}/games-like-krillion/">games like Krillion</a>, and phone players the <a href="{BASE}/phone-daily-games/">phone daily games</a> collection. Our own game, <a href="{BASE}/games/milepost/">Milepost</a>, is a free daily road trip where rarer answers drive further.</p>
@@ -2610,7 +2612,7 @@ b = f"""
 """
 ld = [{"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q,
-                       "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+                       "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_page]},
       breadcrumbs([("Front page", "/"), ("Daily games FAQ", "/faq/")])]
 write("faq/index.html", page("Daily Games FAQ — Reset Times & Best Picks | Playpost Daily",
       "Answers to real daily-game questions: what time puzzles reset, whether daily games are free, the best word games, and phone and Chromebook picks.",

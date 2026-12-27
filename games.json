@@ -79,8 +79,8 @@
   "slug": "icillion",
   "url": "https://icillion.com/",
   "category": "Rare answers",
-  "description": "Rare answers slide you down an iceberg, one prompt at a time.",
-  "how": "Each day brings a set of prompts where common answers keep you near the surface and rare ones send you deep. Timed, same for everyone, shareable score.",
+  "description": "Daily iceberg trivia where rarer answers sink you deeper.",
+  "how": "Answer seven daily trivia prompts in 20 seconds each. A common answer keeps you near the iceberg tip, while a rarer correct answer sends you deeper.",
   "minutes": 3,
   "phone": true,
   "free": "Free",
@@ -93,7 +93,10 @@
    "phone-friendly"
   ],
   "added": "2026-12-11",
-  "sponsored": false
+  "sponsored": false,
+  "seo_title": "Icillion Game — Play Free Daily Iceberg Trivia | Playpost Daily",
+  "seo_desc": "Play Icillion free: a daily iceberg trivia game with seven prompts where common answers stay near the surface and rarer answers sink you deeper.",
+  "seo_keywords": "Icillion, Icillion game, daily iceberg trivia, iceberg trivia game, rare answer game, daily trivia game, free daily games, Playpost Daily"
  },
  {
   "name": "Carillion",
@@ -18870,8 +18873,8 @@
   "slug": "stanillion",
   "url": "https://stanillion.com/",
   "category": "Rare answers",
-  "description": "Pop-culture prompts where rarer correct names score more.",
-  "how": "Pop-culture prompts where the obvious name scores least — dig for the correct answer nobody else thought of.",
+  "description": "Daily K-pop and pop-culture trivia where rarer correct answers score more.",
+  "how": "Answer seven daily questions about K-pop idols, stars, songs, TV shows and internet creators. You get 25 seconds per question, and a correct answer fewer players thought of moves you further.",
   "minutes": 4,
   "phone": true,
   "free": "Free",
@@ -18883,7 +18886,10 @@
    "five-minute",
    "phone-friendly"
   ],
-  "added": "2026-12-18"
+  "added": "2026-12-18",
+  "seo_title": "Stanillion K-pop Game — Play Free Daily K-pop & Pop Culture Trivia | Playpost Daily",
+  "seo_desc": "Play Stanillion free: the daily K-pop and pop culture trivia game with seven questions about idols, stars and songs, where rarer correct answers score more.",
+  "seo_keywords": "Stanillion, Stanillion Kpop, Stanillion K-pop, daily K-pop game, K-pop trivia game, pop culture trivia, rare answer game, free daily games, Playpost Daily"
  },
  {
   "name": "Minillion",
