@@ -28310,5 +28310,385 @@
   ],
   "added": "2026-12-26",
   "sponsored": false
+ },
+ {
+  "name": "Wordplete",
+  "slug": "wordplete",
+  "url": "https://wordplete.com/",
+  "category": "Word",
+  "description": "A letter grid where every row and column hides a real word among filler letters.",
+  "how": "Use the numbers around the grid to work out which letters are filler and cross them out until only the hidden words remain. One new 5x5 puzzle every day, the same board for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "logic-puzzle"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Letterspan",
+  "slug": "letterspan",
+  "url": "https://letterspan.com/",
+  "category": "Word",
+  "description": "Spell words that become bridges across a lake, island to island.",
+  "how": "Start on a shore letter and spell a word beginning with it to build a bridge in a chosen direction. Reach the far shore with as few letters as possible and protect your five stars. A new puzzle at midnight, the same for everyone that date.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Wordjostle",
+  "slug": "wordjostle",
+  "url": "https://wordjostle.com/",
+  "category": "Word",
+  "description": "Sliding wooden letter tiles where only one arrangement spells today's secret word.",
+  "how": "Swipe or drag tiles to form a word in the glowing gold row. You get six guesses, and fewer tries plus a quicker solve score more. One puzzle a day, replaced at midnight Central.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Glane",
+  "slug": "glane",
+  "url": "https://jeuxpixel.com/en/game/glane",
+  "category": "Word",
+  "description": "A word search where the leftover letters spell a mystery word.",
+  "how": "Find the themed words in the 11x11 daily grid in all eight directions, then read the letters left over to guess the mystery word. The same grid for every player, changing at midnight.",
+  "minutes": 5,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "WordSpokes",
+  "slug": "wordspokes",
+  "url": "https://gamefinity.io/game/wordspokes",
+  "category": "Word",
+  "description": "A seven-letter wheel word hunt against a three-and-a-half-minute clock.",
+  "how": "Type or tap letters to spell words that always use the centre letter. Enter submits, Space shuffles, and your score climbs through eight ranks. A new wheel every day at midnight New York time, the same for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "word-hunt",
+   "keyboard",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Hundo",
+  "slug": "hundo",
+  "url": "https://mayhex.gg/hundo/",
+  "category": "Trivia and guessing",
+  "description": "Ten trivia questions with a hand of ace-to-ten cards to wager on your confidence.",
+  "how": "Bet a card on each question before answering inside 20 seconds. Right answers score the card, wrong ones burn it — chase a perfect 100 with today's questions.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "SPAN",
+  "slug": "span",
+  "url": "https://mayhex.gg/span/",
+  "category": "Trivia and guessing",
+  "description": "Trivia on a hex board — build a golden path from the left edge to the right.",
+  "how": "Tap a hex, read the clue and type the answer, with initials shown as hints. Correct hexes turn gold and link up, wrong ones shut. One board a day, the same for everyone.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Babushka",
+  "slug": "babushka",
+  "url": "https://mayhex.gg/babushka/",
+  "category": "Trivia and guessing",
+  "description": "A nesting-doll ranking game — keep naming something bigger than your current doll.",
+  "how": "Against a three-minute clock, each correct bigger item nests your set inside it. Climb in small steps to build the biggest set from today's list — one run a day, the same list for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Human or AI?",
+  "slug": "human-or-ai",
+  "url": "https://rarestanswer.com/human-or-ai/",
+  "category": "Trivia and guessing",
+  "description": "Spot the bot: three answers typed by real players, one written by an AI.",
+  "how": "Five prompts a day. Read the four answers to each and pick the one the AI wrote. A new set every day, no sign-up.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Rank & File",
+  "slug": "rank-and-file",
+  "url": "https://rarestanswer.com/rank-and-file/",
+  "category": "Trivia and guessing",
+  "description": "Put five things in order by one hidden number.",
+  "how": "Sort the five items, lock in your order, then see how many players ranked them exactly like you. One try a day, with a new set at 00:00 UTC.",
+  "minutes": 2,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "tags": [
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Ant Puzzle Daily",
+  "slug": "ant-puzzle-daily",
+  "url": "https://antpuzzledaily.com/",
+  "category": "Logic",
+  "description": "A hex-board routing puzzle where ant colonies march at the same time.",
+  "how": "Place arrows to turn ants toward the burrow of their own colour, then press Start and watch them all move at once — timing matters as much as the route. One new puzzle for everyone each day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Train Puzzle Game",
+  "slug": "train-puzzle-game",
+  "url": "https://trainpuzzlegame.com/",
+  "category": "Logic",
+  "description": "A model-railway dispatch puzzle: the rails are fixed, you set the switches.",
+  "how": "Decide which way each yellow switch points, then send one train that must pass each numbered stop in order and reach the finish. One numbered puzzle per day, the same board for every player.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "The Pieces",
+  "slug": "the-pieces",
+  "url": "https://connectedbypuzzles.com/daily-puzzle-game/",
+  "category": "Logic",
+  "description": "A painting cut into a hundred squares, with five real pieces hidden among ten decoys.",
+  "how": "A small map shows where the five pieces belong. Place them with four checks in total, and each check marks all five slots at once. A new painting at midnight UTC, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Crown Grid",
+  "slug": "crown-grid",
+  "url": "https://2xgames.com/game/crown-grid",
+  "category": "Logic",
+  "description": "A calm queens-style placement puzzle on coloured regions, with no guessing needed.",
+  "how": "Place one crown in every row, column and coloured region with no two crowns touching, not even at a corner. The board grows through the week, and a new puzzle arrives at midnight UTC.",
+  "minutes": 4,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "GuessCut",
+  "slug": "guesscut",
+  "url": "https://guesscut.app/en",
+  "category": "Movies and music",
+  "description": "Watch a five-second trailer clip and reveal the day's film title letter by letter.",
+  "how": "Watch the clip — it can stretch longer for fewer points — then pick letters on the board. Right letters open everywhere they appear, wrong ones cost a chance. One film a day, the same for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "My Hero Academia Wordle",
+  "slug": "my-hero-academia-wordle",
+  "url": "https://ohmydle.com/games/mha/",
+  "category": "Fandom",
+  "description": "Name the day's My Hero Academia character from a 77-character roster in eight tries.",
+  "how": "Guess a student, hero or villain. Each guess compares affiliation, gender, hair colour, height and first manga chapter, with arrows for higher or lower. A new puzzle starts at 00:00 UTC.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "AtlasGenie Daily",
+  "slug": "atlasgenie-daily",
+  "url": "https://atlasgenie.world/daily",
+  "category": "Geography",
+  "description": "Ten timed questions mixing flags, capitals, languages and country shapes.",
+  "how": "Answer ten multiple-choice questions with 15 seconds each — faster correct answers score more, up to 10,000, with a fact card after each. A new challenge every day at 00:00 UTC, the same set for everyone.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "geography-map",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Career Path",
+  "slug": "career-path",
+  "url": "https://futbolle.com/career-path",
+  "category": "Sports",
+  "description": "Identify a footballer from his clubs' transfer history alone — no name, no photo.",
+  "how": "Clubs reveal one at a time and you get one guess per club. Type the player's name as early as you dare. A new player every day.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Rare Answer",
+  "slug": "daily-rare-answer",
+  "url": "https://dailyrareanswer.com/",
+  "category": "Rare answers",
+  "description": "Five open prompts where any correct answer counts, but the rarest scores most.",
+  "how": "You get 30 seconds per prompt. Your score is 100 minus the percentage of players who gave your answer, so think sideways. New prompts every day at midnight, your local time.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
+ },
+ {
+  "name": "Wonky Putt",
+  "slug": "wonky-putt",
+  "url": "https://games.oddvale.com/wonky-putt/",
+  "category": "Arcade",
+  "description": "Windmills, portals, bumpers and thin ice — plus a new daily hole for one shot.",
+  "how": "Drag to set aim and power and sink the ball in as few strokes as you can. Every day brings a fresh daily hole where you take one shot at glory.",
+  "minutes": 3,
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "tags": [
+   "arcade",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "added": "2026-12-26",
+  "sponsored": false
  }
 ]
