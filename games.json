@@ -29139,5 +29139,27 @@
   "sponsored": false,
   "maker": "FinnBots",
   "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "Price Guessing Game",
+  "slug": "price-guessing-game",
+  "url": "https://priceguessinggame.com/",
+  "category": "Trivia and guessing",
+  "description": "Three sealed shipping containers wash up every day — read the port clues, buy one, and open it item by item.",
+  "how": "Everyone gets the same three containers each day with a $500 bankroll. Check the origin, weight, seal and manifest clues, pay for an X-ray if you are unsure, then buy a box and reveal its items one by one — cash out early or open it all the way. Free in the browser, no sign-up needed.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "Jerome",
+  "maker_url": "https://priceguessinggame.com/"
  }
 ]
