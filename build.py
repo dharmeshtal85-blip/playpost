@@ -1559,7 +1559,7 @@ if(window.PP_GAMES&&window.PP_GAMES.length){cb();return;}
 if(dataLoading){var iv=setInterval(function(){
 if(window.PP_GAMES&&window.PP_GAMES.length){clearInterval(iv);cb();}},120);return;}
 dataLoading=true;
-var s=document.createElement("script");s.src="__BASE__/assets/games-data.js";
+var s=document.createElement("script");s.src="__BASE__/assets/games-data.js?v=__DATAV__";
 s.onload=function(){cb();};
 s.onerror=function(){dataLoading=false;addMsg("Games could not load — refresh the page and try again.");};
 document.head.appendChild(s);}
@@ -1723,7 +1723,8 @@ pp_home_extras = (
     '<input id="pp-ask-input" type="text" maxlength="120" autocomplete="off" '
     'placeholder="Type here… e.g. geography game" aria-label="Ask for a game">'
     '<button type="submit">Ask</button></form></section>'
-    + PP_UI_JS.replace("__BASE__", BASE))
+    + PP_UI_JS.replace("__BASE__", BASE).replace(
+        "__DATAV__", f"{len(GAMES)}-{_drop_day:%Y%m%d}"))
 
 
 phone_count = sum(1 for g in GAMES if g.get("input") != "keyboard")
@@ -2221,7 +2222,9 @@ else loadTrend();
    It loads on first touch/key/search, or 2.5s after load — drop strip and
    New-this-week are already in the HTML, so nothing jumps when it arrives. */
 var ppDataReady=false,ppDataLoading=false;
-function ppLoadData(){if(ppDataReady||ppDataLoading)return;ppDataLoading=true;
+function ppLoadData(){if(ppDataReady||ppDataLoading)return;
+if(window.PP_GAMES&&window.PP_GAMES.length){ppDataReady=true;ppHomeInit();return;}
+ppDataLoading=true;
 var s=document.createElement("script");s.src="__BASE__/assets/games-data.js?v=__DATAV__";
 s.onload=function(){ppDataReady=true;ppHomeInit();
 var q=document.getElementById("pp-search");
