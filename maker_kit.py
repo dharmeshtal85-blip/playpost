@@ -88,11 +88,19 @@ _REWARD_SHORT = _kit("""
 # 2026-12-22) and had to click through to /advertise/ to pay. Same live
 # PayPal link as Advertise/homepage; no click/play promise; free-reward
 # line keeps the $5 value balance (3 visitors = 1 free play).
-_BOOST_CARD = """
+# New Year Boost sale (2026-12-28 haan): NY_SALE build.py se aata hai,
+# 1 Jan ke baad title khud purana ho jayega. Price/link wahi.
+_BOOST_CARD = ("""
+<div style="max-width:740px;margin:26px 0;padding:26px;border:2px solid #a855f7;border-radius:20px;background:linear-gradient(150deg,#2a1454,#101a2e)">
+<h2 style="color:#fff;font-size:26px;margin:0 0 6px">🎉 New Year Boost — want the top spot today?</h2>
+<p style="color:var(--lime);font-size:34px;font-weight:850;margin:0 0 10px">Boost — $5</p>
+<p style="color:#c4b5fd;margin:0 0 18px">Boost from $5 till Jan 1 — your game at the top of the homepage, labelled Sponsored. Listing stays free. No guaranteed clicks — honest counted plays.</p>
+""" if NY_SALE else """
 <div style="max-width:740px;margin:26px 0;padding:26px;border:2px solid var(--lime);border-radius:20px;background:linear-gradient(135deg,#12260a,#0b1a10)">
 <h2 style="color:#fff;font-size:26px;margin:0 0 6px">Want the top spot today?</h2>
 <p style="color:var(--lime);font-size:34px;font-weight:850;margin:0 0 10px">Boost — $5</p>
 <p style="color:#dbe7c8;margin:0 0 18px">Your game at the top of the homepage, labelled Sponsored. Listing stays free. No guaranteed clicks — honest counted plays.</p>
+""") + """
 <p style="margin:0 0 12px"><a class="btn big" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost my game — $5</a></p>
 <p class="fine" style="margin:0">Or earn it free: every 3 visitors you bring = 1 free Boost play.</p>
 </div>

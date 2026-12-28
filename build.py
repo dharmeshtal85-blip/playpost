@@ -1485,6 +1485,29 @@ newyear_strip = (
     '</section>'
 ) if "2026-12-26" <= _today_key <= "2027-01-01" else ""
 
+# New Year Boost sale (Dharmesh haan 2026-12-28, Foundplay sale dekhkar):
+# price wahi $5/$15/$39, jhoothi discount nahi — sirf 1 Jan tak wali
+# jaldi. Pacific date gate, 1 Jan ke baad rebuild me khud hat jayega.
+NY_SALE = "2026-12-26" <= _today_key <= "2027-01-01"
+ny_sale_banner = (
+    '<section aria-label="New Year Boost for game makers" '
+    'style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px;'
+    'padding:16px 18px;border:1px solid #a855f7;border-radius:16px;'
+    'background:linear-gradient(100deg,#3b1470,#6d28d9 45%,#365314);'
+    'box-shadow:0 0 28px rgba(168,85,247,.35)">'
+    '<div style="min-width:0">'
+    '<span style="display:inline-block;background:#fff;color:#581c87;font-weight:900;'
+    'font-size:11px;padding:4px 10px;border-radius:99px;letter-spacing:.5px">🎉 TILL JAN 1</span>'
+    '<div style="color:#fff;font-size:20px;font-weight:900;margin-top:6px">'
+    'New Year Boost — from <span style="color:#a3e635">$5</span></div>'
+    '<p style="color:#e9d5ff;font-size:13.5px;margin:3px 0 0">Grab the homepage top spot '
+    'for the New Year rush. Listing stays free, always.</p></div>'
+    '<a href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer" '
+    'style="margin-left:auto;background:#a3e635;color:#16240a;font-weight:900;'
+    'padding:12px 18px;border-radius:12px;white-space:nowrap;text-decoration:none">Boost — $5 →</a>'
+    '</section>'
+) if NY_SALE else ""
+
 PP_UI_JS = r'''
 <script>
 /* New UI v6 sliders + Ask Playpost helper (2026-12-26, free in-site logic) */
@@ -1658,7 +1681,7 @@ gameline_html = "".join(
     for g in _line_games)
 new_today_count = sum(1 for g in DAILY_GAMES if g.get("added") == _today_key)
 _SPON_SLIDES = [
-    ("s1", "SPONSORED · TOP SPOT", "Your game here",
+    ("s1", "SPONSORED · NEW YEAR TOP SPOT" if NY_SALE else "SPONSORED · TOP SPOT", "Your game here",
      "Top of the homepage, where every player lands first. Listing free; Boost puts your game here.",
      "Boost — $5", "https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4", "20 counted plays"),
     ("s2", "SPONSORED · BOOST PLUS", "Your game here",
@@ -1672,6 +1695,7 @@ _SPON_SLIDES = [
      "Full Sponsor — $299", BASE + "/advertise/", "Reserve the top spot"),
 ]
 sponsored_slider_html = (
+    ny_sale_banner +
     '<section class="pp-sponsor" aria-label="Sponsored games">'
     '<div class="pp-sponhead"><h2>📣 Sponsored</h2>'
     f'<a href="{BASE}/advertise/">Advertise →</a></div>'
@@ -3179,11 +3203,15 @@ new_urls.append(list_page(
 reserve = ("https://github.com/dharmeshtal85-blip/playpost/issues/new"
            "?title=Reserve+a+Boost%3A+GAME+NAME"
            "&body=Game+name%3A%0APlay+link%3A%0APlan+(Boost%2FBoost+Plus%2FLaunch)%3A%0A")
+_ny_badge = ('<span style="display:inline-block;background:#a855f7;color:#fff;font-weight:900;'
+             'font-size:11px;padding:4px 10px;border-radius:99px;margin-bottom:8px">'
+             '🎉 NEW YEAR · TILL JAN 1</span>') if NY_SALE else ""
+_ny_plan_style = ' style="border:2px solid #a855f7"' if NY_SALE else ""
 b = f"""
 <section class="hero"><h1>Advertise on Playpost Daily</h1>
 <p>Listing is always free. Boost puts your game at the top of Playpost Daily, in a sponsored spot every visitor sees first. We count every Play click honestly and report it — no fake counts, ever. Milepost, our own game, sits in the big Sponsored banner on the homepage — that is the Full Sponsor spot.</p></section>
 <div class="plans">
-<div class="plan"><h3>Boost</h3><div class="price">$5</div><p>Your game in the sponsored spot at the <b>top of the homepage</b>, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
+<div class="plan"{_ny_plan_style}>{_ny_badge}<h3>Boost</h3><div class="price">$5</div><p>Your game in the sponsored spot at the <b>top of the homepage</b>, labelled Sponsored. A first taste of Playpost traffic.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost — $5</a></p></div>
 <div class="plan"><h3>Boost Plus</h3><div class="price">$15</div><p>Sponsored spots at the <b>top of the homepage</b> and your game's section page.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/QPND3R3MKHV3L" rel="noopener noreferrer">Boost Plus — $15</a></p></div>
 <div class="plan" style="border:2px solid var(--lime)"><h3>Launch — Homepage Takeover</h3><div class="price">$39</div><p>The <b>big homepage top slot</b> (the first thing every visitor sees) plus a Creator Spotlight feature.</p><p><a class="btn" href="https://www.paypal.com/ncp/payment/63V5AJLCS66JS" rel="noopener noreferrer">Launch — $39</a></p></div>
 <div class="plan" style="border:2px solid #c084fc"><h3>Full Sponsor — the full homepage spot</h3><div class="price">$299</div><p>Your game stays the <b>full sponsor at the top of the homepage</b> — the big Sponsored banner every visitor sees first, like Milepost above. We put your game at the top and count plays honestly; clicks are in the readers' hands, so no one can honestly guarantee them.</p><p><a class="btn" href="{reserve}" rel="noopener noreferrer">Full Sponsor — $299, reserve</a></p></div>
