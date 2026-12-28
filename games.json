@@ -29562,5 +29562,26 @@
   "input": "both",
   "added": "2026-12-27",
   "sponsored": false
+ },
+ {
+  "name": "Build a Beast",
+  "slug": "build-a-beast",
+  "url": "https://buildabeast.io/",
+  "category": "Logic",
+  "description": "Six animals a day — take one part from each, build your beast, and send it against the monster of the day.",
+  "how": "Everyone gets the same six animals each day. Pick one body part from each to assemble a beast, then it fights today's monster — the health your beast has left is your score. Free in the browser, phone-friendly, about two minutes.",
+  "minutes": 2,
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "Ali",
+  "maker_url": "https://buildabeast.io/"
  }
 ]
