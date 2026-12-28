@@ -29161,5 +29161,406 @@
   "sponsored": false,
   "maker": "Jerome",
   "maker_url": "https://priceguessinggame.com/"
+ },
+ {
+  "name": "Dead Letters",
+  "slug": "dead-letters",
+  "url": "https://hereswhatyoudo.co.uk/games/deadletters",
+  "category": "Word",
+  "description": "Five answers from ten letters — but every word you play kills its first letter for the rest of the game.",
+  "how": "Build five words of 2+ letters from today's ten letters, scoring a point per letter used. Each word's first letter then becomes unusable, so order matters as much as vocabulary. Free daily puzzle in the browser.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Here's What You Do"
+ },
+ {
+  "name": "From Aahs To Zzzs",
+  "slug": "from-aahs-to-zzzs",
+  "url": "https://hereswhatyoudo.co.uk/games/fromaahstozzzs",
+  "category": "Word",
+  "description": "A dictionary binary search: today's hidden four-letter word sits somewhere between AAHS and ZZZS.",
+  "how": "Guess four-letter words inside the current alphabetical range; each wrong guess replaces one boundary, narrowing the gap until you land on the word in as few guesses as possible. Free daily word game.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Here's What You Do"
+ },
+ {
+  "name": "The Last Word",
+  "slug": "the-last-word",
+  "url": "https://hereswhatyoudo.co.uk/games/thelastword",
+  "category": "Word",
+  "description": "One shot only: grow the day's starting word three times, with no trial and error.",
+  "how": "From the four-letter starter, make a five-, then six-, then seven-letter word, each using every previous letter plus exactly one new one, rearranged freely. You submit all three rows only once. Free daily word-building puzzle.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Here's What You Do"
+ },
+ {
+  "name": "Apss Rowd",
+  "slug": "apss-rowd",
+  "url": "https://hereswhatyoudo.co.uk/games/apssrowd",
+  "category": "Word",
+  "description": "A daily password and anagram puzzle: rearrange four-letter words and use alphabetical clues to crack today's password.",
+  "how": "Rearrange the four-letter words and read the alphabetical letter clues to work out today's password. Free daily puzzle in the browser.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Here's What You Do"
+ },
+ {
+  "name": "Hangdle",
+  "slug": "hangdle",
+  "url": "https://www.hangdle.com/",
+  "category": "Word",
+  "description": "A free daily hangman puzzle: one word a day at three difficulties, and a lantern to keep lit.",
+  "how": "Call letters one at a time to reveal today's word before the lantern goes out; easy, medium and hard each get a fresh word daily and keep their own streak. No sign-up, plays in the browser.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "On the Spot",
+  "slug": "on-the-spot",
+  "url": "https://onthespotgame.com/",
+  "category": "Trivia and guessing",
+  "description": "Five daily trivia questions that rise from easiest to hardest, the same set for everyone.",
+  "how": "Type each answer within 30 seconds; spelling does not need to be perfect. Five new questions every day, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Crew and Unusual",
+  "slug": "crew-and-unusual",
+  "url": "https://crewandunusual.com/",
+  "category": "Trivia and guessing",
+  "description": "A fast daily trivia heist: five questions, ten seconds each, one crew.",
+  "how": "Answer each of the five questions within 10 seconds, then see your score and how your crew performed. Free daily trivia in the browser.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Snarky",
+  "slug": "snarky",
+  "url": "https://playsnarky.com/",
+  "category": "Trivia and guessing",
+  "description": "Five surprise daily rounds — pictures, maps, years, odd-one-out — judged by a sarcastic star.",
+  "how": "Complete all five same-for-everyone rounds; better answers launch the star farther. Free daily trivia game in the browser.",
+  "minutes": 5,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Watchle",
+  "slug": "watchle",
+  "url": "https://watchle.io/",
+  "category": "Trivia and guessing",
+  "description": "Guess the watch brand from ten logo-hidden photos, from dress watches to dive watches.",
+  "how": "For each photo, pick the maker from four brand options; the watches get harder as you go. A new game every day at midnight Berlin time.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Barely",
+  "slug": "barely",
+  "url": "https://playbarely.com/",
+  "category": "Trivia and guessing",
+  "description": "Eight number questions a day where you only need to get close — but the allowed margin keeps shrinking.",
+  "how": "Type a number for each question within 30 seconds; closer guesses score more, with one hint per game. Guess how long, how heavy or how fast, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Kobako",
+  "slug": "kobako",
+  "url": "https://mayhex.gg/kobako/",
+  "category": "Logic",
+  "description": "A daily Japanese puzzle box: slide the wooden blocks along their grain and bring the black key to its brass lock.",
+  "how": "Drag blocks only along their wood grain, drag across the grain to rotate the box and work other faces, and seat the black key in the lock. Every slide counts and there is no undo; gold-leaf if opened in the fewest moves.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Mayhex"
+ },
+ {
+  "name": "Truth Sweeper",
+  "slug": "truth-sweeper",
+  "url": "https://mayhex.gg/truthsweeper/",
+  "category": "Logic",
+  "description": "Minesweeper where the mines are lies: a daily board of statement cards, some of them false.",
+  "how": "Tap a card and call it true or false; a correctly flipped true card shows how many false cards touch it. Call every true card true before three wrong calls end the case; your time is the score.",
+  "minutes": 6,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "trivia",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false,
+  "maker": "Mayhex"
+ },
+ {
+  "name": "UNEARTH",
+  "slug": "unearth",
+  "url": "https://www.unearthpuzzle.com",
+  "category": "Logic",
+  "description": "The daily archaeology puzzle: read an excavation drawing and reconstruct the order its features were created in.",
+  "how": "Study the numbered layers, cuts and fills, then place the features on a timeline from earliest to latest and check your order. Hints and wrong checks cost points from 100. A new daily dig every day.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Stow",
+  "slug": "stow",
+  "url": "https://stow.day",
+  "category": "Logic",
+  "description": "A calm daily Sokoban with a push budget instead of a step counter, harder toward Sunday.",
+  "how": "Walk freely around the warehouse and push every box onto a ring within the push budget; boxes can't be pulled, so plan where each push leaves you standing. Arrow keys, click, swipe or D-pad. No account, no ads.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "MovieTQ Daily",
+  "slug": "movietq",
+  "url": "https://movietq.com/daily",
+  "category": "Movies and music",
+  "description": "One hidden film a day, the same for everyone, with emoji clues unlocking as you miss.",
+  "how": "Guess any film; genre, director and year light up green, amber or red with newer/older arrows, narrowing you to the answer. No email required.",
+  "minutes": 3,
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Aniwordle",
+  "slug": "aniwordle",
+  "url": "https://aniwordle.com/",
+  "category": "Fandom",
+  "description": "A daily anime quiz hub: guess the character from a blurred portrait, or the series from a pixelated scene.",
+  "how": "Pick a mode and type a character or series name from suggestions; wrong guesses clear the image or colour the attribute grid. New puzzles every day at 00:00 UTC, no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Terrable",
+  "slug": "terrable",
+  "url": "https://terrablegame.com/",
+  "category": "Geography",
+  "description": "Daily country games across 202 countries: guess from outline, flag, neighbours, capital or satellite view.",
+  "how": "Pick a mode and guess the country in six tries; each miss sharpens the picture but costs points. New puzzles every day in your browser, no sign-up needed.",
+  "minutes": 3,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Sportdle",
+  "slug": "sportdle",
+  "url": "https://sportdle.net/",
+  "category": "Sports",
+  "description": "Daily player-guessing games across NBA, NFL, Premier League, F1, NHL, tennis, UFC and esports.",
+  "how": "Pick a league, type a player's name, and read the green/red clue row — team, position, height, number — to close in on today's answer. New games every day.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Rattled",
+  "slug": "rattled",
+  "url": "https://rattled.io/",
+  "category": "Rare answers",
+  "description": "A rare-answer trivia rush: open-ended prompts where uncommon correct answers score far more than obvious ones.",
+  "how": "Type as many valid answers as you can in 30 seconds per prompt, digging past the first obvious answers for rarity points. New daily prompts open for everyone at 00:00 UTC.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
+ },
+ {
+  "name": "Arcade.now Daily Challenge",
+  "slug": "arcade-now-daily",
+  "url": "https://arcade.now/daily/?game=2048",
+  "category": "Arcade",
+  "description": "One seeded arcade run per game per day — today's layout is identical for every player worldwide.",
+  "how": "Play today's seeded layout with arrows, WASD or swipe; retries are allowed before midnight UTC and only your best run counts on the daily leaderboard.",
+  "minutes": 5,
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-27",
+  "sponsored": false
  }
 ]
