@@ -29583,5 +29583,93 @@
   "sponsored": false,
   "maker": "Ali",
   "maker_url": "https://buildabeast.io/"
+ },
+ {
+  "name": "LINKBOT",
+  "slug": "linkbot",
+  "url": "https://linkbot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Join every matching pair of plugs with a wire — and fill every square on the board.",
+  "how": "Five boards a day, each with exactly one answer. Connect matching plugs without crossing wires and cover the whole grid. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "JAMBOT",
+  "slug": "jambot",
+  "url": "https://jambot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Slide the bot-buses out of the way and drive Bot 2969's car out of the jam.",
+  "how": "Five jammed yards a day, each deeper than the last. Shuffle the buses until the exit lane opens for Bot 2969. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "CODEBOT",
+  "slug": "codebot",
+  "url": "https://codebot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Five vaults, five secret rows of coloured bolts — crack each code before your rows run out.",
+  "how": "Read the pins after every guess and work out the hidden colour code vault by vault. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "MINEBOT",
+  "slug": "minebot",
+  "url": "https://minebot.finnstergram.com/?from=site-playpost",
+  "category": "Logic",
+  "description": "Dig every safe square in five fields — the numbers always point to the next one.",
+  "how": "A no-guess minesweeper: every number leads logically to the next safe square across five daily fields. Free daily play in the browser with no sign-up or wallet; a separate paid leaderboard entry is optional.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false,
+  "maker": "FinnBots",
+  "maker_url": "https://finnstergram.com"
  }
 ]
