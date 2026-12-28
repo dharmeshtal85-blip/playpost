@@ -29671,5 +29671,401 @@
   "sponsored": false,
   "maker": "FinnBots",
   "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "5fold",
+  "slug": "5fold",
+  "url": "https://5fold.app/",
+  "category": "Word",
+  "description": "Five fresh puzzles a day — a crossword, a sudoku and three word games in one tidy set.",
+  "how": "Open today's set and work through the crossword, sudoku, hidden word, word-building and word-board puzzles. Free in the browser with no account, and you can pick your language first.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "crossword",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Catago",
+  "slug": "catago",
+  "url": "https://catago.io/",
+  "category": "Word",
+  "description": "One category a day, six words from four to nine letters — build the pyramid against the clock.",
+  "how": "Name words that fit today's category at each length, from four letters up to nine. Rarer words score more, so skip the obvious picks if you can.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Defindle",
+  "slug": "defindle",
+  "url": "https://defindle.vercel.app/",
+  "category": "Word",
+  "description": "Guess today's word from its dictionary definitions, with more clues after every miss.",
+  "how": "Read the definition and type the word you think it describes. Wrong guesses reveal further definitions and example sentences to narrow it down.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "word-hunt",
+   "five-minute",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Fivesy",
+  "slug": "fivesy",
+  "url": "https://teacuparcade.com/games/daily-word/",
+  "category": "Word",
+  "description": "The hidden five-letter word, six guesses, and colour hints after every try.",
+  "how": "Type a five-letter word: purple means a letter is in the right place, amber means it belongs elsewhere. Everyone gets the same daily word, with an endless mode after.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Hearoglyphics",
+  "slug": "hearoglyphics",
+  "url": "https://hearoglyphics.com/",
+  "category": "Word",
+  "description": "Drag picture glyphs into rows so their sounds spell four answers in today's category.",
+  "how": "Say the picture names aloud and arrange the glyphs until each row sounds out a word or phrase that fits the category. Four mistakes end the game.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "The Daily Dead",
+  "slug": "the-daily-dead",
+  "url": "https://theydead.org/daily",
+  "category": "Trivia and guessing",
+  "description": "Twelve famous faces a day, the same for everyone — dead or alive?",
+  "how": "Mark each famous face dead or alive until all twelve are right. A fresh dozen arrives every day, so compare your run with friends.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Unwonk",
+  "slug": "unwonk",
+  "url": "https://unwonk.uk/",
+  "category": "Trivia and guessing",
+  "description": "Someone's face has gone wonky — drag it back to normal against the clock.",
+  "how": "Each day brings one scrambled portrait. Pull the features back where they belong as fast as you can, then challenge friends on the same face.",
+  "minutes": 2,
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Zoomle",
+  "slug": "zoomle",
+  "url": "https://www.otisfuse.com/zoomle/",
+  "category": "Trivia and guessing",
+  "description": "A mystery picture shown five pixels across — name it in eight guesses as it zooms out.",
+  "how": "Start from a tiny centre crop and guess what the picture shows. Every miss pulls the camera back a step, and your share grid shows how soon you saw it.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Hide & Seek",
+  "slug": "hide-and-seek",
+  "url": "https://gridontheway.net/games/hide-and-seek/",
+  "category": "Trivia and guessing",
+  "description": "A crowd of pixel people, a few not what they seem — find every hidden one in today's scene.",
+  "how": "A fresh scene arrives every day, from a park to a snowfield. Scan the crowd and tap everyone who is hiding in plain sight.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Jetish",
+  "slug": "jetish",
+  "url": "https://jetish.com/",
+  "category": "Trivia and guessing",
+  "description": "Seven prompts, one target number each — name the answer whose real value lands closest.",
+  "how": "Each round names a category and a target, like a mountain near 6,200 metres. Type your pick within 30 seconds; closer values climb your plane higher, and one golden round counts double.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Loaf Logic",
+  "slug": "loaf-logic",
+  "url": "https://loaf-logic.goblinworkbench.workers.dev/",
+  "category": "Logic",
+  "description": "Stretch six sleepy cats across a quilt, then use their poses to solve a tiny mystery.",
+  "how": "Three free puzzles arrive every day: cover the quilt with the cats, read their tails and poses, and work out the little whodunit hiding in the scene.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Colormatching",
+  "slug": "colormatching",
+  "url": "https://colormatching.fun/",
+  "category": "Logic",
+  "description": "Mix five paints to match three target colours a day, fine-tuning with half drops.",
+  "how": "Blend the paints drop by drop until your mix matches each target, then share your score. A daily set of three colours keeps every day different.",
+  "minutes": 3,
+  "tags": [
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Catmio",
+  "slug": "catmio",
+  "url": "https://catmio.io/",
+  "category": "Logic",
+  "description": "Rotate and tuck squishy polyomino cats onto cozy rugs in the daily challenge.",
+  "how": "Fit every cat-shaped piece onto the contoured rug without overlaps. A fresh daily board sits beside endless levels if you want more.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "ChessRivo Daily Arena",
+  "slug": "chessrivo-daily-arena",
+  "url": "https://chessrivo.com/daily-arena",
+  "category": "Logic",
+  "description": "Five chess puzzles a day, the same for everyone, from first tactic to deeper combination.",
+  "how": "Look for a check, a capture or a threat, then play your move on the board. The five positions get harder as you go, and friends get the identical set.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Hopwink",
+  "slug": "hopwink",
+  "url": "https://hopwink.io/",
+  "category": "Movies and music",
+  "description": "One pixel-art scene a day hiding 15 references to films, games, music, books and landmarks.",
+  "how": "Study today's picture, spot a hidden reference and type its name. Find all fifteen before you call it a day; free with no account.",
+  "minutes": 5,
+  "tags": [
+   "movies",
+   "music",
+   "guessing",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Threat Level Trivia",
+  "slug": "threat-level-trivia",
+  "url": "https://threatleveltrivia.com/",
+  "category": "Fandom",
+  "description": "Daily trivia for fans of The Office, from Michael Scott to the rest of Dunder Mifflin.",
+  "how": "Answer the day's questions about the show in solo, party or friend-challenge mode, and see how well you really know the Scranton branch.",
+  "minutes": 5,
+  "tags": [
+   "fandom-characters",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Crucigrid Daily",
+  "slug": "crucigrid-daily",
+  "url": "https://crucigrid.com/daily/",
+  "category": "Geography",
+  "description": "A daily crossword on a world map — pick a territory, solve today's grid, score for your country.",
+  "how": "Choose a place on the map and solve the day's crossword in its local language. A new grid arrives daily in 15 languages, no login needed.",
+  "minutes": 5,
+  "tags": [
+   "geography-map",
+   "crossword",
+   "word-hunt",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Canesillion",
+  "slug": "canesillion",
+  "url": "https://canesillion.com/",
+  "category": "Sports",
+  "description": "Daily Miami football quiz: seven prompts, 25 seconds each, rarer answers score more.",
+  "how": "Answer seven prompts across team history and college football. Any valid answer counts, but the less familiar pick earns up to 100 points a round.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "rare-answer",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Obscureword",
+  "slug": "obscureword",
+  "url": "https://obscureword.com/",
+  "category": "Rare answers",
+  "description": "Five questions, six real options each — pick the one fewest other players will choose.",
+  "how": "There is no single right answer: your score is 100 minus the share of players who picked the same option, so the quietest choice wins.",
+  "minutes": 2,
+  "tags": [
+   "rare-answer",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Browser GP",
+  "slug": "browser-gp",
+  "url": "https://browsergp.com/",
+  "category": "Arcade",
+  "description": "One circuit for everyone each day — drive a clean lap and chase the daily board.",
+  "how": "Today's Track rotates daily across famous circuits. Run as many laps as you like; your fastest clean lap is the one that counts.",
+  "minutes": 5,
+  "tags": [
+   "arcade",
+   "sports",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "keyboard",
+  "added": "2026-12-28",
+  "sponsored": false
  }
 ]
