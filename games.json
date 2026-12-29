@@ -30559,5 +30559,400 @@
   "input": "both",
   "added": "2026-12-28",
   "sponsored": false
+ },
+ {
+  "name": "Wickword",
+  "slug": "wickword",
+  "url": "https://wickword.app/web/",
+  "category": "Word",
+  "description": "Sixteen letters, sixty seconds — trace words fast and keep your Flow chain alive.",
+  "how": "Slide across touching letters to spell words on a 4x4 board. The Daily Tournament gives everyone the same board for one minute; finding each next word quickly builds a Flow bonus.",
+  "minutes": 2,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Stilts: Word Puzzle",
+  "slug": "stilts-word-puzzle",
+  "url": "https://archiviumlabs.com/play/stilts/",
+  "category": "Word",
+  "description": "A fill-in word puzzle where tall letters stand across several rows at once.",
+  "how": "Place each listed word in the right row. Some letters span two to four rows, so one placement reveals letters in every word it touches; a fresh Daily puzzle drops every morning.",
+  "minutes": 5,
+  "tags": [
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Nounogram",
+  "slug": "nounogram",
+  "url": "https://nounogram.com/",
+  "category": "Word",
+  "description": "Nonogram meets crossword — deduce the solid squares, then fit the words between them.",
+  "how": "Number clues show runs of solid squares in each row and column, and you place the listed words in the gaps. Easy, medium and hard dailies refresh at midnight your time.",
+  "minutes": 5,
+  "tags": [
+   "crossword",
+   "grid",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Animal Crossword",
+  "slug": "daily-animal-crossword",
+  "url": "https://manyplay.io/crossword/",
+  "category": "Word",
+  "description": "One crossword a day where every single answer is an animal.",
+  "how": "Fill the daily grid from ordinary crossword clues; all answers are animals. Everyone gets the same grid and a new one opens at midnight UTC.",
+  "minutes": 5,
+  "tags": [
+   "crossword",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Take the Hint",
+  "slug": "take-the-hint",
+  "url": "https://takethehint.app/",
+  "category": "Word",
+  "description": "Write the shortest hint you can and hope Peep the fairy-wren guesses your secret word.",
+  "how": "Each day brings secret words with banned words to avoid; write a hint of up to 30 letters in five tries, and shorter successful hints score more.",
+  "minutes": 5,
+  "tags": [
+   "guessing",
+   "keyboard",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Triwikia",
+  "slug": "triwikia",
+  "url": "https://triwikia.com/",
+  "category": "Trivia and guessing",
+  "description": "One Wikipedia sentence with its title blacked out — work out which article it came from.",
+  "how": "Read the lone sentence, then pick the Wikipedia article within three guesses against the clock. Everyone gets the same five puzzles each day.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Reckonle",
+  "slug": "reckonle",
+  "url": "https://reckonle.com/",
+  "category": "Trivia and guessing",
+  "description": "Name up to three answers from the day's category whose numbers add up to exactly 100.",
+  "how": "Each answer in the daily category carries a number. Pick up to three that total exactly 100 — go over and the day scores zero.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "maths",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "SQUEEZE",
+  "slug": "squeeze",
+  "url": "https://playsqueeze.io/",
+  "category": "Trivia and guessing",
+  "description": "Five trivia answers shrink a timeline of years down towards a single year.",
+  "how": "Name something from each of the five daily categories; its year pulls one end of the timeline in. Finish with a one-year gap for a perfect squeeze.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "history",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Wikillion",
+  "slug": "wikillion",
+  "url": "https://sillybakery.com/wikillion/",
+  "category": "Trivia and guessing",
+  "description": "Name obscure Wikipedia articles to pull rarer collectible cards.",
+  "how": "Five categories a day drawn from real Wikipedia lists, three tries per card. Answers few people look up earn higher points and rarer foil cards.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "rare-answer",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Deepcut Duel",
+  "slug": "deepcut-duel",
+  "url": "https://deepcutduel.com/",
+  "category": "Trivia and guessing",
+  "description": "Five daily trivia questions where the obscure answer digs up the biggest treasure.",
+  "how": "Type a correct answer for each prompt within the clock. Familiar answers score 1 point; deep cuts score up to 40, for a daily maximum of 200.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "rare-answer",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Dartway",
+  "slug": "dartway",
+  "url": "https://fiplay.app/games/dartway",
+  "category": "Logic",
+  "description": "Slide every arrow off the board in the order that keeps its path clear.",
+  "how": "Tap an arrow and it leaves the way it points, unless another arrow blocks its line. Coloured keys must exit first to open matching locks.",
+  "minutes": 2,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Pips2 Daily",
+  "slug": "pips2-daily",
+  "url": "https://pips2.com/daily",
+  "category": "Logic",
+  "description": "Three daily domino boards where every coloured region has its own number rule.",
+  "how": "Place each domino exactly once so every region meets its clue: a target sum, all equal, all different, or above or below a value.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Upstroke",
+  "slug": "upstroke",
+  "url": "https://www.neurostim.fr/en/upstroke",
+  "category": "Logic",
+  "description": "Fill the shade with lines of elephants, each line one elephant longer than the last.",
+  "how": "Draw lines cell to cell without diagonals: first one cell, then two, then three, until every shaded square is covered. The same patches await everyone each day.",
+  "minutes": 3,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Dayloop",
+  "slug": "dayloop",
+  "url": "https://tabspawn.com/games/dayloop/",
+  "category": "Logic",
+  "description": "Three small logic puzzles a day: one line, placed crowns, balanced suns and moons.",
+  "how": "Thread draws one line through every cell in bead order, Crowns puts one crown in each row, column and colour, and Sun & Moon balances three of each per line. Same puzzles for everyone, about five minutes.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Tunedle",
+  "slug": "tunedle",
+  "url": "https://tunedle.io/",
+  "category": "Movies and music",
+  "description": "Hear one second of today's song and name it before the clip gets longer.",
+  "how": "Everyone gets the same song of the day. Play the tiny opening clip and guess the title; every miss or skip reveals a little more of the track.",
+  "minutes": 2,
+  "tags": [
+   "music",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Soulsillion",
+  "slug": "soulsillion",
+  "url": "https://www.soulsillion.com/",
+  "category": "Fandom",
+  "description": "Daily FromSoftware trivia where the boss nobody remembers beats the famous one.",
+  "how": "Seven prompts a day for Elden Ring, Dark Souls, Bloodborne and Sekiro fans, 30 seconds each. Any correct answer counts, but rarer answers earn far more.",
+  "minutes": 4,
+  "tags": [
+   "video-games",
+   "rare-answer",
+   "trivia",
+   "guessing"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Airportle",
+  "slug": "airportle",
+  "url": "https://www.airportle.club/",
+  "category": "Geography",
+  "description": "Guess today's three-letter airport code, like LAX or LHR, in six tries.",
+  "how": "Type a real IATA airport code each turn and read the green, yellow and grey tiles. Filtered mode uses big commercial airports; Original opens thousands of obscure codes.",
+  "minutes": 2,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "geography-map",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "CricketGuessr",
+  "slug": "cricketguessr",
+  "url": "https://www.cricketguessr.com/cricket-wordle",
+  "category": "Sports",
+  "description": "Name the mystery cricketer of the day from country, role and IPL clues.",
+  "how": "Eight guesses at one hidden player, reset daily. Each guess shows how close you are on country, role, batting and bowling style, IPL team and age.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "wordle-like",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "ZomZam",
+  "slug": "zomzam",
+  "url": "https://zomzam.com/",
+  "category": "Rare answers",
+  "description": "One prompt, two minutes: name things nobody else thinks of to score big.",
+  "how": "Each day brings a single prompt with hidden answers on a tile board. Common answers earn 1 point; legendary rare ones earn 5.",
+  "minutes": 2,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Swervle",
+  "slug": "swervle",
+  "url": "https://swervle.com/",
+  "category": "Arcade",
+  "description": "One new race track a day: hit every checkpoint and beat the ghost times.",
+  "how": "Everyone drives the same generated map each day. Steer with W, A, S, D or arrow keys, handbrake with space, and chase the fastest lap.",
+  "minutes": 3,
+  "tags": [
+   "arcade",
+   "keyboard"
+  ],
+  "phone": false,
+  "free": "Free, no sign-up",
+  "input": "keyboard",
+  "added": "2026-12-29",
+  "sponsored": false
  }
 ]
