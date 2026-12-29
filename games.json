@@ -30977,5 +30977,28 @@
   "sponsored": false,
   "maker": "greenham13",
   "maker_url": "https://melodillion.io/"
+ },
+ {
+  "name": "Rungaroo",
+  "slug": "rungaroo",
+  "url": "https://www.rungaroo.com/?utm_source=playpost&utm_medium=directory&utm_campaign=rg_b2_1229&utm_content=listing",
+  "category": "Word",
+  "description": "Climb from the start word to the target one letter at a time — every rung on the ladder must be a real word.",
+  "how": "A fresh four-letter ladder and a five-letter ladder arrive each day. Change exactly one letter per step, keep every step a valid word, and reach the target word in as few rungs as you can. Free to play in the browser with no download, and it works on phones.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false,
+  "maker": "Loehr Impact Ventures LLC",
+  "maker_url": "https://www.rungaroo.com/"
  }
 ]
