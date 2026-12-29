@@ -30155,5 +30155,409 @@
   "sponsored": false,
   "maker": "FinnBots",
   "maker_url": "https://finnstergram.com"
+ },
+ {
+  "name": "Oneglyph",
+  "slug": "oneglyph",
+  "url": "https://bigkel.tech/oneglyph/play/",
+  "category": "Word",
+  "description": "One new letter has to fix all three words at once.",
+  "how": "Three words are shown; pick one shared new letter and swap it into each word so all three become valid new words. The daily pack has Warmup, Classic and Twist puzzles, synced at midnight ET.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "TrioNine",
+  "slug": "trionine",
+  "url": "https://trionine.day/",
+  "category": "Word",
+  "description": "A pocket 3x3 connections board: nine words, three hidden groups.",
+  "how": "Sort the nine words into three connected groups of three. Only four mistakes are allowed, with hints and explanations if you get stuck.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "guessing",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Rareword",
+  "slug": "rareword",
+  "url": "https://wordscorner.com/rareword",
+  "category": "Word",
+  "description": "Seven daily word prompts where the rarest valid word scores most.",
+  "how": "Each prompt sets a letter challenge; answer with the most uncommon real English word you can find that fits, and rarity decides your score. New prompts open at midnight UTC.",
+  "minutes": 5,
+  "tags": [
+   "rare-answer",
+   "word-hunt",
+   "guessing",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Quotedle",
+  "slug": "quotedle",
+  "url": "https://www.playquotedle.com/",
+  "category": "Word",
+  "description": "Guess the last five words of a famous quote.",
+  "how": "The start of a well-known quote is shown; place the final five words from the word bank in the right order within six attempts, using the colour clues after each guess.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Word Web",
+  "slug": "word-web",
+  "url": "https://www.randomlittlepuzzles.com/word-web/",
+  "category": "Word",
+  "description": "Link three words with one-letter changes — fewer steps, better score.",
+  "how": "Connect three five-letter words in a word-ladder chain, changing only one letter at each step. The fewer words you use, the better your daily score.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "keyboard",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Otterhop",
+  "slug": "otterhop",
+  "url": "https://otterhop.io/",
+  "category": "Trivia and guessing",
+  "description": "Longest-answer trivia: every letter skips your stone further across the river.",
+  "how": "Seven rounds, 25 seconds each: type the longest correct answer you can for the category — every letter is another skip and another point.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Tightrope Game",
+  "slug": "tightrope-game",
+  "url": "https://tightropegame.com/",
+  "category": "Trivia and guessing",
+  "description": "Walk a tightrope between rooftops: right answers step forward, three wobbles and you fall.",
+  "how": "Nine daily multiple-choice questions, easy to hard, with a speed bonus for fast answers and no login needed.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Duple",
+  "slug": "daily-duple",
+  "url": "https://dailyduple.com/",
+  "category": "Trivia and guessing",
+  "description": "Pick two answers and hunt the biggest — or smallest — gap between them.",
+  "how": "Five rounds a day: submit a pair of answers each round and chase a perfect 500 by judging the gap between them.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Cleverly Wrong",
+  "slug": "cleverly-wrong",
+  "url": "https://cleverlywrong.com/",
+  "category": "Trivia and guessing",
+  "description": "Estimate silly numbers — you do not need to be exact, just close.",
+  "how": "Six odd estimation questions a day, 20 seconds each: set your guess on a slider and score more the nearer you land.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Closerish",
+  "slug": "closerish",
+  "url": "https://closerish.com/",
+  "category": "Trivia and guessing",
+  "description": "Estimate places, sizes, years and odds, then face the Wrongometer.",
+  "how": "Six daily estimation rounds: drop a pin, move a slider or drag to commit one guess, then see how close you really were.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "geography-map",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Honkledge",
+  "slug": "honkledge",
+  "url": "https://tapgrovegames.com/g/honkledge/",
+  "category": "Logic",
+  "description": "A daily logic grid with funny clues: who was where, and who took what?",
+  "how": "Read the clues and mark crosses and dots in the grid until you know who has what. Big phone-friendly boxes, plain-word hints, and the grid grows through the week.",
+  "minutes": 8,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "mystery",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Owl Roost",
+  "slug": "owl-roost",
+  "url": "https://kisogames.com/games/owl-roost-logic-puzzle/",
+  "category": "Logic",
+  "description": "A Queens-style puzzle with owls: one per row, column and tree.",
+  "how": "Place exactly one owl in every row, column and coloured tree, with no two owls touching — not even diagonally. The roost of the day changes at midnight UTC.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Make Room",
+  "slug": "make-room",
+  "url": "https://rigged.today/make-room",
+  "category": "Logic",
+  "description": "Clear space in a ballroom: return one blocking item so every guest fits.",
+  "how": "Study the floor plan and send back a single item to open enough connected space for all the guests. Three new floor plans arrive every day.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "One Cloud",
+  "slug": "one-cloud",
+  "url": "https://michnnd.github.io/one-cloud/",
+  "category": "Logic",
+  "description": "Three rainclouds, nine fires, and homes that must stay dry.",
+  "how": "Place three rainclouds over the island so the runoff puts out all nine fires without flooding the homes. Everyone gets the same burning island each day.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Musicianle",
+  "slug": "musicianle",
+  "url": "https://musicianle.com/",
+  "category": "Movies and music",
+  "description": "Name the hidden musician from a masked discography — without hearing a note.",
+  "how": "Read the album years and genres and guess the artist; every miss reveals solo-or-band, country, genre and debut-era clues. Eight guesses.",
+  "minutes": 4,
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "BG3dle",
+  "slug": "bg3dle",
+  "url": "https://www.bg3dle.com/",
+  "category": "Fandom",
+  "description": "Daily Baldur's Gate 3 puzzles: character, quote, spell and portrait.",
+  "how": "In Classic mode, guess the character and use the act, class, species, faction and gender tiles to narrow it down, then try the quote and portrait modes.",
+  "minutes": 5,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "trivia"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Last Dot",
+  "slug": "last-dot",
+  "url": "https://mapgo.io/games/last-dot",
+  "category": "Geography",
+  "description": "Find the mystery city hiding among 250 dots on an unlabelled map.",
+  "how": "Ask yes-or-no questions about the equator, the sea and time zones to eliminate cities, then name it early for up to 1,000 points. A new city every day.",
+  "minutes": 3,
+  "tags": [
+   "geography-map",
+   "logic-puzzle",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Tennisdle",
+  "slug": "tennisdle",
+  "url": "https://tennisdle.com/",
+  "category": "Sports",
+  "description": "A daily tennis bundle: mystery pro, a grunt to name, and trivia.",
+  "how": "Guess the pro from clues that unlock with each miss, identify a player by their grunt, then finish with three trivia questions. New puzzles at 8 AM ET.",
+  "minutes": 5,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Upsy Daze",
+  "slug": "upsy-daze",
+  "url": "https://upsydaze.com/",
+  "category": "Rare answers",
+  "description": "Climb through surreal worlds — rarer answers rocket you higher.",
+  "how": "Eight prompts, 25 seconds each: give a valid answer few others would think of, and the rarer it is, the more altitude you gain.",
+  "minutes": 4,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
+ },
+ {
+  "name": "Sunset Switchback",
+  "slug": "sunset-switchback",
+  "url": "https://sidekickarcade.com/play/sunset-switchback/",
+  "category": "Arcade",
+  "description": "A classic road racer: drift the bends, dodge traffic, beat the clock.",
+  "how": "A new daily road arrives every day at midnight Pacific, the same for everyone. Steer with touch, mouse or keyboard and chase a clean run.",
+  "minutes": 3,
+  "tags": [
+   "arcade",
+   "phone-friendly",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-28",
+  "sponsored": false
  }
 ]
