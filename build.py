@@ -1694,18 +1694,39 @@ _SPON_SLIDES = [
      "The whole top spot is yours. Your game, front and centre, for every visitor.",
      "Full Sponsor — $299", BASE + "/advertise/", "Reserve the top spot"),
 ]
+# FinnBots swap (Dharmesh haan 2026-12-29): their Telegram + Bluesky posts
+# went live 29 Dec, so SUMBOT takes the first Sponsored slide through
+# 1 Jan 2027 (Pacific drop-day gate; rebuild after 1 Jan restores the
+# empty Boost slide on its own).
+_sumbot = _by_slug("sumbot")
+_sumbot_slide = (
+    '<div class="pp-sponslide s1"><div class="pp-heroslot">'
+    f'<a href="{BASE}/games/sumbot/" aria-label="SUMBOT details">'
+    f'<img src="{BASE}/assets/thumbs-320/sumbot.webp" width="320" height="200" '
+    'style="width:150px;height:auto;border-radius:12px;display:block" '
+    'alt="SUMBOT thumbnail"></a>'
+    '<div><span class="pp-tag">SPONSORED</span><h3>SUMBOT</h3>'
+    f'<p>{esc(_sumbot["description"])} By FinnBots — free daily, no sign-up.</p>'
+    '<div class="pp-sponbtns">'
+    f'<a class="pp-boost" href="{esc(_sumbot["url"])}" target="_blank" '
+    'rel="noopener noreferrer" data-play="sumbot" data-play-name="SUMBOT">Play ↗</a>'
+    f'<a class="pp-plans" href="{BASE}/games/sumbot/">Game page</a>'
+    '</div></div></div></div>'
+) if _today_key <= "2027-01-01" else ""
 sponsored_slider_html = (
     ny_sale_banner +
     '<section class="pp-sponsor" aria-label="Sponsored games">'
     '<div class="pp-sponhead"><h2>📣 Sponsored</h2>'
     f'<a href="{BASE}/advertise/">Advertise →</a></div>'
     '<div class="pp-sponslider" id="pp-spon-slider"><div class="pp-spontrack" id="pp-spon-track">'
+    + _sumbot_slide
     + "".join(
         f'<div class="pp-sponslide {cls}"><div class="pp-heroslot"><div class="pp-plus" aria-hidden="true">+</div>'
         f'<div><span class="pp-tag">{tag}</span><h3>{title}</h3><p>{text}</p>'
         f'<div class="pp-sponbtns"><a class="pp-boost" href="{href}" rel="noopener noreferrer">{btn}</a>'
         f'<a class="pp-plans" href="{BASE}/advertise/">{plays}</a></div></div></div></div>'
-        for cls, tag, title, text, btn, href, plays in _SPON_SLIDES)
+        for cls, tag, title, text, btn, href, plays in
+        (_SPON_SLIDES[1:] if _sumbot_slide else _SPON_SLIDES))
     + '</div>'
     '<button type="button" class="pp-sponarrow prev" id="pp-spon-prev" aria-label="Previous sponsored">‹</button>'
     '<button type="button" class="pp-sponarrow next" id="pp-spon-next" aria-label="Next sponsored">›</button>'

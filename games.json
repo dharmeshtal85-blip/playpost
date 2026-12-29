@@ -30954,5 +30954,28 @@
   "input": "keyboard",
   "added": "2026-12-29",
   "sponsored": false
+ },
+ {
+  "name": "Melodillion",
+  "slug": "melodillion",
+  "url": "https://melodillion.io/?utm_source=playpost&utm_medium=directory",
+  "category": "Movies and music",
+  "description": "Seven music prompts a day — name a band, instrument or Hot 100 hit, and the rarer your answer, the more metres your tour bus rolls.",
+  "how": "Everyone gets the same seven prompts each day, 25 seconds each, covering instruments, bands, artists, Hot 100 hits, styles and gear. Common correct answers score a little, rare ones score up to 100, and your points move the tour bus toward the 700-metre stadium show. Free in the browser, no account or download, and it works without sound because you type your answers.",
+  "minutes": 3,
+  "tags": [
+   "music",
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false,
+  "maker": "greenham13",
+  "maker_url": "https://melodillion.io/"
  }
 ]
