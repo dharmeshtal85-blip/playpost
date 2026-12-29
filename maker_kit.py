@@ -57,37 +57,37 @@ _RULES = """
 <li>Say it is your game. Honest maker disclosure builds trust; pretending to be a fan does not.</li>
 <li>No fake reviews, votes, ratings or plays, and no paid/incentivised clicks. Counters here are real or they are nothing.</li>
 <li>The badge and widget may be used while your game is listed. Do not alter them to imply Playpost endorses or owns your game.</li>
-<li>We cannot promise visitor numbers or clicks. What we can promise: a free listing (listing is always free; only Boost promotion is paid), honest counts, free Boost plays for referral visitors you bring (3 visitors = 1 play, switched on in our weekly manual check), and tools that make sharing take a minute.</li>
+<li>We cannot promise visitor numbers or clicks. What we can promise: a free listing (listing is always free; only Boost promotion is paid), honest counts, a $2 Boost discount for referral visitors you bring (3 visitors = Boost for $3 instead of $5, confirmed in our weekly manual check), and tools that make sharing take a minute.</li>
 </ul></div>
 """
 
 # Maker reward (2026-12-22, Dharmesh: "found Play system jaisa use karo"):
-# makers who bring visitors earn free Boost plays + weekly spotlight.
+# makers who bring visitors earn a $2 Boost discount + weekly spotlight.
 # Counts are the real Abacus ref-<slug> counters (from zero, once per
 # session); rewards are checked and switched on manually by the Playpost
 # team — no fake auto-system, no click/play guarantee.
 _REWARD = _kit("""
-<div class="prose"><h2>🎁 Share Playpost, earn free Boost plays</h2>
+<div class="prose"><h2>🎁 Share Playpost, earn a Boost discount</h2>
 <p>Listing is always free — and now sharing pays you back in promotion. Put the badge on your site, post from the share kit, or send your referral link to your players. Every visitor who arrives through your link is counted honestly (once per browser session, real counter, starting from zero).</p>
 <ul>
-<li><b>Every 3 visitors you bring = 1 free Boost play.</b> Earned plays put your game into the Sponsored rotation at the top of the homepage, labelled Sponsored, with plays counted the same honest way as paid Boost.</li>
+<li><b>Every 3 visitors you bring = a $2 discount.</b> Boost (20 counted plays in the Sponsored rotation at the top of the homepage, labelled Sponsored) costs you $3 instead of $5.</li>
 <li><b>Top sharer of the week = homepage spotlight.</b> Each week we check the referral counters; the maker whose link brought the most new visitors that week is featured in the homepage Creator Spotlight.</li>
-<li><b>Check your balance any time</b> on the <a href="__BASE__/refer/">referral page</a> — pick your game (or type its slug) to see your visitors and earned free Boost plays.</li>
+<li><b>Check your balance any time</b> on the <a href="__BASE__/refer/">referral page</a> — pick your game (or type its slug) to see your visitors and earned discounts.</li>
 </ul>
 <p class="fine">How rewards are switched on: we check the counters ourselves each week and add earned games to the top-spot rotation by hand — it is not an instant automatic system, and free reward plays may queue behind paid Boost sponsors. We promise the top placement, never a guaranteed number of clicks: clicks are in the readers' hands. Fake or incentivised traffic does not earn rewards. Paid Boost stays available any time on the <a href="__BASE__/advertise/">advertise page</a> if you want the top spot sooner.</p>
 </div>
 """)
 
 _REWARD_SHORT = _kit("""
-<div class="prose"><h2>🎁 This earns you free Boost plays</h2>
-<p>Visitors arriving through your badge, share posts or referral link are counted honestly (once per session, from zero). <b>Every 3 visitors = 1 free Boost play</b> in the Sponsored rotation at the top of the homepage, and the maker who brings the most visitors each week gets the <b>homepage Creator Spotlight</b>. We check counters and switch rewards on by hand each week — top placement is promised, clicks never are. See your visitors and earned plays on the <a href="__BASE__/refer/">referral page</a>.</p></div>
+<div class="prose"><h2>🎁 This earns you a Boost discount</h2>
+<p>Visitors arriving through your badge, share posts or referral link are counted honestly (once per session, from zero). <b>Every 3 visitors = a $2 discount</b> — Boost (20 counted plays in the Sponsored rotation at the top of the homepage) for $3 instead of $5 — and the maker who brings the most visitors each week gets the <b>homepage Creator Spotlight</b>. We check counters by hand each week and send your discounted payment link — top placement after payment is promised, clicks never are. See your visitors and earned discounts on the <a href="__BASE__/refer/">referral page</a>.</p></div>
 """)
 
 # Boost $5 card (2026-12-22, Dharmesh haan): maker pages had no buy
 # button — makers landed here (Referral 36 / Promotion Kit 35 views on
 # 2026-12-22) and had to click through to /advertise/ to pay. Same live
 # PayPal link as Advertise/homepage; no click/play promise; free-reward
-# line keeps the $5 value balance (3 visitors = 1 free play).
+# line keeps the $5 value balance (3 visitors = $2 discount, Boost $3).
 # New Year Boost sale (2026-12-28 haan): NY_SALE build.py se aata hai,
 # 1 Jan ke baad title khud purana ho jayega. Price/link wahi.
 _BOOST_CARD = ("""
@@ -102,7 +102,7 @@ _BOOST_CARD = ("""
 <p style="color:#dbe7c8;margin:0 0 18px">Your game at the top of the homepage, labelled Sponsored. Listing stays free. No guaranteed clicks — honest counted plays.</p>
 """) + """
 <p style="margin:0 0 12px"><a class="btn big" href="https://www.paypal.com/ncp/payment/H4FX7BBWDV8N4" rel="noopener noreferrer">Boost my game — $5</a></p>
-<p class="fine" style="margin:0">Or earn it free: every 3 visitors you bring = 1 free Boost play.</p>
+<p class="fine" style="margin:0">Or earn a discount: every 3 visitors you bring = Boost for $3 instead of $5.</p>
 </div>
 """
 
@@ -119,7 +119,7 @@ b = _kit("""
 <div class="plan"><h3>📣 Share kit</h3><p>Ready-to-post text for X, Threads, Bluesky and WhatsApp, plus a share card image with your game's artwork. Copy, post, done.</p><a class="btn" href="__BASE__/share-kit/">Open share kit</a></div>
 <div class="plan"><h3>🎁 Maker Promo Pack</h3><p>Seven ready-to-copy question-hook posts for Threads, X, Bluesky and Pinterest — plus a poster image. Type your game name, copy, post.</p><a class="btn" href="__BASE__/promo-pack/">Make my promo pack</a></div>
 <div class="plan"><h3>🚀 Launch Week</h3><p>Newly listed maker games race every week, ranked by real ❤️ votes. The top 3 wear the Game of the Week badge — share your race link.</p><a class="btn" href="__BASE__/launch-week/">See the race</a></div>
-<div class="plan"><h3>🔗 Referral link — earn free Boost</h3><p>Invite players and fellow makers with your own link. Visits are counted honestly (once per session): every 3 visitors earn your game 1 free Boost play at the top of the homepage.</p><a class="btn" href="__BASE__/refer/">Get my link</a></div>
+<div class="plan"><h3>🔗 Referral link — earn a Boost discount</h3><p>Invite players and fellow makers with your own link. Visits are counted honestly (once per session): every 3 visitors earn you a $2 discount — Boost for $3 instead of $5.</p><a class="btn" href="__BASE__/refer/">Get my link</a></div>
 <div class="plan"><h3>🗞️ Press kit</h3><p>Logos, screenshots, one-line descriptions and polite outreach templates for blogs, newsletters and directories.</p><a class="btn" href="__BASE__/press-kit/">Press kit</a></div>
 <div class="plan"><h3>⭐ Creator spotlight</h3><p>Tell the story behind your game. Spotlight features are free while Playpost grows — each week the maker whose link brought the most visitors gets the homepage spotlight.</p><a class="btn" href="__BASE__/spotlight/">Get featured</a></div>
 </div>
@@ -134,11 +134,11 @@ b = _kit("""
 """) + _REWARD + _BOOST_CARD + _RULES
 ld = [{"@context": "https://schema.org", "@type": "WebPage",
        "name": "Playpost Daily Maker Promotion Kit", "url": BASE + "/makers/",
-       "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost Daily. Share and earn free Boost plays: every 3 referral visitors earn 1."},
+       "description": "Free badge, embed widget, share kit, referral links and press kit for daily game makers listed on Playpost Daily. Share and earn a Boost discount: every 3 referral visitors earn $2 off."},
       breadcrumbs([("Front page", "/"), ("Makers", "/makers/")])]
 write("makers/index.html", page(
     "Maker Promotion Kit — Badge, Widget & Share Tools | Playpost Daily",
-    "Daily game makers: promote your Playpost Daily listing with a free badge, widget, ready-made posts and referral link — and earn free Boost plays for visitors you bring.",
+    "Daily game makers: promote your Playpost Daily listing with a free badge, widget, ready-made posts and referral link — and earn a $2 Boost discount for visitors you bring.",
     "/makers/", b, ld,
     keywords="promote my daily game, game maker promotion, listed badge, embed widget, share kit, referral link"))
 new_urls.append("/makers/")
@@ -487,7 +487,7 @@ new_urls.append("/share-kit/")
 b = _kit("""
 <div class="crumbs"><a href="__BASE__/">Front page</a> / <a href="__BASE__/makers/">Makers</a> / Referral</div>
 <section class="hero"><h1>Your referral link</h1>
-<p>Invite players to your listing and fellow makers to submit — with a link that carries your name. Visits are counted honestly: once per browser session, no cookies, no fake numbers. And they earn you promotion: <b>every 3 visitors = 1 free Boost play</b> at the top of the homepage.</p></section>
+<p>Invite players to your listing and fellow makers to submit — with a link that carries your name. Visits are counted honestly: once per browser session, no cookies, no fake numbers. And they earn you a discount: <b>every 3 visitors = $2 off Boost</b> — $3 instead of $5.</p></section>
 <div class="prose">
 __PICKER__
 <h2>Invite players (to your game page)</h2>
@@ -497,8 +497,8 @@ __PICKER__
 <p><textarea id="ref-maker" readonly rows="2" style="width:100%;padding:12px;border-radius:12px"></textarea></p>
 <p><button class="btn" type="button" data-label="Copy maker invite link" onclick="ppCopy('ref-maker',this)">Copy maker invite link</button></p>
 <h2>Your reward balance</h2>
-<p id="ref-count" role="status">Pick your game above — or type its slug (the last part of its Playpost page address) — to see your referral visitors and earned free Boost plays.</p>
-<p class="fine"><b>How it works:</b> every 3 visitors who arrive through your badge, widget, share posts or referral link earn your game <b>1 free Boost play</b> in the Sponsored rotation at the top of the homepage. The maker whose link brings the most visitors each week is featured in the homepage <a href="__BASE__/spotlight/">Creator Spotlight</a>. We check the counters and switch rewards on by hand each week — it is not instant or automatic, and free reward plays may queue behind paid Boost sponsors. We promise the top placement, never a guaranteed number of clicks. Listing stays free; paid Boost is optional on the <a href="__BASE__/advertise/">advertise page</a>.</p>
+<p id="ref-count" role="status">Pick your game above — or type its slug (the last part of its Playpost page address) — to see your referral visitors and earned discounts.</p>
+<p class="fine"><b>How it works:</b> every 3 visitors who arrive through your badge, widget, share posts or referral link earn you a <b>$2 discount</b> — Boost (20 counted plays in the Sponsored rotation at the top of the homepage) for $3 instead of $5. The maker whose link brings the most visitors each week is featured in the homepage <a href="__BASE__/spotlight/">Creator Spotlight</a>. We check the counters by hand each week and send your discounted payment link — it is not instant or automatic. We promise the top placement after payment, never a guaranteed number of clicks. Listing stays free; paid Boost is optional on the <a href="__BASE__/advertise/">advertise page</a>.</p>
 </div>
 <script>
 (function(){
@@ -510,17 +510,17 @@ function render(){
  document.getElementById("ref-maker").value=BASE+"/submit/?utm_source=maker_referral"
   +"&utm_medium=link&utm_campaign=maker_invite&ref="+slug;
  var note=document.getElementById("ref-count");
- if(!g){note.textContent="Pick your game above — or type its slug — to see your referral visitors and earned free Boost plays.";return;}
+ if(!g){note.textContent="Pick your game above — or type its slug — to see your referral visitors and earned discounts.";return;}
  note.textContent="Checking your count…";
  fetch("https://abacus.jasoncameron.dev/info/playpost-dharmesh/ref-"+slug)
   .then(function(r){return r.json();})
   .then(function(d){var n=(d&&d.value>0)?d.value:0;
    var earned=Math.floor(n/3),next=3-(n%3);
    note.innerHTML="<b style='color:#fff;font-size:22px'>"+n+"</b> referral visitor"+(n===1?"":"s")
-    +" counted so far &nbsp;·&nbsp; <b style='color:var(--lime);font-size:22px'>"+earned+"</b> free Boost play"+(earned===1?"":"s")
+    +" counted so far &nbsp;·&nbsp; <b style='color:var(--lime);font-size:22px'>"+earned+"</b> $2 discount"+(earned===1?"":"s")+" earned (Boost $3 instead of $5)"
     +" earned<br><span class='fine'>"+(n===0
-      ?"Share your badge, widget or a post — your first 3 visitors earn your first free Boost play."
-      :"Next free Boost play in "+next+" more visitor"+(next===1?"":"s")+". Earned plays are switched on by hand in our weekly check.")
+      ?"Share your badge, widget or a post — your first 3 visitors earn your first $2 discount."
+      :"Next $2 discount in "+next+" more visitor"+(next===1?"":"s")+". Discounts are confirmed by hand in our weekly check.")
     +"</span>";})
   .catch(function(){note.textContent="Count unavailable right now — your links still work.";});}
 document.addEventListener("pp-kit-game",render);
@@ -530,9 +530,9 @@ render();})();
 ld = [breadcrumbs([("Front page", "/"), ("Makers", "/makers/"), ("Referral link", "/refer/")])]
 write("refer/index.html", page(
     "Maker Referral Link — Invite Players & Makers | Playpost Daily",
-    "Get your Playpost referral link and earn free Boost plays: every 3 visitors you bring earn 1 free Boost play at the top of the homepage. Honest once-per-session counts.",
+    "Get your Playpost referral link and earn a Boost discount: every 3 visitors you bring earn $2 off — Boost for $3 instead of $5. Honest once-per-session counts.",
     "/refer/", b, ld,
-    keywords="maker referral link, earn free boost plays, invite players, refer a game maker"))
+    keywords="maker referral link, earn boost discount, invite players, refer a game maker"))
 new_urls.append("/refer/")
 
 # ---- /press-kit/ ----
