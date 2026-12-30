@@ -31000,5 +31000,417 @@
   "sponsored": false,
   "maker": "Loehr Impact Ventures LLC",
   "maker_url": "https://www.rungaroo.com/"
+ },
+ {
+  "name": "Daily Word",
+  "slug": "daily-word",
+  "url": "https://slayarcade.com/games/daily-word",
+  "category": "Word",
+  "description": "A clean five-letter guessing game with one shared word to crack each day.",
+  "how": "Type a five-letter word and submit it to get colour feedback on each letter. Use those clues to narrow down the hidden word within six guesses. A new word arrives at midnight UTC, with an unlimited mode after the daily.",
+  "minutes": 2,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Word Maker",
+  "slug": "word-maker",
+  "url": "https://cardandpuzzle.com/word-maker/",
+  "category": "Word",
+  "description": "Build as many words as you can from seven letters around one key letter.",
+  "how": "You get seven letter tiles including one key letter that every word must use. Form words of four or more letters to score points and reach the day's target bar. The daily set changes at midnight Pacific, with a leaderboard and friend challenges.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Anagram",
+  "slug": "daily-anagram",
+  "url": "https://dailyanagram.com/",
+  "category": "Word",
+  "description": "Five connected anagrams that grow from three letters up to seven.",
+  "how": "Start by unscrambling three letters into a word, then each solved round adds one more letter to rearrange. Work through all five rounds to finish on a seven-letter answer. There is no timer or attempt limit, and shuffling the tray is always free.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Slow Squares",
+  "slug": "slow-squares",
+  "url": "https://slowsquares.com/en/crossword",
+  "category": "Word",
+  "description": "Three plain-clue crosswords daily, including a jigsaw grid with unnumbered clues.",
+  "how": "Pick the small 9x9, the larger 13x13, or the 11x11 jigsaw crossword where you must also work out where each answer fits. Fill answers from straightforward, non-cryptic clues in your browser. New grids appear at midnight UTC and a half-finished grid waits for you until then.",
+  "minutes": 8,
+  "tags": [
+   "crossword",
+   "grid",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Crossed Club",
+  "slug": "crossed-club",
+  "url": "https://crossed.club/en/",
+  "category": "Word",
+  "description": "A full-size daily crossword with witty clues and three help levels.",
+  "how": "Tap a square and type your answer, tapping again to switch between across and down, or jump via the clue list. Choose No Net for a strict solve, Assisted to see correct words turn green, or Relaxed for unlimited hints. A fresh grid arrives daily at midnight in your timezone, and past puzzles stay in the archive.",
+  "minutes": 12,
+  "tags": [
+   "crossword",
+   "grid",
+   "trivia",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Diminoes",
+  "slug": "diminoes",
+  "url": "https://dlegames.org/game/diminoes",
+  "category": "Logic",
+  "description": "A lights-out puzzle where tetromino pieces flip the cells they cover.",
+  "how": "Drop each tetromino piece onto the board; every covered cell flips between lit and dark, and overlapping flips a cell back. Use every piece and finish with all lights off to solve the board. Pieces may hang off the edge, which is often part of the trick.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Shikaku",
+  "slug": "daily-shikaku",
+  "url": "https://game.crystal-sky.net/games/shikaku/daily",
+  "category": "Logic",
+  "description": "Split a 9x9 grid into rectangles that each match their clue number.",
+  "how": "Drag from one corner to the opposite corner to draw a rectangle around exactly one number. Each rectangle must cover exactly as many squares as its number says, and together they must tile the whole grid. Every daily board has one answer reachable by logic, with undo, clear and hint buttons if needed.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Sundoku",
+  "slug": "sundoku",
+  "url": "https://playsundoku.com/",
+  "category": "Logic",
+  "description": "Place cats on a coloured quilt so no two ever touch.",
+  "how": "Put exactly one cat in every row, every column and every colour region of the board. Cats must never touch each other, not even at a corner, so cross out squares a placed cat rules out. Solve the shared daily quilt to build your streak; the first levels teach the rules quickly.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Queens Game",
+  "slug": "queens-game",
+  "url": "https://queensgame.com/",
+  "category": "Logic",
+  "description": "Crown one queen in every row, column and colour without any touching.",
+  "how": "Place queens on the coloured 7x7 grid so each row, column and colour region holds exactly one. No two queens may touch, even diagonally, so marking crossed-out squares is most of the work. Every board has exactly one solution reachable by logic alone, with unlimited boards in three sizes after the daily.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Oddpop",
+  "slug": "oddpop",
+  "url": "https://fizzden.com/oddpop",
+  "category": "Trivia and guessing",
+  "description": "Seven daily prompts where the rarest correct answer earns the most.",
+  "how": "Each day gives seven open prompts, such as naming a bird or a type of cheese, with 25 seconds per prompt. Type one valid answer for each; common answers score little, while unusual correct answers score much more. Everyone gets the same prompts that day.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Rarest",
+  "slug": "daily-rarest",
+  "url": "https://dailyrarest.com/",
+  "category": "Trivia and guessing",
+  "description": "Name answers nobody else picks across seven daily categories.",
+  "how": "You get seven open categories a day and type one answer for each. Scoring rewards answers few other players gave, up to 700 points for the day. New categories unlock at midnight in your time zone.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Just Shy",
+  "slug": "just-shy",
+  "url": "https://playjustshy.com/",
+  "category": "Trivia and guessing",
+  "description": "Get as close to each daily limit as you can without going over.",
+  "how": "Seven timed rounds each set a real-world limit, and you name an answer whose value stays just under it. The closer you land without crossing, the more points you earn, with 100 for the best valid answer. A fresh seven-round puzzle drops daily.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Nounable",
+  "slug": "nounable",
+  "url": "https://nounable.me/",
+  "category": "Trivia and guessing",
+  "description": "Hunt the secret proper noun using closeness rankings for every guess.",
+  "how": "The hidden answer is a specific person, place, film, band, brand, landmark, or fictional character. Guess proper nouns and each one is ranked by how semantically close it is to the secret, which sits at rank 1. Everyone worldwide shares the same daily puzzle.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "mystery",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "DailyQuizGame",
+  "slug": "dailyquizgame",
+  "url": "https://dailyquizgame.com/",
+  "category": "Trivia and guessing",
+  "description": "Seven open trivia questions a day where rarer right answers score more.",
+  "how": "Each day brings seven new questions, and each has many acceptable answers. Type an answer for every question; correct but less obvious answers earn more than the first thing everyone thinks of. No sign-up is needed and a new quiz opens at midnight.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "rare-answer",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Song Guesser",
+  "slug": "daily-song-guesser",
+  "url": "https://songguesser.cc/daily/",
+  "category": "Movies and music",
+  "description": "Ten shared songs a day — hear a clip, pick the title.",
+  "how": "Everyone gets the same ten songs each day. Listen to a short clip of each track and choose its title from four options, scoring more for fast correct picks. The round resets at midnight UTC with a fresh set.",
+  "minutes": 3,
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Touhoudle",
+  "slug": "touhoudle",
+  "url": "https://touhoudle.com/",
+  "category": "Fandom",
+  "description": "Daily Touhou Project guessing across character, image, music, and cover modes.",
+  "how": "Pick a mode and difficulty, then name the day's Touhou character, track, or work from the clues shown. In Classic mode each guess returns a row comparing attributes like game, stage, location, and species, coloured green, orange, or red. Puzzles reset at midnight Paris time.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "music",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Mapfold",
+  "slug": "mapfold",
+  "url": "https://www.mapfold.io/",
+  "category": "Geography",
+  "description": "Find the day's hidden country by buying yes/no facts that fold the world map into light and shadow.",
+  "how": "Each round offers three questions about the hidden country, priced by how much of the board they eliminate. Pick one, read the answer, then name a country by tapping the globe or choosing from the list. A wrong guess costs a turn and shadows everything the facts have ruled out, narrowing the field until one country remains.",
+  "minutes": 4,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "College Football Guessing Game",
+  "slug": "college-football-guessing-game",
+  "url": "https://www.profootballnetwork.com/cfb-hq/games/guessing-game",
+  "category": "Sports",
+  "description": "Name the day's College Football Hall of Famer in eight guesses using position, school and era clues.",
+  "how": "Type a player's name and the board compares your pick with the mystery player across position, school, conference, jersey number, Hall of Fame year and final season. Colours and arrows show how close each detail is, so every miss narrows the field. Solve in as few guesses as you can to keep more of your 500 starting points.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "wordle-like",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "Rare Answer Trivia",
+  "slug": "rare-answer-trivia",
+  "url": "https://rareanswertrivia.com/",
+  "category": "Rare answers",
+  "description": "Five daily questions where any correct answer counts — but the one fewest players give scores the most.",
+  "how": "Each day brings five questions about countries, chemical elements and US states, the same set for every player. Type any correct answer; you score up to 100 rarity points, based on how few other players gave the same one. A wrong answer uses one of your three tries, and your total is out of 500.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
+ },
+ {
+  "name": "SeedArcade",
+  "slug": "seedarcade",
+  "url": "https://arcade.potluckplay.com/",
+  "category": "Arcade",
+  "description": "One-button daily stacking: drop sliding blocks to build the tallest tower on a level seeded by the date.",
+  "how": "A block slides back and forth above your tower; tap, click or press Space to drop it. Any overhang is sliced off, so sloppy drops make the tower narrower and faster, while a near-perfect landing snaps into place at full width. Miss the tower completely and the run ends — your score is the tower's height.",
+  "minutes": 2,
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-29",
+  "sponsored": false
  }
 ]
