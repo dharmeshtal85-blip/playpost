@@ -31412,5 +31412,25 @@
   "input": "both",
   "added": "2026-12-29",
   "sponsored": false
+ },
+ {
+  "name": "Last Copies",
+  "slug": "last-copies",
+  "url": "https://kaysfinds.blog/2026/12/21/last-copies-video-store-logic-game/#lc958",
+  "category": "Logic",
+  "description": "Four customers, four last DVDs: match each person to the one movie that fits their request before the video store closes.",
+  "how": "Each day brings a new closing-time lineup of four fictional movies and four customers with different wants — a genre, a cat, a short runtime. Give every customer exactly one DVD so all four requests fit at once. A hint and a checkout receipt are there if you get stuck, and a different shift waits tomorrow.",
+  "minutes": 2,
+  "tags": [
+   "logic-puzzle",
+   "movies",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
  }
 ]
