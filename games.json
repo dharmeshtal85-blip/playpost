@@ -31432,5 +31432,414 @@
   "input": "both",
   "added": "2026-12-30",
   "sponsored": false
+ },
+ {
+  "name": "VocaHive",
+  "slug": "vocahive",
+  "url": "https://lexflick.com/hiveflick/",
+  "category": "Word",
+  "description": "Seven letters with one compulsory centre — build words together and climb the ranks.",
+  "how": "Make words of four letters or more from the day's seven letters, always including the middle one, and letters may repeat. Longer words score more, and a word using all seven earns a bonus. Everyone gets the same hive each day, and anyone opening your link adds to one shared team score.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Wordspine",
+  "slug": "wordspine",
+  "url": "https://wordspine.com/",
+  "category": "Word",
+  "description": "Build real words around a spine of letters that must stay in order.",
+  "how": "Your word must start with the first given letter, end with the last, and keep any middle letters in the same order in between. Sprint is ten words against the clock; Pro is four untimed rounds of ten. New puzzles arrive at midnight, free with no account needed.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "keyboard",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "8in60",
+  "slug": "8in60",
+  "url": "https://8in60.com/play",
+  "category": "Word",
+  "description": "Eight letters, sixty seconds — find as many words as you can and chase the Crown.",
+  "how": "Everyone gets the same eight letters and one official 60-second run each day. Build words of four letters or more, using each tile at most once per word, with longer words scoring more. The eight-letter Crown that uses every tile is worth the most, and a new board arrives at midnight Central Time.",
+  "minutes": 1,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Tilerdle",
+  "slug": "tilerdle",
+  "url": "https://knotwise.games/games/tilerdle",
+  "category": "Word",
+  "description": "The day's themed words are cut into letter tiles — slide and rotate them back into one block.",
+  "how": "Drag tiles into place and tap to rotate them so the themed words read correctly across and down. Colour feedback on each join shows which letters are right, misplaced, or absent. A new board drops every day at midnight Eastern, and today's puzzle is free with no sign-in.",
+  "minutes": 10,
+  "tags": [
+   "grid",
+   "word-hunt",
+   "logic-puzzle",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Beeswax",
+  "slug": "beeswax",
+  "url": "https://spellbeeswax.com/",
+  "category": "Word",
+  "description": "A spelling bee you play by ear: hear five words a day and spell them before one mistake ends the run.",
+  "how": "Five words are read aloud each day, each harder than the last, with two minutes to spell each one. You can ask for the definition, a sentence, the language of origin, or the part of speech. One wrong letter ends your run, and the daily bee is free with no account needed.",
+  "minutes": 2,
+  "tags": [
+   "guessing",
+   "five-minute",
+   "keyboard",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Numonaut",
+  "slug": "numonaut",
+  "url": "https://numonaut.com/",
+  "category": "Trivia and guessing",
+  "description": "Five surprising real-world numbers a day — the closer your estimate, the higher your little rocket climbs.",
+  "how": "Each question gives you 30 seconds to slide or type a guess. Accuracy turns into altitude, and five rounds decide how far your rocket gets, up to 500 km.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Herd",
+  "slug": "daily-herd",
+  "url": "https://herdgamesonline.com/daily",
+  "category": "Trivia and guessing",
+  "description": "Five quick questions where the right answer is the one most other people will give.",
+  "how": "Type the reply you think the crowd will pick for each of today's five prompts. You score a point for every percent of players who said the same thing.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Autopedle",
+  "slug": "autopedle",
+  "url": "https://autopedle.com/",
+  "category": "Trivia and guessing",
+  "description": "A fresh set of car puzzles every day, from naming the mystery model to guessing what it cost new.",
+  "how": "Pick a mode: identify the car from clues or a zooming-out photo, call higher or lower, sort a timeline, guess the price or year, or fill the 3x3 car grid. New puzzles land at midnight UTC.",
+  "minutes": 5,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Sortem",
+  "slug": "sortem",
+  "url": "https://www.playsortem.com/",
+  "category": "Trivia and guessing",
+  "description": "Seven things, one measure — drag them into the right order before your three checks run out.",
+  "how": "Read today's topic and sorting rule, drag the seven items into sequence, then press Check Order. Correct spots lock in, and solving in fewer tries earns more stars.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Mind the Order",
+  "slug": "mind-the-order",
+  "url": "https://www.homeschoolof1.com/mind-the-order/",
+  "category": "Trivia and guessing",
+  "description": "Three short ranking rounds a day on one rotating subject, from inventions to famous albums.",
+  "how": "Each round shows five items to arrange by the day's rule, such as earliest to latest. Drag the cards or use the arrows, with three checks per round to fix your order.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "guessing",
+   "history",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Binairo Puzzles",
+  "slug": "binairo-puzzles",
+  "url": "https://www.binairopuzzles.com/",
+  "category": "Logic",
+  "description": "Fill the board with 0s and 1s — no three alike in a row, and every line balances out.",
+  "how": "A fresh binary board lands every day, the same for everyone. Each row and column must hold equal numbers of 0s and 1s, three identical digits may never sit side by side, and no two rows or columns can match. Pure deduction, one solution, no sign-up.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Lantern Garden Festival",
+  "slug": "lantern-garden-festival",
+  "url": "https://lantern-garden-festival.itch.io/lantern-garden-festival",
+  "category": "Logic",
+  "description": "Light one lantern in every row, column and coloured garden — none may touch.",
+  "how": "A new garden board arrives daily with streaks and stars. Tap once to mark an X, twice to place a lantern, and drag to mark many cells at once. Every row, column and garden gets exactly one lantern, lanterns never touch even diagonally, and each puzzle has exactly one answer reachable by logic alone.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Crack in Three",
+  "slug": "crack-in-three",
+  "url": "https://crackinthree.itch.io/crack-in-three",
+  "category": "Logic",
+  "description": "Three hidden digits, three attempts — deduce the code before your guesses run out.",
+  "how": "Each day brings one secret three-digit code with no repeats and just three attempts to crack it. Use the feedback from every guess to narrow the possibilities by deduction, keep your streak alive, and share your result. No download and no account needed.",
+  "minutes": 2,
+  "tags": [
+   "logic-puzzle",
+   "guessing",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "RayBox",
+  "slug": "raybox",
+  "url": "https://tutul-abdurrahman.itch.io/raybox",
+  "category": "Logic",
+  "description": "Bend a laser through every star on a tiny 5×5 grid using glass prisms.",
+  "how": "A fresh Daily Grid appears every midnight with streak tracking and a shareable scorecard. Place slash and backslash prisms on empty tiles to turn the beam 90 degrees, guiding it from the emitter through every star and out the exit portal. Each board has one verified solution, so it is deduction, not guesswork.",
+  "minutes": 2,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Celeble",
+  "slug": "celeble",
+  "url": "https://celeble.io/",
+  "category": "Movies and music",
+  "description": "One mystery celebrity a day from film, music, TV and beyond — name them before your guesses run out.",
+  "how": "You get ten tries to identify the day's famous person. Each name you enter is compared against the hidden star, so every miss tells you which of their details you got right and narrows the field for the next guess.",
+  "minutes": 3,
+  "tags": [
+   "movies",
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Nakama",
+  "slug": "nakama",
+  "url": "https://nakamaguess.com/",
+  "category": "Fandom",
+  "description": "Guess the anime character of the day in ten tries and collect them as a card when you win.",
+  "how": "Every character you name returns clue tiles for series, debut year, popularity, gender, role, hair and age, with arrows pointing toward the answer. After your sixth guess you can take one free hint, and everyone gets the same character each day.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Find the Country",
+  "slug": "find-the-country",
+  "url": "https://quizebra.com/geography/findcountry/",
+  "category": "Geography",
+  "description": "One hidden country a day, tracked down through four comparison clues in as few guesses as you can.",
+  "how": "Guess any country and the hidden one answers back: same continent or not, population higher or lower, area bigger or smaller, and the direction from your guess's capital to its own. Guesses are unlimited, all 197 countries are in play, and a new one is hidden at midnight London time.",
+  "minutes": 3,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Sports Reveal",
+  "slug": "sports-reveal",
+  "url": "https://sportsreveal.io/",
+  "category": "Sports",
+  "description": "Two hidden athletes a day — one NFL, one NBA — uncovered fact by fact from a 100-point budget.",
+  "how": "You start knowing only the player's position. Revealing teams, career stats, height, college or draft details costs points, so the skill is choosing which clues are worth buying before you spend one of your five guesses. Puzzles get harder through the week.",
+  "minutes": 4,
+  "tags": [
+   "sports",
+   "guessing",
+   "mystery",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Bookillion",
+  "slug": "bookillion",
+  "url": "https://bookillion.com/",
+  "category": "Rare answers",
+  "description": "Seven book, film and pop-culture prompts a day — the rarer your answer, the deeper Alice falls.",
+  "how": "Each prompt gives you 25 seconds to name one fitting answer, like a book by a given author or a storybook villain. An obvious pick barely moves Alice down the rabbit hole, while a deep-cut answer nobody else thinks of sends her far further. New prompts land at midnight UTC, same for everyone.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "PUTTLE",
+  "slug": "puttle",
+  "url": "https://puttle.golf/",
+  "category": "Arcade",
+  "description": "A fresh five-hole 3D mini-golf course on floating sky islands every day, same holes for everyone.",
+  "how": "Drag back like a slingshot and release to putt, banking off rails and timing moving obstacles to finish at or under par. Each date seeds one shared course with its own world and finale, and your scorecard is ready to share when you hole out.",
+  "minutes": 4,
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
  }
 ]
