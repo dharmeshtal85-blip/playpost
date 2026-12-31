@@ -32260,5 +32260,403 @@
   "sponsored": false,
   "maker": "Pepo",
   "maker_url": "https://perroverde.app/"
+ },
+ {
+  "name": "Stepwise",
+  "slug": "stepwise",
+  "url": "https://sundrymill.com/games/stepwise",
+  "category": "Word",
+  "description": "A daily word ladder where you climb from one word to another a single letter at a time.",
+  "how": "Change exactly one letter per rung, and every rung must be a real word. Finish within par plus five rungs; everyone gets the same ladder that day and a new one arrives at midnight local time.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Lettercloth",
+  "slug": "lettercloth",
+  "url": "https://sundrymill.com/games/lettercloth",
+  "category": "Word",
+  "description": "A themed word search on a 6x8 cloth where every letter belongs to exactly one theme word.",
+  "how": "Drag through touching letters, diagonals included, or tap them one by one to trace each theme word. Find the spanning thread that names the theme; five real but off-theme words end the cloth. A new cloth arrives daily.",
+  "minutes": 5,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Longhand",
+  "slug": "longhand",
+  "url": "https://adamburt.itch.io/longhand",
+  "category": "Word",
+  "description": "Build the longest word you can by growing it outward from prefixes, roots and endings.",
+  "how": "Drag a word chunk into the box to start, then add chunks to the front or back, keeping a real word at every step. Once a chunk lands it stays, so a safe short word can block the day's longest perfect word.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Puzzday Word",
+  "slug": "puzzday-word",
+  "url": "https://puzzday.fun/",
+  "category": "Word",
+  "description": "One five-letter word a day, six guesses, with no dictionary gate rejecting unusual guesses.",
+  "how": "Type any five letters and read the green, amber and grey tile feedback. Solve within six tries; the same word is shared by everyone until midnight UTC.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Linky Words",
+  "slug": "linky-words",
+  "url": "https://www.metiscoda.com/linky-words/play/",
+  "category": "Word",
+  "description": "Ten small letter grids on one daily theme, solved by linking touching letters into hidden words.",
+  "how": "Press a word's first letter and drag through touching tiles in any of eight directions, never reusing a tile. Clear all ten grids, from 3x3 up to 5x5, to finish the day; every letter belongs to exactly one word.",
+  "minutes": 6,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Wayfold",
+  "slug": "wayfold",
+  "url": "https://sundrymill.com/games/wayfold",
+  "category": "Logic",
+  "description": "Draw one path through every square of the grid, passing the numbered waypoints in order.",
+  "how": "Start on 1 and move only up, down, left or right, covering every square exactly once and finishing on the last number. Walls cannot be crossed; drag back along your path to undo. Boards grow through the week.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Lattice",
+  "slug": "lattice",
+  "url": "https://www.perdiem.games/lattice",
+  "category": "Logic",
+  "description": "An untangling puzzle: rearrange a web of dots until no two lines cross.",
+  "how": "Drag the dots around the board and the lines follow; you finish when every crossing is gone. Everyone gets the same web and starting tangle each day, and there is no way to break anything.",
+  "minutes": 3,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Hearsay",
+  "slug": "hearsay",
+  "url": "https://www.perdiem.games/hearsay",
+  "category": "Logic",
+  "description": "A truth-teller and liar deduction grid where each person makes one statement about the others.",
+  "how": "Read each person's clue, use the day's always-true rule, and mark everyone Honest or Liar. Every case has exactly one solution and can be proved step by step without guessing.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Rotato",
+  "slug": "rotato",
+  "url": "https://greatest.games/g/rotato",
+  "category": "Logic",
+  "description": "Reorder a scrambled number grid by rotating 2x2 blocks, chasing a par move count.",
+  "how": "Tap the centre where four tiles meet to rotate that block clockwise; tap twice or right-click for counterclockwise. Finish when all numbers sit in reading order, ideally under par. A new puzzle publishes daily at midnight US Eastern.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "maths",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Trivia Rush",
+  "slug": "trivia-rush",
+  "url": "https://constantkid.com/games-triviarush/",
+  "category": "Trivia and guessing",
+  "description": "Five quick multiple-choice questions a day across science, sports, movies and general knowledge.",
+  "how": "Pick one of four answers before the 15-second bar runs out; faster correct answers score more, up to 500 for the day. A short fact appears after every question, right or wrong.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "GutGuesser",
+  "slug": "gutguesser",
+  "url": "https://gutguesser.com/",
+  "category": "Trivia and guessing",
+  "description": "Estimate four real-world numbers a day by dragging a logarithmic ruler to where your gut says the answer sits.",
+  "how": "Read each quantity question and slide the ruler to your best estimate; you score on closeness, not exact recall. Four questions, the same set for everyone, about a minute in total.",
+  "minutes": 1,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Best Guess",
+  "slug": "best-guess",
+  "url": "https://www.bestguess.it/",
+  "category": "Trivia and guessing",
+  "description": "Bet a min-max range on five daily real-world quantities instead of guessing one exact number.",
+  "how": "Set a lower and upper bound on a 1-to-1-trillion log scale for each question. A tight range containing the true value scores far more than a wide one, and a miss scores zero.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "CrowdGuess",
+  "slug": "crowdguess",
+  "url": "https://minigamedaily.com/",
+  "category": "Trivia and guessing",
+  "description": "Name the answer most people would think of first across five everyday survey prompts.",
+  "how": "Type your answer within 20 seconds per prompt; matching the crowd's number-one answer scores most and lifts your balloon. Once per run you can arm a double Confidence Bet that doubles a top hit or busts to zero.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Colorly",
+  "slug": "colorly",
+  "url": "https://colorly.net/",
+  "category": "Trivia and guessing",
+  "description": "Recreate three mystery target shades a day by mixing a limited number of paint drops.",
+  "how": "Tap paints to add drops across three rounds, undo or clear until the mix looks right, then check to lock in up to 100 points per shade. Everyone gets the same three shades each day.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "RandomMovie Daily",
+  "slug": "randommovie-daily",
+  "url": "https://randommovie.app/daily",
+  "category": "Movies and music",
+  "description": "Guess one shared film a day as its clues and poster slowly come into focus.",
+  "how": "Start with the decade, genres and runtime, then name the film in six guesses. Each miss or skip reveals another clue and sharpens the poster; the film resets at midnight UTC.",
+  "minutes": 3,
+  "tags": [
+   "movies",
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Anime Wordle",
+  "slug": "anime-wordle",
+  "url": "https://animewordle.org/",
+  "category": "Fandom",
+  "description": "Find the day's anime character from across many series using trait clues.",
+  "how": "Type a character name and compare series, gender, hair and eye colour, genre and release year. You have eight guesses, with hints after four and six; a new character is selected each day.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Shrimply",
+  "slug": "shrimply",
+  "url": "https://shrimply.andromeda-projects.com/",
+  "category": "Geography",
+  "description": "Track down the country of the day while a shrimp flies to each guess and blushes pinker as you get closer.",
+  "how": "Read the first written clue and launch the shrimp to a country guess. Each miss unlocks an easier clue, five in all, then the flag, within six attempts.",
+  "minutes": 3,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Scrumdle Six Nations",
+  "slug": "scrumdle-six-nations",
+  "url": "https://rugbygames.app/guess-the-rugby-player/six-nations/",
+  "category": "Sports",
+  "description": "Find the mystery Six Nations rugby player from nation, club, position and physical stats.",
+  "how": "Type a name and pick from suggestions; each of eight guesses compares nation, club, league, position, age, height, weight and caps. Hints unlock after three, five and seven misses, and everyone gets the same player that day.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Loftle",
+  "slug": "loftle",
+  "url": "https://loftle.io/",
+  "category": "Rare answers",
+  "description": "Name, Place, Animal, Thing with one shared starting letter; rarer valid answers stack taller floors.",
+  "how": "Everyone gets the same letter and four category prompts each day; type one fitting answer per category. The fewer players who gave your answer, the more floors it adds to your tower.",
+  "minutes": 2,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Well Putt",
+  "slug": "well-putt",
+  "url": "https://wellputt.yukigames.workers.dev/",
+  "category": "Arcade",
+  "description": "Space mini-golf where gravity wells bend every putt on a shared daily three-hole course.",
+  "how": "Drag back and release to putt, using gravity wells and cushion walls to curve the ball to the cup. Finish under par to keep your streak and avoid the purple core, which costs a stroke.",
+  "minutes": 3,
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
  }
 ]
