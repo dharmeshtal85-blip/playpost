@@ -32658,5 +32658,28 @@
   "input": "both",
   "added": "2026-12-31",
   "sponsored": false
+ },
+ {
+  "name": "Trick the Agent",
+  "slug": "trick-the-agent",
+  "url": "https://apihpih96.github.io/trick-the-agent/?utm_source=playpost&utm_medium=directory",
+  "category": "Word",
+  "description": "Write one sneaky fake email a day to talk an AI butler into giving up its secret — the shortest trick wins.",
+  "how": "Each day a new butler guards a secret, with house rules and hidden defences to work around. You get five tries to write one fake email that persuades it to hand the secret over, and shorter winning emails score better. New butler daily at 00:00 UTC. Free in the browser, no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false,
+  "maker": "Apihpih96",
+  "maker_url": "https://github.com/Apihpih96"
  }
 ]
