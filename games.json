@@ -31841,5 +31841,402 @@
   "input": "both",
   "added": "2026-12-30",
   "sponsored": false
+ },
+ {
+  "name": "Words of Word",
+  "slug": "words-of-word",
+  "url": "https://wordsofword.in/",
+  "category": "Word",
+  "description": "One giant word a day — race the clock to pull the smaller words hiding inside it.",
+  "how": "The daily puzzle drops a single long word and challenges you to find as many valid smaller words within its letters as you can before time runs out. Everyone gets the same word each day, and there are live multiplayer and vs-computer modes once the daily is done.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Laddlet",
+  "slug": "laddlet",
+  "url": "https://laddlet.com/",
+  "category": "Word",
+  "description": "Climb from the day's start word to its goal word, changing one letter at a time.",
+  "how": "Every step must be a real five-letter word that differs from the last by exactly one letter. The whole world gets the same start and goal at midnight UTC, and leaderboards rank both the fastest climb and the fewest steps.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "logic-puzzle",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Vowels Game",
+  "slug": "vowels-game",
+  "url": "https://vowels.game/",
+  "category": "Word",
+  "description": "Four consonants, free vowels — build as many words as the day's letters allow.",
+  "how": "You are given four consonants and vowels cost nothing: they can go anywhere, as often as you like, to form words around them. A hints page shows how many words exist today and their first letters. One puzzle a day, the same for everyone, new at midnight your time.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Wordivore",
+  "slug": "wordivore",
+  "url": "https://upandcrawling.itch.io/wordivore",
+  "category": "Word",
+  "description": "Drag across neighbouring letters to spell words that vanish and refill the board.",
+  "how": "Trace paths through touching letters, diagonals included, to spell words; used letters disappear and new ones drop in. Each day brings a fresh board, the same starting layout for everyone in your language, plus a twist such as long-words-only or combo scoring.",
+  "minutes": 4,
+  "tags": [
+   "word-hunt",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Word Wash",
+  "slug": "word-wash",
+  "url": "https://nibuen.itch.io/wordwash",
+  "category": "Word",
+  "description": "Pop letter bubbles to spell words against the clock, with three daily charms bending the scoring.",
+  "how": "Everyone gets the same letters and the same three charms each day — for example double points for double letters. Only your best score of the day counts, and a share link lets friends play the identical Daily Wash.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "By a Whisker",
+  "slug": "by-a-whisker",
+  "url": "https://byawhisker.io/",
+  "category": "Trivia and guessing",
+  "description": "Name a film, song or place whose number lands just shy of — or just over — the target.",
+  "how": "Two games a day, seven questions each: pick something whose runtime, release year or population sits as close as possible to the target without crossing it, or just past it in the twin mode. Numbers come from Wikidata, and everyone worldwide gets the same questions.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "DailyGuess",
+  "slug": "dailyguess",
+  "url": "https://dailyguess.gwrlabs.com/",
+  "category": "Trivia and guessing",
+  "description": "Twelve short guessing games a day, from a painting's year to a hidden country.",
+  "how": "Each mini-game reveals clues step by step — name the movie, person or animal, date the artwork, compare countries and products. Every game scores you against that day's other players, and the full set renews daily for everyone.",
+  "minutes": 5,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Santa's Daily Challenge",
+  "slug": "santas-daily-challenge",
+  "url": "https://talksanta.net/games/santa-daily-challenge",
+  "category": "Trivia and guessing",
+  "description": "Five friendly multiple-choice questions a day, with a fun fact after every answer.",
+  "how": "A fresh set of five general-knowledge questions arrives at midnight local time, the same for everyone, with Christmas questions mixed in during December. Tap an answer, read the fun fact, and keep your streak alive in the browser.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "PriceWarp",
+  "slug": "pricewarp",
+  "url": "https://pricewarp.com/",
+  "category": "Trivia and guessing",
+  "description": "Read a receipt of real American prices and slide to the year it was printed.",
+  "how": "Bread, rent and everyday items are priced as they really were somewhere between 1900 and today. You get three guesses per receipt and landing within two years counts; the Daily Challenge is three receipts, the same for everyone, new at midnight Pacific.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "history",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Meowllion",
+  "slug": "meowllion",
+  "url": "https://meowllion.site/",
+  "category": "Trivia and guessing",
+  "description": "Seven open trivia questions a day with Miso the kitten — rarer answers earn more.",
+  "how": "Each question accepts any fitting answer in 25 seconds, and the fewer players who give your answer, the more points it is worth, up to 700 a day. Everyone gets the same seven questions, and your stats stay saved in the browser.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "rare-answer",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Ponder",
+  "slug": "ponder",
+  "url": "https://www.pondergame.com/",
+  "category": "Logic",
+  "description": "Ten logic families in one place, with a daily six-puzzle Race and one extra-hard Solo board.",
+  "how": "Binary, Rectangles, Paths, Light Up, Blooms, Bridges and more each follow their own placement rules. Play the day's set against the clock in Race mode, or take the single extra-hard Solo puzzle that is the same for everyone. No account needed.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Cat Nap",
+  "slug": "cat-nap",
+  "url": "https://chaoschemy.com/games/cat-nap/play/?mode=daily",
+  "category": "Logic",
+  "description": "Tuck exactly one cat into every row, column and coloured room of a 7x7 grid.",
+  "how": "No two cats may touch, not even diagonally. Tap a square to mark it empty, tap again to place a cat, and use pure deduction to settle the whole board. A new puzzle appears every day at midnight UTC, the same board for everyone.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Star Battle",
+  "slug": "star-battle",
+  "url": "https://puzzlune.com/star-battle/",
+  "category": "Logic",
+  "description": "Place exactly two stars in every row, column and colour region — stars never touch.",
+  "how": "Boards run 8x8 to 10x10 depending on the weekday. Tap to mark a square empty, double-tap to place a star, and let logic pin down every placement. One new numbered puzzle lands at midnight your time, the same board for everyone.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Crownwise",
+  "slug": "crownwise",
+  "url": "https://gridleveling.com/games/crownwise",
+  "category": "Logic",
+  "description": "One crown per row, column and colour region, with no two crowns touching.",
+  "how": "Every board is solvable by logic alone, so there is never a need to guess. A new daily puzzle arrives every day, the same for everyone, with unlimited practice levels waiting once the daily crown is placed.",
+  "minutes": 4,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Moviki",
+  "slug": "moviki",
+  "url": "https://moviki.app/",
+  "category": "Movies and music",
+  "description": "An AI paints one stylised scene from a famous film — name it in three attempts.",
+  "how": "The frame of the day is rendered as risograph, watercolour, pixel art or a toy diorama, with no faces to give it away. Pick the title from four options or type it yourself, with hints if you are stuck. One new frame for everyone, every day.",
+  "minutes": 2,
+  "tags": [
+   "movies",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Sonicdle",
+  "slug": "sonicdle",
+  "url": "https://makedle.com/d/sonicdle",
+  "category": "Fandom",
+  "description": "Guess the day's Sonic character from species, team, debut year and more.",
+  "how": "Every guess you enter is compared with the hidden character across species, gender, alignment, team, debut year, main colour and whether they fly or glide. A new character is chosen each day at midnight UTC, the same for every player.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Passport by Geopolitix",
+  "slug": "passport-geopolitix",
+  "url": "https://geopolitix.live/en/mode/passport/",
+  "category": "Geography",
+  "description": "Drag five countries into the right order by a rotating statistic, five rounds a day.",
+  "how": "Each round names one statistic from a rotation of 33 — population, area, exports and more — and you arrange the five countries correctly. The five rounds are the same for every player, with a new puzzle at local midnight.",
+  "minutes": 4,
+  "tags": [
+   "geography-map",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "The Winfield Game",
+  "slug": "winfield-game",
+  "url": "https://winfieldgame.com/",
+  "category": "Sports",
+  "description": "Ten guesses to name the day's NBA All-Star, MLB All-Star or NFL Pro Bowler.",
+  "how": "Each guess shows how it matches the hidden player on sport, decades, metro areas, franchises, positions and honours, so you can narrow the field clue by clue. A new numbered puzzle updates daily at midnight Eastern, with an archive to catch up on.",
+  "minutes": 4,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Hooked",
+  "slug": "hooked",
+  "url": "https://hookeddailygame.com/",
+  "category": "Rare answers",
+  "description": "Five categories, 30 seconds each — rare answers land heavier fish.",
+  "how": "Type as many fitting answers as you can before the clock runs out; an obvious answer is a one-pound minnow while a deep cut can hook a ten-pound kraken, and the fifth specialty round counts double. A new haul opens every day at midnight your time, the same categories for everyone.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
+ },
+ {
+  "name": "Tinyhere Mini Golf",
+  "slug": "tinyhere-mini-golf",
+  "url": "https://tinyhere.com/play/mini-golf/en/",
+  "category": "Arcade",
+  "description": "A fresh six-hole top-down mini-golf course every day, same holes for everyone.",
+  "how": "Aim your putts around walls, bumpers, sand and water, and finish the day's course in as few strokes as you can. The course is generated from the date, so everyone plays identical holes until local midnight, with practice and party modes besides.",
+  "minutes": 4,
+  "tags": [
+   "arcade",
+   "sports",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-30",
+  "sponsored": false
  }
 ]
