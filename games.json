@@ -32238,5 +32238,27 @@
   "input": "both",
   "added": "2026-12-30",
   "sponsored": false
+ },
+ {
+  "name": "Perro Verde",
+  "slug": "perro-verde",
+  "url": "https://perroverde.app/?utm_source=playpost&utm_medium=directory",
+  "category": "Rare answers",
+  "description": "Spanish daily trivia: seven prompts a day, and the rarer your correct answer, the further your green dog walks.",
+  "how": "Everyone gets the same seven Spanish prompts each day, 25 seconds each. Any correct answer counts, but an obvious one earns about 10 km while an answer almost nobody gives can earn up to 100 km, sending your dog across the towns of Spain. Prompts change at midnight. Free in the browser, no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false,
+  "maker": "Pepo",
+  "maker_url": "https://perroverde.app/"
  }
 ]
