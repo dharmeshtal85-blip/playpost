@@ -33080,5 +33080,28 @@
   "input": "phone",
   "added": "2026-12-31",
   "sponsored": false
+ },
+ {
+  "name": "Bucketle",
+  "slug": "bucketle",
+  "url": "https://bucketle.com/?utm_source=playpost&utm_medium=directory",
+  "category": "Sports",
+  "description": "Seven daily NBA puzzles in one place: grid, connections, player guessing, trivia and more.",
+  "how": "Every day at midnight ET, Bucketle resets seven basketball challenges together — NBA Grid, Basketball Connections, NBA Wordle, Guess the Player, Higher or Lower, NBA Trivia and Guess the Jumpshot. Play one to keep your streak or clear all seven for a daily sweep. Free in the browser, no sign-up or download.",
+  "minutes": 5,
+  "tags": [
+   "sports",
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false,
+  "maker": "Bucketle",
+  "maker_url": "https://bucketle.com/"
  }
 ]
