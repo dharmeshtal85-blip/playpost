@@ -33103,5 +33103,400 @@
   "sponsored": false,
   "maker": "Bucketle",
   "maker_url": "https://bucketle.com/"
+ },
+ {
+  "name": "Byrdle",
+  "slug": "byrdle",
+  "url": "https://www.byrdle.net/",
+  "category": "Word",
+  "description": "A daily word guess with a choral-music twist: one hidden word from the choir loft.",
+  "how": "Guess the day's five- or six-letter word in six or seven tries. Tile colours show which letters are right, misplaced or absent, and the answer always leans musical. A fresh word arrives daily, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "music",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Werdle",
+  "slug": "werdle",
+  "url": "https://bludle.com/werdle/",
+  "category": "Word",
+  "description": "Five letters, five tries, and any five letters count as a guess.",
+  "how": "Work out the hidden five-letter word in five attempts using the colour feedback after each guess. When you finish, the game shares where the answer word came from. New word every day, free to play.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Anagramle",
+  "slug": "anagramle",
+  "url": "https://nextdle.com/word/anagramle",
+  "category": "Word",
+  "description": "Word guessing meets Scrabble scoring: match the hidden word and its points total.",
+  "how": "Type valid Scrabble words and use the tile colours plus the target score shown at the top to narrow down the hidden word in six guesses. Letter values and board multipliers are part of the clue. One daily grid, free in the browser.",
+  "minutes": 4,
+  "tags": [
+   "wordle-like",
+   "word-hunt",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Wordlock",
+  "slug": "wordlock",
+  "url": "https://foliopuzzles.app/wordlock/",
+  "category": "Word",
+  "description": "A clean daily five-letter word guess with green and gold clues.",
+  "how": "Guess today's hidden five-letter word in six tries. Green means the letter is in the right place, gold means it belongs elsewhere in the word. A new Wordlock arrives at midnight, free with no account.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Tech Word",
+  "slug": "tech-word",
+  "url": "https://techengage.com/puzzles/tech-word/",
+  "category": "Word",
+  "description": "One technology word a day, revealed clue by clue as you guess.",
+  "how": "Read the first clue and guess the tech term in five attempts. Every miss opens another clue and one more letter, so the word gets easier as your tries run down. New word daily at midnight Eastern, free with no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "wordle-like",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Tick Six",
+  "slug": "tick-six",
+  "url": "https://playticksix.com/",
+  "category": "Trivia and guessing",
+  "description": "Five rounds, six clues each: find one answer that ticks as many clues as possible.",
+  "how": "Each round gives a category and six clues with 45 seconds on the clock. Name something that matches as many clues as you can; a perfect day scores 30 out of 30. A new Daily arrives at midnight Eastern, free to play.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Skillion",
+  "slug": "skillion",
+  "url": "https://skillion.net/",
+  "category": "Trivia and guessing",
+  "description": "Reverse trivia: you see the answers, from rare to common, and guess the prompt.",
+  "how": "Seven prompts a day, 25 seconds each. Instead of answering a question, you work backwards from a list of answers and name the prompt they all belong to. New set every day at midnight local time, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "trivia",
+   "guessing",
+   "rare-answer",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Daily Ticker",
+  "slug": "daily-ticker",
+  "url": "https://marketcaparena.com/daily-ticker",
+  "category": "Trivia and guessing",
+  "description": "Guess the mystery listed company from five clues, hardest first.",
+  "how": "One company a day with five clues that get easier as you go. Wrong guesses tell you whether the real company's market cap is bigger or smaller. A new game lands at 00:00 UTC, free to play.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Pawdle",
+  "slug": "pawdle",
+  "url": "https://playpawdle.com/",
+  "category": "Trivia and guessing",
+  "description": "Pick your favourite cat in ten daily pairs, then see if the crowd agreed.",
+  "how": "Every day brings a fresh lineup of cats in ten head-to-head rounds. Tap the cat you prefer each time, then compare your picks with everyone else's. Free on your phone, no sign-up.",
+  "minutes": 2,
+  "tags": [
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Synergyle",
+  "slug": "synergyle",
+  "url": "https://synergyle.com/",
+  "category": "Trivia and guessing",
+  "description": "Seven daily reactions: name one more thing that shares every hidden link.",
+  "how": "Each reaction shows specimens from one category and the facts they share, minus one. In 45 seconds, add another name that matches all the links. Seven reactions a day, the same for everyone, free to play.",
+  "minutes": 4,
+  "tags": [
+   "trivia",
+   "guessing",
+   "rare-answer",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Mathle",
+  "slug": "mathle",
+  "url": "https://mathlegame.com/",
+  "category": "Logic",
+  "description": "Guess the hidden addition or subtraction equation in five tries.",
+  "how": "Fill in a secret equation and use the colour feedback to fix digits and symbols in the right places. Every guess must be a true sum. A new equation arrives daily, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "maths",
+   "logic-puzzle",
+   "grid",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Chessdle",
+  "slug": "chessdle",
+  "url": "https://www.chessdle.app/",
+  "category": "Logic",
+  "description": "Five daily chess puzzles, each with one best move to find.",
+  "how": "Study today's five positions and pick the strongest move in each. It is a short daily tactics workout rather than a full game. New puzzles every day, free to play.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Hashi Puzzle",
+  "slug": "hashi-puzzle",
+  "url": "https://www.hashipuzzle.com/",
+  "category": "Logic",
+  "description": "Connect numbered islands with bridges until the whole network is one.",
+  "how": "Draw horizontal and vertical bridges between islands so each island gets exactly its number of bridges, no bridges cross, and everything connects into a single network. A fresh Hashi puzzle every day, free in the browser.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Futoshiki",
+  "slug": "futoshiki",
+  "url": "https://futoshiki.io/",
+  "category": "Logic",
+  "description": "Fill the number grid so every row, column and greater-than sign holds.",
+  "how": "Place numbers so each appears once in every row and column, while respecting the inequality signs between cells. Pure deduction, no guessing. A new Futoshiki grid daily, free to play.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "maths",
+   "grid",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Artistle",
+  "slug": "artistle",
+  "url": "https://artistle.io/",
+  "category": "Movies and music",
+  "description": "Guess the mystery music artist in eight tries from career clues.",
+  "how": "Each guess reveals how close you are on genre, country, age and collaborations. Use the clues to corner today's artist within eight attempts. Resets at midnight UTC, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "music",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "VALDLE",
+  "slug": "valdle",
+  "url": "https://valdle.day/",
+  "category": "Fandom",
+  "description": "Daily Valorant agent guessing with attribute, silhouette, ability and map modes.",
+  "how": "Name today's agent using clues about role, origin and release, or try the silhouette, ability-icon and map modes for a harder read. A new agent is picked every day, free to play.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "video-games",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Mapdle",
+  "slug": "mapdle",
+  "url": "https://mapdle.app/",
+  "category": "Geography",
+  "description": "Read five history and geography clues, then drop a pin on an unlabelled world map.",
+  "how": "The clues narrow down one place on Earth; the closer your pin, the more of the 25,000 points you keep. Five fresh clues every day, free in the browser.",
+  "minutes": 4,
+  "tags": [
+   "geography-map",
+   "history",
+   "guessing",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "IPL Guessr",
+  "slug": "ipl-guessr",
+  "url": "https://www.iplguessr.com/",
+  "category": "Sports",
+  "description": "Guess the mystery IPL player in eight tries from team, country, role and age clues.",
+  "how": "Name a cricketer each round and the game shows which details match today's hidden player. Corner him within eight guesses. A new player every day, free to play.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "trivia",
+   "five-minute"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "Out on a Limb",
+  "slug": "out-on-a-limb",
+  "url": "https://outonalimb.app/",
+  "category": "Rare answers",
+  "description": "Seven prompts on a daily tree: the rarer your answer, the further out on the limb you score.",
+  "how": "Everyone gets the same tree and seven timed prompts. Common answers stay near the trunk; unusual but valid answers climb further out and score more. A new tree grows every day, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
+ },
+ {
+  "name": "CrispArcade Daily Challenge",
+  "slug": "crisparcade-daily-challenge",
+  "url": "https://crisparcade.com/daily-challenge",
+  "category": "Arcade",
+  "description": "A fixed three-game arcade run every day: reflex test, logic puzzle and a classic board.",
+  "how": "Everyone plays the same three short games in the same order and gets one scorecard to compare. Quick hands help, but so does a calm head. New challenge daily, free in the browser.",
+  "minutes": 3,
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2027-01-01",
+  "sponsored": false
  }
 ]
