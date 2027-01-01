@@ -1,12 +1,12 @@
 # Playpost Daily
 
-> Playpost Daily is a free directory of 1668 daily games in one place — every daily game, one stop. Each game gives everyone the same puzzle once a day, plays free in the browser with no download and no Playpost sign-up, and links out to the game on its maker's own site. New games drop twice a day, at 6 AM and 6 PM Pacific. Listing a game is always free for makers; only optional Boost promotion is paid.
+> Playpost Daily is a free directory of 1688 daily games in one place — every daily game, one stop. Each game gives everyone the same puzzle once a day, plays free in the browser with no download and no Playpost sign-up, and links out to the game on its maker's own site. New games drop twice a day, at 6 AM and 6 PM Pacific. Listing a game is always free for makers; only optional Boost promotion is paid.
 
 ## Key facts
 - Name: Playpost Daily (short name: Playpost)
 - Website: https://dharmeshtal85-blip.github.io/playpost/
-- Games listed: 1668 free daily games, plus a separate Action shelf of free browser action games (not counted in the daily total)
-- Categories: Word (431), Trivia and guessing (369), Logic (332), Movies and music (130), Fandom (119), Geography (109), Sports (74), Rare answers (58), Arcade (46), Action (16)
+- Games listed: 1688 free daily games, plus a separate Action shelf of free browser action games (not counted in the daily total)
+- Categories: Word (436), Trivia and guessing (374), Logic (336), Movies and music (131), Fandom (120), Geography (110), Sports (75), Rare answers (59), Arcade (47), Action (16)
 - Languages: English, German, Spanish, Hindi, Portuguese, French, Italian, Dutch, Japanese homepages
 - Cost to play: free, no download, no Playpost account
 - New games: twice-daily drops, 6 AM and 6 PM Pacific

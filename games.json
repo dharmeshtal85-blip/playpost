@@ -32681,5 +32681,404 @@
   "sponsored": false,
   "maker": "Apihpih96",
   "maker_url": "https://github.com/Apihpih96"
+ },
+ {
+  "name": "Kpopillion",
+  "slug": "kpopillion",
+  "url": "https://kpopillion.io/?utm_source=playpost&utm_medium=directory",
+  "category": "Movies and music",
+  "description": "Daily K-pop rarity quiz: name groups, idols and songs, with rarer correct answers scoring more.",
+  "how": "Seven prompts a day, 25 seconds each. Type a fitting K-pop answer for every prompt; the rarer your correct answer, the more of the 100 points you earn, up to 700. A fresh set resets at 00:00 UTC, free with no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "music",
+   "rare-answer",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false,
+  "maker": "greenham13",
+  "maker_url": "https://github.com/greenham13"
+ },
+ {
+  "name": "Dramillion",
+  "slug": "dramillion",
+  "url": "https://dramillion.io/?utm_source=playpost&utm_medium=directory",
+  "category": "Rare answers",
+  "description": "Daily K-drama rarity quiz where obscure correct answers outscore the obvious ones.",
+  "how": "Seven prompts a day, 25 seconds each, all about K-drama. Give a correct answer for each; rarer answers score closer to 100, for a 700 maximum. The same set for everyone resets at 00:00 UTC, free in the browser with no account.",
+  "minutes": 3,
+  "tags": [
+   "rare-answer",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false,
+  "maker": "greenham13",
+  "maker_url": "https://github.com/greenham13"
+ },
+ {
+  "name": "Garble",
+  "slug": "garble",
+  "url": "https://mindloftdaily.com/garble",
+  "category": "Word",
+  "description": "Untangle five scrambled words, then solve the clued finale they feed into.",
+  "how": "Each day brings five garbled words to unscramble using exactly the letters shown. Circled letters from your solutions build a final answer, whose clue is shown from the start. New board daily at midnight Eastern, free with no sign-up.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Scram",
+  "slug": "scram",
+  "url": "https://mindloftdaily.com/scram",
+  "category": "Word",
+  "description": "Ten scrambled answers from one hidden theme, unscrambled against the clock.",
+  "how": "Press start to reveal today's theme, then unscramble ten answers drawn from it in any order. Only the scramble's own letters are live on the keyboard, and a full answer checks itself. New set daily at midnight Eastern.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "phone-friendly",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Cut",
+  "slug": "cut",
+  "url": "https://mindloftdaily.com/cut",
+  "category": "Word",
+  "description": "Ten daily answers with every vowel and space cut out — read them back whole.",
+  "how": "Each of the ten answers, one per category, is shown with its vowels and spaces removed. Type the full answer and it is accepted the moment it is right. Score is answers solved, time breaks ties; new board daily.",
+  "minutes": 3,
+  "tags": [
+   "word-hunt",
+   "trivia",
+   "five-minute",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Letterly",
+  "slug": "letterly",
+  "url": "https://letterly.cyber-jack.uk/",
+  "category": "Word",
+  "description": "One starting letter, ten categories, ninety seconds to fill the board.",
+  "how": "Everyone gets the same letter and ten categories each day. Type an answer for each category beginning with that letter before the 90 seconds run out; unusual correct answers score more, and one hidden bonus word is worth 100.",
+  "minutes": 2,
+  "tags": [
+   "word-hunt",
+   "rare-answer",
+   "five-minute",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Bead",
+  "slug": "bead",
+  "url": "https://www.dailybead.net/",
+  "category": "Word",
+  "description": "String words between two given letters in a 60-second daily round.",
+  "how": "Every word you submit must start and end with the day's two target letters. Longer, rarer words and quick combos raise your score, and each accepted word strings another bead onto the bracelet. One daily round, free with no account for play.",
+  "minutes": 2,
+  "tags": [
+   "word-hunt",
+   "five-minute",
+   "keyboard"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Reorderdle",
+  "slug": "reorderdle",
+  "url": "https://reorderdle.com/",
+  "category": "Trivia and guessing",
+  "description": "Put six things from the day's topic into their one correct order.",
+  "how": "Each day gives six items from one topic — films, songs, animals, countries or history — and one right order to find. Points come from exact placements and from keeping items in the correct relative order. New puzzle daily at midnight UK time, no sign-up.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Gamele",
+  "slug": "gamele",
+  "url": "https://videogamele.com/",
+  "category": "Trivia and guessing",
+  "description": "Identify the day's video game in eight guesses, one new clue after every miss.",
+  "how": "You start from the title's word and letter count plus its genre, then each wrong guess reveals another clue about the hidden game. Eight guesses to name it, with a fresh title every day and no account needed.",
+  "minutes": 3,
+  "tags": [
+   "video-games",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Million Whys",
+  "slug": "million-whys",
+  "url": "https://millionwhys.com/",
+  "category": "Trivia and guessing",
+  "description": "A daily why-question about science and everyday life, with every choice explained.",
+  "how": "Pick your answer to the day's curiosity question across science, nature, history or everyday mysteries, then read why the right choice works and why each wrong one falls short. Free to start in the browser, no sign-up.",
+  "minutes": 2,
+  "tags": [
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Garage Grid",
+  "slug": "garage-grid",
+  "url": "https://pistonarcade.com/garage-grid",
+  "category": "Trivia and guessing",
+  "description": "Park a different real car in each of nine squares, matching row and column traits.",
+  "how": "Pick a square and name a car that satisfies both its row and column criteria, like horsepower or decade. Every car must be unique, three mistakes end the game, and rarer picks give a better (lower) score. New grid daily.",
+  "minutes": 5,
+  "tags": [
+   "grid",
+   "trivia",
+   "guessing",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Extraplot",
+  "slug": "extraplot",
+  "url": "https://extraplot.run/",
+  "category": "Trivia and guessing",
+  "description": "Draw the missing part of a real historical chart, then reveal what really happened.",
+  "how": "A real chart from stocks, climate, population or energy stops at a cutoff; draw the line for what came next, then reveal the actual data and score by how close your line ran. The daily chart is free, no account needed.",
+  "minutes": 3,
+  "tags": [
+   "guessing",
+   "trivia",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Axiom",
+  "slug": "axiom",
+  "url": "https://mindloftdaily.com/axiom",
+  "category": "Logic",
+  "description": "Find the one hidden rule that splits 24 ordinary words into true and false.",
+  "how": "A secret rule marks each of the 24 words rose or white, with a few tiles uncovered and five candidate rules below. Spend up to six tests flipping tiles, cross out contradicted rules, and name the one rule that fits them all. New board daily.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "word-hunt",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Clues & Culprits",
+  "slug": "clues-and-culprits",
+  "url": "https://cluesandculprits.com/",
+  "category": "Logic",
+  "description": "A daily deduction case: prove which suspects are criminals from their statements.",
+  "how": "A grid of suspects, some of them criminals, and everyone tells the truth. Start from the one proven verdict and use each statement to force the next, in Easy, Medium or Hard sizes. Fresh case daily, free with no sign-up or ads.",
+  "minutes": 8,
+  "tags": [
+   "logic-puzzle",
+   "mystery",
+   "grid",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Hexly",
+  "slug": "hexly",
+  "url": "https://hexlydaily.com/",
+  "category": "Logic",
+  "description": "Light up a honeycomb so every numbered hex touches exactly that many glowing hexes.",
+  "how": "Four new boards a day, from Mini to Large. Each numbered hex says how many glowing hexes should touch it; light blank hexes until every number turns green. Free in the browser with no sign-up.",
+  "minutes": 5,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Gridaday",
+  "slug": "gridaday",
+  "url": "https://gridaday.com/",
+  "category": "Logic",
+  "description": "A daily set of logic grids — Star Battle, Takuzu, nonograms, Kakuro and more.",
+  "how": "Nine logic genres with fresh puzzles every day, each with exactly one solution and no blind guessing needed. Pick a genre and level, solve by pure deduction, and keep your streak in the browser. Free, no sign-up.",
+  "minutes": 8,
+  "tags": [
+   "logic-puzzle",
+   "grid",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Bardle",
+  "slug": "bardle",
+  "url": "https://bardle.starsbit.moe/",
+  "category": "Fandom",
+  "description": "Guess the day's hidden Blue Archive student in five tries from her traits.",
+  "how": "Type a student's name and read the clue row: school, role, damage type and weapon match in green or miss in grey, with arrows for Ex skill cost and release order. Five guesses, a new student daily at midnight UTC, free with no account.",
+  "minutes": 3,
+  "tags": [
+   "fandom-characters",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Languagle",
+  "slug": "languagle",
+  "url": "https://languagle.com/",
+  "category": "Geography",
+  "description": "Name the language of a daily phrase written in its own script, in six guesses.",
+  "how": "Each day shows one phrase in its native script. Guess a language and read the distance blocks and arrow pointing toward where the answer is mostly spoken; a country filter narrows the list without using a guess. New phrase daily at midnight UTC.",
+  "minutes": 3,
+  "tags": [
+   "geography-map",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Futbolle",
+  "slug": "futbolle",
+  "url": "https://futbolle.com/",
+  "category": "Sports",
+  "description": "Daily football guessing: find the mystery player from six top leagues in eight tries.",
+  "how": "Guess a footballer and compare traits with the hidden player from the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 or Süper Lig. Eight tries, a fresh player every midnight, free with no sign-up or download.",
+  "minutes": 3,
+  "tags": [
+   "sports",
+   "guessing",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "both",
+  "added": "2026-12-31",
+  "sponsored": false
+ },
+ {
+  "name": "Barumba",
+  "slug": "barumba",
+  "url": "https://barumba.gg/",
+  "category": "Arcade",
+  "description": "A free daily arcade: one shared Daily Challenge run, three ranked tries, best score counts.",
+  "how": "Every day one short arcade game is the Daily Challenge, identical for every player, from block stacking to lane running. Your first three tries count on the leaderboard; free play is always open. New challenge at midnight Pacific, play as a guest.",
+  "minutes": 3,
+  "tags": [
+   "arcade",
+   "five-minute",
+   "phone-friendly"
+  ],
+  "phone": true,
+  "free": "Free, no sign-up",
+  "input": "phone",
+  "added": "2026-12-31",
+  "sponsored": false
  }
 ]
